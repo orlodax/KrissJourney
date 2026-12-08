@@ -6,7 +6,7 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header + arriving at the coastal town",
-      "text": "-------------------------------\n|          CHAPTER 17          |\n-------------------------------\n\n\n$CThe night's rest is poor.# All of you say so in the morning,\naround the fire Theo has built to cook breakfast,\nwithout quite agreeing on why.##\n\n$Y\"I had bad dreams,\"$C# Smiurl announces,\nwhich is no surprise, because you did too, and you suspect everyone did.#\nEfeliah says it is mental tension finding its outlet in sleep,\nnot real danger, probably, and looks at the town below with an expression\nthat does not entirely match what she is saying.##\n\nThe town sits in the bay like something washed ashore and left to rot:\nan agglomeration of old wood, stacked hull-planks, inverted keels for rooftops,\na main gate that is simply a ship's prow set upright in the ground.\nA vague, acrid smell carries up the hill on the sea wind.##\n\n$c<<I have a bad feeling about this.#\nSmiurl has already said this out loud.# I choose to keep mine internal.>>$C##",
+      "text": "-------------------------------\n|          CHAPTER 17          |\n-------------------------------\n\n\n$CThe night's rest is poor.# All of you say so in the morning,\naround the fire Theo has built to cook breakfast,\nwithout quite agreeing on why.##\n\n$Y\"I had bad dreams,\"$C# Smiurl announces,\nwhich is no surprise, because you did too, and you suspect everyone did.#\nEfeliah says it is mental tension finding its outlet in sleep,\nnot real danger, probably, and looks at the town below with an expression\nthat does not entirely match what she is saying.##\n\nThe town sits in the bay like something washed ashore and left to rot:\nan agglomeration of old wood, stacked hull-planks, inverted keels for rooftops,\na main gate that is simply a ship's prow set upright in the ground.\nA vague, acrid smell carries up the hill on the sea wind.##\n\n$c<<I have a bad feeling about this.>>$C#\n\nSmiurl has already implied this out loud.# You choose to keep it for yourself.",
       "childid": 2
     },
     {
@@ -27,7 +27,14 @@
       "id": 4,
       "type": "Story",
       "recap": "inside the building - the bar, the chandelier, the dark porticos",
-      "text": "The room inside is large and quadrangular, high-ceilinged,\nand dark in the way that a great deal of firelight paradoxically creates darkness\nbeyond its own reach.# From the center of the ceiling hangs what appears to be\na chandelier made of bone, or at least of something that may have been bone,\nhung with dozens of candles that do little against the shadows pooled\nin the colonnaded porticos running around all four walls.# A shaft of light\nfalls obliquely from a skylight in the upper level and disappears into the dark above.##\n\nAhead of you, a raised bar counter occupies most of the far wall.##\n\nYou advance carefully between overturned chairs and ropes that coil\nacross the floor like sleeping snakes, watching the shadows,\nuntil behind you, with a tremendous and sadistic creak, the door swings shut.##\n\nThe room goes darker.##\n\nYour hand is on your sword.# Only Efeliah seems, on the surface, calm.##\n\n$g\"We are not alone.\"$C##\n\nHer thought barely has time to land before the porticos fill with light.\nTiny torches, dozens of them, crowding into every alcove on every floor,\nand then their bearers swarm down from the shadows into the room around you.##\n\nThey are small, dwarf-small, dense, compact, and they are all old:#\nwrinkled faces, vacant eyes, scalps cracked and browned by the sun,\nbent backs, and on every face the same expression of consuming, irrational,\npersonally offended contempt for the people standing in their room.##\n\nAnd then the worst one climbs onto the bar counter.##\n\nHe is perhaps the oldest, or the cruelest, or the ugliest,\nor all three at once, the combination being greater than the sum of its parts.\nFive others stand at his back on the counter.# He surveys your group\nwith tiny eyes the color of yellowed ice, lit from within by a lurid and\ncompletely committed madness, and then he opens his mouth and says,\nin a voice of terrible authority:##\n\n$r\"'Oukurtzen los.'\"$C##",
+      "text": "The room inside is large and quadrangular, high-ceilinged,\nand dark in the way that a great deal of firelight paradoxically creates darkness\nbeyond its own reach.# From the center of the ceiling hangs what appears to be\na chandelier made of bone, or at least of something that may have been bone,\nhung with dozens of candles that do little against the shadows pooled\nin the colonnaded porticos running around all four walls.# A shaft of light\nfalls obliquely from a skylight in the upper level and disappears into the dark above.##\n\nAhead of you, a raised bar counter occupies most of the far wall.##\n\nYou advance carefully between overturned chairs and ropes that coil\nacross the floor like sleeping snakes, watching the shadows,\nuntil behind you, with a tremendous and sadistic creak, the door swings shut.##\n\nThe room goes darker.##\n\nYour hand is on your sword.# Only Efeliah seems, on the surface, calm.##\n\n$g\"We are not alone.\"$C##",
+      "childid": 41
+    },
+    {
+      "id": 41,
+      "type": "Story",
+      "recap": "the Edzzen swarm down, the oldest climbs onto the bar",
+      "text": "Her thought barely has time to land before the porticos fill with light.\nTiny torches, dozens of them, crowding into every alcove on every floor,\nand then their bearers swarm down from the shadows into the room around you.##\n\nThey are small, dwarf-small, dense, compact, and they are all old:#\nwrinkled faces, vacant eyes, scalps cracked and browned by the sun,\nbent backs, and on every face the same expression of consuming, irrational,\npersonally offended contempt for the people standing in their room.##\n\nAnd then the worst one climbs onto the bar counter.##\n\nHe is perhaps the oldest, or the cruelest, or the ugliest,\nor all three at once, the combination being greater than the sum of its parts.\nFive others stand at his back on the counter.# He surveys your group\nwith tiny eyes the color of yellowed ice, lit from within by a lurid and\ncompletely committed madness, and then he opens his mouth and says,\nin a voice of terrible authority:##\n\n$r\"'Oukurtzen los.'\"$C##",
       "childid": 5
     },
     {
@@ -38,13 +45,13 @@
         {
           "actor": "Kriss",
           "precomment": "You look at the creature on the bar counter.#\nThen at the several dozen gathered around you.\nThen back at the creature.",
-          "line": "...what?",
+          "line": "...# What??",
           "comment": "You are uncertain whether to be afraid or simply offended."
         },
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah's voice arrives in your mind, flat and composed.",
-          "line": "It is a language none of you know.# I can read his thoughts.#\nHe is saying... that you have profaned and violated\nthe territory of the Edzzen.# That you are emissaries of, and I am rendering\nthis faithfully, 'the worthy-of-atrocious-sufferings-and-death,'#\nor else enemy spies, or possibly ambassadors of distant kings.#\nIn any case you are condemned to die.",
+          "precomment": "Efeliah's voice arrives in your mind, flat and composed,\nseemingly unfazed by the old mob leader's unrelenting blabbering.",
+          "line": "It is a language none of you know.# I can read his thoughts.#\nHe is saying... that you have profaned and violated\nthe territory of the 'Edzzen'.# That you are emissaries of, and I am rendering\nthis faithfully, 'the worthy-of-atrocious-sufferings-and-death,'#\nor else enemy spies, or possibly ambassadors of distant kings.#\nIn any case you are condemned to die.",
           "istelepathy": true,
           "replies": [
             {
@@ -61,12 +68,12 @@
           "linename": "theobit",
           "actor": "Kriss",
           "line": "These people are insane.",
-          "comment": "You say it, perhaps not quietly enough."
+          "comment": "You say, perhaps not quietly enough."
         },
         {
           "actor": "Theo",
           "line": "What gave it away.",
-          "comment": "He says it without inflection, looking at the creature on the bar.",
+          "comment": "He ironizes without inflection, looking at the creature on the bar.",
           "break": true
         },
         {
@@ -87,10 +94,6 @@
         },
         {
           "linename": "corollabit",
-          "actor": "Kriss",
-          "line": "Has he even seen himself?"
-        },
-        {
           "actor": "Corolla",
           "precomment": "Corolla studies the thing on the bar counter with an expression of pure contempt.",
           "line": "He looks like a child's attempt to draw a corpse.",
@@ -122,8 +125,8 @@
         "victorymessage": "$CYou push through.#\n\nNot cleanly, there is nothing clean about this, but the wave of them\nbreaks against the four of you long enough for Efeliah to wrench the door\nopen from its frame, and you pour through it into the street, running.#\nEvery blow is a body in your way; every body that falls is ground gained.#\nTheir howls fill the building and spill out into the alley beyond.##\n\nYou run.##",
         "defeatmessage": "$CThe room swarms.# There are too many of them\nand they are fast, faster than things their size should be,\nand eventually the weight of numbers drags you down.##\n\nThe candlelight flickers above you.# Somewhere on the bar counter,\na dreadful old voice is pronouncing something terrible\nand feeling very satisfied about it.##",
         "qtecycles": 3,
-        "qtelength": 36,
-        "qtespeedfactor": 1.0,
+        "qtelength": 28,
+        "qtespeedfactor": 2.0,
         "qtewidth": 5
       },
       "childid": 7
@@ -139,19 +142,38 @@
       "id": 8,
       "type": "Action",
       "recap": "lighthouse turn 1 (shared) - bar the ground floor door",
-      "text": "$CThe three of you spill into the base of the lighthouse and Smiurl slams the door\nshut behind you with both hands, and for a moment you just stand there, breathing.##\n\nThe room is bare stone and old salt air, empty except for what the keepers left behind:\na coil of heavy rope, an iron mooring ring bolted into the wall beside the frame,\nand a length of ship's timber leaning where someone propped it and forgot it.\nA narrow slit window, barred with iron, looks out onto a wall of small, furious faces.##\n\nSomething hits the door hard enough to shudder the whole frame.##\n\nAbove you, past the door and the failing light, a spiral stair climbs into the dark.",
+      "text": "$CThe three of you spill into the base of the lighthouse and Smiurl slams the door\nshut behind you with both hands, and for a moment you just stand there, breathing heavy.##\n\nThe room is bare stone and old salt air, empty except for what the keepers left behind:\na coil of heavy rope, an iron mooring ring bolted into the wall beside the frame,\nand a length of ship's timber leaning where someone propped it and forgot it.\nA narrow slit window, barred with iron, looks out onto a wall of small, furious faces.##\n\nSomething hits the door hard enough to shudder the whole frame.##\n\nAbove you, past the door and the failing light, a spiral stair climbs into the dark.",
       "actions": [
         {
-          "verbs": ["bar", "block", "barricade", "wedge", "brace", "jam"],
+          "verbs": [
+            "bar",
+            "block",
+            "barricade",
+            "wedge",
+            "brace",
+            "jam"
+          ],
           "answer": "You wedge the timber through the iron ring and lash it fast with the rope,\nCorolla throwing her whole weight against it as the door groans and holds.##\n\nIt will not hold forever.# Up the spiral stair, then, and no time to admire the work.",
           "childid": 9
         },
         {
-          "verbs": ["look", "search", "examine", "listen"],
+          "verbs": [
+            "look",
+            "search",
+            "examine",
+            "listen"
+          ],
           "answer": "A coil of rope, an iron ring, a length of ship's timber, and a door\nthat is not going to hold on its own.# Outside, the wall of small furious faces\nhas not moved.# Whatever you do, do it now."
         },
         {
-          "verbs": ["wait", "hide", "rest", "stay", "fight", "attack"],
+          "verbs": [
+            "wait",
+            "hide",
+            "rest",
+            "stay",
+            "fight",
+            "attack"
+          ],
           "answer": "You hesitate half a second too long, weighing rope against ring against timber,\nand in that half second the door takes a blow that splits one plank clean through.##\n\nThere is no time left to do this properly.# You shove Smiurl toward the stair instead.",
           "childid": 90
         }
@@ -161,19 +183,35 @@
       "id": 9,
       "type": "Action",
       "recap": "lighthouse turn 2 (fast) - climb the stair",
-      "text": "$CThe stair spirals up inside the lighthouse wall, steep, narrow, and dark,\nand the noise from below follows you up it, muffled by the door but not gone.##\n\nSomewhere above, Smiurl is already shouting something that might be encouragement.",
+      "text": "$CThe stair spirals up inside the lighthouse wall, steep, narrow, and dark,\nand the noise from below follows you up, muffled by the door but not gone.##\n\nSomewhere above, Smiurl is already shouting something that might be encouragement.",
       "actions": [
         {
-          "verbs": ["climb", "go", "continue", "ascend", "run", "up", "stairs"],
+          "verbs": [
+            "climb",
+            "go",
+            "continue",
+            "ascend",
+            "run",
+            "up",
+            "stairs"
+          ],
           "answer": "You climb, three steps at a time where the stair allows it, until it opens\ninto the lamp room at the top, dead glass on every side and Smiurl's voice close now.",
           "childid": 10
         },
         {
-          "verbs": ["look", "listen"],
+          "verbs": [
+            "look",
+            "listen"
+          ],
           "answer": "Just stone steps curling upward, and behind you, muffled, the sound\nof a door being generally disagreed with."
         },
         {
-          "verbs": ["wait", "rest", "stop", "hide"],
+          "verbs": [
+            "wait",
+            "rest",
+            "stop",
+            "hide"
+          ],
           "answer": "You slow, and somewhere below something heavy hits the floor.# That decides it.",
           "childid": 100
         }
@@ -186,16 +224,31 @@
       "text": "$CThe lamp room is dead, glass on every side and the great lens dark and cold,\nand there is no way out of it that you can see, until you hear Smiurl again,\nhis voice coming down through a hatch in the ceiling.##\n\n$Y\"Up here!# This way!\"$C",
       "actions": [
         {
-          "verbs": ["open", "climb", "go", "enter", "follow", "up"],
+          "verbs": [
+            "open",
+            "climb",
+            "go",
+            "enter",
+            "follow",
+            "up"
+          ],
           "answer": "You haul yourself through the hatch after him, and the wind on the lighthouse roof\nhits you like something solid, cold and full and entirely uninterested in your plans.##\n\nCorolla comes up right behind you.",
           "childid": 11
         },
         {
-          "verbs": ["look", "search"],
+          "verbs": [
+            "look",
+            "search"
+          ],
           "answer": "Glass walls, a dead lamp, and one hatch in the ceiling,\nSmiurl's voice coming through it, not patiently."
         },
         {
-          "verbs": ["wait", "rest", "hide", "stop"],
+          "verbs": [
+            "wait",
+            "rest",
+            "hide",
+            "stop"
+          ],
           "answer": "You wait one second too many, and the stair behind you fills with the sound of feet.",
           "childid": 110
         }
@@ -208,16 +261,31 @@
       "text": "$CYou are on the roof now, railing on every side, the sea a long way down\nin every direction.# Below you, through the hatch, the stair is still full\nof noise, climbing toward you.##\n\nCorolla has her stiletto out, waiting on you.",
       "actions": [
         {
-          "verbs": ["block", "wedge", "jam", "bar", "close", "shut"],
+          "verbs": [
+            "block",
+            "wedge",
+            "jam",
+            "bar",
+            "close",
+            "shut"
+          ],
           "answer": "Corolla jams the stiletto through the hatch's iron loop with one hard twist,\nbuying you seconds rather than safety, and you both know it.",
           "childid": 12
         },
         {
-          "verbs": ["look", "search"],
+          "verbs": [
+            "look",
+            "search"
+          ],
           "answer": "The hatch, Corolla's stiletto, the railing, and a very long way down."
         },
         {
-          "verbs": ["wait", "rest", "hide", "stop"],
+          "verbs": [
+            "wait",
+            "rest",
+            "hide",
+            "stop"
+          ],
           "answer": "You hesitate, and the hatch bucks once under a fist from below.",
           "childid": 130
         }
@@ -230,12 +298,24 @@
       "text": "$CThe wind is full and the light is terrible, and somewhere below,\nthe sea is doing whatever the sea does, entirely indifferent to all of this.",
       "actions": [
         {
-          "verbs": ["look", "search", "peer", "lean"],
-          "effect": { "gainitem": "sawship" },
+          "verbs": [
+            "look",
+            "search",
+            "peer",
+            "lean"
+          ],
+          "effect": {
+            "gainitem": "sawship"
+          },
           "answer": "You lean out over the seaward railing.# Far below, along the harbor wall,\na ship is moving parallel to the coast, sails immense and faintly luminous,\nthe largest of them tilted up toward the sun like a ramp."
         },
         {
-          "verbs": ["jump", "leap", "dive", "go"],
+          "verbs": [
+            "jump",
+            "leap",
+            "dive",
+            "go"
+          ],
           "condition": {
             "item": "sawship",
             "refusal": "You don't even know what's down there yet. Look first."
@@ -244,7 +324,12 @@
           "childid": 13
         },
         {
-          "verbs": ["wait", "rest", "hide", "stop"],
+          "verbs": [
+            "wait",
+            "rest",
+            "hide",
+            "stop"
+          ],
           "answer": "Another crash below, and Corolla's hand finds your shoulder and simply shoves.#\nYou do not so much decide to jump as discover that you already have.",
           "childid": 130
         }
@@ -253,29 +338,37 @@
     {
       "id": 13,
       "type": "Story",
-      "recap": "fast path - Kriss lands on the ship, Corolla throws Smiurl, bigger Edzzen appears",
-      "text": "$CYou hit the sail flat and $Wslide$C, the great panel angled just right, a chute\nof taut luminous material, and you come off the bottom of it and land heavily\non a mass of coiled ropes and furled canvas and what feels very much like a mattress.##\n\nYou lie there for one second and look up at the lighthouse, a very small tower\nagainst the sky, then get to your feet.##\n\n$c<<That actually worked.# I want to be very clear, to myself,\nthat I had no idea it would.>>$C##\n\nAbove you, on the roof: Corolla has turned from the railing.# Smiurl is still\ncrouched at the hatch, holding it, his skin a blinding white-yellow alarm,\nand he has not noticed that you are gone.# Corolla walks to him, deliberate,\ntakes hold of him by the back of his jacket, and before he can finish the sentence\nthat begins with $Y\"But what are you...\"$C he is airborne.##\n\nHis scream cuts off when your hands catch him on the deck.##\n\nCorolla takes her run-up toward the railing, and then she stops.##\n\nA figure has pulled itself over the edge of the roof.##\n\nLarger than the others.# Not by much, but enough to matter up here:#\nbroader in the shoulder, moving with a deliberation the small ones lack.\nIt draws two daggers from its belt with a grin that is possibly the worst\nexpression you have ever seen, and settles into a fighting crouch.##\n\nBelow, on the deck, the three of you look up.",
+      "recap": "fast path - Kriss lands on the ship, Corolla throws Smiurl",
+      "text": "$CYou hit the sail flat and $Wslide$C, the great panel angled just right, a chute\nof taut luminous material, and you come off the bottom of it and land heavily\non a mass of coiled ropes and furled canvas and what feels very much like a mattress.##\n\nYou lie there for one second and look up at the lighthouse, a very small tower\nagainst the sky, then get to your feet.##\n\n$c<<That actually worked.# I want to be very clear, to myself,\nthat I had no idea it would.>>$C##\n\nAbove you, on the roof: Corolla has turned from the railing.# Smiurl is still\ncrouched at the hatch, holding it, his skin a blinding white-yellow alarm,\nand he has not noticed that you are gone.# Corolla walks to him, deliberate,\ntakes hold of him by the back of his jacket, and before he can finish the sentence\nthat begins with $Y\"But what are you...\"$C he is airborne.##\n\nHis scream cuts off when your hands catch him on the deck.##",
+      "childid": 131
+    },
+    {
+      "id": 131,
+      "type": "Story",
+      "recap": "fast path - bigger Edzzen appears on the roof",
+      "text": "$CCorolla takes her run-up toward the railing, and then she stops.##\n\nA figure has pulled itself over the edge of the roof.##\n\nLarger than the others.# Not by much, but enough to matter up here:#\nbroader in the shoulder, moving with a deliberation the small ones lack.\nIt draws two daggers from its belt with a grin that is possibly the worst\nexpression you have ever seen, and settles into a fighting crouch.##\n\nBelow, on the deck, the three of you look up.",
       "childid": 14
     },
     {
       "id": 14,
-      "type": "Dialogue",
-      "recap": "fast path - Corolla's rooftop duel, narrated - wound on the old burn scar",
-      "dialogues": [
-        {
-          "actor": "Corolla",
-          "precomment": "They circle each other along the lighthouse railing, high above the sea,\nCorolla with a dagger out, the bigger Edzzen with two.#\nThe wind is full and the light is terrible and below,\non the deck, none of you can do a thing but watch.#\n\nShe feints right.# The Edzzen charges and she shifts left,\nbut his second blade catches her, a glancing blow across the back,\nexactly where the Ayonn burn-scar sits.#\n\nShe cries out, a real cry, sharp, involuntary, and loses her balance,\ngoing hard into the railing.# The dagger leaves her hand.##\n\nSmiurl makes a sound beside you.##",
-          "line": "Corolla!",
-          "comment": ""
-        },
-        {
-          "actor": "Kriss",
-          "precomment": "She does not answer.# Above you, you see her grip the railing\nwith both hands, and her head drops for one second,\nand the Edzzen is already moving toward her again.##\n\nShe does not have a weapon.# She has the railing.#\nAnd she has the Edzzen's momentum.##\n\nAt the last instant she twists aside, and the Edzzen's face meets the railing with a crack\nthat carries all the way down to the deck.##\n\nIn the half-second the creature spends with its head against the metal,\nCorolla takes her run, three steps on the open roof, hooks a foot\noff the back of the Edzzen's shoulders and goes over the railing headfirst.##",
-          "line": "She's...",
-          "comment": "She hits the sail.##\n\nShe slides.##\n\nShe lands hard on the deck, harder than you did,\nand she does not get up immediately.# She lies there, not moving,\nwhile Smiurl and Efeliah are already crouching over her\nand Theo is already casting off the mooring lines.##\n\nThe last thing visible on the lighthouse roof, above,\nis the Edzzen's expression, a precise composition of bafflement and fury,\nnow surrounded by many of his colleagues, shrinking\nas the ship carries you away from the promontory, into open water.##",
-          "childid": 15
-        }
-      ]
+      "type": "Story",
+      "recap": "fast path - Corolla's rooftop duel, wound on the old burn scar",
+      "text": "$CThey circle each other along the lighthouse railing, high above the sea,\nCorolla with a dagger out, the bigger Edzzen with two.#\nThe wind is full and the light is terrible and below,\non the deck, none of you can do a thing but watch.#\n\nShe feints right.# The Edzzen charges and she shifts left,\nbut his second blade catches her, a glancing blow across the back,\nexactly where the Ayonn burn-scar sits.#\n\nShe cries out, a real cry, sharp, involuntary, and loses her balance,\ngoing hard into the railing.# The dagger leaves her hand.##\n\nSmiurl makes a sound beside you.##\n\n$c\"Corolla!\"$C##",
+      "childid": 141
+    },
+    {
+      "id": 141,
+      "type": "Story",
+      "recap": "fast path - Corolla turns the Edzzen's charge into the railing and jumps",
+      "text": "$CShe does not answer.# Above you, you see her grip the railing\nwith both hands, and her head drops for one second,\nand the Edzzen is already moving toward her again.##\n\nShe does not have a weapon.# She has the railing.#\nAnd she has the Edzzen's momentum.##\n\nAt the last instant she twists aside, and the Edzzen's face meets the railing with a crack\nthat carries all the way down to the deck.##\n\nIn the half-second the creature spends with its head against the metal,\nCorolla takes her run, three steps on the open roof, hooks a foot\noff the back of the Edzzen's shoulders and goes over the railing headfirst.##\n\n$c\"She's...\"$C",
+      "childid": 142
+    },
+    {
+      "id": 142,
+      "type": "Story",
+      "recap": "fast path - Corolla lands hard, the ship pulls away",
+      "text": "$CShe hits the sail.##\n\nShe slides.##\n\nShe lands hard on the deck, harder than you did,\nand she does not get up immediately.# She lies there, not moving,\nwhile Smiurl and Efeliah are already crouching over her\nand Theo is already casting off the mooring lines.##\n\nThe last thing visible on the lighthouse roof, above,\nis the Edzzen's expression, a precise composition of bafflement and fury,\nnow surrounded by many of his colleagues, shrinking\nas the ship carries you away from the promontory, into open water.##",
+      "childid": 15
     },
     {
       "id": 90,
@@ -284,12 +377,23 @@
       "text": "$CThe stair spirals up into the dark, and behind you the ground floor door\nis already losing the argument, one plank at a time.##\n\nSmiurl's voice comes down from somewhere above, thin and urgent.",
       "actions": [
         {
-          "verbs": ["climb", "go", "continue", "ascend", "run", "up", "stairs"],
+          "verbs": [
+            "climb",
+            "go",
+            "continue",
+            "ascend",
+            "run",
+            "up",
+            "stairs"
+          ],
           "answer": "You take the stair fast, badly, catching your shoulder twice on the curve\nof the wall, until it opens into the lamp room and Smiurl's voice is suddenly close.",
           "childid": 100
         },
         {
-          "verbs": ["look", "listen"],
+          "verbs": [
+            "look",
+            "listen"
+          ],
           "answer": "Stone steps, curling up into the dark, and behind you a door\nthat is not going to be a door for very much longer."
         }
       ]
@@ -301,12 +405,22 @@
       "text": "$CThe lamp room is dead glass and a cold lens, and no way out you can see,\nuntil Smiurl's voice finds you again, coming down through a hatch in the ceiling.##\n\n$Y\"Up here!# This way!# Hurry!\"$C##\n\nSomewhere below, on the stair, feet are climbing far too fast for anything\nyou would call reassuring.",
       "actions": [
         {
-          "verbs": ["open", "climb", "go", "enter", "follow", "up"],
+          "verbs": [
+            "open",
+            "climb",
+            "go",
+            "enter",
+            "follow",
+            "up"
+          ],
           "answer": "You haul yourself through the hatch and the wind hits you flat,\nand Corolla comes up right behind you, already turning back toward the opening.",
           "childid": 110
         },
         {
-          "verbs": ["look", "search"],
+          "verbs": [
+            "look",
+            "search"
+          ],
           "answer": "A dead lamp, glass on every side, one hatch, and feet on the stair\nthat are already closer than they should be."
         }
       ]
@@ -318,12 +432,22 @@
       "text": "$CYou are on the roof, the sea a long way down on every side, and below\nthe hatch the stair has already gone from noise to something closer to a stampede.##\n\nCorolla has her stiletto out.",
       "actions": [
         {
-          "verbs": ["block", "wedge", "jam", "bar", "close", "shut"],
+          "verbs": [
+            "block",
+            "wedge",
+            "jam",
+            "bar",
+            "close",
+            "shut"
+          ],
           "answer": "You jam it through the iron loop together, hurried, badly seated,\nbuying seconds you both know you do not really have.",
           "childid": 130
         },
         {
-          "verbs": ["look", "search"],
+          "verbs": [
+            "look",
+            "search"
+          ],
           "answer": "The hatch, the stiletto, the railing, and no time to enjoy the view."
         }
       ]

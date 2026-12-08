@@ -57,7 +57,7 @@ public class Chapter17WalkthroughTests
 
     /// <summary>
     /// The efficient run: no fumble at any lighthouse stage, so Kriss jumps clean, lands on the ship,
-    /// and Corolla fights her own rooftop duel exactly as narrated in the source - node 14's Dialogue,
+    /// and Corolla fights her own rooftop duel exactly as narrated in the source - Story nodes 14-142,
     /// no second Fight node involved.
     /// </summary>
     [TestMethod]
@@ -76,14 +76,15 @@ public class Chapter17WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 1 -> 2
             idx = await ContinueAsync(idx);                                              // node 2 -> 3
             idx = await ContinueAsync(idx);                                              // node 3 -> 4
-            idx = await ContinueAsync(idx);                                              // node 4 -> 5
+            idx = await ContinueAsync(idx);                                              // node 4 -> 41
+            idx = await ContinueAsync(idx);                                              // node 41 -> 5
 
             idx = await ChooseAsync(idx, "condemned to die.");                            // node 5: 1st reply prompt, index 0 (heckle) -> "theobit"
             idx = await ContinueAsync(idx);                                              // Theo's break line -> 2nd Efeliah translation
             idx = await ChooseAsync(idx, "putrid remains.", ConsoleKey.DownArrow);        // node 5: 2nd reply prompt, index 1 (draw sword) -> childid 6
 
             idx = await ContinueAsync(idx);                                              // Fight: "Prepare to fight!" -> rounds begin
-            idx = await DriveFightAsync(idx, "You push through.", qteLength: 36);
+            idx = await DriveFightAsync(idx, "You push through.", qteLength: 28);
             idx = await ContinueAsync(idx);                                              // victory message's own continue -> node 7
 
             idx = await ContinueAsync(idx);                                              // node 7 -> node 8
@@ -101,8 +102,11 @@ public class Chapter17WalkthroughTests
             terminal.EnqueueKeys(ConsoleKey.Enter);
             idx = await ContinueAsync(idx);                                              // jump's own continue -> node 13
 
-            idx = await ContinueAsync(idx);                                              // node 13 -> node 14
-            idx = await ContinueAsync(idx);                                              // node 14 (duel narrated, no replies) -> node 15
+            idx = await ContinueAsync(idx);                                              // node 13 -> node 131
+            idx = await ContinueAsync(idx);                                              // node 131 -> node 14
+            idx = await ContinueAsync(idx);                                              // node 14 (duel narrated) -> node 141
+            idx = await ContinueAsync(idx);                                              // node 141 -> node 142
+            idx = await ContinueAsync(idx);                                              // node 142 -> node 15
 
             idx = await ContinueAsync(idx);                                              // node 15 -> StartNextChapter(18), out of scope
         });
@@ -155,12 +159,13 @@ public class Chapter17WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 1 -> 2
             idx = await ContinueAsync(idx);                                              // node 2 -> 3
             idx = await ContinueAsync(idx);                                              // node 3 -> 4
-            idx = await ContinueAsync(idx);                                              // node 4 -> 5
+            idx = await ContinueAsync(idx);                                              // node 4 -> 41
+            idx = await ContinueAsync(idx);                                              // node 41 -> 5
 
             idx = await ChooseAsync(idx, "condemned to die.", ConsoleKey.DownArrow);       // node 5: 1st reply prompt, index 1 (draw sword now) -> childid 6
 
             idx = await ContinueAsync(idx);                                              // Fight: "Prepare to fight!" -> rounds begin
-            idx = await DriveFightAsync(idx, "You push through.", qteLength: 36);
+            idx = await DriveFightAsync(idx, "You push through.", qteLength: 28);
             idx = await ContinueAsync(idx);                                              // victory message's own continue -> node 7
 
             idx = await ContinueAsync(idx);                                              // node 7 -> node 8
