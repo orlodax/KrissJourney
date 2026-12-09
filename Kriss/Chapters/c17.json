@@ -135,7 +135,7 @@
       "id": 7,
       "type": "Story",
       "recap": "running through the town - the pursuit",
-      "text": "The street receives you at a run and gives you nothing to work with:\nno clear direction, no cover, just more of the same warped wood\nand nailed-shut windows, and the sound of the Edzzen pouring out of the building\nbehind you like something overflowing.##\n\nThey are fast.# Unpleasantly, disproportionately fast for their size,\nscuttling between the buildings, spilling into the alleys ahead,\ntrying to flank and surround.# Smiurl is already at the front,\nleaping in great panicked arcs over obstacles.##\n\n$B\"They'll take us!\"$C##\n\n$c<<Think.# Think.>>$C#\n\n$g<<The ships!>>$C# Efeliah says in your head.# $g<<Theo!# The ships!>>$C#\nTheo understands immediately, and changes direction.# Corolla, somehow,\nalso understands, and she turns and points:#\n\n$R\"Diversionary run.# Up there, the promontory!# Go!\"$C##\n\n$Y\"Diversionary?!# Us?!\"$C##\n\nSmiurl has one half-second of pure anguish,\nand then he is running after Corolla and you\nbecause there is no third option and his legs have already decided.##",
+      "text": "The street receives you at a run and gives you nothing to work with:\nno clear direction, no cover, just more of the same warped wood\nand nailed-shut windows, and the sound of the Edzzen pouring out of the building\nbehind you like something overflowing.##\n\nThey are fast.# Unpleasantly, disproportionately fast for their size,\nscuttling between the buildings, spilling into the alleys ahead,\ntrying to flank and surround.# Smiurl is already at the front,\nleaping in great panicked arcs over obstacles.##\n\n$B\"They'll take us!\"$C##\n\n$g<<We must find somewhere to hide,>>$C# Efeliah thinks at all of you,\nand you swerve into the alleys, gaining a few instants and nothing more.##\n\n$c\"What if...\"$C##\n\nYou get no further than that.# $g\"Of course!\"$C# Efeliah exclaims.# $g\"Theo, with me:# the ships!\"$C#\nTheo follows her without a word, because he has understood the plan.#\nCorolla, somehow, seems to have understood it too.##\n\n$Y\"What's happening?\"$C# Smiurl wants to know, unable to keep still.##\n\n$R\"We're the diversion!# Come on!\"$C##\n\n$Y\"Diversion?!# Us?!\"$C##\n\nSmiurl has one half-second of pure anguish,\nand then he is running after Corolla and you\nbecause there is no third option and his legs have already decided.##\n\n$R\"Up there!\"$C# Corolla points at a promontory not far off,\nwhere the houses thin out and the ground begins to climb.#\nThe rock juts out over the sea, and on its very tip stands a lighthouse,\nheld up by massive steel beams that slant down from the underside of the rock\nto the face of the cliff and into the seabed.##\n\n$c\"You're not thinking of...\"$C# you begin, because Corolla is staring at the lighthouse.#\nOut of the corner of your eye you catch a vessel with immense, luminous sails\npulling away from the pier and running parallel to the coast, toward the promontory.##\n\n$g<<We are here.>>$C# Efeliah's voice, in your mind.##\n\nYou still do not see how that is going to save anyone.##",
       "childid": 8
     },
     {
@@ -232,7 +232,7 @@
             "follow",
             "up"
           ],
-          "answer": "You haul yourself through the hatch after him, and the wind on the lighthouse roof\nhits you like something solid, cold and full and entirely uninterested in your plans.##\n\nCorolla comes up right behind you.",
+          "answer": "$R\"You first.\"$C# Corolla laces her fingers under your foot and boosts you up,\nand you haul yourself through the hatch after Smiurl.# The wind on the roof\nhits you like something solid, cold and full and entirely uninterested in your plans.##\n\nYou reach back down,# and Corolla takes your hand and comes up in one agile leap.",
           "childid": 11
         },
         {
@@ -286,7 +286,7 @@
             "hide",
             "stop"
           ],
-          "answer": "You hesitate, and the hatch bucks once under a fist from below.",
+          "answer": "You hesitate, and the hatch bucks once under a fist from below.##\n\n$g<<Below you,# on the sea.>>$C# Efeliah's voice, in all your minds.",
           "childid": 130
         }
       ]
@@ -295,7 +295,7 @@
       "id": 12,
       "type": "Action",
       "recap": "lighthouse turn 5 (fast) - spot the ship, jump",
-      "text": "$CThe wind is full and the light is terrible, and somewhere below,\nthe sea is doing whatever the sea does, entirely indifferent to all of this.",
+      "text": "$CThe wind is full and the light is terrible, and you have to shout\nto make yourself heard over it.##\n\n$c\"And now?# What do we do?\"$C##\n\n$R\"I don't kn...\"$C##\n\nCorolla never finishes.# A crash comes up from the ground floor, and leaning over\nyou see that the Edzzen have broken through the door and are pouring inside.##\n\n$Y\"Hurry!\"$C# Smiurl shrieks, hopping from one foot to the other.##\n\n$g<<Below you,# on the sea.>>$C",
       "actions": [
         {
           "verbs": [
@@ -307,7 +307,7 @@
           "effect": {
             "gainitem": "sawship"
           },
-          "answer": "You lean out over the seaward railing.# Far below, along the harbor wall,\na ship is moving parallel to the coast, sails immense and faintly luminous,\nthe largest of them tilted up toward the sun like a ramp."
+          "answer": "You lean out over the seaward railing, above the drop.# Right beneath you,\npartly hidden by the rock, lies the ship you glimpsed on the way up, still now,\nits sails immense and faintly luminous,\nthe largest of them tilted up toward the sun like a ramp."
         },
         {
           "verbs": [
@@ -320,7 +320,7 @@
             "item": "sawship",
             "refusal": "You don't even know what's down there yet. Look first."
           },
-          "answer": "Two strides.# Your foot on the railing.# You go off the edge of the lighthouse\ninto the void, and you have exactly enough time to regret it before you don't.",
+          "answer": "Corolla looks at you as if you might have the answer,# and you are not looking at her.#\nYou are staring down at the rigging, lost in it, while another crash,\nthe hatch this time, sends her and Smiurl running to hold the opening.##\n\nWithout quite knowing why, you begin to back away, slowly, across the roof,\nuntil you are standing at Corolla's side.# Then two strides.# Your foot on the railing.#\nYou go off the edge of the lighthouse into the void,# without a sound.",
           "childid": 13
         },
         {
@@ -330,7 +330,7 @@
             "hide",
             "stop"
           ],
-          "answer": "Another crash below, and Corolla's hand finds your shoulder and simply shoves.#\nYou do not so much decide to jump as discover that you already have.",
+          "answer": "You hesitate one second too long, staring down at the drop,#\nand it is a second the Edzzen do not waste.",
           "childid": 130
         }
       ]
@@ -339,35 +339,35 @@
       "id": 13,
       "type": "Story",
       "recap": "fast path - Kriss lands on the ship, Corolla throws Smiurl",
-      "text": "$CYou hit the sail flat and $Wslide$C, the great panel angled just right, a chute\nof taut luminous material, and you come off the bottom of it and land heavily\non a mass of coiled ropes and furled canvas and what feels very much like a mattress.##\n\nYou lie there for one second and look up at the lighthouse, a very small tower\nagainst the sky, then get to your feet.##\n\n$c<<That actually worked.# I want to be very clear, to myself,\nthat I had no idea it would.>>$C##\n\nAbove you, on the roof: Corolla has turned from the railing.# Smiurl is still\ncrouched at the hatch, holding it, his skin a blinding white-yellow alarm,\nand he has not noticed that you are gone.# Corolla walks to him, deliberate,\ntakes hold of him by the back of his jacket, and before he can finish the sentence\nthat begins with $Y\"But what are you...\"$C he is airborne.##\n\nHis scream cuts off when your hands catch him on the deck.##",
+      "text": "$CYou hit the sail flat and $Wslide$C, the great panel angled just right, a chute\nof taut luminous material, and you come off the bottom of it and land heavily\non a mass of coiled ropes and furled canvas and what feels very much like a mattress.##\n\nYou lie there for one second and look up.# Past the overhang of the rock\nthe lighthouse is only a very small tower against the sky,\nand of its roof you can see nothing at all.##\n\n$g<<Corolla has turned from the railing,>>$C# Efeliah's voice says in your mind,\nflat and composed.# $g<<Smiurl is still at the hatch, stabbing through it with his dagger,\nand he has not noticed that you are gone.# Corolla is walking toward him.#\nShe has taken hold of him.# He is asking her what she is...>>$C##\n\nA small, screaming shape comes over the edge far above,\nand the scream cuts off when your hands catch him on the deck.##",
       "childid": 131
     },
     {
       "id": 131,
       "type": "Story",
-      "recap": "fast path - bigger Edzzen appears on the roof",
-      "text": "$CCorolla takes her run-up toward the railing, and then she stops.##\n\nA figure has pulled itself over the edge of the roof.##\n\nLarger than the others.# Not by much, but enough to matter up here:#\nbroader in the shoulder, moving with a deliberation the small ones lack.\nIt draws two daggers from its belt with a grin that is possibly the worst\nexpression you have ever seen, and settles into a fighting crouch.##\n\nBelow, on the deck, the three of you look up.",
+      "recap": "fast path - the bigger Edzzen on the roof, Efeliah relays it",
+      "text": "$CYou wait for Corolla to come over the edge after him.# She does not come.##\n\nEfeliah has gone still, her eyes on the top of the tower,\nthough from down here the rock hides the roof from all of you,\nand when her voice comes it comes to all your minds at once.##\n\n$g<<She was taking her run-up.# She has stopped.#\nOne of them has pulled itself up onto the roof, bigger than the others.#\nIt has drawn two daggers,# and it is smiling.# It is not a good smile.>>$C##\n\nOn the deck, the four of you look up at a tower top\nwhere there is nothing at all to see.",
       "childid": 14
     },
     {
       "id": 14,
       "type": "Story",
-      "recap": "fast path - Corolla's rooftop duel, wound on the old burn scar",
-      "text": "$CThey circle each other along the lighthouse railing, high above the sea,\nCorolla with a dagger out, the bigger Edzzen with two.#\nThe wind is full and the light is terrible and below,\non the deck, none of you can do a thing but watch.#\n\nShe feints right.# The Edzzen charges and she shifts left,\nbut his second blade catches her, a glancing blow across the back,\nexactly where the Ayonn burn-scar sits.#\n\nShe cries out, a real cry, sharp, involuntary, and loses her balance,\ngoing hard into the railing.# The dagger leaves her hand.##\n\nSmiurl makes a sound beside you.##\n\n$c\"Corolla!\"$C##",
+      "recap": "fast path - Corolla's rooftop duel, relayed by Efeliah - wound on the old burn scar",
+      "text": "$g<<She feinted right as it charged, and slipped away to the left,\ndrawing her dagger.# Now they are circling along the railing,\neach watching the other's eyes.>>$C##\n\nNobody on the deck moves.##\n\n$g<<It charges.# She spins, and misses,# and one of its daggers\nhas caught her across the back,# where she was burned in Ayonn.#\nShe has cried out.# She has fallen against the railing,\nand her dagger is gone.>>$C##\n\n$c\"Corolla!\"$C##",
       "childid": 141
     },
     {
       "id": 141,
       "type": "Story",
       "recap": "fast path - Corolla turns the Edzzen's charge into the railing and jumps",
-      "text": "$CShe does not answer.# Above you, you see her grip the railing\nwith both hands, and her head drops for one second,\nand the Edzzen is already moving toward her again.##\n\nShe does not have a weapon.# She has the railing.#\nAnd she has the Edzzen's momentum.##\n\nAt the last instant she twists aside, and the Edzzen's face meets the railing with a crack\nthat carries all the way down to the deck.##\n\nIn the half-second the creature spends with its head against the metal,\nCorolla takes her run, three steps on the open roof, hooks a foot\noff the back of the Edzzen's shoulders and goes over the railing headfirst.##\n\n$c\"She's...\"$C",
+      "text": "$g<<She cannot hear you.>>$C##\n\n$g<<She is holding the railing.# She has seen the ship below her,\nand it is coming at her again...>>$C##\n\n$g<<She moved aside at the very last moment,\nand it has gone face first into the railing.>>$C##\n\n$g<<She is running,# three steps,# she has used its back to push off,#\nshe is over the railing.>>$C##\n\n$c\"She's...\"$C",
       "childid": 142
     },
     {
       "id": 142,
       "type": "Story",
       "recap": "fast path - Corolla lands hard, the ship pulls away",
-      "text": "$CShe hits the sail.##\n\nShe slides.##\n\nShe lands hard on the deck, harder than you did,\nand she does not get up immediately.# She lies there, not moving,\nwhile Smiurl and Efeliah are already crouching over her\nand Theo is already casting off the mooring lines.##\n\nThe last thing visible on the lighthouse roof, above,\nis the Edzzen's expression, a precise composition of bafflement and fury,\nnow surrounded by many of his colleagues, shrinking\nas the ship carries you away from the promontory, into open water.##",
+      "text": "$CShe comes over the edge of the rock headfirst, hits the sail and slides,\nand lands on the deck harder than you did, much harder,\nand does not get up.# Smiurl and Efeliah are crouching over her\nbefore you have taken a step.##\n\nAs the ship draws away, the lighthouse roof shows itself at last above the rock,\nand on it, surrounded now by many of his colleagues, the bigger Edzzen,\nhis expression a precise composition of bafflement and fury,\nshrinking as the ship carries you away from the promontory, into open water.##",
       "childid": 15
     },
     {
@@ -413,7 +413,7 @@
             "follow",
             "up"
           ],
-          "answer": "You haul yourself through the hatch and the wind hits you flat,\nand Corolla comes up right behind you, already turning back toward the opening.",
+          "answer": "Corolla boosts you up without a word, and you haul yourself through the hatch\ninto a wind that hits you flat.# She comes up right behind you, on your hand,\nalready turning back toward the opening.",
           "childid": 110
         },
         {
@@ -440,7 +440,7 @@
             "close",
             "shut"
           ],
-          "answer": "You jam it through the iron loop together, hurried, badly seated,\nbuying seconds you both know you do not really have.",
+          "answer": "You jam it through the iron loop together, hurried, badly seated,\nbuying seconds you both know you do not really have.##\n\n$g<<Below you,# on the sea.>>$C# Efeliah's voice, in all your minds.",
           "childid": 130
         },
         {
@@ -473,7 +473,7 @@
             "attacksperround": 2
           }
         ],
-        "victorymessage": "$CIt goes down hard, daggers skittering across the stone, and does not get up.##\n\nCorolla is already at the railing, pulling Smiurl to his feet, blood on her sleeve\nwhere she caught a stray blade shielding him:# a shallow line across her back,\nsitting exactly on the old burn scar from Ayonn.# She does not seem to have\nnoticed yet.##\n\n$R\"Later,\"$C# she says, before you can ask.# $R\"Jump.\"$C",
+        "victorymessage": "$CIt goes down hard, daggers skittering across the stone, and does not get up.##\n\nCorolla is already at the railing, pulling Smiurl to his feet, blood running\nfrom a stray blade she caught shielding him:# a shallow line across her back,\nsitting exactly on the old burn scar from Ayonn.# She does not seem to have\nnoticed yet.##\n\n$R\"Later,\"$C# she says, before you can ask.# $R\"Jump.\"$C",
         "defeatmessage": "$CYour arm gives a half-second before the rest of you does, and the last thing\nyou properly register is Corolla's voice, and then nothing at all.$d##\n\n\n-- GAME OVER --#\n\n\n$DThe universe just watched you lose a knife fight to a thousand-year-old dwarf.\nIt is not impressed.# Try again.",
         "qtecycles": 3,
         "qtelength": 6,
@@ -486,7 +486,7 @@
       "id": 150,
       "type": "Story",
       "recap": "slow path - post-fight escape, Corolla wounded, all three reach the ship",
-      "text": "$CCorolla does not wait for you to catch your breath.# She takes her run-up,\nhooks Smiurl under one arm bodily, ignoring his indignant squawk, and goes over\nthe railing with him before you have entirely processed that the fight is over.##\n\nYou follow, because there is nothing else on this roof worth staying for.##\n\nYou hit the sail flat and $Wslide$C, the great panel angled just right,\nand come off the bottom of it onto a mass of coiled rope and furled canvas\nthat only barely qualifies as a mattress.# Corolla lands beside you a moment later,\nconsiderably less gracefully, Smiurl still clamped under one arm and shrieking about it.##\n\nOnly then, sitting up, does she notice the blood soaking through her sleeve,\nand her face goes the color of the deck a half-second before the rest of her does.##\n\nEfeliah is at her side before you can call out.##\n\nAbove you, the lighthouse and its remaining tenants shrink fast\nas the ship pulls away from the promontory, into open water.",
+      "text": "$CCorolla does not wait for you to catch your breath.# She takes her run-up,\nhooks Smiurl under one arm bodily, ignoring his indignant squawk, and goes over\nthe railing with him before you have entirely processed that the fight is over.##\n\nYou follow, because there is nothing else on this roof worth staying for.##\n\nYou hit the sail flat and $Wslide$C, the great panel angled just right,\nand come off the bottom of it onto a mass of coiled rope and furled canvas\nthat only barely qualifies as a mattress, a few feet from Corolla,\nwho landed a moment before you and considerably less gracefully,\nSmiurl still clamped under one arm and shrieking about it.##\n\nOnly then, sitting up, does she notice the blood soaking through the back of her shirt,\nand her face goes the color of the deck a half-second before the rest of her does.##\n\nEfeliah is at her side before you can call out.##\n\nAbove you, the lighthouse and its remaining tenants shrink fast\nas the ship pulls away from the promontory, into open water.",
       "childid": 15
     },
     {

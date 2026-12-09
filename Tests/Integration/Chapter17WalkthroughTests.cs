@@ -94,7 +94,7 @@ public class Chapter17WalkthroughTests
             idx = await DoActionAsync(idx, "This way!", "open");                          // node 10 (fast): through the hatch -> node 11
             idx = await DoActionAsync(idx, "waiting on you.", "wedge");                   // node 11 (fast): wedge hatch -> node 12
 
-            idx = await WaitForOutputIndexAsync("entirely indifferent to all of this.", idx); // node 12 (fast) has loaded
+            idx = await WaitForOutputIndexAsync("on the sea.", idx); // node 12 (fast) has loaded: Efeliah's call
             terminal.EnqueueText("look");
             terminal.EnqueueKeys(ConsoleKey.Enter);
             idx = await WaitForOutputIndexAsync("tilted up toward the sun like a ramp.", idx); // look has no childid: back to the prompt directly
@@ -131,7 +131,7 @@ public class Chapter17WalkthroughTests
         Assert.IsTrue(output.Contains("CHAPTER 17"), "Should have rendered c17's own header at node 1.");
         Assert.IsTrue(output.Contains("Has he even seen himself?"), "Push-heckle branch should have reached the second reply's own line.");
         Assert.IsTrue(output.Contains("You go off the edge of the lighthouse"), "Fast path should reach the clean jump (node 12).");
-        Assert.IsTrue(output.Contains("A figure has pulled itself over the edge of the roof."), "Should reach the fast-path duel setup (node 13).");
+        Assert.IsTrue(output.Contains("pulled itself up onto the roof"), "Should reach the fast-path duel setup (node 131).");
         Assert.IsFalse(output.Contains("burn scar from Ayonn."), "Fast path must not touch the slow-path Fight variant's own victory text.");
         Assert.IsTrue(output.Contains("Corolla is always fine."), "Should reach the shared ending (node 15).");
     }
