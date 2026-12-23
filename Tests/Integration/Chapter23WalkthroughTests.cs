@@ -51,7 +51,6 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ChooseAsync(idx, "Hug him back before he lets go.");          // node 6: Smiurl's farewell
             idx = await ContinueAsync(idx);                                          // node 6: "farewellclose" childid line -> node 7
 
-            idx = await ContinueAsync(idx);                                          // node 7: Kriss's opening break
             idx = await ChooseAsync(idx, "Tell her she could not keep it from you for long."); // node 7 -> "presssecret" -> "tomorrow"
             idx = await ContinueAsync(idx);                                          // node 7: Saberinne's childid line -> node 8
 
@@ -104,6 +103,10 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             "Corolla's and Efeliah's farewells carry no reply and none of the behaviour the arms invented for them.");
         Assert.IsTrue(output.Contains("You catch him properly this time"), "Should take Smiurl's returned-hug branch.");
         Assert.IsTrue(output.Contains("Neither will I."), "Both Smiurl branches converge on the same closing line.");
+        int question = output.IndexOf("Do you think so too, that I will never see them again?", StringComparison.Ordinal);
+        int answer = output.IndexOf("Who can say, Kriss?", StringComparison.Ordinal);
+        Assert.IsTrue(question >= 0 && answer > question && !output.Substring(question, answer - question).Contains("[CONSOLE CLEARED]"),
+            "Saberinne's answer shares the screen with Kriss's question: no break between them.");
         Assert.IsTrue(output.Contains("Time will bring you answers"), "Node 7's \"tomorrow\" line closes the last night.");
         Assert.IsTrue(output.Contains(MergeSuccessMarker), "The duet Surge at node 9 should have been played out to its end.");
         Assert.IsTrue(output.Contains("[DarkCyan]ONE   [/DarkCyan]"), "The merge's bar carries its own label and colour.");
@@ -177,7 +180,6 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ChooseAsync(idx, "Let him have this on his own terms.", ConsoleKey.DownArrow);
             idx = await ContinueAsync(idx);                                          // node 6 -> node 7
 
-            idx = await ContinueAsync(idx);                                          // node 7: break
             idx = await ChooseAsync(idx, "Tell her not to say it. Not tonight.", ConsoleKey.DownArrow); // node 7 -> "leavesecret"
             idx = await ContinueAsync(idx);                                          // node 7 -> node 8
 
