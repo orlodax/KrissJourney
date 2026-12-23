@@ -91,6 +91,8 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("could claim they had, and were still alive"), "The faceless-helm beat at node 10 must survive.");
         Assert.IsTrue(output.Contains(SurgeSuccessMarker), "The Surge at node 11 should have been won.");
         Assert.IsTrue(output.Contains("It is a woman."), "Node 12 is the unmasking.");
+        Assert.IsTrue(output.Contains("which has the features of a goddess"), "Node 12: the face that makes Efeliah and Smiurl kneel in node 13.");
+        Assert.IsFalse(output.Contains("outside of time"), "Her age is Corolla's inference in the garden (node 19), not something the unmasking tells.");
         Assert.IsTrue(output.Contains("You would call it, a little imprecisely, telekinesis"),
             "c22 is where the word telekinesis is finally allowed to be said.");
         Assert.IsTrue(output.Contains("As I can see even now") && output.Contains("Nobody but me could have felt\nKriss arrive from so far away."),
