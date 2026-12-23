@@ -99,7 +99,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("sets a dry trunk alight"),
             "Node 61: Corolla lights the fire with the rifle, the novel's proof that it is not just a decoration.");
         Assert.IsFalse(output.Contains("You drink long and hard"), "Kriss must not drink twice.");
-        Assert.IsTrue(output.Contains("Fear."), "Node 3's reveal - the call is afraid - must survive.");
+        Assert.IsTrue(output.Contains("A vein of fear."), "Node 3's reveal - a vein of fear in the call - must survive.");
+        Assert.IsTrue(output.Contains("as if there were very"), "Node 3: the call sounds as if very little were left, the novel's hint that land is near.");
         Assert.IsFalse(output.Contains("You watch the flames for a long time"),
             "The flavour menu while waiting for dinner (old nodes 8, 81, 82) is gone: node 7 hands straight on to the campfire.");
         Assert.IsTrue(output.Contains("a few trees aren't"), "Should speak the novel's answer at node 9.");
