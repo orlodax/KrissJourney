@@ -525,7 +525,7 @@
       "id": 18,
       "type": "Story",
       "recap": "lights dim, music, stage appears at the fountain, names called to the stage",
-      "text": "You are still talking when the lights drop, all at once, and music spreads\nthrough the hall, calling for silence.## Everyone turns toward the fountain.#\nA stage seems to have appeared out of nowhere, ringing the water jets, now lit\nmore brightly than ever by lights you can't quite place.##\n\nOne of the councillors, who had slipped away from your table a moment before,\nclimbs onto it, and speaks:##\n\n$y\"We will now hold the award ceremony.# I invite to join me on stage\nMr. Riff of Ayonn, Kriss of Earth\"$C# (a murmur runs through the hall)$y\",#\nCorolla and Theo of Øder, Smiurl of Desert City,\nEfeliah and Math of Seer's Rock.\"$C##\n\nYou are bewildered.# It sounds like the drawing of some country club lottery,\nnot the ceremony you were half expecting, something closer to a medal for valor.#\nCorolla and Efeliah come up behind you, urging you onto your feet.##\n\nYou make your way to the stage, where you find yourselves lifted, one at a time,\nby some mysterious force rising from the floor.##",
+      "text": "You are still talking when the lights drop, all at once, and music spreads\nthrough the hall, calling for silence.## Everyone turns toward the fountain.#\nA stage seems to have appeared out of nowhere, ringing the water jets, now lit\nmore brightly than ever by lights you can't quite place.##\n\nOne of the councillors, who had slipped away from your table a moment before,\nclimbs onto it, and speaks:##\n\n$y\"We will now hold the award ceremony.# I invite to join me on stage\nMr. Riff of Ayonn, Kriss of Earth,\"$C# (a murmur runs through the hall)#\n$y\"Corolla and Theo of Øder, Smiurl of Desert City,\nEfeliah and Math of Seer's Rock.\"$C##\n\nYou are bewildered.# It sounds like the drawing of some country club lottery,\nnot the ceremony you were half expecting, something closer to a medal for valor.#\nCorolla and Efeliah come up behind you, urging you onto your feet.##\n\nYou make your way to the stage, where you find yourselves lifted, one at a time,\nby some mysterious force rising from the floor.##",
       "childid": 19
     },
     {
@@ -682,8 +682,12 @@
           "comment": "She asks, while Math is already turning it over in his hands."
         },
         {
+          "actor": "Math",
+          "line": "Incredible!",
+          "comment": "Efeliah exclaims it with him, in a single voice."
+        },
+        {
           "actor": "Kriss",
-          "precomment": "\"Incredible!\" they both exclaim, at the exact same moment, in a single voice.",
           "line": "What is it?"
         },
         {
@@ -736,7 +740,7 @@
         },
         {
           "actor": "Person",
-          "precomment": "One of the councillors appears, drawing your attention.",
+          "precomment": "One of the councillors appears, drawing your attention.# He bows.",
           "line": "It's a pleasure to see you again.# We've prepared everything you might need\nfor the journey.# You'll find the provisions there,",
           "comment": "\nHe gestures at one of the tables still standing from the night before."
         },
