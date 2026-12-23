@@ -6,14 +6,14 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header - walking south from Ayonn",
-      "text": "-------------------------------\n|          CHAPTER 16          |\n-------------------------------\n\n\n$CAyonn is behind you.#\n\nThe road south is unpaved and wide and empty, and the first day\nyou walk it in almost complete silence, the weight of the city\nstill sitting in your chest.# The real sky above, Ayonn's real sky,\nwithout the golden shimmer, is pale and ordinary and\nextraordinarily welcome.##\n\nSmiurl walks with his face tilted upward at regular intervals,\nchecking that the sky is still real.# You notice this, and you do not comment,\nbecause you have been doing the same thing.##",
+      "text": "-------------------------------\n|          CHAPTER 16          |\n-------------------------------\n\n\n$CAyonn is behind you.#\n\nThe road south is unpaved and wide and empty.# The sky above it,\nwithout the golden shimmer of the shield, is pale and ordinary and\nextraordinarily welcome.",
       "childid": 2
     },
     {
       "id": 2,
       "type": "Story",
       "recap": "days of travel south through the southern labyrinths",
-      "text": "The land south of Ayonn is cut through by long canyon passages,\nthe southern labyrinths: deep-walled gullies of pale rock\nthat channel the wind and swallow sound and make the days feel both faster\nand smaller than they are.##\n\nYou cover ground.# The party moves efficiently, automatically,\nthe rhythms of travel long since internalized.# Corolla reads the\ndistances with easy competence, Theo sets the pace,\nand Efeliah walks and listens, as she always does, to things\nyou cannot hear.##\n\nSmiurl has not yet recovered from the discovery that south means sea.##",
+      "text": "The land south of Ayonn is cut through by long canyon passages,\nthe southern labyrinths: deep-walled gullies of pale rock\nthat channel the wind and swallow sound and make the days feel both faster\nand smaller than they are.##\n\nYou cover ground.# The party moves efficiently, automatically,\nthe rhythms of travel long since internalized.# Corolla reads the\ndistances with easy competence, Theo sets the pace,\nand Efeliah walks and listens, as she always does, to things\nyou cannot hear.",
       "childid": 3
     },
     {
