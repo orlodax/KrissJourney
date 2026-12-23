@@ -150,7 +150,7 @@
           "line": "We will never forget you.",
           "replies": [
             {
-              "line": "Hug him back before he lets go.",
+              "line": "Pull him back into the hug.",
               "nextline": "smiurlhug"
             },
             {
@@ -161,7 +161,7 @@
         },
         {
           "linename": "smiurlhug",
-          "comment": "You catch him properly this time,# and for a moment\nhe glows so brightly you can feel the warmth of it.",
+          "comment": "You pull him back in,# and for a moment\nhe glows so brightly you can feel the warmth of it.",
           "nextline": "farewellclose"
         },
         {

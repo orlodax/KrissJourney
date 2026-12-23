@@ -48,7 +48,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 4: Corolla's whisper, childid line -> node 5
             idx = await ContinueAsync(idx);                                          // node 5: Efeliah's goodbye, childid line -> node 6
 
-            idx = await ChooseAsync(idx, "Hug him back before he lets go.");          // node 6: Smiurl's farewell
+            idx = await ChooseAsync(idx, "Pull him back into the hug.");              // node 6: Smiurl's farewell
             idx = await ContinueAsync(idx);                                          // node 6: "farewellclose" childid line -> node 7
 
             idx = await ChooseAsync(idx, "Tell her she could not keep it from you for long."); // node 7 -> "presssecret" -> "tomorrow"
@@ -101,7 +101,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsFalse(output.Contains("the composure cracks completely") || output.Contains("You let her go at her own pace")
             || output.Contains("until she is the one who glances away") || output.Contains("You say nothing, and she seems to prefer it"),
             "Corolla's and Efeliah's farewells carry no reply and none of the behaviour the arms invented for them.");
-        Assert.IsTrue(output.Contains("You catch him properly this time"), "Should take Smiurl's returned-hug branch.");
+        Assert.IsTrue(output.Contains("You pull him back in"), "Should take Smiurl's returned-hug branch.");
         Assert.IsTrue(output.Contains("Neither will I."), "Both Smiurl branches converge on the same closing line.");
         int question = output.IndexOf("Do you think so too, that I will never see them again?", StringComparison.Ordinal);
         int answer = output.IndexOf("Who can say, Kriss?", StringComparison.Ordinal);
@@ -200,7 +200,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("It would keep what makes each of us who we are"), "Node 2 plays through with no reply to pick.");
 
         Assert.IsFalse(output.Contains("You answer him straight away,"), "Never Theo's first branch on this walk.");
-        Assert.IsFalse(output.Contains("You catch him properly this time"), "Never Smiurl's first branch on this walk.");
+        Assert.IsFalse(output.Contains("You pull him back in"), "Never Smiurl's first branch on this walk.");
         Assert.IsFalse(output.Contains("She smiles at that, and does not deny it,"), "Never node 7's first branch on this walk.");
     }
 
