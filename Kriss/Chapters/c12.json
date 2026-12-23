@@ -891,7 +891,7 @@
         },
         {
           "actor": "Kriss",
-          "line": "It is surprisingly simple.# Your people pull the municipal guard to the front\nof that building,# we go in from the side,# we find the machine,#\nwe shut it off.# Everything after that takes care of itself.",
+          "line": "It is surprisingly simple.# Your people pull the municipal guard to the front\nof that building,# we go in from the side,# Math and Efeliah open that door,#\nwe shut the machine off.# Everything after that takes care of itself.",
           "comment": "\nYou say it to all of them, one at a time, and it sounds better out loud\nthan it has any right to.",
           "break": true
         },
@@ -902,7 +902,7 @@
         },
         {
           "actor": "Corolla",
-          "line": "You have to admit that he is right.# You have not the faintest idea where the\nMunicipal building is, nor where this Projector sits inside it, nor how anybody\nturns such a thing off once they have found it.##\nAnd suppose you manage all three.# How do we come out again?#\nThis Joe will have men who follow him without a band on their heads.",
+          "line": "You have to admit that he is right.# We know which building, and we know which floor,#\nand that is all we know.# Nobody in this room has ever seen this Projector,#\nnor has the faintest idea how such a thing is turned off.##\nAnd suppose we manage it.# How do we come out again?#\nThis Joe will have men who follow him without a band on their heads.",
           "comment": "\nRiff nods slowly. He does not enjoy agreeing with her.",
           "replies": [
             {
