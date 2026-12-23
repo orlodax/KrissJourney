@@ -164,7 +164,8 @@
         {
           "actor": "Person",
           "precomment": "Then, from the front of the room:",
-          "line": "Please, sit down, Sabrina.# Everybody give her a warm welcome!"
+          "line": "Please, sit down, Sabrina.# Everybody give her a warm welcome!",
+          "break": true
         }
       ],
       "childid": 11

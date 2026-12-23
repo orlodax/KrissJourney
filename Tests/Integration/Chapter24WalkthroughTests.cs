@@ -51,7 +51,7 @@ public class Chapter24WalkthroughTests
     /// her" window choice, and the "hold the name back" ending choice (which still says it).
     /// Exercises one option of each of the chapter's three decision points and every node the
     /// happy path touches, in order: 1 -> 2 (dialogue, reply) -> 3 -> 4 (dialogue) -> 5 -> 6
-    /// (choice) -> 7 -> 9 -> 10 (dialogue, no pause) -> 11 -> 12 (choice) -> 13 -> 15 (dialogue).
+    /// (choice) -> 7 -> 9 -> 10 (dialogue) -> 11 -> 12 (choice) -> 13 -> 15 (dialogue).
     /// Node 11 ends with its own "press a key" prompt just like any other Story node, separate
     /// from node 12's choice prompt right after it.
     /// </summary>
@@ -82,7 +82,9 @@ public class Chapter24WalkthroughTests
 
             idx = await ContinueAsync(idx);                                                  // node 7 -> node 9 (node 8 is the untaken branch)
 
-            idx = await ContinueAsync(idx);                                                  // node 9 -> node 10 (no pause) -> node 11
+            idx = await ContinueAsync(idx);                                                  // node 9 -> node 10
+
+            idx = await ContinueAsync(idx);                                                  // node 10: the break after "Please, sit down, Sabrina." -> node 11
 
             idx = await ContinueAsync(idx);                                                  // node 11 -> node 12
 
@@ -166,7 +168,8 @@ public class Chapter24WalkthroughTests
             idx = await ChooseAsync(idx, "Reach for her, one more time.", ConsoleKey.DownArrow); // node 6: window choice -> node 8
 
             idx = await ContinueAsync(idx);                                                  // node 8 -> node 9
-            idx = await ContinueAsync(idx);                                                  // node 9 -> node 10 (no pause) -> node 11
+            idx = await ContinueAsync(idx);                                                  // node 9 -> node 10
+            idx = await ContinueAsync(idx);                                                  // node 10: the break -> node 11
             idx = await ContinueAsync(idx);                                                  // node 11 -> node 12
 
             idx = await ChooseAsync(idx, "Hold the name back.", ConsoleKey.DownArrow);        // node 12: ending choice -> node 14
@@ -255,6 +258,11 @@ public class Chapter24WalkthroughTests
                 }
             }
         }
+
+        // Node 10's last line is the first time the name "Sabrina" is spoken. Without a break the
+        // node advances about a second after printing it and node 11 clears the screen.
+        DialogueNode introduction = (DialogueNode)chapter.Nodes.Single(n => n.Id == 10);
+        Assert.IsTrue(introduction.Dialogues[^1].Break, "The line that introduces Sabrina must wait for a key.");
 
         // node 24-15 is the game's actual ending: last chapter, last node.
         NodeBase closingNode = chapter.Nodes.Single(n => n.IsClosing);
