@@ -7,36 +7,6 @@
       "type": "Story",
       "recap": "chapter header - the infirmary, where Corolla is being looked after; Kriss is describing the Projector's call to the others",
       "text": "-------------------------------\n|          CHAPTER 15          |\n-------------------------------\n\n\nYou are in the Municipal infirmary, where Corolla is being looked after.##\n\n$c\"It was like a kind of call...\"$C# you are explaining to the others,\ndescribing your experience with the Projector.",
-      "childid": 2
-    },
-    {
-      "id": 2,
-      "type": "Choice",
-      "recap": "flavor choice - trail off vs. push through, routes to distinct beats 28/29 before Riff arrives",
-      "text": "You are still trying to put words to something that never really had them,#\nwhen your own sentence runs out from under you.##\n\nWhat do you say, when you don't have the language for it?",
-      "choices": [
-        {
-          "desc": "Let the sentence trail off, unfinished.",
-          "childid": 28
-        },
-        {
-          "desc": "Try, uselessly, to finish it anyway.",
-          "childid": 29
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "type": "Story",
-      "recap": "branch: Kriss lets the sentence die, nobody minds",
-      "text": "You let the sentence die where it stands, and say nothing more.##\n\nNobody seems to mind.# Words were never going to be enough for it, anyway.",
-      "childid": 3
-    },
-    {
-      "id": 29,
-      "type": "Story",
-      "recap": "branch: Kriss keeps groping for the word, gives up, nobody minds either way",
-      "text": "You keep going, groping for the word that isn't there,#\nuntil even you can hear how little sense you're making, and you stop.##\n\nNobody seems to mind that either.",
       "childid": 3
     },
     {
@@ -77,39 +47,9 @@
           "actor": "Riff",
           "line": "We've already sent a squad of our best after him.# He'll be brought here soon,#\nand justice will be done...",
           "comment": "As he says the last of it, something darkens in him.#\nAn old resentment surfaces on his face.",
-          "childid": 4
+          "childid": 5
         }
       ]
-    },
-    {
-      "id": 4,
-      "type": "Choice",
-      "recap": "flavor choice - wait vs. watch, routes to distinct beats 30/31 before Riff's mercy speech",
-      "text": "Something old moves behind Riff's eyes, and for a moment none of you say anything.",
-      "choices": [
-        {
-          "desc": "Wait, and let him say what he needs to say.",
-          "childid": 30
-        },
-        {
-          "desc": "Watch his face, and say nothing at all.",
-          "childid": 31
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "type": "Story",
-      "recap": "branch: Kriss waits him out",
-      "text": "You wait.# Whatever this is, it isn't yours to hurry.",
-      "childid": 5
-    },
-    {
-      "id": 31,
-      "type": "Story",
-      "recap": "branch: Kriss watches his face instead of speaking",
-      "text": "You watch him instead of speaking, and something in his shoulders eases at the silence,#\nas if he'd braced himself for questions.",
-      "childid": 5
     },
     {
       "id": 5,
@@ -305,7 +245,7 @@
     {
       "id": 14,
       "type": "Dialogue",
-      "recap": "Efeliah's revelation part 1 [DECISION: replies] - expanded functions during the Projector link, the overheard private conversation",
+      "recap": "Efeliah's revelation part 1 - expanded functions during the Projector link; Kriss says he overheard the private conversation",
       "dialogues": [
         {
           "actor": "Kriss",
@@ -313,20 +253,14 @@
         },
         {
           "actor": "Efeliah",
-          "line": "It isn't that anything is wrong...# While you were connected to the Projector,#\nMath and I could not help but examine it, study every point of it.#\n\nDuring the connection to the machine, in fact, your brain's functions 'expanded', so to speak,\nin every direction.# We didn't need to work around the blocks you've had since birth.#\n\nYour mind laid itself open before us, like a painting at an exhibition.#\nA few days ago, right after we left the Rock, I spoke with Math about something in your mind\nthat puzzled us both, and I proposed examining you.",
-          "replies": [
-            {
-              "line": "\"Actually... I remember. You didn't notice, but I was right behind you. I was listening.\"",
-              "nextline": "efShocked"
-            },
-            {
-              "line": "\"Funny you say that. I heard the whole thing. I was right there.\"",
-              "nextline": "efShocked"
-            }
-          ]
+          "line": "It isn't that anything is wrong...# While you were connected to the Projector,#\nMath and I could not help but examine it, study every point of it.#\n\nDuring the connection to the machine, in fact, your brain's functions 'expanded', so to speak,\nin every direction.# We didn't need to work around the blocks you've had since birth.#\n\nYour mind laid itself open before us, like a painting at an exhibition.#\nA few days ago, right after we left the Rock, I spoke with Math about something in your mind\nthat puzzled us both, and I proposed examining you."
         },
         {
-          "linename": "efShocked",
+          "actor": "Kriss",
+          "line": "Of course.# I remember.# You didn't notice, but I was behind you, listening.",
+          "break": true
+        },
+        {
           "actor": "Efeliah",
           "precomment": "At that, her eyes go wide.# After a few seconds she recovers, and says:",
           "line": "You were listening?!# You have no idea what that means!"
@@ -361,7 +295,7 @@
     {
       "id": 15,
       "type": "Dialogue",
-      "recap": "Efeliah's revelation part 2 [DECISION: replies] - two structures per hemisphere, the Oxengutter night explained, the 'vague impression' of change",
+      "recap": "Efeliah's revelation part 2 - two structures per hemisphere, the Oxengutter night explained, the 'vague impression' of change",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -373,27 +307,21 @@
         },
         {
           "actor": "Efeliah",
-          "line": "Do you remember that night, when we were attacked by the Oxengutter?",
-          "replies": [
-            {
-              "line": "\"Sure...\"",
-              "nextline": "efSword"
-            },
-            {
-              "line": "\"Yeah, how could I forget it?\"",
-              "nextline": "efSword"
-            }
-          ]
+          "line": "Do you remember that night, when we were attacked by the Oxengutter?"
         },
         {
-          "linename": "efSword",
+          "actor": "Kriss",
+          "line": "Of course."
+        },
+        {
           "actor": "Efeliah",
           "line": "Do you remember suddenly running for the sword, and killing the beast?",
           "comment": "\nYou nearly startle at the memory, so close and so sudden.# You hadn't thought of it since."
         },
         {
           "actor": "Kriss",
-          "line": "Yes."
+          "line": "Yes.",
+          "break": true
         },
         {
           "actor": "Efeliah",
