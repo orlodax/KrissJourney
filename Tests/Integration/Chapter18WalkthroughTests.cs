@@ -147,7 +147,8 @@ public class Chapter18WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 5: "share" line's childid -> node 6
 
             idx = await ChooseAsync(idx, "Admit you would rather just go home.");        // node 6: reply -> linename "voice"
-            idx = await ContinueAsync(idx);                                              // node 6: Efeliah's childid line -> node 7
+            idx = await ContinueAsync(idx);                                              // node 6: Efeliah's comfort, break
+            idx = await ContinueAsync(idx);                                              // node 6: Smiurl and Theo overhead, childid line -> node 7
 
             idx = await ContinueAsync(idx);                                              // node 7: Corolla's "stop torturing the dwarf" break
             idx = await ChooseAsync(idx, "Tell her you didn't expect it either.");        // node 7: reply -> linename "keepgoing"
@@ -197,6 +198,8 @@ public class Chapter18WalkthroughTests
         Assert.IsTrue(output.Contains("something move"), "Looking at the portholes at node 2 should give the movement in the water.");
         Assert.IsTrue(output.Contains("Stay."), "Going through the door at node 2 should lead to Efeliah in the glass room (node 5).");
         Assert.IsTrue(output.Contains("I just want to go home"), "Should have reached Kriss's homesickness reveal (node 6).");
+        Assert.IsTrue(output.Contains("It looks like a storm is coming."),
+            "The scene in the glass room ends on Smiurl and Theo, overhead, sighting the storm (node 6).");
         Assert.IsTrue(output.Contains("We keep going."), "Should have reached node 7's evening scene via the new reply.");
         Assert.IsTrue(output.Contains("At dawn you are all woken by the swell"),
             "The storm comes the dawn after the escape, as in the source (node 9).");
