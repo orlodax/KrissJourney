@@ -151,8 +151,12 @@
           "line": "Don't.# They said it themselves, remember?# They have no other choice.##\nThis was going to be their ending either way."
         },
         {
+          "actor": "Kriss",
+          "line": "No.# It is my fault..."
+        },
+        {
           "actor": "Efeliah",
-          "precomment": "Efeliah steps up beside you, and her voice is not gentle at all.",
+          "precomment": "Efeliah does not let you finish.",
           "line": "Which is exactly why we have to be quick.# Shut the Projector down in time\nand the guards at those doors will fall into confusion, every one of them.##\nThe sooner we do it, the more of Riff's people come out of this alive."
         },
         {

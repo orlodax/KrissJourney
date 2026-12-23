@@ -88,6 +88,8 @@ public class Chapter13WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("CHAPTER 13"), "Should have rendered c13's own header at node 1.");
         Assert.IsTrue(output.Contains("Service entrance, maintenance corridor"), "Node 2's reply should have produced Riff's route.");
         Assert.IsTrue(output.Contains("Maximum risk."), "Node 14's reply should have got the cost of the diversion said out loud.");
+        Assert.IsTrue(output.Contains("It is my fault...") && output.Contains("Efeliah does not let you finish."),
+            "Node 14: Kriss blames himself and Efeliah cuts him off, as in the novel.");
         Assert.IsTrue(output.Contains("small ring of keys"), "'search guard' should have found the keys.");
         Assert.IsTrue(output.Contains("the locker swings open on your confiscated gear"), "'open locker' should have paid off the keys.");
         Assert.IsTrue(output.Contains("like machines unplugged"), "Should have won the floor-2 landing (node 6).");
