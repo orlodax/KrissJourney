@@ -179,6 +179,42 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
     }
 
     /// <summary>
+    /// A wrong heading really costs a day: the sun sets within the hour, the night passes, and it
+    /// is the next evening's low sun that Smiurl reads (the source's reasoning needs a sun in the
+    /// sky), with the stars confirming him afterwards, as in the source. c20 reads the flag back
+    /// as a whole lost day.
+    /// </summary>
+    [TestMethod]
+    [Timeout(120000)]
+    public void WrongBearing_LosesAWholeDayBeforeSmiurlReadsTheNextSunset()
+    {
+        GameEngine engine = BuildScopedEngine(19);
+        SetCurrentChapter(engine, 19);
+
+        Task script = Task.Run(async () =>
+        {
+            int idx = 0;
+
+            idx = await ChooseAsync(idx, "East. The sun only rises, never sets.", ConsoleKey.DownArrow); // node 210 -> node 212
+            idx = await ContinueAsync(idx);                                          // node 212 -> node 22
+
+            await WaitForOutputIndexAsync("There is something I need to tell you.", idx);
+        });
+
+        RunWalkToUnansweredPrompt(engine, script, startNodeId: 210);
+
+        string output = Terminal.GetOutput();
+        int sunset = output.IndexOf("The sun goes down within the hour", StringComparison.Ordinal);
+        int nextEvening = output.IndexOf("It is the next evening, with the sun low again", StringComparison.Ordinal);
+        int smiurl = output.IndexOf("keeps solar time, that is west.", StringComparison.Ordinal);
+        int stars = output.IndexOf("When the sun dies and the sky fills with stars", StringComparison.Ordinal);
+        Assert.IsTrue(sunset >= 0 && sunset < nextEvening && nextEvening < smiurl && smiurl < stars,
+            "The wrong-bearing clock must run: first sunset, the next evening, Smiurl's low sun, then the stars.");
+        Assert.IsTrue(output.Contains("A full day gone"), "The lost day is stated once it has really passed.");
+        Assert.IsFalse(output.Contains("It has to be west!"), "A wrong heading must skip the correct-bearing node (211).");
+    }
+
+    /// <summary>
     /// Structural pass: ids unique, references resolve, one reachable islast, the apnea fork's
     /// four leaves land where the chapter's own recaps say they do, and the chapter's Fight node
     /// has a real calibrated Prowess rather than one inherited through the fallback.
