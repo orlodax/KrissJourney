@@ -145,6 +145,12 @@ public class Chapter16WalkthroughTests
         Assert.IsFalse(output.Contains("And he won't."),
             "Taking node 10's \"why did you accept\" arm must skip the \"theoSilent\" line entirely, "
             + "including across the arrow-key redraw, which the break on that line is what prevents.");
+        Assert.IsTrue(output.Contains("Only after losing ten more men, though."),
+            "The Horde accepted the exchange only after Corolla cost them ten more men (source ch. XVI).");
+        Assert.IsTrue(output.Contains("to crush more defenceless men and women."),
+            "The Horde scaled the palace to kill the people inside, which is what Corolla stopped.");
+        Assert.IsFalse(output.Contains("before the deal was done"),
+            "The Horde did not climb the palace for more treasure: that was a mistranslation.");
         Assert.IsTrue(output.Contains("when you appeared out of nowhere."),
             "Corolla's account must end on Kriss turning up (source ch. XVI): it is what \"Is that why you helped me?\" asks about.");
         Assert.IsFalse(output.Contains("nothing to do with us"),
