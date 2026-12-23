@@ -112,7 +112,7 @@
       "id": 6,
       "type": "Fight",
       "recap": "the bar fight - one of them dives off the counter with a knife",
-      "text": "And then one of them leaps.##\n\nIt flings itself from the counter on a rope, a serrated knife catching\nthe candlelight as it swings toward you.# And you have the sword out\nbefore you have consciously decided to draw it, pivoting on your heel,\nusing the flat of the blade like a bat.#\nThe creature cartwheels away with a shriek and hits the floor hard.##\n\nYou stand there with the sword in your hand, and in the bone-lit dimness\nit is catching the light the way metal should not,\nbrightening and shifting impossibly, and you are looking at the thing\non the bar counter with eyes that are possibly on fire.#\nTheo has taken his two hammers from behind his back and set them whirling\nin front of him,# and Corolla and Smiurl do the same with their blades.##\n\n$c\"Ef!# The door!\"$C##\n\nThat is enough.# The whole room surges.##",
+      "text": "And then one of them leaps.##\n\nIt flings itself from the counter on a rope, a serrated knife catching\nthe candlelight as it swings toward you.# And you have the sword out\nbefore you have consciously decided to draw it, pivoting on your heel,\nusing the flat of the blade like a bat.#\nThe creature cartwheels away with a shriek and hits the floor hard.##\n\nYou stand there with the sword in your hand, and in the bone-lit dimness\nit is catching the light the way metal should not,\nbrightening and shifting impossibly, and you are looking at the thing\non the bar counter with blazing eyes.#\nTheo has taken his two hammers from behind his back and set them whirling\nin front of him,# and Corolla and Smiurl do the same with their blades.##\n\n$c\"Ef!# The door!\"$C##\n\nThat is enough.# The whole room surges.##",
       "encounter": {
         "foes": [
           {
@@ -160,7 +160,7 @@
             "push",
             "use"
           ],
-          "answer": "You wedge the timber through the iron ring and lash it fast with the rope,\nCorolla throwing her whole weight against it as the door groans and holds.##\n\nIt will not hold forever.# Up the spiral stair, then, and no time to admire the work.",
+          "answer": "You wedge the timber through the iron ring and lash it fast with the rope,\nCorolla throwing her whole weight against it as the door groans and holds.##\n\nIt will not hold forever.# Up the spiral stair, then.",
           "childid": 9
         },
         {
@@ -221,7 +221,7 @@
             "look",
             "listen"
           ],
-          "answer": "Just stone steps curling upward, and behind you, muffled, the sound\nof a door being generally disagreed with."
+          "answer": "Just stone steps curling upward, and behind you, muffled, the sound\nof blows raining on the door."
         },
         {
           "verbs": [
@@ -392,7 +392,7 @@
       "id": 90,
       "type": "Action",
       "recap": "lighthouse turn 2 (slow) - climb the stair, door already failing",
-      "text": "$CThe stair spirals up into the dark, and behind you the ground floor door\nis already losing the argument, one plank at a time.##\n\nSmiurl's voice comes down from somewhere above, thin and urgent.",
+      "text": "$CThe stair spirals up into the dark, and behind you the ground floor door\nis already giving way, one plank at a time.##\n\nSmiurl's voice comes down from somewhere above, thin and urgent.",
       "actions": [
         {
           "verbs": [
@@ -412,7 +412,7 @@
             "look",
             "listen"
           ],
-          "answer": "Stone steps, curling up into the dark, and behind you a door\nthat is not going to be a door for very much longer."
+          "answer": "Stone steps, curling up into the dark, and behind you a door\nthat will not hold much longer."
         }
       ]
     },
@@ -420,7 +420,7 @@
       "id": 100,
       "type": "Action",
       "recap": "lighthouse turn 3 (slow) - lamp room, through the hatch, pursuit closing",
-      "text": "$CThe lamp room is dead glass and a cold lens, and no way out you can see,\nuntil Smiurl's voice finds you again, coming down through a hatch in the ceiling.##\n\n$Y\"Up here!# This way!# Hurry!\"$C##\n\nSomewhere below, on the stair, feet are climbing far too fast for anything\nyou would call reassuring.",
+      "text": "$CThe lamp room is dead glass and a cold lens, and no way out you can see,\nuntil Smiurl's voice finds you again, coming down through a hatch in the ceiling.##\n\n$Y\"Up here!# This way!# Hurry!\"$C##\n\nSomewhere below, on the stair, feet are climbing, fast.",
       "actions": [
         {
           "verbs": [
@@ -466,7 +466,7 @@
             "look",
             "search"
           ],
-          "answer": "The hatch, the stiletto, the railing, and no time to enjoy the view."
+          "answer": "The hatch, the stiletto, the railing, and the drop beyond it."
         }
       ]
     },

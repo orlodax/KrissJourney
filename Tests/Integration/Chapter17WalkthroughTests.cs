@@ -177,7 +177,7 @@ public class Chapter17WalkthroughTests
             idx = await DoActionAsync(idx, "The door has to hold first.", "wait");        // node 8 (shared): fumble -> node 90 (slow)
 
             idx = await DoActionAsync(idx, "thin and urgent.", "climb");                  // node 90 (slow): climb -> node 100
-            idx = await DoActionAsync(idx, "you would call reassuring.", "open");         // node 100 (slow): through the hatch -> node 110
+            idx = await DoActionAsync(idx, "feet are climbing, fast.", "open");           // node 100 (slow): through the hatch -> node 110
             idx = await DoActionAsync(idx, "Corolla has her stiletto out.", "wedge");      // node 110 (slow): wedge hatch -> node 130
 
             idx = await ContinueAsync(idx);                                              // node 130 (Story, auto) -> node 140
