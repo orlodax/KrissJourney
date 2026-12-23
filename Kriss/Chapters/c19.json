@@ -25,7 +25,7 @@
           "actor": "Person",
           "precomment": "The creature speaks, in a guttural, slurring voice.",
           "line": "I think you will prove useful to us...",
-          "comment": "It gestures, and others like it appear, taller,\nmoving with a boneless fluidity, who simply take hold of you\nand drag you apart. It takes two of them to move Theo,\nthough they are bigger than him and enormously strong.\nOne lifts Kriss like a wooden puppet.##\n\nEfeliah's voice rings in your minds, alarmed."
+          "comment": "It gestures, and others like it appear, taller,\nmoving with a boneless fluidity, who simply take hold of you\nand drag you apart. It takes two of them to move Theo,\nthough they are bigger than him and enormously strong.\nOne lifts you like a wooden puppet.##\n\nEfeliah's voice rings in your minds, alarmed."
         },
         {
           "actor": "Efeliah",
@@ -36,7 +36,7 @@
           "actor": "Person",
           "precomment": "Behind you, you hear the voice from before.",
           "line": "The female first, the fair one.# To the psi probe.",
-          "comment": "You see them take Efeliah into another room.##\n\nA moment later, the rest of you are thrown into a metal cell.\nThe door slides shut behind you.##\n\nKriss recovers his balance and immediately throws himself at the door,\nkicking and pounding it, shouting.",
+          "comment": "You see them take Efeliah into another room.##\n\nA moment later, the rest of you are thrown into a metal cell.\nThe door slides shut behind you.##\n\nYou recover your balance and immediately throw yourself at the door,\nkicking and pounding it, shouting.",
           "childid": 4
         }
       ]
@@ -209,7 +209,7 @@
         {
           "actor": "Corolla",
           "line": "We need a way out.",
-          "comment": "Kriss drives the prod into the scientist's back."
+          "comment": "You drive the prod into the scientist's back."
         },
         {
           "actor": "Kriss",
@@ -222,7 +222,7 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "Kriss shoves the electrodes into its flesh.",
+          "precomment": "You shove the electrodes into its flesh.",
           "line": "Tell us!",
           "comment": "The mutant groans with pain, then says, breathless:"
         },
@@ -232,7 +232,7 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "Kriss turns to Efeliah.",
+          "precomment": "You turn to Efeliah.",
           "line": "Can you get us there, Ef?",
           "comment": "She holds still for a moment, searching something in the scientist's mind.##\n\n$g\"Yes.\"$C",
           "childid": 8
@@ -243,7 +243,7 @@
       "id": 8,
       "type": "Story",
       "recap": "running through corridors with hostage - toward the diaphragm door",
-      "text": "$B\"Walk.\"$C# Theo, to the scientist, flat and absolute.##\n\n$c<<You had better walk.>>$C# You press the prod to its back.\n$c\"You'll want to move quickly.\"$C\n\nFrom the staircase to their right,\na heavy trampling of feet, growing louder.##\n\nYou run left.##\n\nEfeliah runs point with Corolla at her shoulder,\nwounded but barely showing it, ready to strike.\nTheo and you drag the scientist between you.\nThe alarm has not stopped; the whole base is ringing with it,\nand ahead and behind the sound of running feet echoes\nthrough the metal corridors.##\n\nAt a junction, Efeliah stops before a massive circular metal door.##\n\nShe stands before it for some seconds, saying nothing,\nthen takes the scientist's hand and presses it flat against\na plate at the center of the door.# The plate brightens at the touch,\nand the door slides open silently, irising apart,\nrevealing a long glass tunnel ahead.##\n\n$c<<Fingerprints.# Or something like them.>>$C##\n\nYou push through. Efeliah closes the door behind you.##\n\n$g<<It can only be opened by those with sufficient standing in their hierarchy.#\nThey should not be able to follow.>>$C##\n\nYou do not ask what that means, because there is already shouting\non the other side of the door, and no time to weigh it.##",
+      "text": "$B\"Walk.\"$C# Theo, to the scientist, flat and absolute.##\n\n$c<<You had better walk.>>$C# You press the prod to its back.\n$c\"You'll want to move quickly.\"$C\n\nFrom the staircase to your right,\na heavy trampling of feet, growing louder.##\n\nYou run left.##\n\nEfeliah runs point with Corolla at her shoulder,\nwounded but barely showing it, ready to strike.\nTheo and you drag the scientist between you.\nThe alarm has not stopped; the whole base is ringing with it,\nand ahead and behind the sound of running feet echoes\nthrough the metal corridors.##\n\nAt a junction, Efeliah stops before a massive circular metal door.##\n\nShe stands before it for some seconds, saying nothing,\nthen takes the scientist's hand and presses it flat against\na plate at the center of the door.# The plate brightens at the touch,\nand the door slides open silently, irising apart,\nrevealing a long glass tunnel ahead.##\n\n$c<<Fingerprints.# Or something like them.>>$C##\n\nYou push through. Efeliah closes the door behind you.##\n\n$g<<It can only be opened by those with sufficient standing in their hierarchy.#\nThey should not be able to follow.>>$C##\n\nYou do not ask what that means, because there is already shouting\non the other side of the door, and no time to weigh it.##",
       "childid": 9
     },
     {
@@ -422,7 +422,7 @@
           "actor": "Efeliah",
           "precomment": "Efeliah nods.",
           "line": "I'll be the link between both groups.",
-          "comment": "She turns and runs left, with Corolla and Kriss behind her.",
+          "comment": "She turns and runs left, with Corolla and you behind her.",
           "childid": 17
         }
       ]
@@ -431,7 +431,7 @@
       "id": 17,
       "type": "Action",
       "recap": "the grotto with their ship being dismantled - optional search pays off c18's storm-prep choice (medbay or galley)",
-      "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\ntheir ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says,\nreading it the same moment you do.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# The technician\nthat calls reinforcements also shoots at you with something like a harpoon gun.##\n\nThere is no time for a proper search, but a few things are worth\na glance before you move.",
+      "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\nyour ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says,\nreading it the same moment you do.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# The technician\nthat calls reinforcements also shoots at you with something like a harpoon gun.##\n\nThere is no time for a proper search, but a few things are worth\na glance before you move.",
       "actions": [
         {
           "verbs": [
@@ -581,7 +581,7 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "You burst from the cavern into open water at full speed.\nThe minisub wobbles, finds itself, and angles sharply upward.##\n\nWhen you break the surface, actual sunlight comes through the viewport,\nand everyone goes quiet for a moment at the fact of it.#\nYou think about embolism for a second, then Smiurl opens the hatch\nand takes a breath and is perfectly fine,\nand you close that particular worry in a drawer at the back of your mind\nwhere it will stay until you have time to look at it properly.##\n\nA collective silence, then a general eruption of relief that is partly noise\nand partly just the absence of dread.##\n\nWhatever they managed to grab from the wreck in the grotto, or didn't,\nis not going to carry them far: there is little enough food between them,\nand even less water.##\n\nCorolla is at the compass.",
+          "precomment": "You burst from the cavern into open water at full speed.\nThe minisub wobbles, finds itself, and angles sharply upward.##\n\nWhen you break the surface, actual sunlight comes through the viewport,\nand everyone goes quiet for a moment at the fact of it.#\nYou think about embolism for a second, then Smiurl opens the hatch\nand takes a breath and is perfectly fine,\nand you close that particular worry in a drawer at the back of your mind\nwhere it will stay until you have time to look at it properly.##\n\nA collective silence, then a general eruption of relief that is partly noise\nand partly just the absence of dread.##\n\nWhatever you managed to grab from the wreck in the grotto, or didn't,\nis not going to carry you far: there is little enough food between you,\nand even less water.##\n\nCorolla is at the compass.",
           "line": "Which way do we go?#\nThe cardinal points don't match anything I know.",
           "break": true
         },
