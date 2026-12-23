@@ -6,7 +6,7 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header + bridge from c20's monolith down to camp at its base, then the night valley from the platform: hundreds of fires, drums, singing, the Jeorghe memory, and the small hidden campfire",
-      "text": "-------------------------------\n|          CHAPTER 21          |\n-------------------------------\n\n\n$CThe light goes gray around the platform as you start back down from\nthe outcrop, and whatever daylight the crossing cost you, the climb\ndown finishes spending.##\n\nNobody argues about where to make camp.# The base of the same rock,\nout of sight of the valley below, will do.##\n\nLater, with the dark properly down, you go up the rock one last\ntime and stand on the platform on your own, looking out.# The\nvalley has become a scatter of fires, hundreds of them, spread from\none side of it to the other, and around each of them men are eating\nand drinking, and if you hold still and listen long enough you can\ncatch a drum, and voices singing.##\n\nYou have seen this before.# You saw it your first night on this\nplanet, when a horde welcomed you in its own particular way, and\nyou find you are thinking about Jeorghe's face, and deciding that\nnothing in this world or the other one could ever make you want to\nsee it again.##\n\nYou go back down to the others.##\n\nThe fire they have built is small, and it sits in the middle of\nfoliage thick enough that no part of it can be seen from the valley\nbelow.# They caught something before sundown, animals not unlike\ncats, and you all eat them in silence and without much appetite.",
+      "text": "-------------------------------\n|          CHAPTER 21          |\n-------------------------------\n\n\n$CThe light goes gray around the platform as you start back down from\nthe outcrop.##\n\nNobody argues about where to make camp.# The base of the same rock,\nout of sight of the valley below, will do.##\n\nLater, with the dark properly down, you go up the rock one last\ntime and stand on the platform on your own, looking out.# The\nvalley has become a scatter of fires, hundreds of them, spread from\none side of it to the other, and around each of them men are eating\nand drinking, and if you hold still and listen long enough you can\ncatch a drum, and voices singing.##\n\nYou have seen this before.# You saw it your first night on this\nplanet, when the horde \"welcomed\" you, and you find you are\nthinking about Jeorghe's face, and deciding that nothing in this\nworld or the other one could ever make you want to see it again.##\n\nYou go back down to the others.##\n\nThe fire they have built is small, and it sits in the middle of\nfoliage thick enough that no part of it can be seen from the valley\nbelow.# They caught something before sundown, animals not unlike\ncats, and you all eat them in silence and without much appetite.",
       "childid": 4
     },
     {
@@ -25,7 +25,6 @@
         },
         {
           "actor": "Corolla",
-          "precomment": "Corolla lets that sit for about a second and a half.",
           "line": "And then there is the other problem.# Once we are standing at the\ngates, how do we get them opened?# Do you want to go and knock and\nsay: friends?",
           "replies": [
             {
@@ -182,7 +181,7 @@
       "id": 53,
       "type": "Story",
       "recap": "spoke: looking back without turning, the first light, moving faster",
-      "text": "$CWithout turning, you look behind you.##\n\nThere is a faint glow along the edge of the world back there, the\nkind that runs ahead of the day-star, and it is not faint enough.##\n\nYou move faster.",
+      "text": "$CWithout turning, you look behind you.##\n\nThere is a faint glow along the edge of the world back there, the\nkind that runs ahead of the day-star.##\n\nYou move faster.",
       "childid": 6
     },
     {
