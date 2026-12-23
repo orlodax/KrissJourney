@@ -171,7 +171,7 @@
     {
       "id": 9,
       "type": "Dialogue",
-      "recap": "campfire scene: Ef's telepathic check-in, Corolla's test [DECISION: reply on Kriss's stance], the tease, Kriss goes to sleep",
+      "recap": "campfire scene: Ef's telepathic check-in, Corolla's test and Kriss's one answer (single reply, as in the source), the tease, Kriss goes to sleep",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -234,31 +234,20 @@
             {
               "line": "After everything I've been through, a few trees won't stop me.",
               "nextline": "confident"
-            },
-            {
-              "line": "I'm not thrilled either, but I'm not turning back now.",
-              "nextline": "reluctant"
             }
           ]
         },
         {
           "linename": "confident",
           "actor": "Kriss",
-          "precomment": "You feel a little guilty about it anyway, and say it regardless.",
+          "precomment": "You look at her, feeling vaguely guilty as well.",
           "line": "After everything I've already been through, a few trees aren't\ngoing to stop me.",
-          "nextline": "corollaverdict"
-        },
-        {
-          "linename": "reluctant",
-          "actor": "Kriss",
-          "precomment": "You feel a little guilty about it anyway, and say it regardless.",
-          "line": "I'm not thrilled about it, if I'm honest.# But I'm not turning\nback now.",
           "nextline": "corollaverdict"
         },
         {
           "linename": "corollaverdict",
           "actor": "Corolla",
-          "precomment": "Corolla studies you a moment, an odd, almost satisfied look\ncrossing her face, as if she'd expected exactly that answer, or\nmaybe its opposite, and either one would have told her something.",
+          "precomment": "Corolla looks at you with a strange expression.# She is almost\nsmiling, satisfied.",
           "line": "It was only ever to hear your opinion.# Tomorrow we cross that\nforest!",
           "comment": "She gets to her feet and disappears into the tent you all put up\ntogether, once the canvas had dried in the sun.",
           "break": true

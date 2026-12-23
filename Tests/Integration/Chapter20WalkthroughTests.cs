@@ -105,7 +105,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsFalse(output.Contains("You drink long and hard"), "Kriss must not drink twice.");
         Assert.IsTrue(output.Contains("Fear."), "Node 3's reveal - the call is afraid - must survive.");
         Assert.IsTrue(output.Contains("You watch the flames for a long time"), "Should take node 81, the first campfire branch.");
-        Assert.IsTrue(output.Contains("a few trees aren't"), "Should speak the confident answer at node 9.");
+        Assert.IsTrue(output.Contains("a few trees aren't"), "Should speak the novel's answer at node 9.");
+        Assert.IsTrue(output.Contains("She is almost"), "Corolla is almost smiling, satisfied, as in the novel.");
         Assert.IsTrue(output.Contains("it's the right ground"),
             "Two climbs should reach node 106, the on-track branch.");
         Assert.IsTrue(output.Contains("Every so often Smiurl has to climb a tree taller than the others"),
@@ -170,7 +171,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 82 -> node 9
 
             idx = await ContinueAsync(idx);                                          // node 9: "By the way," break
-            idx = await ChooseAsync(idx, "I'm not thrilled either, but I'm not turning back now.", ConsoleKey.DownArrow); // -> "reluctant"
+            idx = await ChooseAsync(idx, "After everything I've been through, a few trees won't stop me."); // the only reply: the novel gives Kriss one answer
             idx = await ContinueAsync(idx);                                          // node 9: Corolla's verdict break
             idx = await ContinueAsync(idx);                                          // node 9 -> node 10
 
@@ -202,12 +203,16 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             "Without corollaArmed in the bag the rifle exchange plays all the same: nothing gates it now.");
         Assert.IsTrue(output.Contains("Give me that meat, even raw, or I'll die!"), "And so does Kriss's line at node 61.");
         Assert.IsTrue(output.Contains("You spend a while trying to guess which of the sounds"), "Should take node 82 this time.");
-        Assert.IsTrue(output.Contains("I'm not thrilled about it, if I'm honest"), "Should speak the reluctant answer at node 9.");
+        Assert.IsTrue(output.Contains("a few trees aren't"), "Node 9 has one answer, the novel's.");
+        Assert.IsFalse(output.Contains("I'm not thrilled about it"),
+            "The invented reluctant answer is gone: Corolla's satisfaction only fits the answer the novel gives.");
+        Assert.IsFalse(output.Contains("or\nmaybe its opposite"),
+            "Corolla's reaction must not hedge between two answers.");
         Assert.IsTrue(output.Contains("You've walked in a slow, complete circle"), "Guessing twice should reach node 117.");
         Assert.IsTrue(output.Contains("the sun is nearly down, and under the branches behind"),
             "Only the doubly-turned crossing arrives on the last light, and it gets there through node 119 (node 111).");
         Assert.IsTrue(output.Contains("after a short walk you decide to go to sleep"),
-            "The reluctant arm ends the night the same way and reaches node 10.");
+            "This walk ends the night the same way and reaches node 10.");
         Assert.IsTrue(output.Contains("The trees took more of the day than they ever needed to"),
             "Two turnings bank forestLost, so node 12's stock-taking should play its ragged answer.");
         Assert.IsTrue(output.Contains("The forest turned you around, and that is"),
