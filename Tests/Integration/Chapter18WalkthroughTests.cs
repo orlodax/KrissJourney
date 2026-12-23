@@ -112,7 +112,7 @@ public class Chapter18WalkthroughTests
     /// entered the route in the on-board computer), the open sea and the pursuers (nodes 3-4),
     /// Kriss's look around the ship (node 2, left through the gilded door), the ocean-meditation and
     /// homesickness dialogues in the glass room (nodes 5-6, taking the "share"/"voice" reply branch), the evening
-    /// cabin scene's own reply (node 7), the storm preparation choices (nodes 10 and 13, taking the
+    /// cabin scene's own reply (node 7, the one night aboard), the dawn of the storm (node 9), the storm preparation choices (nodes 10 and 13, taking the
     /// medbay and rigging branches), and the underwater choice (node 18, the correct "go still"
     /// branch taken first time), ending at node 19's closing beat. The wrong branch is walked by
     /// <see cref="Chapter18Node18_KickingHard_CostsTheAirAndHandsTheChoiceBack"/>.
@@ -151,10 +151,10 @@ public class Chapter18WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 7: Corolla's "stop torturing the dwarf" break
             idx = await ChooseAsync(idx, "Tell her you didn't expect it either.");        // node 7: reply -> linename "keepgoing"
-            idx = await ContinueAsync(idx);                                              // node 7: Corolla's childid line -> node 8
+            idx = await ContinueAsync(idx);                                              // node 7: Corolla's childid line -> node 9 (the next dawn; there is no node 8)
 
-            idx = await ContinueAsync(idx);                                              // node 8 -> node 9
-            idx = await ContinueAsync(idx);                                              // node 9 -> node 10 (Choice)
+            idx = await ContinueAsync(idx);                                              // node 9: Theo's cut-off line and the sky, break
+            idx = await ContinueAsync(idx);                                              // node 9: Theo's order, childid line -> node 10 (Choice)
 
             idx = await ChooseAsync(idx, "Get to the medical bay, and lash down the medicines before they shatter.");
                                                                                            // node 10 -> node 11, grants securedMedbay
@@ -199,6 +199,10 @@ public class Chapter18WalkthroughTests
         Assert.IsTrue(output.Contains("Stay."), "Going through the door at node 2 should lead to Efeliah in the glass room (node 5).");
         Assert.IsTrue(output.Contains("I just want to go home"), "Should have reached Kriss's homesickness reveal (node 6).");
         Assert.IsTrue(output.Contains("We keep going."), "Should have reached node 7's evening scene via the new reply.");
+        Assert.IsTrue(output.Contains("At dawn you are all woken by the swell"),
+            "The storm comes the dawn after the escape, as in the source (node 9).");
+        Assert.IsFalse(output.Contains("Three days pass") || output.Contains("fifth day"),
+            "The voyage lasts one night: nothing may count days at sea.");
         Assert.IsTrue(output.Contains("Good"), "Should have taken the rigging branch at node 13 (node 15's Theo line).");
         Assert.IsTrue(output.Contains("Down."), "Should have flowed all the way to node 19's closing beat.");
 

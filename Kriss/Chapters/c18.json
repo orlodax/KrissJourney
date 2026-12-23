@@ -63,8 +63,8 @@
     {
       "id": 3,
       "type": "Story",
-      "recap": "setting sail - Corolla at the stern as land disappears",
-      "text": "By the time Corolla has rested and is back on her feet, ignoring everyone\nwho suggests she rest longer, the coastal town is far behind\nand the open sea is in every direction.##\n\nThe sails track the sun with a slow, almost imperceptible patience,\nrotating a few degrees as the afternoon moves,\nthe way a flower tilts its face without appearing to move at all.#\nThe motors push the hull through calm water with a low, clean vibration\nthat you feel more than hear, and the ship eases through the sea\nwithout drama, the bow leaving a long white line.##\n\nCorolla stands at the stern for a while, watching the last suggestion of land\nsink below the horizon.# She says nothing, but after a moment\nher shoulders drop a fraction, and she breathes slowly out through her nose,\nand you realize this is the closest she will come to relief.##",
+      "recap": "open sea - the coast gone, the solar sails",
+      "text": "You are on the open sea by now, and the coast to the north\ndisappeared a while ago.##\n\nThe sails track the sun with a slow, almost imperceptible patience,\nrotating a few degrees as the afternoon moves,\nthe way a flower tilts its face without appearing to move at all.#\nThe motors push the hull through calm water with a low, clean vibration\nthat you feel more than hear, and the ship eases through the sea\nwithout drama, the bow leaving a long white line.##",
       "childid": 4
     },
     {
@@ -286,13 +286,13 @@
     {
       "id": 7,
       "type": "Dialogue",
-      "recap": "evening in the cabin - companionship at sea",
+      "recap": "the one night aboard - evening in Corolla's cabin (not in the source)",
       "dialogues": [
         {
           "actor": "Smiurl",
-          "precomment": "That night, with the ship running steadily south under a sky thick with stars,\nall five of you are in the main cabin.# The navigation computer tends the course.\nThere is food from the ship's stores, preserved, more varied and less grim\nthan anything you have eaten in weeks.# Efeliah has found a sealed container\nof something that might be wine and is examining it with quiet curiosity.",
+          "precomment": "That night, with the ship running steadily south under a sky thick with stars,\nall five of you are in Corolla's cabin.# The navigation computer tends the course.\nThere is food from the ship's stores, preserved, more varied and less grim\nthan anything you have eaten in weeks.# Efeliah has found a sealed container\nof something that might be wine and is examining it with quiet curiosity.",
           "line": "Do you think there are things in the water?# Big things?",
-          "comment": "He is staring at the glass floor of the forward compartment.\nHis skin is a mild, curious amber."
+          "comment": "His skin is a mild, curious amber."
         },
         {
           "actor": "Efeliah",
@@ -302,12 +302,11 @@
         },
         {
           "actor": "Smiurl",
-          "line": "I was hoping you would say no.",
-          "comment": "He shifts slightly away from the glass floor."
+          "line": "I was hoping you would say no."
         },
         {
           "actor": "Corolla",
-          "precomment": "Corolla is lying on one of the bunks, one arm behind her head.",
+          "precomment": "Corolla is lying on her bunk, one arm behind her head.",
           "line": "Ef, stop torturing the dwarf and open the bottle.",
           "break": true
         },
@@ -349,23 +348,45 @@
           "precomment": "Corolla turns her head and looks at him.",
           "line": "Yeah.",
           "comment": "She says it softly, and looks back at the ceiling.##\n\nSmiurl has fallen asleep sitting up,\nleaning against Efeliah's shoulder, his face entirely unguarded,\nand Efeliah looks at him with quiet fondness and does not move.",
-          "childid": 8
+          "childid": 9
         }
       ]
     },
     {
-      "id": 8,
-      "type": "Story",
-      "recap": "three days of peace at sea",
-      "text": "Three days pass like something out of a dream you did not know you were allowed to have.##\n\nThe sea is calm, the sails track the sun with their slow mechanical patience,\nand the navigation computer adjusts course twice a day with soft chirps that bother no one.#\nYou sleep in an actual bunk, between actual walls,\nwithout one ear listening for the sound of footsteps in the dark.##\n\nYou talk, all of you, in various combinations, about nothing in particular.#\nEfeliah tells you about Seer's Rock, about the library of stone-tablet Memories,\nabout the Master's belief that the mind was not separate from the universe\nbut simply a finer arrangement of it.#\nCorolla teaches you a card game using a deck improvised from torn scraps\nof the ship's technical manual, and she cheats badly and dares you to call her on it.#\nSmiurl gets seasick on the second day, recovers on the third,\nand spends the fourth leaning over the prow, watching the water,\nhis skin a meditative pale blue.##\n\nEfeliah listens to the chorus, and you watch her listen,\nand the peace on her face is something you want to remember.##",
-      "childid": 9
-    },
-    {
       "id": 9,
-      "type": "Story",
-      "recap": "storm approaches - sky darkens - Theo's order to secure the ship",
-      "text": "On the morning of the fifth day, the horizon ahead turns the color of a bruise.##\n\nIt happens gradually at first.#\nThe blue-white sky thickens to a hazier white,\nthen to a flat gray that strips the water of its glitter and leaves it leaden and cold,\nand the swells grow, not dramatically but steadily,\nthe ship beginning to lift and dip on rollers that are still comfortable but no longer gentle.#\nThe sails retract automatically, folding themselves inward with a mechanical whisper\nthat sounds, in the new silence, like a held breath.##\n\nThe navigation console emits a series of chirps\nand then a sustained tone that Theo,\nafter a look at the screen,\ncalls a storm alert.##\n\n$c<<Of course.# Of course there is a storm.\nWe were having a nice time,\nwhich historically has been the universe's preferred trigger.>>#\n\n$CTheo looks at the sky, then at the console, and does the math out loud.##\n\n$B\"There's little the computer can do about this.# Without sun the motors'\ncharge won't hold, and if the wind picks up we could lose the sails\noutright.\"$C##\n\nHe is already moving, hauling the rope locker shut, checking the deck for\nanything that isn't fixed down.##\n\n$B\"Get below.# Bring anything loose that could be lost, and bring it now.#\nWe won't have time later.\"$C##\n\nYou have maybe a few minutes before the weather takes the choice away from you.##",
-      "childid": 10
+      "type": "Dialogue",
+      "recap": "the next dawn - woken by the swell, the sky closed over, Theo's order to secure the ship",
+      "dialogues": [
+        {
+          "actor": "Theo",
+          "precomment": "At dawn you are all woken by the swell,\nlifting the ship and tossing it about without rest.##\n\nYou hear Theo's voice as you climb the ladder to the deck.",
+          "line": "I can't understand how we could have been caught by...",
+          "comment": "Once on deck, you can see for yourself what he means:\nthe sky is completely darkened by a massive blanket of cloud, unbroken,\nfrom one horizon to the other, all around you.#\nIt is like being buried under a titanic blanket of grey wool.##\n\nLittle light manages to get through it.# Only the lightning, more and more often,\ntears the darkness open, throwing ghostly waves of light over the ship\nand over the surface of the water.",
+          "break": true
+        },
+        {
+          "actor": "Kriss",
+          "line": "Have you tried the computer?...",
+          "comment": "You ask, hopeful."
+        },
+        {
+          "actor": "Theo",
+          "line": "There's little the computer can do about this.# Without sun the motors'\ncharge won't hold, and if the wind picks up we could lose the sails\noutright...",
+          "comment": "His face darkens even more as he speaks."
+        },
+        {
+          "actor": "Smiurl",
+          "line": "So...# we are at the mercy of the waves!",
+          "comment": "He shrieks, hopping from one side to the other, more and more agitated."
+        },
+        {
+          "actor": "Theo",
+          "precomment": "Theo is already moving, hauling the rope locker shut, checking the deck for\nanything that isn't fixed down.",
+          "line": "Get below.# Bring anything loose that could be lost, and bring it now.#\nWe won't have time later.",
+          "comment": "You have maybe a few minutes before the weather takes the choice away from you.",
+          "childid": 10
+        }
+      ]
     },
     {
       "id": 10,
