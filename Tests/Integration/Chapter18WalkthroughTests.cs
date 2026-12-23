@@ -14,9 +14,9 @@ namespace KrissJourney.Tests.Integration;
 /// <summary>
 /// Drives c18 ("THE SOLAR SHIP") through a real <see cref="GameEngine"/>/<see cref="TerminalMock"/>
 /// pair, following the same pattern as <see cref="Chapter16WalkthroughTests"/> for Dialogue/Choice
-/// and <see cref="Chapter14And15WalkthroughTests"/> for the Action node (node 2's console puzzle,
-/// driven the same way node 17's table-talk Action is there: <c>ActAsync</c> waits on the "\>"
-/// prompt and types a command).
+/// and <see cref="Chapter14And15WalkthroughTests"/> for the Action node (node 2, where Kriss
+/// looks around the ship, driven the same way node 17's table-talk Action is there:
+/// <c>ActAsync</c> waits on the "\>" prompt and types a command).
 ///
 /// Node 19 is islast with no childid, so <see cref="KrissJourney.Kriss.Nodes.NodeBase.AdvanceToNext"/>
 /// calls <see cref="GameEngine.StartNextChapter"/> unconditionally once its own "press a key" prompt
@@ -108,16 +108,17 @@ public class Chapter18WalkthroughTests
     }
 
     /// <summary>
-    /// Walks the whole chapter: Theo's console puzzle (node 2, examining the sails, the helm and
-    /// the observation screens before entering the route succeeds), the ocean-meditation and
-    /// homesickness dialogues (nodes 5-6, taking the "share"/"voice" reply branch), the evening
+    /// Walks the whole chapter in the source's order: the bedside (node 1, where Theo has already
+    /// entered the route in the on-board computer), the open sea and the pursuers (nodes 3-4),
+    /// Kriss's look around the ship (node 2, left through the gilded door), the ocean-meditation and
+    /// homesickness dialogues in the glass room (nodes 5-6, taking the "share"/"voice" reply branch), the evening
     /// cabin scene's own reply (node 7), the storm preparation choices (nodes 10 and 13, taking the
     /// medbay and rigging branches), and the underwater choice (node 18, the correct "go still"
     /// branch taken first time), ending at node 19's closing beat. The wrong branch is walked by
     /// <see cref="Chapter18Node18_KickingHard_CostsTheAirAndHandsTheChoiceBack"/>.
     /// </summary>
     [TestMethod]
-    public void Chapter18_WalksFromNode1ThroughNode19_SolvesConsoleAndSurvivesTheStorm()
+    public void Chapter18_WalksFromNode1ThroughNode19_ExploresTheShipAndMeetsTheStorm()
     {
         GameEngine engine = BuildScopedEngine(18);
         SetCurrentChapter(engine, 18);
@@ -129,21 +130,19 @@ public class Chapter18WalkthroughTests
         {
             int idx = 0;
 
-            // Node 1 is a single Dialogue node with no breaks or replies until Kriss's own childid
+            // Node 1 is a single Dialogue node with no breaks or replies until Smiurl's childid
             // line at the very end, so the engine renders every line back to back with no
             // intermediate "press a key" prompt - only one continue for the whole node.
-            idx = await ContinueAsync(idx);                                              // node 1: Kriss's childid line -> node 2 (Action)
-
-            idx = await ActAsync(idx, "examine sails");                                  // node 2: grants learnedSolarGlyph
-            idx = await ActAsync(idx, "examine helm");                                   // node 2: grants learnedHelmBearing
-            idx = await ActAsync(idx, "enter route");                                    // node 2: condition not yet met -> harmless refusal
-            idx = await ActAsync(idx, "examine screens");                                // node 2: grants learnedSeabedFix
-            idx = await ActAsync(idx, "enter route");                                    // node 2: condition met -> success text (has childid+answer)
-            idx = await ContinueAsync(idx);                                              // node 2: success text's own "press a key" -> node 3
+            idx = await ContinueAsync(idx);                                              // node 1: Smiurl's childid line -> node 3
 
             idx = await ContinueAsync(idx);                                              // node 3 -> node 4
-            idx = await ContinueAsync(idx);                                              // node 4 -> node 5
+            idx = await ContinueAsync(idx);                                              // node 4 -> node 2 (Action)
 
+            idx = await ActAsync(idx, "look stern");                                     // node 2: the old helm and the computers
+            idx = await ActAsync(idx, "look portholes");                                 // node 2: the movement at the corner of his eye
+            idx = await ActAsync(idx, "open door");                                      // node 2 -> node 5 (no answer, no extra prompt)
+
+            idx = await ContinueAsync(idx);                                              // node 5: Efeliah's "Stay." break
             idx = await ChooseAsync(idx, "Ask her to share it with you.");               // node 5: reply -> linename "share"
             idx = await ContinueAsync(idx);                                              // node 5: "share" line's childid -> node 6
 
@@ -193,15 +192,16 @@ public class Chapter18WalkthroughTests
 
         string output = terminal.GetOutput();
         Assert.IsTrue(output.Contains("CHAPTER 18"), "Should have rendered c18's own header at node 1.");
-        Assert.IsTrue(output.Contains("You had it."), "Should have solved the console puzzle at node 2.");
+        Assert.IsTrue(output.Contains("it was enough to enter the route in the on-board computer"),
+            "Theo has set the course himself at node 1, as in the source: nobody has to work it out.");
+        Assert.IsTrue(output.Contains("an old-style helm"), "Looking at the stern cabin at node 2 should describe the helm.");
+        Assert.IsTrue(output.Contains("something move"), "Looking at the portholes at node 2 should give the movement in the water.");
+        Assert.IsTrue(output.Contains("Stay."), "Going through the door at node 2 should lead to Efeliah in the glass room (node 5).");
         Assert.IsTrue(output.Contains("I just want to go home"), "Should have reached Kriss's homesickness reveal (node 6).");
         Assert.IsTrue(output.Contains("We keep going."), "Should have reached node 7's evening scene via the new reply.");
         Assert.IsTrue(output.Contains("Good"), "Should have taken the rigging branch at node 13 (node 15's Theo line).");
         Assert.IsTrue(output.Contains("Down."), "Should have flowed all the way to node 19's closing beat.");
 
-        Assert.IsTrue(statusManager.IsItemInInventory("learnedSolarGlyph"), "Examining the sails should have granted learnedSolarGlyph.");
-        Assert.IsTrue(statusManager.IsItemInInventory("learnedHelmBearing"), "Examining the helm should have granted learnedHelmBearing.");
-        Assert.IsTrue(statusManager.IsItemInInventory("learnedSeabedFix"), "Examining the screens should have granted learnedSeabedFix.");
         Assert.IsTrue(statusManager.IsItemInInventory("securedMedbay"), "Node 10's medbay branch should have granted securedMedbay.");
         Assert.IsFalse(statusManager.IsItemInInventory("securedGalley"), "The galley branch was not taken, so securedGalley should not be granted.");
         Assert.IsFalse(statusManager.IsItemInInventory("corollaSecuredBelow"),
@@ -210,43 +210,54 @@ public class Chapter18WalkthroughTests
     }
 
     /// <summary>
-    /// The console puzzle must not be skippable: entering the route before all three clues are
-    /// found gives a harmless, visible failure (the ship yaws) and leaves the player back at the
-    /// action prompt to keep exploring, rather than crashing or silently advancing. This is the
-    /// negative-space check for the positive walk above, which only ever calls "enter route" after
-    /// all three clues are already in hand.
+    /// Node 2 is a look around, not a lock: nothing in it is gated, looking at things never
+    /// advances, and it awards no flag (the console puzzle's three clue flags went with the
+    /// puzzle). The only way on is the gilded door, and it is open from the first prompt.
     /// </summary>
     [TestMethod]
-    public void Chapter18Node2_EnteringRouteWithoutAllThreeClues_GivesHarmlessRefusalAndDoesNotAdvance()
+    public void Chapter18Node2_LookingAroundNeverAdvances_AndTheDoorIsNeverGated()
     {
         GameEngine engine = BuildScopedEngine(18);
         SetCurrentChapter(engine, 18);
-        TestStatusManager statusManager = GetStatusManager(engine);
+        Chapter chapter = GetChapter(engine, 18);
+
+        KrissJourney.Kriss.Nodes.ActionNode node2 = (KrissJourney.Kriss.Nodes.ActionNode)chapter.Nodes.Single(n => n.Id == 2);
+
+        foreach (KrissJourney.Kriss.Models.Action action in node2.Actions)
+        {
+            Assert.IsNull(action.Condition, "No verb at node 2 is gated.");
+            Assert.IsNull(action.Effect, "No verb at node 2 awards a flag.");
+
+            foreach (ActionObject obj in action.Objects)
+            {
+                Assert.IsNull(obj.Condition, $"'{obj.Objs[0]}' at node 2 must not be gated.");
+                Assert.IsNull(obj.Effect, $"'{obj.Objs[0]}' at node 2 must not award a flag.");
+            }
+        }
+
+        List<ActionObject> exits = [.. node2.Actions.SelectMany(a => a.Objects).Where(o => o.ChildId.HasValue)];
+        Assert.AreEqual(1, exits.Count, "Node 2 has exactly one way on.");
+        Assert.AreEqual(5, exits[0].ChildId, "The door leads to the glass room, where Efeliah is (node 5).");
 
         Task script = Task.Run(async () =>
         {
             int idx = 0;
 
-            idx = await ActAsync(idx, "examine sails");                                  // grants learnedSolarGlyph only
-            idx = await ActAsync(idx, "enter route");                                    // still missing two clues -> refusal, stays at node 2
+            idx = await ActAsync(idx, "look cabins");                                    // Corolla dozing, three more cabins
+            idx = await ActAsync(idx, "look door");                                      // describes the door, does not go through it
             await WaitForOutputIndexAsync(ActionPrompt, idx);                            // proves the prompt reappeared instead of advancing
         });
 
-        // Loading node 2 directly (rather than node 1) keeps this check scoped to the puzzle
-        // itself; ActionNode.PrepareForAction blocks on ReadKey forever once the script above has
-        // finished queuing its keys, which is exactly the state this test wants to inspect.
+        // ActionNode.PrepareForAction blocks on ReadKey forever once the script above has finished
+        // queuing its keys, which is exactly the state this test wants to inspect.
         Task loadTask = Task.Run(() => engine.LoadNode(2));
 
         Assert.IsTrue(script.Wait(TimeSpan.FromSeconds(30)), "Input script timed out.");
 
         string output = terminal.GetOutput();
-        Assert.IsTrue(output.Contains("entirely\nunconvinced") || output.Contains("entirely unconvinced"),
-            "An incomplete attempt should give the harmless, visible refusal text (the ship yaws and settles).");
-        Assert.IsFalse(output.Contains("You had it."), "An incomplete attempt must not reach the success text.");
-
-        Assert.IsTrue(statusManager.IsItemInInventory("learnedSolarGlyph"));
-        Assert.IsFalse(statusManager.IsItemInInventory("learnedHelmBearing"));
-        Assert.IsFalse(statusManager.IsItemInInventory("learnedSeabedFix"));
+        Assert.IsTrue(output.Contains("a yacht for the very rich"), "Looking at the cabins should describe them.");
+        Assert.IsTrue(output.Contains("One leaf is ajar."), "Looking at the door should describe it.");
+        Assert.IsFalse(output.Contains("Stay."), "Looking at the door must not go through it.");
     }
 
     /// <summary>

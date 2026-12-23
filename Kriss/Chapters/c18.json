@@ -5,7 +5,7 @@
     {
       "id": 1,
       "type": "Dialogue",
-      "recap": "Corolla wakes - anxious bedside, Theo on the tech, console left unsolved as a hook",
+      "recap": "Corolla wakes - anxious bedside, Theo on the tech, the route already entered in the computer",
       "text": "-------------------------------\n|          CHAPTER 18          |\n-------------------------------\n\n\n",
       "dialogues": [
         {
@@ -50,149 +50,13 @@
         },
         {
           "actor": "Theo",
-          "precomment": "Theo's satisfaction dims, just a little.",
-          "line": "I found the console at the stern.# There's a script on it I don't recognize.#\nNot yours, not ours.# There seemed to be enough there to work something out,\nso I tried.# I can't tell you if it's right.",
-          "comment": "He says it plainly, the way he says most things.# But you catch,\nunderneath it, something that in anyone else you would call embarrassment."
+          "line": "Oh, it was enough to enter the route in the on-board computer..."
         },
         {
-          "actor": "Theo",
-          "precomment": "He looks at you, which from Theo counts as a direct request.",
-          "line": "We are sailing somewhere.# I would rather it were south."
-        },
-        {
-          "actor": "Kriss",
-          "line": "I'll go take a look.",
-          "comment": "Corolla's eyes are already closing.##\n\n$R\"Don't let me sleep too long.\"$C##\n\nSmiurl immediately sets about arranging himself in the chair beside her bunk\nwith the air of someone who has been waiting for a job.",
-          "childid": 2
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "type": "Action",
-      "recap": "the console puzzle - examine sails/helm/observation screens for clues, then enter the heading",
-      "text": "You leave Corolla to Smiurl's enthusiastic nursing and go looking for Theo's console.##\n\nThe main cabin runs most of the hull's length below deck: pale walls,\nsmooth and unscratched, narrow bunks folded into alcoves, light coming\nfrom fixtures with no visible source.# At the stern end, a panel of\nswitches waits, dark until you get close, and then the whole board lights\nat once, amber characters in a script that means nothing to you.##\n\nThere is a lot of ship to get lost in before you trust yourself with that panel.",
-      "actions": [
-        {
-          "verbs": [
-            "examine",
-            "look",
-            "study",
-            "inspect",
-            "observe",
-            "watch",
-            "read"
-          ],
-          "answer": "There's plenty else on this ship worth a look before you trust that panel.",
-          "objects": [
-            {
-              "objs": [
-                "sail",
-                "sails",
-                "mast",
-                "masts"
-              ],
-              "answer": "You climb back on deck for a proper look.# Broad, layered panels of some\ndark material, catching what little afternoon light there is, and as you\nwatch, one shifts a few degrees on its mount, unhurried, tracking the sun\nthe way a flower does.##\n\nDown at the base of the mast, a small plate glows the same amber as the\nconsole below, one symbol only, worn smooth by a thousand hands that were\nnever yours.# Whatever it means, it means the sun.",
-              "effect": {
-                "gainitem": "learnedSolarGlyph"
-              }
-            },
-            {
-              "objs": [
-                "helm",
-                "wheel",
-                "tiller",
-                "rudder"
-              ],
-              "answer": "At the stern, behind the console, sits an old-style helm: an actual wheel,\nspoked and worn, usable by hand if you ever wanted to steer this thing\nyourself.# Set into the deck below it, a compass rose, tarnished but\nlegible, an old script you can almost place.# North, south, and the\nordinal points between them, exactly where you would expect to find them\non a wheel that looks like nothing else on this ship.",
-              "effect": {
-                "gainitem": "learnedHelmBearing"
-              }
-            },
-            {
-              "objs": [
-                "screen",
-                "screens",
-                "monitor",
-                "monitors",
-                "observation",
-                "prow",
-                "window",
-                "video",
-                "seabed",
-                "fauna"
-              ],
-              "answer": "Forward, the compartment with the glass floor holds a bank of screens\nalong one wall: seabed readings, a slow procession of marine life\ndrifting past unseen cameras, and one display given over entirely to a\nsmall blinking mark trailing a thin line behind it, back the way you\ncame.# North, if the mark means what you think it means, and the line\nruns off the edge of the screen in the one direction you already know.",
-              "effect": {
-                "gainitem": "learnedSeabedFix"
-              }
-            },
-            {
-              "objs": [
-                "console",
-                "panel",
-                "computer",
-                "controls",
-                "board"
-              ],
-              "answer": "Up close, the amber script resolves into clusters of symbols arranged in\na ring around a single dial, with a lever beneath it that clearly wants\npulling once the dial is set.# Somewhere in that ring, one cluster means\nsouth.# You just have to work out which."
-            },
-            {
-              "objs": [
-                "cabin",
-                "cabins",
-                "bunk",
-                "bunks"
-              ],
-              "answer": "Three more cabins line the corridor, each with its own narrow bunk and\nits own set of ship's amenities.# It resembles nothing so much as a rich\nman's pleasure yacht, borrowed from a much richer century."
-            },
-            {
-              "objs": [
-                "galley",
-                "kitchen",
-                "porthole",
-                "portholes",
-                "glass"
-              ],
-              "answer": "Down a ladder through a hatch in the floor, a dining area opens up: a\ngalley at the stern end, a scatter of tables and chairs, and\nfloor-to-ceiling portholes on either side through which the sea outside\nis somehow more visible than the sea usually is.# You try to find the\nbottom with your eyes, and fail."
-            }
-          ]
-        },
-        {
-          "verbs": [
-            "enter",
-            "set",
-            "input",
-            "turn",
-            "pull",
-            "use"
-          ],
-          "answer": "Enter what, exactly?# You will want to know what you are setting before\nyou touch that dial.",
-          "objects": [
-            {
-              "objs": [
-                "route",
-                "heading",
-                "course",
-                "dial",
-                "lever",
-                "console",
-                "panel",
-                "computer",
-                "controls"
-              ],
-              "condition": {
-                "all": [
-                  { "item": "learnedSolarGlyph" },
-                  { "item": "learnedHelmBearing" },
-                  { "item": "learnedSeabedFix" }
-                ],
-                "refusal": "You turn the dial to a cluster of symbols that looks close enough.#\nOn deck, the sails give an uncertain shudder and start folding in on\nthemselves; the ship yaws a few degrees and settles, entirely\nunconvinced.# Whatever you just told it, the ship doesn't like it."
-              },
-              "answer": "$c<<Sun, north, and a line pointing the way you came.# That should be\nenough to find south.>>$C##\n\nYou turn the dial until it settles on the cluster of symbols opposite the\none glowing at the base of the mast, and pull the lever beneath it.##\n\nSomewhere below, something changes pitch.# On deck, the sails swing\ntogether, smooth and certain this time, and hold.##\n\nTheo appears at the top of the ladder, looks at the board, then at you,\nand something in his face that you have not seen before settles into\nplace.##\n\n$B\"You had it.\"$C# he says, and for Theo that is practically a cheer.",
-              "childid": 3
-            }
-          ]
+          "actor": "Smiurl",
+          "line": "Don't tire yourself, Corolla, you must rest.# That way you will be better in no time!",
+          "comment": "He is all solicitude.",
+          "childid": 3
         }
       ]
     },
@@ -208,16 +72,128 @@
       "type": "Story",
       "recap": "the Edzzen following on their own ships - then they fall behind",
       "text": "The Edzzen have not given up.##\n\nLooking back through a glass of Theo's finding, you can see them:\ntwo or three old vessels, sails filled, making what speed they can\nin the direction the solar ship has taken.# They are not slow, exactly,\nbut they are no match for electric motors and a hull built\nfor open ocean, and Theo watches them for a while through the glass\nand then sets it down.##\n\n$B\"They won't catch us.# We're pulling away.\"$C##\n\nYou say nothing.# You watch the smudge of their sails on the horizon\nuntil they vanish, and feel a relief so specific that it almost has a name.##",
-      "childid": 5
+      "childid": 2
+    },
+    {
+      "id": 2,
+      "type": "Action",
+      "recap": "Kriss explores the ship - deck, stern cabin, cabins, dining room, the movement at the porthole - exits through the gilded door",
+      "text": "You venture inside the ship.##\n\nThe deck is there mostly for the view, the ship being almost entirely automated:\nthere are benches and seats everywhere, fixed to the floor or to the railings.#\nOnly at the stern is there a cabin.##\n\nBelow deck a corridor runs past the cabins.# At its end a ladder, fixed to a hatch\nin the floor, takes you down into a kind of dining room, with tall portholes\nalong its sides and, toward the prow, where the room ends, a handsome door.",
+      "actions": [
+        {
+          "verbs": [
+            "look",
+            "examine",
+            "inspect",
+            "observe",
+            "watch",
+            "study",
+            "see",
+            "check"
+          ],
+          "objects": [
+            {
+              "objs": [
+                "deck",
+                "benches",
+                "bench",
+                "seats",
+                "railings",
+                "view"
+              ],
+              "answer": "Benches and seats, a great many of them, all placed to admire the view."
+            },
+            {
+              "objs": [
+                "stern",
+                "cabin",
+                "helm",
+                "wheel",
+                "computers",
+                "computer"
+              ],
+              "answer": "In the cabin at the stern there is an old-style helm, which could be used\nto steer the ship by hand, if one wanted to.#\nThe rest of the cabin is taken up by computers and screens."
+            },
+            {
+              "objs": [
+                "cabins",
+                "corridor",
+                "doors",
+                "corolla",
+                "smiurl"
+              ],
+              "answer": "You pass the cabin where Corolla lies.# She seems to have dozed off now,\nand Smiurl does not take his eyes off her.##\n\nYou go on, and peek through the doors along the corridor: three more cabins,\neach with its own bathroom.# It looks like a luxury cruise ship, a yacht for the very rich."
+            },
+            {
+              "objs": [
+                "room",
+                "dining",
+                "kitchen",
+                "tables",
+                "chairs",
+                "ladder",
+                "hatch"
+              ],
+              "answer": "The kitchen is at the stern end, and near the middle there are some tables\nwith their chairs.# The portholes are vertical, as tall as the room, from floor\nto ceiling, to admire the view above the water and below it."
+            },
+            {
+              "objs": [
+                "portholes",
+                "porthole",
+                "water",
+                "sea",
+                "abyss",
+                "bottom"
+              ],
+              "answer": "The water of the sea is extraordinarily clear.# You lean against a porthole\nand try to see down into the abyss, but the bottom must be very far away:\nyou can make out nothing.##\n\nJust as you are turning away, you see, or think you see, something move\nat the corner of your eye.# You turn back.# There is nothing there."
+            },
+            {
+              "objs": [
+                "door",
+                "leaf",
+                "friezes",
+                "prow"
+              ],
+              "answer": "It is a double door, decorated with gilded friezes.# One leaf is ajar."
+            }
+          ]
+        },
+        {
+          "verbs": [
+            "open",
+            "enter",
+            "push",
+            "go",
+            "walk",
+            "use"
+          ],
+          "objects": [
+            {
+              "objs": [
+                "door",
+                "leaf",
+                "prow"
+              ],
+              "childid": 5
+            }
+          ]
+        }
+      ]
     },
     {
       "id": 5,
       "type": "Dialogue",
-      "recap": "Efeliah's ocean meditation, pt.1 - the chorus beneath the sea, reply picks how Kriss responds",
+      "recap": "the glass room at the prow - Efeliah's ocean meditation, pt.1 - the chorus beneath the sea, reply picks how Kriss responds",
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "On the second evening at sea, the sun goes down ahead of you,\npainting the water in wide bands of copper and rose.# The others are below,\nand Efeliah is sitting cross-legged at the very front of the prow deck,\ndirectly above the glass floor of the observation room, her eyes closed.#\nYou come to sit beside her.##\n\nShe does not open her eyes, but she smiles.",
+          "precomment": "You push the leaf aside and go in.##\n\nYou stagger back, seized by vertigo: the ship seems to have no bottom,\nand under your feet there is nothing but the deep blue of the sea.#\nThe side walls and the prow are transparent too.# But all there is to see now\nis the sunlight that filters down through the surface, veils of colour\nthat tremble for a moment and are gone, swallowed by the churning of the water.##\n\nAgainst the wall you came in by there are several screens: they show data,\npictures of the seabed, films of the creatures of the sea.##\n\nIn the farthest corner of the prow Efeliah is sitting on the floor, her back to you.#\nYou go closer, and see that her eyes are closed.##\n\n$c<<Who knows what she is doing.>>$C##\n\nYou turn to leave, but suddenly she speaks.",
+          "line": "Stay.",
+          "comment": "You stop.# You look at her for a moment, then you sit down beside her.",
+          "break": true
+        },
+        {
+          "actor": "Efeliah",
           "line": "I am listening.",
           "istelepathy": true
         },
@@ -293,7 +269,7 @@
         {
           "linename": "voice",
           "actor": "Kriss",
-          "precomment": "You look at the water, and the light on it, and the deepening sky.#\nNo joke quite manages to cover it, and something comes up that you have\nbeen pushing down for some time.",
+          "precomment": "You look at the water, and the light in it.#\nNo joke quite manages to cover it, and something comes up that you have\nbeen pushing down for some time.",
           "line": "Honestly?# I don't much care what's in my head.#\nI just want to go home.",
           "comment": "You say it quietly, and then you are surprised to find that your eyes\nhave filled without your permission, which is not the effect you were looking for.##"
         },
@@ -301,7 +277,7 @@
           "actor": "Efeliah",
           "precomment": "Efeliah puts an arm around your shoulders.# She does not speak aloud;\nher voice is very low in your mind, and she projects with it\na sense of peace, something warm, placed gently, like a hand on a fever.",
           "line": "Perhaps you will find an answer to that too.#\nWe don't know what awaits us.# You'll see.# It will all work out.",
-          "comment": "But even as she says it, she is thinking something she does not transmit:\nthat she cannot begin to comprehend how she can say those words\nto someone who is light-years from his planet and millennia from his time.##\n\nShe closes her eyes.# She keeps her arm around your shoulders.#\nYou look out into the ocean depths of this strange planet while the last\nof the sun goes below the horizon and the stars come out, one by one.##",
+          "comment": "But even as she says it, she is thinking something she does not transmit:\nthat she cannot begin to comprehend how she can say those words\nto someone who is light-years from his planet and millennia from his time.##\n\nShe closes her eyes.# She keeps her arm around your shoulders.#\nYou go on staring straight ahead, into the ocean depths of this mysterious planet.##",
           "istelepathy": true,
           "childid": 7
         }
@@ -388,7 +364,7 @@
       "id": 9,
       "type": "Story",
       "recap": "storm approaches - sky darkens - Theo's order to secure the ship",
-      "text": "On the morning of the fifth day, the horizon ahead turns the color of a bruise.##\n\nIt happens gradually at first.#\nThe blue-white sky thickens to a hazier white,\nthen to a flat gray that strips the water of its glitter and leaves it leaden and cold,\nand the swells grow, not dramatically but steadily,\nthe ship beginning to lift and dip on rollers that are still comfortable but no longer gentle.#\nThe sails retract automatically, folding themselves inward with a mechanical whisper\nthat sounds, in the new silence, like a held breath.##\n\nThe navigation console emits a series of chirps\nand then a sustained tone that Efeliah identifies,\nafter some study of the screen's amber characters,\nas a storm alert.##\n\n$c<<Of course.# Of course there is a storm.\nWe were having a nice time,\nwhich historically has been the universe's preferred trigger.>>#\n\n$CTheo looks at the sky, then at the console, and does the math out loud.##\n\n$B\"There's little the computer can do about this.# Without sun the motors'\ncharge won't hold, and if the wind picks up we could lose the sails\noutright.\"$C##\n\nHe is already moving, hauling the rope locker shut, checking the deck for\nanything that isn't fixed down.##\n\n$B\"Get below.# Bring anything loose that could be lost, and bring it now.#\nWe won't have time later.\"$C##\n\nYou have maybe a few minutes before the weather takes the choice away from you.##",
+      "text": "On the morning of the fifth day, the horizon ahead turns the color of a bruise.##\n\nIt happens gradually at first.#\nThe blue-white sky thickens to a hazier white,\nthen to a flat gray that strips the water of its glitter and leaves it leaden and cold,\nand the swells grow, not dramatically but steadily,\nthe ship beginning to lift and dip on rollers that are still comfortable but no longer gentle.#\nThe sails retract automatically, folding themselves inward with a mechanical whisper\nthat sounds, in the new silence, like a held breath.##\n\nThe navigation console emits a series of chirps\nand then a sustained tone that Theo,\nafter a look at the screen,\ncalls a storm alert.##\n\n$c<<Of course.# Of course there is a storm.\nWe were having a nice time,\nwhich historically has been the universe's preferred trigger.>>#\n\n$CTheo looks at the sky, then at the console, and does the math out loud.##\n\n$B\"There's little the computer can do about this.# Without sun the motors'\ncharge won't hold, and if the wind picks up we could lose the sails\noutright.\"$C##\n\nHe is already moving, hauling the rope locker shut, checking the deck for\nanything that isn't fixed down.##\n\n$B\"Get below.# Bring anything loose that could be lost, and bring it now.#\nWe won't have time later.\"$C##\n\nYou have maybe a few minutes before the weather takes the choice away from you.##",
       "childid": 10
     },
     {
