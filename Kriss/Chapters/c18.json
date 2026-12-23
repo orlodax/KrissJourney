@@ -12,7 +12,7 @@
           "actor": "Corolla",
           "precomment": "She comes around half an hour after the lighthouse.##\n\nThe first thing she sees is all of them leaning over her bunk,\nfaces anxious in varying degrees of composure.# Smiurl has apparently\nbeen self-appointed as chief nurse and is the closest.#\nEfeliah has already cleaned and bandaged the wound across the old burn-scar.\nOutside, through the porthole, open water.##\n\nCorolla blinks.# Takes in the ceiling, composite material, pale, no\nship-timber or salvaged wood, and the clean white light of the recessed fixtures.#\nThen she looks at the faces above her and does what she does.",
           "line": "I'm fine.",
-          "comment": "She says it the way you'd say it if you were trying to convince yourself\nas much as the room."
+          "comment": "She tries to smile."
         },
         {
           "actor": "Kriss",
@@ -44,7 +44,7 @@
         },
         {
           "actor": "Corolla",
-          "precomment": "She asks it with her eyes still on the ceiling, half a smile in it.",
+          "precomment": "Her eyes are still on the ceiling, and she is half smiling.",
           "line": "...and who's at the helm?",
           "comment": ""
         },
@@ -282,7 +282,7 @@
           "actor": "Kriss",
           "precomment": "You look at the water, and the light in it.#\nNo joke quite manages to cover it, and something comes up that you have\nbeen pushing down for some time.",
           "line": "Honestly?# I don't much care what's in my head.#\nI just want to go home.",
-          "comment": "You say it quietly, and then you are surprised to find that your eyes\nhave filled without your permission, which is not the effect you were looking for.##"
+          "comment": "You are surprised to find that your eyes have filled without your permission,\nwhich is not the effect you were looking for.##"
         },
         {
           "actor": "Efeliah",
@@ -355,7 +355,7 @@
           "actor": "Corolla",
           "precomment": "Corolla turns her head and looks at him.",
           "line": "Yeah.",
-          "comment": "She says it softly, and looks back at the ceiling.##\n\nSmiurl has fallen asleep sitting up,\nleaning against Efeliah's shoulder, his face entirely unguarded,\nand Efeliah looks at him with quiet fondness and does not move.",
+          "comment": "She looks back at the ceiling.##\n\nSmiurl has fallen asleep sitting up,\nleaning against Efeliah's shoulder, his face entirely unguarded,\nand Efeliah looks at him with quiet fondness and does not move.",
           "childid": 9
         }
       ]
