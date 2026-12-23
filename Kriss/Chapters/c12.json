@@ -87,7 +87,8 @@
         {
           "actor": "Smiurl",
           "line": "I said we should not come!# I said it!# A cursed city, I said!##\nAnd now we are going to die down here and nobody will ever know it.",
-          "comment": "\nNobody argues with him. That is the worst part."
+          "comment": "\nNobody argues with him. That is the worst part.",
+          "break": true
         },
         {
           "actor": "Corolla",

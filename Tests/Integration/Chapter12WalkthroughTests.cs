@@ -39,6 +39,7 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 2: Corolla's "when I get my hands free" break
             idx = await ChooseAsync(idx, "\"What happened out there? At the shield?\""); // node 2: reply -> linename "shield"
+            idx = await ContinueAsync(idx);                                          // node 2: Smiurl's "cursed city" break, end of the recap
             idx = await ContinueAsync(idx);                                          // node 2: Kriss's childid line -> node 3
 
             idx = await ContinueAsync(idx);                                          // node 3 -> node 32
