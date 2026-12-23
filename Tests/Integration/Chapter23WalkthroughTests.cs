@@ -80,7 +80,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 16: break after "her pain is your pain"
             idx = await ContinueAsync(idx);                                          // node 16: break after the friends' minds
             idx = await ChooseAsync(idx, "Go looking in her mind for the reason.");   // node 16 -> "whyreach" -> "risksrun"
-            idx = await ContinueAsync(idx);                                          // node 16: break after "across any universe"
+            idx = await ContinueAsync(idx);                                          // node 16: break after "millennia and universes apart"
             idx = await ContinueAsync(idx);                                          // node 16: islast final line -> StartNextChapter(24)
         });
 
@@ -294,7 +294,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 16: break after "her pain is your pain"
             idx = await ContinueAsync(idx);                                          // node 16: break after the friends' minds
             idx = await ChooseAsync(idx, "Ask nothing more, and let it come or not.", ConsoleKey.DownArrow); // -> "whywait" -> "risksrun"
-            idx = await ContinueAsync(idx);                                          // node 16: break after "across any universe"
+            idx = await ContinueAsync(idx);                                          // node 16: break after "millennia and universes apart"
             idx = await ContinueAsync(idx);                                          // node 16: islast final line -> StartNextChapter(24)
         });
 

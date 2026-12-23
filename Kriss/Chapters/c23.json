@@ -6,7 +6,7 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header + the bath and change of clothes, down to dinner + the banquet hall, Saberinne waiting; the companions dreamstruck, Kriss immune; 'I will never leave her'",
-      "text": "-------------------------------\n|          CHAPTER 23          |\n-------------------------------\n\n\n$CAfter a restoring bath and a change of clothes,\nyou all go down to dinner.##\n\nSaberinne is waiting for you in the banquet hall,\nwhich has nothing in common with anything\nyou have seen since Ayonn.##\n\nThat is saying something.# The table, very small relative\nto the enormity of the room, stands at the foot of a wide staircase\ncarpeted in red.# Hundreds of lights nest in the crevices\nof the stone walls, casting a warm diffuse glow,\nand from the vaulted ceiling an enormous chandelier\nof gems and gold lights the center of the room\nlike a controlled star.# Stone pillars rise from the polished floor\nto take the shapes of colossi and unknown creatures\nthat seem to hold the richly decorated ceiling on their shoulders.##\n\nThe others reach the table still dreamstruck, yet again,\ngazing around open-mouthed.# Only you are immune\nto that kind of spell by now, when hers is opening\nbefore your eyes and your mind.##\n\nShe is wearing a green dress with a train that seems to you,\nirrational as it is, like the dress of a bride.#\nEarrings, a necklace that falls toward her collarbone.#\nHer face radiant with a warmth she is not containing\nbecause she has stopped trying to.##\n\n$c<<I will never leave her.>>$C##\n\nYou think it once more, with all your strength,\nand in the same instant you feel that she feels the same for you.##\n\nYou all sit, and are soon served.##",
+      "text": "-------------------------------\n|          CHAPTER 23          |\n-------------------------------\n\n\n$CAfter a restoring bath and a change of clothes,\nyou all go down to dinner.##\n\nSaberinne is waiting for you in the banquet hall,\nwhich has nothing in common with the Municipal building of Ayonn,\nthough that had seemed grand to all of you.##\n\nThat is saying something.# The table, very small relative\nto the enormity of the room, stands at the foot of a wide staircase\ncarpeted in red.# Hundreds of lights nest in the crevices\nof the stone walls, casting a warm diffuse glow,\nand from the vaulted ceiling an enormous chandelier\nof gems and gold lights the center of the room\nlike a controlled star.# Stone pillars rise from the polished floor\nto take the shapes of colossi and unknown creatures\nthat seem to hold the richly decorated ceiling on their shoulders.##\n\nThe others reach the table still dreamstruck, yet again,\ngazing around open-mouthed.# Only you are immune\nto that kind of spell by now, when hers is opening\nbefore your eyes and your mind.##\n\nShe is wearing a green dress with a train that seems to you,\nirrational as it is, like the dress of a bride.#\nEarrings, a necklace that falls toward her collarbone.#\nHer face radiant with a warmth she is not containing\nbecause she has stopped trying to.##\n\n$c<<I will never leave her.>>$C##\n\nYou think it once more, with all your strength,\nand in the same instant you feel that she feels the same for you.##\n\nYou all sit, and are soon served.##",
       "childid": 2
     },
     {
@@ -21,7 +21,7 @@
         },
         {
           "actor": "Kriss",
-          "line": "My coming here was no accident, in the end.#\nThere is a reason I was brought to this world,\nand a reason the four of you have carried me safely this far."
+          "line": "Our arrival, as we know, did not come unexpected.#\nThere is a reason I appeared on this world,\nand a reason we have all reached this place safe and sound."
         },
         {
           "actor": "Saberinne",
@@ -370,7 +370,7 @@
       "id": 15,
       "type": "Story",
       "recap": "aftermath - survivors and the legend - Elder Long feels the pulse",
-      "text": "Those few who fled first through the forest escape,\nand they reach their ships and drive them at full speed\nfor days, dispersing into the ocean, making landfall\nfinally on the northern continent.# And those survivors\nwill carry the memory of the terror of Saberinne\nto every corner of the world,\nand a legend will be born from what they witnessed.##\n\nAt his rock far away in the desert,\nElder Long perceives the pulse of that enormous energy\nand is shaken by it, even from that distance.",
+      "text": "Those few who fled first through the forest escape,\nand they reach their ships and drive them at full speed\nfor days, dispersing into the ocean, making landfall\nfinally on the northern continent.# And those survivors\nwill carry the memory of the terror of Saberinne\nto every corner of the world,\nand a legend will be born from what they witnessed.##\n\nFrom high on Seer's Rock, in the middle of the desert,\nElder Long perceives the pulse of that enormous energy\nand is shaken by it, even from that distance.",
       "childid": 16
     },
     {
@@ -427,7 +427,7 @@
           "break": true
         },
         {
-          "precomment": "You think of your companions, and see them,\nall of them, in that one room, worrying over what has become of you.##\n\nThey had been right.# You will surely never see them again.##\n\nSaberinne lets you see it: what is in their minds, right now,\nas if it were your own.##\n\nThey think of you as a brother.##\n\nYou understand the conflicting feelings that have run through Corolla\nthese last days: how she approved the course you set\nand at the same time felt the need to protect you.##\n\nYou see Theo, loyal and immovable as a rock.# In his great heart\nyour image is stamped forever, as it is in Smiurl's tiny one.##\n\nEfeliah, dear friend, is saying goodbye to you even now,\nand you answer the touch in her mind, which flares at once,\nbright as a struck match.",
+          "precomment": "You think of your companions, and see them,\nall of them, in that one room, worrying over what has become of you.##\n\nThey had been right.# You will surely never see them again.##\n\nSaberinne lets you see it: what is in their minds, right now,\nas if it were your own.##\n\nThey think of you as a brother.##\n\nYou understand the conflicting feelings that have run through Corolla\nthese last days: how she approved the course you set\nand at the same time felt the need to protect you.##\n\nYou see Theo, loyal and immovable as a rock.# In his great heart\nyour image is stamped forever, as it is in Smiurl's tiny one.##\n\nEfeliah, dear friend, is saying goodbye to you even now,\nand you answer the touch in her mind, which flares at once,\nviolently, like a nova.",
           "break": true
         },
         {
@@ -475,7 +475,7 @@
         {
           "actor": "Saberinne",
           "istelepathy": true,
-          "line": "But this sacrifice is necessary.#\nDo you remember what you said to me last night?#\nNothing can separate us.# Keep this with you always:#\nwe will be united, wherever in space and time\nwe find ourselves, across any distance, across any universe.",
+          "line": "But this sacrifice is necessary.#\nDo you remember what you said to me last night?#\nNothing can separate us.# Keep this with you always:#\nwe will always be united, in whatever remote corner\nof space and time we find ourselves,\neven millennia and universes apart.",
           "break": true
         },
         {
