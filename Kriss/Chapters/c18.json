@@ -21,14 +21,12 @@
         },
         {
           "actor": "Smiurl",
-          "line": "She's also bandaged your wound!# The medicines on board are extraordinary!#\nShe says they'll work wonders even after all this time!",
+          "line": "She's also bandaged your wound!# You'll be better soon!",
           "comment": "He is practically glowing with the satisfaction of having useful information to deliver."
         },
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah's voice is calm.",
-          "line": "The ship's medical stores are very well preserved.# You'll be on your feet\nwithin the day if you rest.",
-          "istelepathy": true
+          "line": "Oh, much of the credit goes to the medicines I found on board...#\nThey are in excellent condition, and I am sure they will work wonders,\neven though they have lain unused for years."
         },
         {
           "actor": "Corolla",
@@ -275,10 +273,9 @@
         },
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah puts an arm around your shoulders.# She does not speak aloud;\nher voice is very low in your mind, and she projects with it\na sense of peace, something warm, placed gently, like a hand on a fever.",
+          "precomment": "Efeliah puts an arm around your shoulders.# She whispers, low, at your ear,\nand with the words she projects into your mind\na sense of peace, something warm, placed gently, like a hand on a fever.",
           "line": "Perhaps you will find an answer to that too.#\nWe don't know what awaits us.# You'll see.# It will all work out.",
           "comment": "But even as she says it, she is thinking something she does not transmit:\nthat she cannot begin to comprehend how she can say those words\nto someone who is light-years from his planet and millennia from his time.##\n\nShe closes her eyes.# She keeps her arm around your shoulders.#\nYou go on staring straight ahead, into the ocean depths of this mysterious planet.##",
-          "istelepathy": true,
           "childid": 7
         }
       ]
@@ -297,8 +294,7 @@
         {
           "actor": "Efeliah",
           "line": "Statistically, yes.# The southern sea is deep and cold,\nand everything I have heard in it suggests fauna of considerable size.",
-          "comment": "She finally opens the container and sniffs it, and her eyebrows rise.",
-          "istelepathy": true
+          "comment": "She finally opens the container and sniffs it, and her eyebrows rise."
         },
         {
           "actor": "Smiurl",
@@ -313,8 +309,7 @@
         {
           "actor": "Efeliah",
           "line": "It may be two hundred years old.",
-          "comment": "She pours some into a cup and passes it to Corolla,\nwho drinks without ceremony and hands it back.",
-          "istelepathy": true
+          "comment": "She pours some into a cup and passes it to Corolla,\nwho drinks without ceremony and hands it back."
         },
         {
           "actor": "Corolla",

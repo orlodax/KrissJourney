@@ -291,6 +291,36 @@ public class Chapter18WalkthroughTests
             "Neither arm of node 13 awards a flag: Corolla is below on both, so there is nothing for c19 to read.");
     }
 
+    /// <summary>
+    /// Efeliah speaks aloud where the source has her speak aloud (the bedside, "Stay.", the
+    /// comfort she whispers in Kriss's ear, and node 7's evening), and in the mind only where
+    /// the source says "nella sua mente": the chorus of the sea and why she cannot share it.
+    /// </summary>
+    [TestMethod]
+    public void Chapter18_EfeliahIsTelepathicOnlyForTheChorus()
+    {
+        Chapter chapter = GetChapter(BuildScopedEngine(18), 18);
+
+        string[] telepathic =
+        [
+            "I am listening.",
+            "The sea.# Its depths.#",
+            "It would be a superb sight.",
+            "You don't have to ask.#",
+            "Your mind, though exceptional,",
+        ];
+
+        List<DialogueLine> hers = [.. chapter.Nodes.OfType<KrissJourney.Kriss.Nodes.DialogueNode>()
+            .SelectMany(n => n.Dialogues)
+            .Where(d => d.Actor == EnCharacter.Efeliah)];
+
+        Assert.AreEqual(10, hers.Count, "Efeliah has ten lines in c18: five aloud, five in the mind.");
+
+        foreach (DialogueLine line in hers)
+            Assert.AreEqual(telepathic.Any(t => line.Line.StartsWith(t, StringComparison.Ordinal)), line.IsTelepathy,
+                $"'{line.Line}' has the wrong voice.");
+    }
+
     // ---- helpers -------------------------------------------------------------------
 
     /// <summary>

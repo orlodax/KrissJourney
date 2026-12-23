@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 using KrissJourney.Kriss.Helpers;
@@ -209,5 +210,46 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             "Every wrong heading must set the flag c20 reads back.");
         Assert.IsTrue(bearing.Choices.Where(c => c.ChildId == 211).All(c => c.Effect == null),
             "The correct heading must not set it.");
+    }
+
+    /// <summary>
+    /// Who speaks, and how. In the source the mutants speak the party's language aloud and Kriss
+    /// understands them from the first line; nobody translates. So the scientist's lines belong
+    /// to the generic <see cref="EnCharacter.Person"/> actor, never to Kriss (whose colour made him
+    /// threaten his own friends) and never to Efeliah's telepathy (which had her announce her own
+    /// selection for the probe). Efeliah herself is telepathic only where the source says so:
+    /// from the other room while she is held (nodes 3 and 4). Everything else she says in a
+    /// Dialogue node of this chapter she says aloud.
+    /// </summary>
+    [TestMethod]
+    public void Chapter19Speakers_TheScientistHasItsOwnVoice_AndEfeliahSpeaksAloudOutsideTheCell()
+    {
+        Chapter chapter = GetScopedChapters(BuildScopedEngine(19)).Single();
+
+        List<DialogueLine> node3 = ((DialogueNode)chapter.Nodes.Single(n => n.Id == 3)).Dialogues;
+        List<DialogueLine> node7 = ((DialogueNode)chapter.Nodes.Single(n => n.Id == 7)).Dialogues;
+
+        string[] scientistLines =
+        [
+            "I think you will prove useful to us...",
+            "The female first, the fair one.# To the psi probe.",
+            "They will be here soon, and you will die...",
+            "I don't know...",
+            "Perhaps...# in the minisub area...",
+        ];
+
+        foreach (string text in scientistLines)
+        {
+            DialogueLine line = node3.Concat(node7).Single(d => d.Line == text);
+            Assert.AreEqual(EnCharacter.Person, line.Actor, $"'{text}' is the scientist's own line.");
+            Assert.IsFalse(line.IsTelepathy, $"'{text}' is spoken aloud.");
+        }
+
+        Assert.IsFalse(node7.Any(d => (d.PreComment ?? "").Contains("translates")), "Nobody translates for the mutants.");
+
+        foreach (DialogueNode node in chapter.Nodes.OfType<DialogueNode>())
+            foreach (DialogueLine line in node.Dialogues.Where(d => d.Actor == EnCharacter.Efeliah))
+                Assert.AreEqual(node.Id is 3 or 4, line.IsTelepathy,
+                    $"Node {node.Id}: Efeliah is telepathic from the probe room (nodes 3-4) and speaks aloud everywhere else.");
     }
 }
