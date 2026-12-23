@@ -406,7 +406,7 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 41 -> node 25
 
-            idx = await ContinueAsync(idx);                                              // node 25: Kriss's childid line -> node 26
+            idx = await ContinueAsync(idx);                                              // node 25: Math's childid line -> node 26
 
             idx = await ContinueAsync(idx);                                              // node 26 -> node 27
 
@@ -477,7 +477,7 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 42 -> node 25
 
-            idx = await ContinueAsync(idx);                                              // node 25: Kriss's childid line -> node 26
+            idx = await ContinueAsync(idx);                                              // node 25: Math's childid line -> node 26
 
             idx = await ContinueAsync(idx);                                              // node 26 -> node 27
 

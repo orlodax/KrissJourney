@@ -918,7 +918,7 @@
     {
       "id": 25,
       "type": "Dialogue",
-      "recap": "Math's farewell - good luck, amplifier confirmation, Projector reactivated note, 'take care of yourself'",
+      "recap": "Math's farewell - good luck, amplifier confirmation, 'sentimentality' and Kriss's impatience to leave, Projector reactivated note",
       "dialogues": [
         {
           "actor": "Math",
@@ -930,19 +930,13 @@
         },
         {
           "actor": "Math",
-          "line": "Of course.# I'll make myself heard often.##\nI don't want to hold you too long: too much sentiment now could cause hesitation,#\nand that is the last thing you need.",
-          "comment": "\n\nHe glances toward the Projector room above.# Then, as if remembering:"
+          "line": "Of course.# I'll make myself heard often.##\nI don't want to hold you too long: too much sentiment now could cause hesitation...",
+          "comment": "\n\nYou wonder what he means.# You don't feel you are growing too sentimental, with these people.#\nAnd in any case you can't wait to leave.# At the back of your mind you still feel a vague sense\nof urgency, the same call that so far has seemed to be your guide."
         },
         {
           "actor": "Math",
           "line": "The Projector has been reactivated, but your minds will be ignored\nby the machine.# Do not worry about it.",
-          "comment": "He walks you to the door.# At the threshold he stops, and you understand\nwithout being told that this is where he stays."
-        },
-        {
-          "actor": "Kriss",
-          "precomment": "You look at him: the scholar from Seer's Rock, the man who opened the psychic door.",
-          "line": "Take care of yourself, Math.",
-          "comment": "He nods once.# Something in his expression closes into the particular stillness\nof a man who finds it better not to speak.",
+          "comment": "Math adds, walking you all to the door.",
           "childid": 26
         }
       ]
