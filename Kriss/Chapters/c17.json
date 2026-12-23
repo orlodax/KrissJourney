@@ -180,9 +180,7 @@
             "stay",
             "climb",
             "go",
-            "up",
             "run",
-            "stairs",
             "flee"
           ],
           "answer": "The door takes a blow that splits one plank clean through.##\n\nThere is no time left to do this properly.# You shove Smiurl toward the stair instead.",
