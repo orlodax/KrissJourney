@@ -319,7 +319,6 @@ public class StoryFlowTests
             "daggerReplica",       // c15 award: a ceremonial replica, and the acquisition beat IS
                                    // the point. Kriss is handed a copy of a weapon he already
                                    // carries; nothing later is meant to spend it.
-            "heardRockHistory",    // c15: a knowledge flag nothing asks about later
             "mathAmplifier",       // c15 award: the novel never hears from Math after ch. XV, so
                                    // the c16 vote report that spent this was cut as unsourced.
             "lightSphere",         // c15 award: the novel never uses it again after the ceremony

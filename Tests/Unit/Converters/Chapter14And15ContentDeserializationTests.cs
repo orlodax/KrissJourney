@@ -144,45 +144,40 @@ public class Chapter14And15ContentDeserializationTests
     }
 
     /// <summary>
-    /// Node 17's "ask/talk/say" verb group is the setup half of issue 8's gating: matching the
-    /// "math"/"projector" object must silently grant heardMathMotive (no childid of its own -
-    /// the player stays in the Action prompt), and the "wait/continue/listen" verb group must
-    /// carry the gate itself: a conditionless-typed Condition (defaults to an inventory check
-    /// in GameEngine.Evaluate) on that same item, with its own refusal text, advancing to
-    /// node 18 only once satisfied.
+    /// Node 17's table talk is one continuous exchange in the novel (p. 61), offered here as three
+    /// askable topics. Each of the three sets the same flag, heardTableTalk, and stays in the
+    /// Action prompt (no childid of its own); the "wait/continue/listen" verb group is gated on
+    /// that one flag, so joining the conversation on ANY topic lets the night move on. It used
+    /// to be gated on the Math topic alone, with nothing on screen to say so, while the Efeliah
+    /// topic set a second flag that nothing ever read.
     /// </summary>
     [TestMethod]
-    public void Chapter15_Node17_AskMathObject_GrantsHeardMathMotive_AndGatesTheWaitVerb()
+    public void Chapter15_Node17_AnyOneTopicGrantsHeardTableTalk_AndGatesTheWaitVerb()
     {
         ActionNode node17 = (ActionNode)c15.Nodes.Single(n => n.Id == 17);
 
         Kriss.Models.Action askAction = node17.Actions.Single(a => a.Verbs.Contains("ask"));
         CollectionAssert.AreEquivalent(new List<string> { "ask", "talk", "say" }, askAction.Verbs);
 
-        ActionObject mathObject = askAction.Objects.Single(o => o.Objs.Contains("math"));
-        CollectionAssert.AreEquivalent(new List<string> { "math", "projector" }, mathObject.Objs);
-        Assert.IsNotNull(mathObject.Effect, "Asking about the Projector/Math must carry an effect.");
-        Assert.AreEqual("heardMathMotive", mathObject.Effect.GainItem);
-        Assert.IsNull(mathObject.ChildId, "Matching an object mid-conversation should not advance the node on its own.");
+        Assert.AreEqual(3, askAction.Objects.Count, "The councillors with Riff, Math, and Efeliah.");
+        CollectionAssert.AreEquivalent(new List<string> { "math", "projector" },
+            askAction.Objects.Single(o => o.Objs.Contains("math")).Objs);
+        CollectionAssert.AreEquivalent(new List<string> { "efeliah", "rock", "founder", "master" },
+            askAction.Objects.Single(o => o.Objs.Contains("rock")).Objs);
+
+        foreach (ActionObject topic in askAction.Objects)
+        {
+            Assert.IsNotNull(topic.Effect, $"Topic '{topic.Objs[0]}' must count as having joined the table talk.");
+            Assert.AreEqual("heardTableTalk", topic.Effect.GainItem);
+            Assert.IsNull(topic.ChildId, "Matching an object mid-conversation should not advance the node on its own.");
+        }
 
         Kriss.Models.Action waitAction = node17.Actions.Single(a => a.Verbs.Contains("wait"));
         CollectionAssert.AreEquivalent(new List<string> { "wait", "continue", "listen" }, waitAction.Verbs);
         Assert.IsNotNull(waitAction.Condition, "The wait verb must be gated.");
-        Assert.AreEqual("heardMathMotive", waitAction.Condition.Item);
+        Assert.AreEqual("heardTableTalk", waitAction.Condition.Item);
         Assert.IsFalse(string.IsNullOrEmpty(waitAction.Condition.Refusal));
         Assert.AreEqual(18, waitAction.ChildId);
-    }
-
-    [TestMethod]
-    public void Chapter15_Node17_AskEfeliahObject_GrantsHeardRockHistory()
-    {
-        ActionNode node17 = (ActionNode)c15.Nodes.Single(n => n.Id == 17);
-        Kriss.Models.Action askAction = node17.Actions.Single(a => a.Verbs.Contains("ask"));
-
-        ActionObject rockObject = askAction.Objects.Single(o => o.Objs.Contains("rock"));
-        CollectionAssert.AreEquivalent(new List<string> { "efeliah", "rock", "founder", "master" }, rockObject.Objs);
-        Assert.IsNotNull(rockObject.Effect);
-        Assert.AreEqual("heardRockHistory", rockObject.Effect.GainItem);
     }
 
     /// <summary>

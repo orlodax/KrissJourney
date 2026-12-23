@@ -288,7 +288,7 @@ public class Chapter14And15WalkthroughTests
     /// Walks the whole chapter: the
     /// "Friends? For life." handshake (node 6, a spoken line, no reply), both revelation dialogues (nodes 14, 15, spoken lines, no replies),
     /// the first node-8 poll (branch: Math should stay), node 17's gated table-talk Action (ask
-    /// math before wait is allowed to advance), node 19's award-ceremony Action (all four items,
+    /// about any one topic before wait is allowed to advance), node 19's award-ceremony Action (all four items,
     /// then leave), the dawn-departure reply (node 21), and node 24's isNodeVisited-gated
     /// farewell choice - which, since this walk took node 8's "Math should stay" branch (-> node
     /// 9), lists that choice plus the ungated fallback, and nothing else. Its answer narrates at
@@ -343,7 +343,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 32 -> node 33
             idx = await ContinueAsync(idx);                                              // node 33 -> node 17 (Action)
 
-            idx = await ActAsync(idx, "ask math");                                       // node 17: grants heardMathMotive
+            idx = await ActAsync(idx, "ask math");                                       // node 17: grants heardTableTalk
             idx = await ActAsync(idx, "wait");                                           // node 17: condition met -> node 18 (no extra prompt)
 
             idx = await ContinueAsync(idx);                                              // node 18 -> node 19 (Choice hub)
@@ -430,7 +430,7 @@ public class Chapter14And15WalkthroughTests
             "Node 24's node-11 choice should not be listed: this walk never visited node 11.");
         Assert.IsTrue(output.Contains("Then you all set off again."), "Should have flowed all the way to node 26's closing line, the novel's last.");
 
-        Assert.IsTrue(statusManager.IsItemInInventory("heardMathMotive"), "Node 17's 'ask math' should have granted heardMathMotive.");
+        Assert.IsTrue(statusManager.IsItemInInventory("heardTableTalk"), "Node 17's 'ask math' should have granted heardTableTalk.");
         Assert.IsTrue(statusManager.IsItemInInventory("lightSphere"), "Node 19's first prize should have granted lightSphere.");
         Assert.IsTrue(statusManager.IsItemInInventory("daggerReplica"), "Node 19's second prize should have granted daggerReplica.");
         Assert.IsFalse(statusManager.IsItemInInventory("laserRifle"), "Corolla's rifle is hers; watching her receive it grants Kriss nothing.");

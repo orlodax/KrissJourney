@@ -445,7 +445,7 @@
     {
       "id": 17,
       "type": "Action",
-      "recap": "banquet table talk [DECISION: action] - councillors, Riff, Math's wine-loosened motive (heardMathMotive), Efeliah's Rock history + the drunk councillor's joke (heardRockHistory)",
+      "recap": "banquet table talk [DECISION: action] - councillors and Riff, Math's wine-loosened motive, Efeliah's Rock history + the fat councillor's joke; any one of the three sets heardTableTalk, which opens wait",
       "text": "Within a few hours you become something of a scholar of ayonnese cuisine:#\ndozens of courses arrive at your table alone.# You have never sat down\nto a banquet this rich, not even close to any wedding feast you ever attended,#\nback home.# Dozens of wines accompany the courses, and it isn't long before\nSmiurl wears an expression that says everything about his blood alcohol.##\n\nThere is time to talk, before whatever comes next.",
       "alttext": "The table talk continues around you, warm and unhurried.",
       "actions": [
@@ -464,7 +464,10 @@
                 "story",
                 "journey"
               ],
-              "answer": "You find yourself telling the councillors, and Riff, seated among them,\nyour whole story again, how you felt the irresistible pull toward this city.#\n$c\"...and now we'll be leaving again,\"$y you finish.# They wish you well, and one\nof them remarks that having friends willing to follow you to the end of the world\nis luck enough on its own.# $c\"It is,\"$y you agree, nodding at all of them in turn.#\n$c\"I wouldn't be anywhere, right now, if it weren't for every one of them.\"$y"
+              "answer": "You find yourself telling the councillors, and Riff, seated among them,\nyour whole story again, and how you felt the irresistible pull toward this city.#\n$c\"...and now we'll be leaving again,\"$y you say, at the end.##\n\n\"It is an incredible story,\" the eldest councillor says.# He pauses,\npeering into the emptiness of his goblet.# \"But I wish you good luck.\"##\n\n\"It is luck already, I mean, to have friends so trusted,\nready to follow you 'to the end of the world', isn't it?\" another asks.##\n\n$c\"Of course.# It is exactly so.# I wouldn't be anywhere, right now,\nif it weren't for all of them,\"$y you agree, pointing at the whole company.",
+              "effect": {
+                "gainitem": "heardTableTalk"
+              }
             },
             {
               "objs": [
@@ -473,7 +476,7 @@
               ],
               "answer": "One of the councillors asks whether it's true that Math will be joining them soon.#\nLoosened by the wine, Math admits it plainly, in his own voice:# $m\"I must confess it,\"$y\nhe says,# $m\"I am dying to study the Projector up close, so it can be put to a wiser use\nthan the one that tyrant made of it.\"$y",
               "effect": {
-                "gainitem": "heardMathMotive"
+                "gainitem": "heardTableTalk"
               }
             },
             {
@@ -483,9 +486,9 @@
                 "founder",
                 "master"
               ],
-              "answer": "Another councillor asks whether your community, on that spire in the desert,\nwas founded by the same scholar who built the Projector.# Efeliah confirms it,#\nnodding, loose strands of hair moving around her eyes as she talks.#\n$g\"He left us a code,\"$y she says,# $g\"a set of rules that are our principles\nand our laws.# There is almost never a need to apply any penal sanction.\"$y##\n\nA heavyset councillor nearby, who has so far preferred listening while working\nthrough a second and then a third generous course of meat cooked, as you would\nput it, $Wgod knows how$y, cackles into his cup:# \"What a fine place!\"$y",
+              "answer": "Another councillor asks whether your community, on that spire in the desert,\nwas founded by the same scholar who built the Projector.# Efeliah confirms it,#\nnodding, loose strands of hair moving around her eyes as she talks.#\nYou find her adorable.#\n$g\"He left us a code,\"$y she says,# $g\"a set of rules that are our principles\nand our laws.# There is almost never a need to apply any penal sanction.\"$y##\n\nA heavyset councillor nearby, who has so far preferred listening while working\nthrough a second and then a third generous course of meat cooked, as you would\nput it, $Wgod knows how$y, cackles into his cup:# \"What a fine place!\"$y",
               "effect": {
-                "gainitem": "heardRockHistory"
+                "gainitem": "heardTableTalk"
               }
             }
           ],
@@ -498,8 +501,8 @@
             "listen"
           ],
           "condition": {
-            "item": "heardMathMotive",
-            "refusal": "There's still more table talk worth hearing, before the night moves on."
+            "item": "heardTableTalk",
+            "refusal": "You have hardly exchanged a word with anyone at the table yet."
           },
           "childid": 18
         }
