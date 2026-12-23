@@ -438,7 +438,7 @@ public class Chapter14And15WalkthroughTests
         Assert.IsTrue(output.Contains("So THIS is what you were hiding from me!"), "Should have reached node 7 (Math's announcement).");
         Assert.IsTrue(output.Contains("Only you managed to cross it."),
             "Should have played node 45 (the silent exchange about the shield, on the way to the seats of honor).");
-        Assert.IsTrue(output.Contains("Ayonn is changed."), "Should have reached node 22 (the atrium gathering).");
+        Assert.IsTrue(output.Contains("Math and Riff are there too, waiting for you."), "Should have reached node 22 (the atrium gathering).");
         Assert.IsTrue(output.Contains("Something in the look he gives you"),
             "Node 41 should play the callback tied to node 9 (the branch this walk took at node 8).");
         Assert.IsFalse(output.Contains("Tell him you hope the doubt you raised was misplaced."),
