@@ -24,7 +24,8 @@
         {
           "actor": "Smiurl",
           "precomment": "You are deep in one of the canyon passages, the walls close on either side,\nseveral hours into the march, when Smiurl breaks the silence.",
-          "line": "Where is it we must go, exactly?"
+          "line": "Where is it we must go, exactly?",
+          "comment": "He asks it the way a man might ask about the weather at his own execution."
         },
         {
           "actor": "Kriss",
