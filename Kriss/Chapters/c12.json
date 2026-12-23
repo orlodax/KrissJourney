@@ -606,22 +606,16 @@
           "actor": "Riff",
           "precomment": "The freed prisoners stir like sleepwalkers. Most sit where they are,#\nblinking, confused, the headbands dark and lifeless on their foreheads.#\nSome pull at the bands with trembling hands, others simply stare.##\n\nBut one figure stands.##\n\nHe is wiry, medium height, with close-cropped hair and a jaw-length scar\nthat pulls the left side of his mouth into a permanent half-grimace.#\nHis eyes are sharp and alert, and $Whe is not wearing a headband.$C##\n\nHe steps out of his cell and looks at your group with the expression of a man\nwho has been waiting for something impossible and just watched it walk through the door.",
           "line": "You.# You brought the barrier down.",
-          "comment": "His voice is rough, cracked from disuse, but underneath the rasp\nthere is something fierce, something unbroken.",
-          "replies": [
-            {
-              "line": "\"That was mostly him.\"",
-              "nextline": "respect"
-            },
-            {
-              "line": "\"Him, mostly. He put his arm through it.\"",
-              "nextline": "respect"
-            }
-          ]
+          "comment": "His voice is rough, cracked from disuse, but underneath the rasp\nthere is something fierce, something unbroken."
+        },
+        {
+          "actor": "Kriss",
+          "line": "That was mostly him.",
+          "comment": "You gesture at Theo, who is leaning against the wall,#\ncradling his burned arm with quiet stoicism."
         },
         {
           "actor": "Riff",
-          "linename": "respect",
-          "precomment": "You gesture at Theo, who is leaning against the wall,#\ncradling his burned arm with quiet stoicism.##\n\nThe man looks at Theo, taking in the burn marks, the size of him,\nthe fact that he is standing at all.",
+          "precomment": "The man looks at Theo, taking in the burn marks, the size of him,\nthe fact that he is standing at all.",
           "line": "Then he has my respect. And my thanks.",
           "comment": "He turns back to you and studies your face."
         },
@@ -863,7 +857,7 @@
     {
       "id": 30,
       "type": "Dialogue",
-      "recap": "Kriss proposes the diversion, and the objections [DECISION: replies]",
+      "recap": "Kriss proposes the diversion, and the objections",
       "text": "You have been holding it since the cells, turning it over,#\nlooking for the place where it comes apart in your hands.##\n\nIt has not come apart yet.# So you say it out loud.##",
       "dialogues": [
         {
@@ -886,21 +880,24 @@
           "actor": "Corolla",
           "line": "You have to admit that he is right.# We know which building, and we know which floor,#\nand that is all we know.# Nobody in this room has ever seen this Projector,#\nnor has the faintest idea how such a thing is turned off.##\nAnd suppose we manage it.# How do we come out again?#\nThis Joe will have men who follow him without a band on their heads.",
           "comment": "\nRiff nods slowly. He does not enjoy agreeing with her.",
-          "replies": [
-            {
-              "line": "\"I know that we will manage it.\"",
-              "nextline": "conviction"
-            },
-            {
-              "line": "\"Because it is the right thing to do.\"",
-              "nextline": "conviction"
-            }
-          ]
+          "break": true
+        },
+        {
+          "actor": "Kriss",
+          "precomment": "You are silent for a moment.# You shift your weight from one foot to the other,\nand your hands go looking for the pommel of a sword that is locked in a cupboard\nsomewhere in this city.",
+          "line": "I know that we will manage it.",
+          "comment": "\nYou put into it all the conviction your voice can carry.#\nEfeliah gives you a strange look at those words."
+        },
+        {
+          "actor": "Corolla",
+          "line": "And what is that supposed to mean?"
+        },
+        {
+          "actor": "Kriss",
+          "line": "Come on.# It is the right thing to do!#\nHow can you think of leaving this city, and these people,# in the hands of this Joe?##\nAnd besides, I feel that we will not fail."
         },
         {
           "actor": "Math",
-          "linename": "conviction",
-          "precomment": "You shift your weight from one foot to the other, and your hands go looking\nfor the pommel of a sword that is locked in a cupboard somewhere in this city.##\n\nHow could anybody walk out and leave this place, and these people, in the hands\nof a man like that?# You say so, and you say the rest of it too, with all the\nconviction you can put into your voice, which turns out to be a great deal more\nthan you expected to find in there.",
           "line": "You do not intend to stake a matter of life and death on a feeling.",
           "comment": "\nIt is not quite a question."
         },

@@ -75,7 +75,6 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ActAsync(idx, "open prisoners");                             // gated on fieldsDown; no answer, so it advances
                                                                                      // straight to node 9 with no pause of its own
 
-            idx = await ChooseAsync(idx, "\"That was mostly him.\"");                // node 9: reply -> linename "respect"
             idx = await ContinueAsync(idx);                                          // node 9: Riff's "My name is Riff" break
             idx = await ContinueAsync(idx);                                          // node 9: Riff's childid line -> node 10
 
@@ -109,7 +108,7 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
                                                                                      // node 26 -> node 30, now that all four are visited
 
             idx = await ContinueAsync(idx);                                          // node 30: Kriss's "surprisingly simple" break
-            idx = await ChooseAsync(idx, "\"I know that we will manage it.\"");      // node 30: reply -> "conviction"
+            idx = await ContinueAsync(idx);                                          // node 30: Corolla's objections break
             idx = await ContinueAsync(idx);                                          // node 30: Kriss's childid line -> node 31
 
             // Node 31 has no reply block: Kriss's half-sentence is a spoken line, so that Efeliah
@@ -132,7 +131,10 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("a control panel mounted beside the sealed door"), "'search corridor' should have found the panel.");
         Assert.IsTrue(output.Contains("The effect is immediate."), "'use panel' should have dropped every barrier.");
         Assert.IsTrue(output.Contains("You missed a spot."), "'treat theo' should have paid off the medkit found in the alcove.");
-        Assert.IsTrue(output.Contains("Then he has my respect."), "Node 9's reply should have reached Riff's answer.");
+        Assert.IsTrue(output.Contains("That was mostly him.") && output.Contains("Then he has my respect."),
+            "Node 9: Kriss's line is spoken, not a reply, and Riff answers it.");
+        Assert.IsTrue(output.Contains("I know that we will manage it.") && output.Contains("It is the right thing to do!"),
+            "Node 30: both of Kriss's answers to the objections are spoken lines, in the novel's order.");
         Assert.IsTrue(output.Contains("A psi-lock."), "Node 10 should have set up the psychic door c13 opens.");
         Assert.IsTrue(output.Contains("you do not interrupt"), "The hub should have played Efeliah's vignette (node 27).");
         Assert.IsTrue(output.Contains("cluster of rebel children"), "The hub should have played Smiurl's vignette (node 33).");
