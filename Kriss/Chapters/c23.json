@@ -25,38 +25,13 @@
         },
         {
           "actor": "Saberinne",
-          "line": "As I told you this morning, the city is under siege.#\nIt had no hope of surviving,# if you had not come."
+          "line": "As I told you this morning, the city is under siege.#\nIt had no hope of surviving,# until you came."
         },
         {
-          "actor": "Saberinne",
-          "line": "Our minds, Kriss's and mine, can merge, perfectly,\ninto a single entity.",
-          "replies": [
-            {
-              "line": "Ask what the two of you would become.",
-              "nextline": "askbecome"
-            },
-            {
-              "line": "Ask what it would let you do.",
-              "nextline": "askdo"
-            }
-          ]
-        },
-        {
-          "linename": "askbecome",
           "actor": "Kriss",
-          "line": "And what would we become?",
-          "comment": "You ask it in front of all four of them,\nand find that you do not much care that they hear you ask it.",
-          "nextline": "entity"
+          "line": "As I too told you earlier, our minds can merge, perfectly,\ninto a single entity."
         },
         {
-          "linename": "askdo",
-          "actor": "Kriss",
-          "line": "And what would that let us do?",
-          "comment": "You ask the practical question, the one that is owed\nto four people who have carried you this far\nfor practical reasons.",
-          "nextline": "entity"
-        },
-        {
-          "linename": "entity",
           "actor": "Saberinne",
           "line": "It would keep what makes each of us who we are,#\nand yet be something else.# Something more.##\n\nThe power of two minds already vast would multiply\npast measuring, enough, we believe, to turn the Hordes back\nfrom the wall to the north."
         },

@@ -36,7 +36,8 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 1 -> node 2
 
-            idx = await ChooseAsync(idx, "Ask what the two of you would become.");    // node 2 -> "askbecome" -> "entity"
+            // Node 2 has no reply any more: the announcement alternates Saberinne and Kriss as in the
+            // source, and runs straight to the break after Kriss's "Tomorrow, at dawn".
             idx = await ContinueAsync(idx);                                          // node 2: Kriss's "Tomorrow, at dawn" break
             idx = await ContinueAsync(idx);                                          // node 2: Smiurl's childid line -> node 3
 
@@ -83,10 +84,12 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
 
         string output = Terminal.GetOutput();
         Assert.IsTrue(output.Contains("CHAPTER 23"), "Should have rendered c23's own header at node 1.");
+        Assert.IsTrue(output.Contains("As I too told you earlier, our minds can merge, perfectly,"),
+            "The merge is announced on the terrace before Saberinne says what the entity would be.");
         Assert.IsTrue(output.Contains("It would keep what makes each of us who we are"),
-            "Node 2's two replies converge on 'entity', so this proves the convergence, NOT which reply was taken.");
-        Assert.IsTrue(output.Contains("and find that you do not much care that they hear you ask it."),
-            "The askbecome branch's own line is the only thing that tells node 2's two replies apart.");
+            "Saberinne concludes with what the entity would be.");
+        Assert.IsFalse(output.Contains("And what would we become?") || output.Contains("And what would that let us do?"),
+            "Kriss announced the merge himself: he must not ask what it is.");
         Assert.IsTrue(output.Contains("This is my farewell."), "Theo's farewell must land.");
         Assert.IsTrue(output.Contains("the way a hand comes back from something hot."), "Should take Theo's brush-it-off branch.");
         Assert.IsTrue(output.Contains("She smiles at that, and does not deny it,"), "Should press Saberinne about the secret at node 7.");
@@ -104,7 +107,6 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("You go looking, and she does not stop you,"), "Should take node 16's first reply.");
         Assert.IsTrue(output.Contains("Never."), "Should reach the chapter's last exchange.");
 
-        Assert.IsFalse(output.Contains("You ask the practical question"), "Never node 2's other reply on this walk.");
         Assert.IsFalse(output.Contains("because refusing it is the last thing you have left to give him."), "Never Theo's other branch.");
         Assert.IsFalse(output.Contains("You let her go at her own pace"), "Never Corolla's other branch on this walk.");
         Assert.IsFalse(output.Contains("You say nothing, and she seems to prefer it"), "Never Efeliah's other branch on this walk.");
@@ -130,8 +132,6 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 1 -> node 2
 
-            // Both of node 2's replies converge on "entity", but each now plays its own line first.
-            idx = await ChooseAsync(idx, "Ask what it would let you do.", ConsoleKey.DownArrow); // node 2 -> "askdo" -> "entity"
             idx = await ContinueAsync(idx);                                          // node 2: break
             idx = await ContinueAsync(idx);                                          // node 2 -> node 3
 
@@ -159,17 +159,14 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         RunWalkToUnansweredPrompt(engine, script, startNodeId: 1);
 
         string output = Terminal.GetOutput();
-        Assert.IsTrue(output.Contains("You ask the practical question"), "Should take node 2's other reply.");
         Assert.IsTrue(output.Contains("because refusing it is the last thing you have left to give him."), "Should take Theo's hold-it branch.");
         Assert.IsTrue(output.Contains("You let her go at her own pace"), "Should take Corolla's other branch.");
         Assert.IsTrue(output.Contains("You say nothing, and she seems to prefer it"), "Should take Efeliah's other branch.");
         Assert.IsTrue(output.Contains("You let him step back and will not look at him"), "Should take Smiurl's other branch.");
         Assert.IsTrue(output.Contains("You leave her the one thing she has asked to keep,"), "Should take node 7's leave-it branch.");
         Assert.IsTrue(output.Contains("Neither will I."), "The farewells still converge on the same closing line.");
-        Assert.IsTrue(output.Contains("It would keep what makes each of us who we are"),
-            "Node 2's other reply still reaches 'entity': the branches differ in their own line, not in where they land.");
+        Assert.IsTrue(output.Contains("It would keep what makes each of us who we are"), "Node 2 plays through with no reply to pick.");
 
-        Assert.IsFalse(output.Contains("and find that you do not much care that they hear you ask it."), "Never node 2's first reply here.");
         Assert.IsFalse(output.Contains("the way a hand comes back from something hot."), "Never Theo's first branch on this walk.");
         Assert.IsFalse(output.Contains("the composure cracks completely"), "Never Corolla's first branch on this walk.");
         Assert.IsFalse(output.Contains("until she is the one who glances away"), "Never Efeliah's first branch on this walk.");
@@ -216,6 +213,19 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
                 Assert.AreEqual(rejoin, chapter.Nodes.Single(n => n.Id == branch).ChildId,
                     $"Branch {branch} must rejoin at {rejoin}: a framing changes the telling, never the outcome.");
         }
+
+        // The announcement on the terrace alternates speakers as the source does: Saberinne, Kriss
+        // ("Il nostro arrivo"), Saberinne (the siege), Kriss ("Come anch'io vi ho detto prima": the
+        // merge is his to announce, he told them in c22), Saberinne (the entity), Kriss (dawn).
+        DialogueNode terrace = (DialogueNode)chapter.Nodes.Single(n => n.Id == 2);
+        CollectionAssert.AreEqual(
+            new[] { EnCharacter.Saberinne, EnCharacter.Kriss, EnCharacter.Saberinne, EnCharacter.Kriss, EnCharacter.Saberinne, EnCharacter.Kriss },
+            terrace.Dialogues.Take(6).Select(d => d.Actor).ToArray(),
+            "Node 2's announcement must alternate Saberinne and Kriss.");
+        StringAssert.StartsWith(terrace.Dialogues[3].Line, "As I too told you earlier, our minds can merge",
+            "The merge line belongs to Kriss.");
+        Assert.IsTrue(terrace.Dialogues.Take(6).All(d => d.Replies == null || d.Replies.Count == 0),
+            "Kriss does not ask what the merge is: he announced it himself.");
 
         foreach (int narrated in new[] { 11, 12, 14, 15 })
             Assert.IsInstanceOfType<StoryNode>(chapter.Nodes.Single(n => n.Id == narrated),
