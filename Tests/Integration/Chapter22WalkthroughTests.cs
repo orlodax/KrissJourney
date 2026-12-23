@@ -38,6 +38,7 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
             int idx = 0;
 
             idx = await ContinueAsync(idx);                                          // node 1 -> node 2
+            idx = await ContinueAsync(idx);                                          // node 2: break after the description of the warrior
             idx = await ContinueAsync(idx);                                          // node 2: her name, childid line -> node 3
 
             idx = await ContinueAsync(idx);                                          // node 3: "Prepare to fight!"
@@ -60,16 +61,24 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
 
             idx = await ChooseAsync(idx, "Hold her gaze, and listen.");               // node 15 -> node 16 (reply carries a childid)
+            idx = await ContinueAsync(idx);                                          // node 16: break after her account of her own mind
             idx = await ChooseAsync(idx, "Wait for her to explain.");                 // node 16 -> node 17
+            idx = await ContinueAsync(idx);                                          // node 17: break after "telekinesis"
+            idx = await ContinueAsync(idx);                                          // node 17: break after the Oxengutter night and the door
             idx = await ChooseAsync(idx, "No. I don't believe that.");                // node 17 -> "stops"
             idx = await ContinueAsync(idx);                                          // node 17: childid line -> node 18
 
+            idx = await ContinueAsync(idx);                                          // node 18: break before "It is no longer enough."
             idx = await ContinueAsync(idx);                                          // node 18 -> node 19
             idx = await ChooseAsync(idx, "Say nothing, and let her go on.");          // node 19 -> node 20
             idx = await ChooseAsync(idx, "\"Wait. Do you remember the legend?\"");    // node 20 -> "legend"
             idx = await ContinueAsync(idx);                                          // node 20: childid line -> node 21
 
+            idx = await ContinueAsync(idx);                                          // node 21: break after "And so you don't."
             idx = await ContinueAsync(idx);                                          // node 21: the hedge maze -> node 22
+            idx = await ContinueAsync(idx);                                          // node 22: break after "not a single word"
+            idx = await ContinueAsync(idx);                                          // node 22: break after Theo at the window
+            idx = await ContinueAsync(idx);                                          // node 22: break after "it could be possible..."
             idx = await WaitForOutputIndexAsync("I heard you!", idx);                // node 22: Kriss says it aloud, on screen
             idx = await ContinueAsync(idx);                                          // node 22: break after his line
             idx = await ContinueAsync(idx);                                          // node 22: Efeliah's childid line -> node 23
@@ -213,6 +222,41 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(verdict.IsTelepathy, "Efeliah thinks it at Corolla; it is not said aloud.");
         Assert.IsTrue(back.Dialogues.IndexOf(alibi) < back.Dialogues.IndexOf(verdict),
             "The claim must come before the thought that calls it a lie.");
+    }
+
+    /// <summary>
+    /// The revelation is long and almost all Dialogue. A beat is what DialogueNode prints before
+    /// it stops for a key: up to a break, a reply prompt, or the line that leaves the node. No beat
+    /// may run past about a screen (30 rows, counted from the line breaks in the JSON), because an
+    /// arrow key on a reply prompt clears and reprints the whole beat, and a longer one has
+    /// scrolled off the top by then. A break that shares a line with a childid would ask for two
+    /// keys in a row, and one that shares a line with replies would leave the prompt alone on an
+    /// empty screen.
+    /// </summary>
+    [TestMethod]
+    public void Chapter22Structure_NoDialogueBeatRunsPastAScreen()
+    {
+        Chapter chapter = GetScopedChapters(BuildScopedEngine(22)).Single();
+        static int Rows(string s) => string.IsNullOrEmpty(s) ? 0 : s.Count(c => c == '\n') + 1;
+
+        foreach (DialogueNode node in chapter.Nodes.OfType<DialogueNode>())
+        {
+            int rows = Rows(node.Text);
+
+            foreach (DialogueLine line in node.Dialogues)
+            {
+                rows += (line.PreComment != null ? Rows(line.PreComment) + 2 : 0) + Rows(line.Line) + Rows(line.Comment) + 2;
+
+                bool leaves = line.ChildId.HasValue || line.Replies is { Count: > 0 };
+                Assert.IsFalse(line.Break && leaves, $"Node {node.Id}: a break on a line that also exits or prompts.");
+
+                if (line.Break || leaves)
+                {
+                    Assert.IsTrue(rows <= 30, $"Node {node.Id}: a beat of {rows} rows with no break.");
+                    rows = 0;
+                }
+            }
+        }
     }
 
     /// <summary>

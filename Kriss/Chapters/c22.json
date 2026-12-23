@@ -13,11 +13,16 @@
       "id": 2,
       "type": "Dialogue",
       "recap": "the armored warrior is already standing at the far focus, gives the name Saberinne, attacks; the name arrives as a telepathic Dialogue line, which prints no speaker name on screen, so sex is still not disclosed - the reveal is node 12",
-      "text": "$CA figure is standing at the hall's other focus, the far point\nof the ellipse, facing you through the slits of a great helm.#\nNot walking toward you, not arriving: already there, as though\nthe room had always held that shape and you had only now turned\naround to find it.##\n\nThe armor is old, older than anything you have seen on this planet,\nand that is not a small claim.# Full plate of a dark greenish metal,\ngreaves and gauntlets and breastplate and gorget, and that great\nhelm closing over everything above the shoulders, so that not one\ninch of what is underneath is left uncovered.##\n\nTwo swords hang from the gauntleted hands, points downward, inert\nat the hips: long, slightly curved sabers, gold handles, blades\nthe color of blue glass, an impossible material that is neither\nsteel nor crystal but something with the properties of both.#\nThey hang in a grip that is more frightening than any guard.##\n\nAnd you feel the force that comes off that armored shape, the force\nof the mind inside it as much as of the body, pressing at you\nacross the marble.##\n\nA thousand voices ring in your head at once, and you almost believe\nyou see the air between you tremble with the flow of that energy:#\n\n",
+      "text": "$CA figure is standing at the hall's other focus, the far point\nof the ellipse, facing you through the slits of a great helm.#\nNot walking toward you, not arriving: already there, as though\nthe room had always held that shape and you had only now turned\naround to find it.##\n\nThe armor is old, older than anything you have seen on this planet,\nand that is not a small claim.# Full plate of a dark greenish metal,\ngreaves and gauntlets and breastplate and gorget, and that great\nhelm closing over everything above the shoulders, so that not one\ninch of what is underneath is left uncovered.##\n\n",
       "dialogues": [
+        {
+          "precomment": "Two swords hang from the gauntleted hands, points downward, inert\nat the hips: long, slightly curved sabers, gold handles, blades\nthe color of blue glass, an impossible material that is neither\nsteel nor crystal but something with the properties of both.#\nThey hang in a grip that is more frightening than any guard.",
+          "break": true
+        },
         {
           "actor": "Saberinne",
           "istelepathy": true,
+          "precomment": "And you feel the force that comes off that armored shape, the force\nof the mind inside it as much as of the body, pressing at you\nacross the marble.##\n\nA thousand voices ring in your head at once, and you almost believe\nyou see the air between you tremble with the flow of that energy:#",
           "line": "I am Saberinne.",
           "comment": "##\n\nBefore you can register a single syllable of that, the figure comes\nat you, without a sound in all that enormous hall except the sound\nof armored feet on marble.",
           "childid": 3
@@ -214,7 +219,8 @@
         },
         {
           "actor": "Saberinne",
-          "line": "As Ef has already been able to perceive, my mind has an enormous\ntelepathic and empathic potential.# Nobody but me could have felt\nKriss arrive from so far away.# And nobody but me, on this planet,\ncould govern a city as happy and flourishing as this one, in a\nworld in full decay."
+          "line": "As Ef has already been able to perceive, my mind has an enormous\ntelepathic and empathic potential.# Nobody but me could have felt\nKriss arrive from so far away.# And nobody but me, on this planet,\ncould govern a city as happy and flourishing as this one, in a\nworld in full decay.",
+          "break": true
         },
         {
           "actor": "Saberinne",
@@ -247,7 +253,8 @@
         {
           "actor": "Saberinne",
           "precomment": "Saberinne confirms it aloud.",
-          "line": "Exactly.# You would call it, a little imprecisely, telekinesis.#\nThose circuits were never used, in the whole course of your life,\nbecause they were simply useless in your own universe.# When you\narrived on this planet, though, the energy of your mind began\npressing against them on its own."
+          "line": "Exactly.# You would call it, a little imprecisely, telekinesis.#\nThose circuits were never used, in the whole course of your life,\nbecause they were simply useless in your own universe.# When you\narrived on this planet, though, the energy of your mind began\npressing against them on its own.",
+          "break": true
         },
         {
           "actor": "Saberinne",
@@ -255,7 +262,8 @@
         },
         {
           "actor": "Saberinne",
-          "line": "But that night mattered enormously.# From that evening on,\naccess to those structures was unlocked.# It is what let you reach\nme through Ayonn's Projector, among other things.# As a rule\nyou perceived my call only when the grip of your consciousness\nloosened, or when you hung between sleep and waking.# And you gave\noff another discharge entirely when you tore that door apart,\nin the mutants' colony under the sea."
+          "line": "But that night mattered enormously.# From that evening on,\naccess to those structures was unlocked.# It is what let you reach\nme through Ayonn's Projector, among other things.# As a rule\nyou perceived my call only when the grip of your consciousness\nloosened, or when you hung between sleep and waking.# And you gave\noff another discharge entirely when you tore that door apart,\nin the mutants' colony under the sea.",
+          "break": true
         },
         {
           "actor": "Saberinne",
@@ -293,7 +301,8 @@
         },
         {
           "actor": "Saberinne",
-          "line": "It has no army.# That is part of its constitution.# Our isolation\non this distant southern continent, and our walls, have always\nbeen enough against the sporadic hordes that dared push this far."
+          "line": "It has no army.# That is part of its constitution.# Our isolation\non this distant southern continent, and our walls, have always\nbeen enough against the sporadic hordes that dared push this far.",
+          "break": true
         },
         {
           "actor": "Saberinne",
@@ -383,7 +392,11 @@
           "precomment": "The others move away.# Efeliah respectfully withdraws even her\nmental presence, which, in any case, would be useless here.##\n\nSaberinne leads you through the gardens to a hedge maze, along\npassages of perfect green, until they open onto a small clearing\nat the center: a few benches, a fountain playing quietly,\nflowers growing close to the water.##\n\nYou sit.# Your mind and your heart feel ready to crack open,\nso many thoughts and feelings crowd into you at once that no\nsingle word can form.##\n\nShe raises one finger to her lips, smiling.",
           "line": "Don't say anything.",
           "istelepathy": true,
-          "comment": "She whispers it softly, into your mind.##\n\nAnd so you don't.##\n\nYou sit facing each other, and your eyes find hers, and what\nhappens then is not conversation, in any form you have a name for.#\nYou are looking directly into each other's minds, past every\nsurface, and what is there is exact.# Perfectly complementary.#\nTwo things built to find each other.##\n\nNo words.# No images.# The language is emotion itself.# Every\nneuron you have vibrates in time with every thought she has.#\nYou can feel her breathing on your face, counting the molecules\nof air between you in a time that stretches like honey.# Her hands\nfind yours, meeting in the middle.##\n\nYour lips burn as if fire were being poured over them, and in that\nincredible communion you can feel that hers, too, are twisting\nin the same sudden, irrational spasm of the heart.##\n\nThe fountain stops playing with the water, and a sudden breeze\nstirs your hair and hers, while a winged creature, alone in the sky,\nsings your ecstasy.",
+          "comment": "She whispers it softly, into your mind.##\n\nAnd so you don't.",
+          "break": true
+        },
+        {
+          "precomment": "You sit facing each other, and your eyes find hers, and what\nhappens then is not conversation, in any form you have a name for.#\nYou are looking directly into each other's minds, past every\nsurface, and what is there is exact.# Perfectly complementary.#\nTwo things built to find each other.##\n\nNo words.# No images.# The language is emotion itself.# Every\nneuron you have vibrates in time with every thought she has.#\nYou can feel her breathing on your face, counting the molecules\nof air between you in a time that stretches like honey.# Her hands\nfind yours, meeting in the middle.##\n\nYour lips burn as if fire were being poured over them, and in that\nincredible communion you can feel that hers, too, are twisting\nin the same sudden, irrational spasm of the heart.##\n\nThe fountain stops playing with the water, and a sudden breeze\nstirs your hair and hers, while a winged creature, alone in the sky,\nsings your ecstasy.",
           "childid": 22
         }
       ]
@@ -400,7 +413,8 @@
         },
         {
           "actor": "Kriss",
-          "line": "Nothing.# We didn't exchange a single word."
+          "line": "Nothing.# We didn't exchange a single word.",
+          "break": true
         },
         {
           "actor": "Efeliah",
@@ -415,7 +429,8 @@
         {
           "actor": "Theo",
           "line": "I believe so.",
-          "comment": "He says it without turning from the window where he has been\nwatching the garden.# The others look at him, not understanding."
+          "comment": "He says it without turning from the window where he has been\nwatching the garden.# The others look at him, not understanding.",
+          "break": true
         },
         {
           "actor": "Kriss",
@@ -428,7 +443,8 @@
         },
         {
           "actor": "Efeliah",
-          "line": "In fact, it could be possible..."
+          "line": "In fact, it could be possible...",
+          "break": true
         },
         {
           "actor": "Kriss",
