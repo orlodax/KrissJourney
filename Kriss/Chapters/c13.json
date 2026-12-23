@@ -139,13 +139,12 @@
           "linename": "maximum",
           "precomment": "She looks at you for a moment.# Then she turns and looks at the rebels\nas they thin out into the side streets, knives and clubs in their hands.",
           "line": "Maximum.##\n\nMaximum risk.",
-          "comment": "\nShe says it twice, and the second time is much worse than the first.",
           "break": true
         },
         {
           "actor": "Kriss",
           "line": "Then perhaps we really should not have come.",
-          "comment": "\nYou say it to the ground between your boots."
+          "comment": "\nYou lower your head."
         },
         {
           "actor": "Corolla",
