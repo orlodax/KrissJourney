@@ -63,7 +63,6 @@
         {
           "actor": "Riff",
           "line": "I don't think so...# I am tired of seeing people die.#\nIf it were up to me, he would end his days in those 'privileged' quarters\nhe kept reserved for us, for years.",
-          "comment": "He says it flatly, without triumph.",
           "childid": 6
         }
       ]
@@ -84,7 +83,7 @@
           "actor": "Efeliah",
           "precomment": "Efeliah watches, openly amused.",
           "line": "These two valiant heroes carried you here and there\nthe whole time you were unconscious.# You owe them your life as much as anyone's.",
-          "comment": "She says it with unmistakable irony."
+          "comment": "Her irony is unmistakable."
         },
         {
           "actor": "Corolla",
@@ -108,7 +107,7 @@
         {
           "actor": "Corolla",
           "line": "But it was you.# That's what counts.",
-          "comment": "She says it, smiling.# You feel your face go warm and look away,\nbut of course Efeliah and Math both notice.",
+          "comment": "She smiles.# You feel your face go warm and look away,\nbut of course Efeliah and Math both notice.",
           "break": true
         },
         {
@@ -152,7 +151,7 @@
         {
           "actor": "Efeliah",
           "line": "So THIS is what you were hiding from me!",
-          "comment": "She says it half amused, half devastated."
+          "comment": "She is half amused, half devastated."
         },
         {
           "actor": "Theo",
@@ -217,7 +216,7 @@
           "actor": "Riff",
           "precomment": "Then it is Riff's turn.",
           "line": "Fine by me, assuming I really do have the authority to grant it.",
-          "comment": "He says it, raising his shoulders."
+          "comment": "He shrugs."
         },
         {
           "actor": "Math",
@@ -367,7 +366,7 @@
         {
           "actor": "Efeliah",
           "line": "I don't know.",
-          "comment": "She says it, letting her head drop.",
+          "comment": "She lets her head drop.",
           "childid": 16
         }
       ]
@@ -654,7 +653,7 @@
           "actor": "Corolla",
           "precomment": "Four men wheel in Theo's prize on a metal cart: a maul exactly the size of his own,\nonly made entirely of platinum.# He lifts it high, like a bunch of flowers.",
           "line": "He'll probably have the nerve to carry two now.",
-          "comment": "Corolla says it to no one in particular.# Theo hears her, and turns."
+          "comment": "Theo hears her, and turns."
         },
         {
           "actor": "Theo",
@@ -690,7 +689,7 @@
         {
           "actor": "Efeliah",
           "line": "Another of the Master's creations!",
-          "comment": "She says, delighted."
+          "comment": "She exclaims, delighted."
         },
         {
           "actor": "Math",
@@ -766,7 +765,7 @@
         {
           "actor": "Corolla",
           "line": "You can stay here if you want...# Math will be here with you anyway...",
-          "comment": "She says it partly to test him."
+          "comment": "She is partly testing him."
         },
         {
           "actor": "Smiurl",
