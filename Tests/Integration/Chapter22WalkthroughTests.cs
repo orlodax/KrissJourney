@@ -71,7 +71,7 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 18: break before "It is no longer enough."
             idx = await ContinueAsync(idx);                                          // node 18 -> node 19
             idx = await ChooseAsync(idx, "Say nothing, and let her go on.");          // node 19 -> node 20
-            idx = await ChooseAsync(idx, "\"Wait. Do you remember the legend?\"");    // node 20 -> "legend"
+            idx = await ContinueAsync(idx);                                          // node 20: break after "I knew the Master"
             idx = await ContinueAsync(idx);                                          // node 20: childid line -> node 21
 
             idx = await ContinueAsync(idx);                                          // node 21: break after "And so you don't."
@@ -117,6 +117,8 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("possible for you all to arrive here, this night"),
             "Node 17: the story's only explanation of how the party entered the besieged city (pays off c21).");
         Assert.IsTrue(output.Contains("is what keeps you from actually managing it"), "Node 17's \"stops\" line closes the mountain beat.");
+        Assert.IsTrue(output.Contains("Wait a moment, do you remember the legend?") && output.Contains("\"Which legend?\" the others ask."),
+            "Node 20: Kriss's question is a line the engine prints, and the others ask which legend before he tells it.");
         Assert.IsTrue(output.Contains("That's funny. I knew nothing about that!"),
             "Node 20: the dream is the one thing Saberinne did not know.");
         Assert.IsTrue(output.Contains("That seems really surprising to me, given the circumstances..."),

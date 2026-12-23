@@ -340,7 +340,7 @@
     {
       "id": 20,
       "type": "Dialogue",
-      "recap": "Saberinne anticipates EF's thought: she knew the Master, taught him, Ef's community comes of it; Kriss raises the legend Elder Long told; Saberinne knew nothing of it and does not explain it; KRISS finds that surprising; she asks to speak privately",
+      "recap": "Saberinne anticipates EF's thought: she knew the Master, taught him, Ef's community comes of it; Kriss raises the legend Elder Long told (his question is a spoken line, the others ask which legend); Saberinne knew nothing of it and does not explain it; KRISS finds that surprising; she asks to speak privately",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -350,17 +350,16 @@
           "actor": "Saberinne",
           "precomment": "Saberinne answers Ef's own thoughts before she can voice them.",
           "line": "I knew the Master.# I passed on to him what knowledge the few\nyears we had together allowed.# Your community is the product\nof that meeting of ours.",
-          "replies": [
-            {
-              "line": "\"Wait. Do you remember the legend?\"",
-              "nextline": "legend"
-            }
-          ]
+          "break": true
         },
         {
-          "linename": "legend",
           "actor": "Kriss",
-          "line": "The Master dreamed of a blonde goddess, who told him\nto expect our coming to the Rock.# Elder Long told us the story\nhimself."
+          "line": "Wait a moment, do you remember the legend?"
+        },
+        {
+          "actor": "Kriss",
+          "precomment": "\"Which legend?\" the others ask.",
+          "line": "The one Elder Long told us, of the Master who saw a blonde goddess\nappear to him in a dream, foretelling our arrival at the Rock."
         },
         {
           "actor": "Saberinne",
