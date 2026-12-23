@@ -257,7 +257,12 @@
         },
         {
           "actor": "Saberinne",
-          "line": "The night you saved Smiurl from the Oxengutter, the nearness\nof Efeliah's mind pushed a massive dose of raw feeling into you,\nand it threw your whole mental balance into disarray for a while.#\nIt was like flooring a cold engine: your mind overheated,\nand very nearly damaged itself."
+          "line": "The night you saved Smiurl from the Oxengutter, the nearness\nof Efeliah's mind pushed a massive dose of raw feeling into you,\nand it threw your whole mental balance into disarray for a while..."
+        },
+        {
+          "actor": "Saberinne",
+          "precomment": "You, like all the others, do not seem to follow exactly what she\nis saying.# She notices, naturally, and says:",
+          "line": "It was like flooring a cold engine: your mind overheated,\nand very nearly damaged itself."
         },
         {
           "actor": "Saberinne",
@@ -387,7 +392,7 @@
       "dialogues": [
         {
           "actor": "Saberinne",
-          "precomment": "The others move away.# Efeliah respectfully withdraws even her\nmental presence, which, in any case, would be useless here.##\n\nSaberinne leads you through the gardens to a hedge maze, along\npassages of perfect green, until they open onto a small clearing\nat the center: a few benches, a fountain playing quietly,\nflowers growing close to the water.##\n\nYou sit.# Your mind and your heart feel ready to crack open,\nso many thoughts and feelings crowd into you at once that no\nsingle word can form.##\n\nShe raises one finger to her lips, smiling.",
+          "precomment": "The others move away.# Efeliah respectfully withdraws even her\nmental presence, which, in any case, would be useless here.##\n\nSaberinne leads you through the gardens to a hedge maze, along\npassages of perfect green, until they open onto a small clearing\nat the center: a few benches, a fountain playing quietly,\nflowers growing close to the water.##\n\nYou sit.# Your mind and your heart feel ready to crack open,\nso many thoughts and feelings crowd into you at once that no\nsingle word can form.##\n\nSaberinne puts a finger to your lips, smiling.",
           "line": "Don't say anything.",
           "istelepathy": true,
           "comment": "She whispers it softly, into your mind.##\n\nAnd so you don't.",
@@ -411,7 +416,7 @@
         },
         {
           "actor": "Kriss",
-          "line": "Nothing.# We didn't exchange a single word.",
+          "line": "Would you believe me if I told you we didn't exchange\na single word?",
           "break": true
         },
         {
