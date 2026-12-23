@@ -58,8 +58,8 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 8 -> node 9
 
-            idx = await ContinueAsync(idx);                                          // node 9: "Let it out!"
-            idx = await PlayAlternatingDuetSurgeAsync(idx, glyphCount: 20);
+            idx = await ContinueAsync(idx);                                          // node 9: "Let go!"
+            idx = await PlayAlternatingDuetSurgeAsync(idx, glyphCount: 20, barLabel: "ONE"); // the merge's bar is not "RAGE"
             idx = await WaitForOutputIndexAsync(MergeSuccessMarker, idx, timeoutMs: 30000);
             idx = await ContinueAsync(idx);                                          // node 9: success message -> node 10
 
@@ -96,6 +96,8 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("Neither will I."), "Both Smiurl branches converge on the same closing line.");
         Assert.IsTrue(output.Contains("Time will bring you answers"), "Node 7's \"tomorrow\" line closes the last night.");
         Assert.IsTrue(output.Contains(MergeSuccessMarker), "The duet Surge at node 9 should have been played out to its end.");
+        Assert.IsTrue(output.Contains("[DarkCyan]ONE   [/DarkCyan]"), "The merge's bar carries its own label and colour.");
+        Assert.IsFalse(output.Contains("RAGE") || output.Contains("Let it out!"), "The merge is not rage: none of the rage framing may show in c23.");
         Assert.IsTrue(output.Contains("An enormous black vortex descends"), "Should reach the vortex, now Story node 14.");
         Assert.IsTrue(output.Contains("Elder Long perceives the pulse"), "The c8 callback at node 15 must survive.");
         Assert.IsTrue(output.Contains("The process is now irreversible."), "Should reach the separation at node 16.");

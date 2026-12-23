@@ -279,4 +279,117 @@ public class SurgeTests : NodeTestBase
         Assert.IsFalse(TerminalMock.GetOutput().Contains("Follow the sequence with the arrow keys"),
             "The tutorial must not fire outside its first instance.");
     }
+
+    /// <summary>
+    /// A challenge that sets nothing shows what every Surge has always shown: the red
+    /// "Let it out!" before the row and a red success message. (The red "RAGE" label and fill
+    /// are already pinned by the render test above.)
+    /// </summary>
+    [TestMethod]
+    public void WithoutOverrides_ThePromptAndTheSuccessMessageStayTheRagesRed()
+    {
+        PlayOneGlyphSurge(new SurgeChallenge { Sequence = "L", DrainRate = 0, SuccessMessage = "The door gives." }, barLabel: "RAGE");
+
+        string output = TerminalMock.GetOutput();
+        Assert.IsTrue(output.Contains("Let it out!"), "The default prompt must be unchanged.");
+        Assert.AreEqual(ConsoleColor.Red, ColourOf("Let it out!"), "The default prompt is red.");
+        Assert.AreEqual(ConsoleColor.Red, ColourOf("The door gives."), "The default success message is red.");
+        Assert.IsTrue(output.Contains("[Red]RAGE  [/Red]"), "The default bar label must be unchanged.");
+    }
+
+    /// <summary>
+    /// c23's mind-merge is a Surge but not rage, so its challenge renames the prompt and the bar
+    /// and takes them out of red. The label is padded to the width of "RAGE", which keeps the bar
+    /// on the column every other Surge draws it on.
+    /// </summary>
+    [TestMethod]
+    public void PromptBarLabelAndColour_CanBeSetPerChallenge()
+    {
+        PlayOneGlyphSurge(new SurgeChallenge
+        {
+            Sequence = "L",
+            DrainRate = 0,
+            StartingRage = 50,
+            SuccessMessage = "The door gives.",
+            Prompt = "Let go!",
+            BarLabel = "ONE",
+            Color = "darkcyan",
+        }, barLabel: "ONE");
+
+        string output = TerminalMock.GetOutput();
+        Assert.IsFalse(output.Contains("Let it out!"), "The overridden prompt replaces the default.");
+        Assert.IsFalse(output.Contains("RAGE"), "The overridden label replaces the default.");
+        Assert.AreEqual(ConsoleColor.DarkCyan, ColourOf("Let go!"), "The prompt takes the challenge's colour.");
+        Assert.AreEqual(ConsoleColor.DarkCyan, ColourOf("The door gives."), "The success message takes the challenge's colour.");
+        Assert.IsTrue(output.Contains("[DarkCyan]ONE   [/DarkCyan]"), "The label is padded to the default's width and takes the colour.");
+        Assert.IsTrue(output.Contains($"[DarkCyan]{new string('█', 10)}[/DarkCyan]"), "The fill takes the colour.");
+        Assert.IsFalse(output.Contains("[Red]"), "Nothing of the rage's red is left on screen.");
+    }
+
+    /// <summary>
+    /// A colour name nobody recognises falls back to red instead of throwing or going dark.
+    /// </summary>
+    [TestMethod]
+    public void UnknownColour_FallsBackToRed()
+    {
+        PlayOneGlyphSurge(new SurgeChallenge { Sequence = "L", DrainRate = 0, Color = "mauve" }, barLabel: "RAGE");
+
+        Assert.AreEqual(ConsoleColor.Red, ColourOf("Let it out!"));
+        Assert.IsTrue(TerminalMock.GetOutput().Contains("[Red]RAGE  [/Red]"));
+    }
+
+    void PlayOneGlyphSurge(SurgeChallenge challenge, string barLabel)
+    {
+        CreateNode<StoryNode>(nodeId: 2); // dummy target, created first - see the render test above for why
+
+        _surge = CreateNode<SurgeNode>(configure: node =>
+        {
+            node.Challenge = challenge;
+            node.ChildId = 2;
+        });
+
+        Task script = Task.Run(async () =>
+        {
+            int idx = await WaitForOutputIndexAsync("Press a key to continue...", 0); // the prompt
+            SimulateUserInput(ConsoleKey.Enter);
+
+            idx = await WaitForOutputIndexAsync(barLabel, idx);
+            SimulateUserInput(ConsoleKey.LeftArrow);
+
+            idx = await WaitForOutputIndexAsync("Press a key to continue...", idx);
+            SimulateUserInput(ConsoleKey.Enter); // past the success message; the dummy node's own prompt times out
+        });
+
+        LoadNode(_surge);
+        Assert.IsTrue(script.Wait(TimeSpan.FromSeconds(8)), "Input script timed out.");
+    }
+
+    /// <summary>
+    /// The colour a piece of Typist text was written in. Typist writes one character at a time,
+    /// so the text is looked for across consecutive captured writes.
+    /// </summary>
+    ConsoleColor? ColourOf(string text)
+    {
+        var writes = TerminalMock.ColoredWrites.ToArray();
+        string all = string.Concat(Array.ConvertAll(writes, w => w.Text ?? string.Empty));
+        int at = all.IndexOf(text, StringComparison.Ordinal);
+        if (at < 0)
+            return null;
+
+        int offset = 0;
+        ConsoleColor? colour = null;
+        foreach (var (foreground, _, written) in writes)
+        {
+            int length = (written ?? string.Empty).Length;
+            if (length > 0 && offset + length > at && offset < at + text.Length)
+            {
+                if (colour.HasValue && colour != foreground)
+                    Assert.Fail($"'{text}' was written in more than one colour.");
+                colour = foreground;
+            }
+            offset += length;
+        }
+
+        return colour;
+    }
 }

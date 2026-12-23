@@ -339,6 +339,9 @@
         "restore": 4,
         "maxrage": 100,
         "duetpattern": ".S",
+        "prompt": "Let go!",
+        "barlabel": "ONE",
+        "color": "DarkCyan",
         "successmessage": "That enormous power lifts toward the sky,\nextending in every direction,\naware of every house, every person, every blade of grass,\nevery molecule of the valley.##\n\nBelow it the whole planet pulses like an enormous heart,\ntransmitting an unimaginable energy upward.##\n\nInvisible, it extends over the city, then reaches north,\nwhere so many small men are certain that this is the decisive assault,\nthe one that will deliver the city into their hands.#\nThey do not know they are transparent under the eye\nof something they could not begin to conceive.##\n\nFor only a moment it hesitates.#\nThen, exercising nothing more than its will, it begins."
       }
     },

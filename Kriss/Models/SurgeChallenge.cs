@@ -53,6 +53,24 @@ public class SurgeChallenge
     public string FailureMessage { get; set; }
 
     /// <summary>
+    /// The line shown before each attempt, where every Surge otherwise says "Let it out!".
+    /// For the one Surge that is not rage: the mind-merge with Saberinne in c23. 2026-12-23
+    /// </summary>
+    public string Prompt { get; set; }
+
+    /// <summary>
+    /// The word in front of the bar, "RAGE" when unset. Keep it to four characters or fewer:
+    /// a shorter one is padded, a longer one moves the bar off the column the others share.
+    /// </summary>
+    public string BarLabel { get; set; }
+
+    /// <summary>
+    /// A ConsoleColor name for the prompt, the bar and the success message, red when unset or
+    /// unrecognised. The failure message stays dark red either way.
+    /// </summary>
+    public string Color { get; set; }
+
+    /// <summary>
     /// Where a failed Surge goes. A Surge is never a Game Over: left unset, the player
     /// simply goes again on the spot, which is what most instances want. Set it when
     /// failing is part of the story - at Ayonn's shield every failed push costs a

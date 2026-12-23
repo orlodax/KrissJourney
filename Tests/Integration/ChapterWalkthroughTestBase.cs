@@ -223,9 +223,10 @@ public abstract class ChapterWalkthroughTestBase
     /// SurgeNode.CaretColor paints it white on Kriss's glyphs and Saberinne's green on hers, so
     /// each fresh white caret frame is one press owed.
     /// </summary>
-    protected async Task<int> PlayAlternatingDuetSurgeAsync(int startIndex, int glyphCount, int timeoutMs = 30000)
+    /// <param name="barLabel">The word the bar is drawn under: "RAGE" unless the challenge sets "barlabel".</param>
+    protected async Task<int> PlayAlternatingDuetSurgeAsync(int startIndex, int glyphCount, int timeoutMs = 30000, string barLabel = "RAGE")
     {
-        int rageIdx = await WaitForOutputIndexAsync("RAGE", startIndex);
+        int rageIdx = await WaitForOutputIndexAsync(barLabel, startIndex);
         List<SurgeDirection> row = ReadDrawnRow(startIndex, rageIdx, glyphCount);
 
         // The caret row is drawn BEFORE the rage bar in every frame, so a caret belonging to this
