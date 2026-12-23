@@ -268,7 +268,7 @@
       "id": 11,
       "type": "Story",
       "recap": "waking physically in the palace gardens, the friends waking around him, and the stair from the dream in front of him",
-      "text": "$CYou open your eyes slowly.# The daylight blinds you.##\n\nYou look around, and it takes you no time at all to work out that\nyou are not in your tent.##\n\nA wonderful garden lies in front of you, full of fountains and\nflowers and trees swaying gently under a light breeze, and on the\nground around you your friends are still lying where they went to\nsleep, and they are waking now, one by one.##\n\nYou turn, and you are dumbstruck.##\n\nThe staircase you saw last night is standing right in front of\nyou.##\n\n$c<<It cannot have been only a dream.##\n\nOr am I still dreaming?>>$C",
+      "text": "$CYou open your eyes slowly.# The daylight blinds you.##\n\nYou look around, and it takes you no time at all to work out that\nyou are not in your tent.##\n\nA wonderful garden lies in front of you, full of fountains and\nflowers and trees swaying gently under a light breeze, and on the\nground your friends are still lying, and they are waking now, one\nby one.##\n\nYou turn, and you are dumbstruck.##\n\nThe staircase you saw last night is standing right in front of\nyou.##\n\n$c<<It cannot have been only a dream.##\n\nOr am I still dreaming?>>$C",
       "childid": 12
     },
     {
