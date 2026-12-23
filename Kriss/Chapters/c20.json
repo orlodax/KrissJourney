@@ -13,7 +13,7 @@
       "id": 2,
       "type": "Action",
       "recap": "your turn at the helm - required verb holds course; optional flavor object gated on lostDayAtSea",
-      "text": "It's your turn at the controls again.##\n\nEfeliah's shift before yours left her folded into the pilot's seat,\nutterly absorbed in the flat, uniform blue beyond the polymer nose of\nthe minisub, as if the water itself might answer a question she hasn't\nasked aloud.# Now it's you holding the wheel steady, the compass\nneedle your only proof that you're going anywhere on purpose at all.##\n\nMore than once you're sure you hear voices, low and urgent, somewhere\nbehind you in the hull.# Every time, it turns out to be stomachs,\nyours included, complaining loudly about a meal that never comes.##\n\nNight has stopped meaning anything different from day.# Sleep, when it\ncomes, does not rest you.",
+      "text": "It's your turn at the controls again.##\n\nEfeliah had the shift before yours.# You found her utterly absorbed\nin the flat, uniform blue beyond the polymer nose of the minisub, and\nshe gave up the seat without a word.# Now it's you holding the wheel\nsteady, the compass needle your only proof that you're going anywhere\non purpose at all.##\n\nMore than once you're sure you hear voices, low and urgent, somewhere\nbehind you in the hull.# Every time, it turns out to be stomachs,\nyours included, complaining loudly about a meal that never comes.##\n\nNight has stopped meaning anything different from day.# Sleep, when it\ncomes, does not rest you.",
       "actions": [
         {
           "verbs": [
