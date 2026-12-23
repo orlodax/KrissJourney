@@ -182,7 +182,7 @@
         {
           "actor": "Saberinne",
           "precomment": "Frescoed ceilings, marble walls and tall windows pour oblique\nlight across the floor as you walk, and your companions crane\ntheir necks, dazzled by so much splendor.# You barely notice\nany of it.# You and Saberinne walk ahead of the others, looking\ninto each other's eyes, exchanging thoughts entirely impenetrable\neven to Efeliah.##\n\nThe corridor opens onto a wide, covered terrace, framed\nby climbing plants tended with obvious care, descending toward\nthe gardens by two broad staircases.# A small table is already set.#\nServants bring a cart of refreshments: a young man and a young woman,\nboth smiling easily.",
-          "line": "I do not tolerate slavery in this city.#\nWork in this palace is a privilege, given freely.",
+          "line": "I do not tolerate slavery in my city.#\nWork in this palace is a privilege, given freely.",
           "comment": "The two bow and withdraw.##\n\nYou eat under her gaze, which seems to reach past your faces\nand into your minds, and further still.# After a while she stops\nwatching the others and settles on you alone, chin resting\non one closed hand.# It is, unmistakably, the look of someone\nin love, and you are helplessly, completely enchanted by it.##\n\nWhen everyone has finished eating, Saberinne begins to speak.",
           "childid": 15
         }
@@ -296,7 +296,7 @@
         },
         {
           "actor": "Saberinne",
-          "line": "My city, a thousand years old, is under siege.# It risks\nannihilation.# Everything you glimpsed from the hills risks\nbeing wiped away for good."
+          "line": "My city, millennia old, is under siege.# It risks\nannihilation.# Everything you glimpsed from the hills risks\nbeing wiped away for good."
         },
         {
           "actor": "Saberinne",
@@ -305,7 +305,7 @@
         },
         {
           "actor": "Saberinne",
-          "line": "It is no longer enough.# Dozens of Hordes have struck an alliance\nto seize the city and its wealth, the only wealth of any kind,\neconomic or technological, left intact anywhere on this planet."
+          "line": "It is no longer enough.# Dozens of Hordes have struck an alliance\nto seize the city and its wealth, the only wealth of any kind,\neconomic or technological, left intact anywhere on this planet\nfor tens of centuries."
         },
         {
           "actor": "Saberinne",
@@ -360,7 +360,7 @@
         {
           "linename": "legend",
           "actor": "Kriss",
-          "line": "The Master dreamed of a golden goddess, who told him\nto expect our coming to the Rock.# Elder Long told us the story\nhimself."
+          "line": "The Master dreamed of a blonde goddess, who told him\nto expect our coming to the Rock.# Elder Long told us the story\nhimself."
         },
         {
           "actor": "Saberinne",
@@ -433,7 +433,7 @@
         },
         {
           "actor": "Kriss",
-          "line": "Do you know the concept of kindred souls?",
+          "line": "Do you know the concept of soulmates?",
           "comment": "Efeliah explains it to the others, and after a moment\nyou go on."
         },
         {
@@ -502,7 +502,7 @@
           "linename": "bound",
           "actor": "Kriss",
           "precomment": "You put a hand on her shoulder.",
-          "line": "Nothing bad has happened to me, Corolla, I promise you.#\nYou are still my best friends.# The finest companions anyone\nhas ever had.# But my life, from now on, is bound to Saberinne's.#\nIn every place.# In every time.",
+          "line": "Nothing bad has happened to me, Corolla, I promise you.#\nYou are still my best friends, companions for life...#\nBut my life, from now on, is bound to Saberinne's.#\nIn every place.# In every time.",
           "childid": 24
         }
       ]
