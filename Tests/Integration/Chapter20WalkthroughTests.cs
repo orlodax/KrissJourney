@@ -81,8 +81,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
 
-            idx = await ChooseAsync(idx, "Offer to go alone, plainly.");             // node 15 -> "offerplain"
-            idx = await ContinueAsync(idx);                                          // node 15: islast final line -> StartNextChapter(21)
+            idx = await ContinueAsync(idx);                                          // node 15 (no reply: Kriss's offer is one speech): islast final line -> StartNextChapter(21)
         });
 
         RunWalkToChapterEnd(engine, script, startNodeId: 1, expectedNextChapterId: 21);
@@ -123,7 +122,9 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             "The climb verb must carry the player off node 12 regardless.");
         Assert.IsTrue(output.Contains("I can't see\nmany defenders"),
             "Node 15: Corolla's objection keeps its second half, the one Kriss's 'you don't understand why' answers.");
-        Assert.IsTrue(output.Contains("You don't need to come with me"), "Should offer to go alone at node 15.");
+        Assert.IsTrue(output.Contains("You don't need to come with me.") && output.Contains("I'll never be able to repay my debt to you..."),
+            "Node 15: Kriss makes the whole offer in one breath, as in the novel - no need to come, risked enough, the debt.");
+        Assert.IsFalse(output.Contains("Offer to go alone, plainly."), "Node 15 no longer cuts the offer into two framings.");
         Assert.IsTrue(output.Contains("Efeliah speaks, aloud."), "Node 15: it is Efeliah who announces what Kriss wants, not Kriss.");
         Assert.IsFalse(output.Contains("You say it aloud"), "Node 15: the narration must not give Efeliah's line to Kriss.");
         Assert.IsTrue(output.Contains("We won't leave you, boy."), "Should reach Theo's refusal, the chapter's last beat.");
@@ -187,7 +188,6 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
 
-            idx = await ChooseAsync(idx, "Offer, but frame it as repaying a debt.", ConsoleKey.DownArrow); // node 15 -> "offerdebt"
             idx = await ContinueAsync(idx);                                          // node 15: islast final line -> StartNextChapter(21)
         });
 
@@ -216,7 +216,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             "The ragged answer must put the lost hours on the forest, as the novel's zigzag does.");
         Assert.IsFalse(output.Contains("whose bearings did it"),
             "The novel has no error to blame on Kriss: node 12 must not invent one.");
-        Assert.IsTrue(output.Contains("I can never repay what I already owe"), "Should frame the offer as a debt at node 15.");
+        Assert.IsTrue(output.Contains("I'll never be able to repay my debt to you..."), "Node 15: the debt is part of the one offer on every walk.");
 
         Assert.IsFalse(output.Contains("We came through that clean."),
             "Node 12's clean refusal belongs to a crossing that went right.");

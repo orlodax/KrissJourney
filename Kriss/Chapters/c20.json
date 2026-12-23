@@ -478,7 +478,7 @@
     {
       "id": 15,
       "type": "Dialogue",
-      "recap": "the offer and both refusals [DECISION: reply on how Kriss frames the offer] - chapter ends here",
+      "recap": "Ef announces it, Corolla objects, Kriss's one offer to go on alone (whole, as in the source, no reply) and both refusals - chapter ends here",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -504,34 +504,14 @@
           "actor": "Smiurl",
           "precomment": "As usual, he's listened to the whole exchange in silence.",
           "line": "We're going to end up playing heroes again...",
-          "comment": "There's poorly hidden apprehension in his voice.",
-          "replies": [
-            {
-              "line": "Offer to go alone, plainly.",
-              "nextline": "offerplain"
-            },
-            {
-              "line": "Offer, but frame it as repaying a debt.",
-              "nextline": "offerdebt"
-            }
-          ]
+          "comment": "There's poorly hidden apprehension in his voice."
         },
         {
-          "linename": "offerplain",
           "actor": "Kriss",
-          "precomment": "You look straight ahead, at the city, and not at any of them.",
-          "line": "You don't need to come with me.# You've already risked enough.",
-          "nextline": "corollasnaps"
+          "precomment": "You stare straight ahead.",
+          "line": "You don't need to come with me.# You've already risked enough.# As\nit is, I'll never be able to repay my debt to you..."
         },
         {
-          "linename": "offerdebt",
-          "actor": "Kriss",
-          "precomment": "You look straight ahead, at the city, and not at any of them.",
-          "line": "You don't have to come.# I can never repay what I already owe\nyou, as it is.",
-          "nextline": "corollasnaps"
-        },
-        {
-          "linename": "corollasnaps",
           "actor": "Corolla",
           "precomment": "She looks offended, immediately and completely.",
           "line": "Don't talk nonsense.# We're coming with you, wherever you decide\nto go."
