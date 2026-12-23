@@ -931,28 +931,22 @@
     {
       "id": 31,
       "type": "Dialogue",
-      "recap": "Efeliah's probe and the vote [DECISION: replies]",
+      "recap": "Efeliah's probe and the vote",
       "dialogues": [
         {
           "actor": "Efeliah",
           "precomment": "Efeliah has not taken her eyes off you since you started talking.",
-          "line": "But there is something else. Isn't there.",
-          "replies": [
-            {
-              "line": "\"I want to see the Projector. I want to know what it is.\"",
-              "nextline": "answers"
-            },
-            {
-              "line": "\"I am curious. More than curious. And I cannot say why.\"",
-              "nextline": "answers"
-            }
-          ]
+          "line": "But there is something else. Isn't there."
+        },
+        {
+          "actor": "Kriss",
+          "precomment": "You look at her, vaguely surprised.",
+          "line": "Well...# I am dying to know more about all of this.#\nI want to see this Projector.# Maybe..."
         },
         {
           "actor": "Efeliah",
-          "linename": "answers",
-          "line": "...and you think that it may answer one or two of your questions.",
-          "comment": "\nShe finishes the sentence before you can get to the end of it yourself.##\n\nYou admit that yes, that is more or less it."
+          "line": "...it will answer some of your questions.",
+          "comment": "\nShe finishes the sentence for you.# You admit that yes, that is about it."
         },
         {
           "actor": "Efeliah",

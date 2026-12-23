@@ -112,7 +112,8 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ChooseAsync(idx, "\"I know that we will manage it.\"");      // node 30: reply -> "conviction"
             idx = await ContinueAsync(idx);                                          // node 30: Kriss's childid line -> node 31
 
-            idx = await ChooseAsync(idx, "\"I want to see the Projector. I want to know what it is.\""); // node 31: reply -> "answers"
+            // Node 31 has no reply block: Kriss's half-sentence is a spoken line, so that Efeliah
+            // has something on screen to finish.
             idx = await ContinueAsync(idx);                                          // node 31: Efeliah's "vague presentiment" break
             idx = await ContinueAsync(idx);                                          // node 31: Riff's childid line -> node 24
 
@@ -137,6 +138,8 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("cluster of rebel children"), "The hub should have played Smiurl's vignette (node 33).");
         Assert.IsTrue(output.Contains("Hope.") && output.Contains("I had forgotten I was allowed to want it."),
             "The hub should have played the map-table dialogue and its reply (node 28).");
+        Assert.IsTrue(output.Contains("I want to see this Projector.") && output.Contains("...it will answer some of your questions."),
+            "Node 31: Kriss's unfinished sentence must be printed for Efeliah to finish it.");
         Assert.IsTrue(output.Contains("Master's Memories"), "The hub should have played Math's vignette (node 29).");
         Assert.IsTrue(output.Contains("But tonight, just for tonight, you are free."), "Should have flowed all the way to node 24's closing beat.");
 
