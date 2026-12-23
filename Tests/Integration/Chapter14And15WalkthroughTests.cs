@@ -191,7 +191,7 @@ public class Chapter14And15WalkthroughTests
 
         string output = terminal.GetOutput();
         Assert.IsTrue(output.Contains("The pattern slips through your grip at the last glyph"), "Node 20 should have failed.");
-        Assert.IsTrue(output.Contains("Somewhere back down the corridor"), "Should have reached node 21 (guards approaching).");
+        Assert.IsTrue(output.Contains("The recoil goes through all three of you."), "Should have reached node 21 (the ward's recoil).");
         Assert.IsTrue(output.Contains("This time the pattern holds."), "Node 22 should have succeeded.");
         Assert.IsTrue(output.Contains("The door does not glow"), "Should have converged on node 3, same target as a first-attempt win.");
     }

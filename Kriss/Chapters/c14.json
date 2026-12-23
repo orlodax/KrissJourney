@@ -58,7 +58,7 @@
     {
       "id": 20,
       "type": "Surge",
-      "recap": "psychic door - Surge attempt 1 (tutorial, Math/Efeliah call the glyphs); success skips straight to the door opening, failure snaps the ward and brings guards",
+      "recap": "psychic door - Surge attempt 1 (tutorial, Math/Efeliah call the glyphs); success skips straight to the door opening, failure snaps the ward back",
       "text": "Math and Efeliah's voices settle into a low unison beside you,#\ncalling the shape of the key as it forms:##\n\n$m\"Left,\"$C# Math murmurs.# $g\"Up,\"$C# Efeliah answers,# half a breath behind him.#\n$m\"Right.\"$C# $g\"Down.\"$C##\n\nYou reach for the same shape in your own mind,# and hold it,#\ntracing it again,# and again,# letting their rhythm carry you.",
       "childid": 3,
       "challenge": {
@@ -77,15 +77,15 @@
     {
       "id": 21,
       "type": "Story",
-      "recap": "door Surge attempt 1 fails - ward recoils, guards heard approaching in the corridor",
-      "text": "Somewhere back down the corridor,# a sound.##\n\nBoots.# More than one pair,# moving with purpose,# still distant but not distant enough.##\n\nMath's eyes come open,# just for a second,# and something in them sharpens.##\n\n$m\"Again,\"$C# he says,# not loudly,# $m\"now.\"$C##\n\nEfeliah does not open her eyes at all.# Her hand finds the air beside her,#\nand for a moment you feel her effort as if it were your own,#\nholding the frequency steady while you find it again.",
+      "recap": "door Surge attempt 1 fails - the ward recoils, Math calls for a second attempt (no guards: nodes 3-8 assume a quiet corridor)",
+      "text": "The recoil goes through all three of you.##\n\nMath's eyes come open,# just for a second,# and something in them sharpens.##\n\n$m\"Again,\"$C# he says,# not loudly,# $m\"now.\"$C##\n\nEfeliah does not open her eyes at all.# Her hand finds the air beside her,#\nand for a moment you feel her effort as if it were your own,#\nholding the frequency steady while you find it again.",
       "childid": 22
     },
     {
       "id": 22,
       "type": "Surge",
       "recap": "door Surge attempt 2 - escalated, no failurechildid, retries in place; success converges with attempt 1 on node 3; the called glyphs are the node's own sequence (DRUL), not attempt 1's",
-      "text": "The boots are closer now.# You can hear voices,# short and clipped,#\nthe particular cadence of people who are about to be very unhappy to find you.##\n\n$m\"Down,\"$C# Math says,# quicker this time.# $g\"Right.\"$C $m\"Up.\"$C $g\"Left.\"$C##\n\nYou shut everything else out,# the boots,# the voices,# the ache building behind your own eyes,#\nand reach for the shape again.",
+      "text": "$m\"Down,\"$C# Math says,# quicker this time.# $g\"Right.\"$C $m\"Up.\"$C $g\"Left.\"$C##\n\nYou shut everything else out,# the hum of the ward,# the ache building behind your own eyes,#\nand reach for the shape again.",
       "childid": 3,
       "challenge": {
         "sequencelength": 8,
@@ -96,7 +96,7 @@
         "startingrage": 100,
         "maxrage": 100,
         "successmessage": "This time the pattern holds.# You keep it there,# with them.",
-        "failuremessage": "The pattern comes apart again,# but the ward holds this time, straining, not snapping.#\nThe boots are close enough now that you can hear the words in them."
+        "failuremessage": "The pattern comes apart again,# but the ward holds this time, straining, not snapping."
       }
     },
     {

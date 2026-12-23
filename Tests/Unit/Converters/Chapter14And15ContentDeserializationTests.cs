@@ -49,7 +49,7 @@ public class Chapter14And15ContentDeserializationTests
         Assert.AreEqual(100f, node20.Challenge.StartingRage);
         Assert.AreEqual(100f, node20.Challenge.MaxRage);
         Assert.AreEqual(21, node20.Challenge.FailureChildId,
-            "Node 20's failed attempt must route to node 21 (guards approach), not retry in place.");
+            "Node 20's failed attempt must route to node 21 (the ward recoils), not retry in place.");
     }
 
     [TestMethod]
