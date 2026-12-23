@@ -42,7 +42,7 @@
         },
         {
           "actor": "Corolla",
-          "precomment": "Corolla raises a finger, the way she does when she's about to\npoint out something obvious.",
+          "precomment": "Corolla raises a finger.",
           "line": "You know, that will probably be a problem.",
           "break": true
         },
@@ -108,7 +108,7 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "You look at the back of her head.# Something in the way she said it,\nthe precision of it, the ease, catches your attention.",
+          "precomment": "You look at the back of her head.",
           "line": "How do you know that?# Did your Horde reach that far?",
           "comment": "It is an innocent question,#\nasked easily, the way you might ask someone how they know a shortcut.##\n\nCorolla stops walking.##",
           "childid": 4
@@ -122,7 +122,7 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "For a moment she does not turn around.##\n\nWhen she does, her expression has changed.# Something has closed\nbehind her eyes, something that was not there a moment ago,\nand she looks at you with a flatness you have not seen from her before.",
+          "precomment": "For a moment she does not turn around.##\n\nWhen she does, her expression has changed.# Her face has darkened,\nand she looks at you with a flatness you have not seen from her before.",
           "line": "It's just a detail.",
           "comment": "She turns back to the path and starts walking again.##\n\nYou do not know what to think.# You look at Efeliah.# She is concentrating.#\n$c<<She must be going through Corolla's mind.>>$C#\nShe looks back at you, and her face does the equivalent of a shrug.#\nYou sigh, and turn back to Corolla."
         },
@@ -182,13 +182,13 @@
       "dialogues": [
         {
           "actor": "Theo",
-          "precomment": "He does not look up from the fire.# His voice is low, and even,\nand carries the weight of something that has not been said for a long time.",
+          "precomment": "He does not look up from the fire.# His voice is low, and even.",
           "line": "It's time we told you our story.",
           "comment": "You look at him.#\nThen at the edge of the firelight."
         },
         {
           "actor": "Theo",
-          "precomment": "He looks at the fire, not at you.#\nHe speaks the way he does everything: steadily, without decoration,\nputting one word after the next the way you put one foot after another\nwhen there is no other option.",
+          "precomment": "He looks at the fire, not at you.#\nHe speaks steadily, without decoration.",
           "line": "I was born in the city of Øder.# Alone on the mountain range of the same name.#\nCorolla is from that city too.# But there is a great difference between us.#\nI am the son of laborers.# Mountain workers, for generations.\nMy people knew nothing but hard work.# They were born for it.#\nThey loved the mountains above all things.#\nWe led solitary lives, each tending the land assigned to us.",
           "comment": "He says it without sentiment.#\nBut you hear what is underneath it, as you hear most things underneath Theo's words:\nthe size of what he is describing by not describing it.",
           "break": true
@@ -196,7 +196,7 @@
         {
           "actor": "Theo",
           "line": "She is a noble.# The last of Øder.# Firstborn of the king,\nand heir to the throne by right.# She was loved by the people.#\nIntelligent and beautiful, and she had no shortage of suitors.#\nNaturally she chose none of them.# She deserved better than any of them.#\nShe would have been the queen of Øder.##\n\nProbably the best ruler the city had ever had.",
-          "comment": "He stops.# The fire settles.##\n\nSmiurl's skin is a deep, motionless amber, not his anxious amber\nbut something deeper, older, as if his light has gone still.",
+          "comment": "He stops.##\n\nSmiurl's skin is a deep, motionless amber, not his anxious amber\nbut something deeper, older, as if his light has gone still.",
           "replies": [
             {
               "line": "\"Born for it? Like your people were born for the mountains?\"",
@@ -232,7 +232,7 @@
           "actor": "Corolla",
           "precomment": "He does not answer.# He only looks at the fire, and says nothing more.",
           "line": "We barricaded ourselves in the royal palace, me and the servants,\npractically the only survivors.",
-          "comment": "It is Corolla's voice.##\n\nShe has come up without a sound while Theo was speaking.# You did not hear her cross the camp.\nShe is sitting now within the warmth of the fire, not quite beside anyone,\nbut present, her arms around her knees, her eyes on the ground.\nHer voice is flat, and absolutely level,\nand it costs her something you cannot fully see."
+          "comment": "It is Corolla's voice.##\n\nShe has come up without a sound while Theo was speaking.# You did not hear her cross the camp.\nShe is sitting now within the warmth of the fire, not quite beside anyone,\nbut present, her arms around her knees, her eyes on the ground.\nHer voice is flat, and absolutely level."
         },
         {
           "actor": "Corolla",
@@ -317,7 +317,6 @@
         {
           "actor": "Corolla",
           "line": "The Horde met its fate regardless of you.#\nThey paid, every last one of them who remained, and especially the Chief.#\nHe wasn't particularly surprised to see us there, at the end.#\nHe'll have thought we arranged the ambush.##\n\nAnd the greatest symbol of his defeat is exactly the sword\nthat's become yours now.",
-          "comment": "The ghost of something crosses her face.# Not a smile, something older, and very tired.",
           "childid": 11
         }
       ]
@@ -343,7 +342,7 @@
           "linename": "forgiven",
           "actor": "Corolla",
           "line": "You couldn't have.",
-          "comment": "She tries to smile, or something close to it.##\n\nYou look at Efeliah.##\n\nShe is crying.",
+          "comment": "She tries to smile.##\n\nYou look at Efeliah.##\n\nShe is crying.",
           "childid": 12
         }
       ]
@@ -352,7 +351,7 @@
       "id": 12,
       "type": "Story",
       "recap": "aftermath - silence, everyone settling for the night",
-      "text": "The fire settles.##\n\nNobody speaks for a long time.# The canyon walls breathe and click,\nand somewhere distant something calls once and then is quiet.##\n\nEfeliah dries her face without fuss, her eyes soft and distant.#\nTheo watches the dark beyond the fire's reach with the usual absolute patience.##\n\nThe fire burns down.##\n\nBefore sleep, in the low last glow of the embers,\nyou look at the sword planted in the ground at your side,\nthe Chief's sword, yours now, its metal throwing back a dull red.",
+      "text": "Nobody speaks for a long time.# The canyon walls breathe and click.##\n\nEfeliah dries her face without fuss, her eyes soft and distant.#\nTheo watches the dark beyond the fire's reach with the usual absolute patience.##\n\nThe fire burns down.##\n\nBefore sleep, in the low last glow of the embers,\nyou look at the sword planted in the ground at your side,\nthe Chief's sword, yours now, its metal throwing back a dull red.",
       "childid": 13
     },
     {
