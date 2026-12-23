@@ -122,7 +122,7 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "She stops, and for a moment she does not turn around.##\n\nWhen she does, her expression has changed.# Something has closed\nbehind her eyes, something that was not there a moment ago,\nand she looks at you with a flatness you have not seen from her before.",
+          "precomment": "For a moment she does not turn around.##\n\nWhen she does, her expression has changed.# Something has closed\nbehind her eyes, something that was not there a moment ago,\nand she looks at you with a flatness you have not seen from her before.",
           "line": "It's just a detail.",
           "comment": "She turns back to the path and starts walking again.##\n\nYou do not know what to think.# You look at Efeliah.# She is concentrating.#\n$c<<She must be going through Corolla's mind.>>$C#\nShe looks back at you, and her face does the equivalent of a shrug.#\nYou sigh, and turn back to Corolla."
         },
