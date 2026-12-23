@@ -93,6 +93,8 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("It is a woman."), "Node 12 is the unmasking.");
         Assert.IsTrue(output.Contains("You would call it, a little imprecisely, telekinesis"),
             "c22 is where the word telekinesis is finally allowed to be said.");
+        Assert.IsTrue(output.Contains("trying to\nshield the thought from everyone else") && output.Contains("Saberinne confirms it aloud."),
+            "Node 17: Ef shields her aside and Saberinne answers it aloud, which is what node 22's shield line pays off.");
         Assert.IsTrue(output.Contains("or when you hung between sleep and waking"),
             "Node 17: why the call only ever reached Kriss half-asleep (pays off c20).");
         Assert.IsTrue(output.Contains("possible for you all to arrive here, this night"),

@@ -236,11 +236,12 @@
         {
           "actor": "Efeliah",
           "istelepathy": true,
-          "precomment": "Efeliah makes a small, involuntary sound.",
-          "line": "So that's what the structures are.# The ones I always felt\nin you, but could never name."
+          "precomment": "Efeliah's voice is in your mind, and you can feel her trying to\nshield the thought from everyone else:",
+          "line": "So that's what those structures are!# The ones I told you about!"
         },
         {
           "actor": "Saberinne",
+          "precomment": "Saberinne confirms it aloud.",
           "line": "Exactly.# You would call it, a little imprecisely, telekinesis.#\nThose circuits were never used, in the whole course of your life,\nbecause they were simply useless in your own universe.# When you\narrived on this planet, though, the energy of your mind began\npressing against them on its own."
         },
         {
