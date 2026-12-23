@@ -486,7 +486,7 @@
       "id": 15,
       "type": "Story",
       "recap": "end of chapter - away from the town, Corolla unconscious",
-      "text": "The lighthouse diminishes behind you, and the wretched town with it,\nuntil the promontory is only a dark finger against the pale sky\nand then the coast itself is only a line, and then only a suggestion,\nand then gone.##\n\nThe sails above you are already angling toward the sun,\nslowly, with a mechanical patience that seems almost affectionate,\nand the motors engage below the waterline with a clean,\nuntroubled hum.##\n\nCorolla has not woken up.##\n\nEfeliah is beside her, and has not moved from beside her,\nand Smiurl has arranged himself at a distance that is trying very hard\nnot to look like hovering.##\n\n$c<<She got hit on the old burn scar.#\nShe'll be fine.# Corolla is always fine.#\nI am saying this with full confidence and no anxiety whatsoever.>>$C##\n\n$CTheo stands at the wheel.# Or rather near it, since the navigation computer\nis already managing the course.# He looks at the panels above\nwith an expression you would describe, if pressed, as reverent.##",
+      "text": "The lighthouse diminishes behind you, and the wretched town with it,\nuntil the promontory is only a dark finger against the pale sky.##\n\nCorolla has not woken up.##\n\nEfeliah is beside her, and has not moved from beside her,\nand Smiurl has arranged himself at a distance that is trying very hard\nnot to look like hovering.##\n\n$c<<She got hit on the old burn scar.#\nShe'll be fine.# Corolla is always fine.#\nI am saying this with full confidence and no anxiety whatsoever.>>$C##",
       "islast": true
     }
   ]
