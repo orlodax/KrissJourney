@@ -447,7 +447,7 @@ public class Chapter14And15WalkthroughTests
         Assert.IsTrue(statusManager.IsItemInInventory("daggerReplica"), "Node 19's second prize should have granted daggerReplica.");
         Assert.IsFalse(statusManager.IsItemInInventory("laserRifle"), "Corolla's rifle is hers; watching her receive it grants Kriss nothing.");
         Assert.IsTrue(statusManager.IsItemInInventory("mathAmplifier"),
-            "Watching Math and Efeliah receive the amplifier is what unlocks c16 node 17's canyon-camp scene.");
+            "Watching Math and Efeliah receive the amplifier still records it, though nothing later spends it.");
     }
 
     /// <summary>
