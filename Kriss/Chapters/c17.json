@@ -265,7 +265,7 @@
             "hide",
             "stop"
           ],
-          "answer": "You wait one second too many, and the stair behind you fills with the sound of feet.",
+          "answer": "You wait one second too many, and the stair behind you fills with the sound of feet.##\n\nCorolla does not wait for you to decide:# she boosts you up through the hatch after Smiurl,\nand comes up right behind you, on your hand.",
           "childid": 110
         }
       ]
