@@ -49,7 +49,8 @@
         {
           "actor": "Efeliah",
           "precomment": "Then Efeliah, carefully:",
-          "line": "I understand that what passed between you two\nhas been something that goes beyond what I could imagine.\nI believe it must be this way."
+          "line": "I...# I recognize that it is right this way.#\nThis was surely our destiny.",
+          "comment": "She understands that from the moment the two of you met\nsomething has passed between your minds, an exchange\nshe cannot presume to imagine.# All of it is beyond her."
         },
         {
           "actor": "Smiurl",
