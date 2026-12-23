@@ -131,6 +131,8 @@ public class Chapter16WalkthroughTests
             "Math's vote report has no source (he is not heard from after ch. XV) and must not come back, amplifier or not.");
         Assert.IsFalse(output.Contains("what she was listening to"),
             "No camp choice may stand between node 2 and the source's opening line at node 3.");
+        Assert.IsTrue(output.Contains("the equivalent of a shrug"),
+            "Kriss is sure Efeliah is reading Corolla, and all she gives him back is a shrug (source ch. XVI).");
         Assert.IsTrue(output.Contains("LEAVE ME ALONE!"), "Push branch should reach Corolla's outburst (node 6).");
         Assert.IsTrue(output.Contains("her absence weighs on all of you"),
             "After the outburst Corolla is gone until her voice cuts into Theo's story (source ch. XVI).");
