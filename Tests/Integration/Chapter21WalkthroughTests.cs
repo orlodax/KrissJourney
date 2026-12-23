@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Linq;
 using System.Threading.Tasks;
 using KrissJourney.Kriss.Models;
@@ -68,7 +68,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             // Hub 5.
             idx = await ChooseAsync(idx, "Stay a moment among the trees and the fountains.");  // -> node 56
             idx = await ContinueAsync(idx);                                                   // node 56 -> node 9
-            idx = await ChooseAsync(idx, "Go up the stair.", ConsoleKey.DownArrow);            // -> node 10
+            idx = await ChooseAsync(idx, "Go to the foot of the stair.", ConsoleKey.DownArrow);            // -> node 10
 
             idx = await ContinueAsync(idx);                                                   // node 10 -> node 11
             idx = await ContinueAsync(idx);                                                   // node 11 -> node 12
@@ -135,7 +135,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ChooseAsync(idx, "Sail on toward the walls.", ConsoleKey.DownArrow, ConsoleKey.DownArrow); // node 6 -> node 7
             idx = await ChooseAsync(idx, "Go up.", ConsoleKey.DownArrow);                      // node 7 -> node 8
             idx = await ChooseAsync(idx, "Go down into the gardens.", ConsoleKey.DownArrow);   // node 8 -> node 9
-            idx = await ChooseAsync(idx, "Go up the stair.", ConsoleKey.DownArrow);            // node 9 -> node 10
+            idx = await ChooseAsync(idx, "Go to the foot of the stair.", ConsoleKey.DownArrow);            // node 9 -> node 10
 
             idx = await ContinueAsync(idx);                                                   // node 10 -> node 11
             idx = await ContinueAsync(idx);                                                   // node 11 -> node 12

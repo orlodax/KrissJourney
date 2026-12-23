@@ -245,7 +245,7 @@
           "isnotrepeatable": true
         },
         {
-          "desc": "Go up the stair.",
+          "desc": "Go to the foot of the stair.",
           "childid": 10
         }
       ]
@@ -260,8 +260,8 @@
     {
       "id": 10,
       "type": "Story",
-      "recap": "the figure at the top of the stair whispering his name, then the first ray of sun and the light taking everything",
-      "text": "$CHalfway up, you see it.##\n\nOr you believe you see it: a figure at the top of the staircase,\narms held open, whispering, and what it is whispering is your\nname.##\n\nIn that same instant the first ray of the sun goes through the sky\nlike a burning dart and breaks across those steps, and the steps\ncatch it and run like molten lava, and the light grows, and grows,\nuntil it is blinding, until it is irresistible, until everything\nhas been swallowed by it and there is nothing left around you at\nall but heat, and light.",
+      "recap": "at the foot of the stair (he does not climb it in the dream): the figure at the top whispering his name, then the first ray of sun and the light taking everything",
+      "text": "$CYou come up to the great white stair, and you see it.##\n\nOr you believe you see it: a figure at the top of the staircase,\narms held open, whispering, and what it is whispering is your\nname.##\n\nIn that same instant the first ray of the sun goes through the sky\nlike a burning dart and breaks across those steps, and the steps\ncatch it and run like molten lava, and the light grows, and grows,\nuntil it is blinding, until it is irresistible, until everything\nhas been swallowed by it and there is nothing left around you at\nall but heat, and light.",
       "childid": 11
     },
     {
