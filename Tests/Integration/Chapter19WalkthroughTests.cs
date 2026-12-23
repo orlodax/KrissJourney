@@ -176,6 +176,9 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("If I'm alive, it's because of you."), "Drowning must be survivable: Theo brings him back at node 14.");
         Assert.IsFalse(output.Contains("GAME OVER"), "The apnea swim is a branch, not a death.");
         Assert.IsFalse(output.Contains("entirely, gloriously alive"), "The clean-exit node must not play on a drowning run.");
+        Assert.IsTrue(output.Contains("You don't decide to let the air go."), "Node 13 should open on the loss of air.");
+        Assert.IsFalse(output.Contains("Long strokes") || output.Contains("the curve arriving, then past it"),
+            "A run that sprinted and gave out short of the curve must not then be told it paced itself past the curve.");
     }
 
     /// <summary>
