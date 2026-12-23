@@ -116,6 +116,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("glad for once of a climb that doesn't ask you to guess"),
             "The climb verb must carry the player off node 12 regardless.");
         Assert.IsTrue(output.Contains("You don't need to come with me"), "Should offer to go alone at node 15.");
+        Assert.IsTrue(output.Contains("Efeliah says it aloud."), "Node 15: it is Efeliah who announces what Kriss wants, not Kriss.");
+        Assert.IsFalse(output.Contains("You say it aloud"), "Node 15: the narration must not give Efeliah's line to Kriss.");
         Assert.IsTrue(output.Contains("We won't leave you, boy."), "Should reach Theo's refusal, the chapter's last beat.");
 
         Assert.IsFalse(output.Contains("It stopped mattering a while ago"), "The day-counting refusal must not play with the flag set.");
