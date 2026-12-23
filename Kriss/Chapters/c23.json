@@ -433,8 +433,7 @@
         },
         {
           "precomment": "You think of your companions, and see them,\nall of them, in that one room, worrying over what has become of you.##\n\nThey had been right.# You will surely never see them again.##\n\nSaberinne lets you see it: what is in their minds, right now,\nas if it were your own.##\n\nThey think of you as a brother.##\n\nYou understand the conflicting feelings that have run through Corolla\nthese last days: how she approved the course you set\nand at the same time felt the need to protect you.##\n\nYou see Theo, loyal and immovable as a rock.# In his great heart\nyour image is stamped forever, as it is in Smiurl's tiny one.##\n\nEfeliah, dear friend, is saying goodbye to you even now,\nand you answer the touch in her mind, which flares at once,\nbright as a struck match.##\n\nAnd inside that same mind, Saberinne plants something else:\na thought, the shape of a thing to come.# You see Efeliah,\nyears from now, leading the city, raising with Math\na projector greater than anything Ayonn ever built.",
-          "line": "Why?",
-          "comment": "You ask it, and Saberinne does not answer in words.",
+          "comment": "$c<<Why?>>$C# you ask yourself.##\n\nSaberinne does not answer.",
           "replies": [
             {
               "line": "Go looking in her mind for the reason.",

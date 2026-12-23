@@ -253,6 +253,13 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(terrace.Dialogues.Take(6).All(d => d.Replies == null || d.Replies.Count == 0),
             "Kriss does not ask what the merge is: he announced it himself.");
 
+        // "Perche'?" si chiese: Kriss asks himself, so it is a thought in the narration, not an
+        // actor-less line (which the engine prints as quoted speech in the narrator's colour).
+        DialogueNode separation = (DialogueNode)chapter.Nodes.Single(n => n.Id == 16);
+        Assert.IsFalse(separation.Dialogues.Any(d => d.Line == "Why?"), "\"Why?\" is not a spoken line.");
+        Assert.IsTrue(separation.Dialogues.Any(d => d.Comment != null && d.Comment.StartsWith("$c<<Why?>>$C")),
+            "\"Why?\" is Kriss's own thought, in his colour.");
+
         foreach (int narrated in new[] { 11, 12, 14, 15 })
             Assert.IsInstanceOfType<StoryNode>(chapter.Nodes.Single(n => n.Id == narrated),
                 $"Node {narrated} was a Choice with nothing to decide; this batch made it narration and it must stay that way.");
