@@ -499,7 +499,7 @@
                 "founder",
                 "master"
               ],
-              "answer": "Another councillor asks whether your community, up on that Rock,\nwas founded by the same scholar who built the Projector.# Efeliah confirms it,#\nnodding, loose strands of hair moving around her eyes as she talks.#\nYou find her adorable.#\n$g\"He left us a code,\"$y she says,# $g\"a set of rules that are our principles\nand our laws.# There is almost never a need to apply any penal sanction.\"$y##\n\nA heavyset councillor nearby, who has so far preferred listening while working\nthrough a second and then a third generous course of meat cooked, as you would\nput it, $Wgod knows how$y, cackles into his cup:# \"What a fine place!\"$y",
+              "answer": "Another councillor asks the two telepaths whether their community, up on that Rock,\nwas founded by the same scholar who built the Projector.# Efeliah confirms it,#\nnodding, loose strands of hair moving around her eyes as she talks.#\nYou find her adorable.#\n$g\"He left us a code,\"$y she says,# $g\"a set of rules that are our principles\nand our laws.# There is almost never a need to apply any penal sanction.\"$y##\n\nA heavyset councillor nearby, who has so far preferred listening while working\nthrough a second and then a third generous course of meat cooked, as you would\nput it, $Wgod knows how$y, cackles into his cup:# \"What a fine place!\"$y",
               "effect": {
                 "gainitem": "heardTableTalk"
               }
