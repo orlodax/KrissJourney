@@ -189,7 +189,7 @@
       "id": 25,
       "type": "Dialogue",
       "recap": "the cells: Theo asks for a guard to be brought; what Kriss does while Theo prepares [DECISION: replies]",
-      "text": "Nobody says anything for a while.##\n\nTheo has not moved from the front of his cell.# The expression is still there,\nthe hard one, and his eyes are still travelling the corridor, slowly,\nmeasuring something none of the rest of you can see.##\n\nMath and Efeliah look at each other across the width of the passage, and say\nnothing at all.# You find yourself straining to hear it, the thing that must be\npassing between them,# and for half a second you would swear that you almost do.##",
+      "text": "Nobody says anything for a while.##\n\nTheo has not moved from the front of his cell.# The expression is still there,\nthe hard one, and his eyes are still travelling the corridor, slowly,\nmeasuring something none of the rest of you can see.##",
       "dialogues": [
         {
           "actor": "Smiurl",
@@ -203,9 +203,9 @@
         },
         {
           "actor": "Math",
-          "precomment": "The two telepaths confer, briefly, without a sound.",
+          "precomment": "For a moment neither Math nor Efeliah answers.# You cannot see either of them\nfrom where you are,# and you catch yourself straining your ears all the same,\nfor the words that must be passing between them through the walls of your cell.##\n\nYou have barely had the thought when Math speaks.",
           "line": "Perhaps we can.# Their minds are as if hypnotized,\nand it is not easy to speak to one of them.",
-          "comment": "\nEfeliah closes her eyes. A moment later, so does Math.",
+          "comment": "\nNeither of them makes another sound.",
           "replies": [
             {
               "line": "Ask Corolla what Theo is planning.",
