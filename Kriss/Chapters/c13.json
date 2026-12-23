@@ -109,8 +109,16 @@
       "dialogues": [
         {
           "actor": "Riff",
-          "line": "This is where we separate.# Take that road,# then the first turning left,#\nand you will be standing at the side of the Municipal building.##\nWhen you hear our signal, move.# We will not be able to hold for long.",
-          "comment": "\nHe puts out a hand, grips Theo's forearm once, and lets it go."
+          "line": "This is where we separate.# Take that road,# then the first turning left,#\nand you will be standing at the side of the Municipal building.##\nAre you ready?"
+        },
+        {
+          "actor": "Theo",
+          "line": "Whenever you like."
+        },
+        {
+          "actor": "Riff",
+          "line": "Good.# When you hear our signal, move.# We will not be able to hold for long.",
+          "comment": "\nHe starts to walk away, then stops."
         },
         {
           "actor": "Riff",
