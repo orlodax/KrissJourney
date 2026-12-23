@@ -104,6 +104,12 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("An enormous black vortex descends"), "Should reach the vortex, now Story node 14.");
         Assert.IsTrue(output.Contains("Elder Long perceives the pulse"), "The c8 callback at node 15 must survive.");
         Assert.IsTrue(output.Contains("The process is now irreversible."), "Should reach the separation at node 16.");
+        Assert.IsTrue(output.Contains("They think of you as a brother."),
+            "'Lo consideravano come un fratello' is all four companions, not Corolla alone.");
+        Assert.IsTrue(output.Contains("as it is in Smiurl's tiny one."),
+            "Kriss's image is stamped in Smiurl's own heart too ('come in quello piccolino di Smiurl').");
+        Assert.IsFalse(output.Contains("Corolla considers you a brother") || output.Contains("he keeps for Smiurl"),
+            "The old reading gave the brother to Corolla alone and left Smiurl out of the vision.");
         Assert.IsTrue(output.Contains("You go looking, and she does not stop you,"), "Should take node 16's first reply.");
         Assert.IsTrue(output.Contains("Never."), "Should reach the chapter's last exchange.");
 
