@@ -44,11 +44,9 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ChooseAsync(idx, "Answer at once, before the presentiment can land."); // node 3: Theo's farewell
             idx = await ContinueAsync(idx);                                          // node 3 -> node 4
 
-            idx = await ChooseAsync(idx, "Hold her gaze and say nothing.");           // node 4: Corolla's farewell
-            idx = await ContinueAsync(idx);                                          // node 4 -> node 5
-
-            idx = await ChooseAsync(idx, "Meet her searching look.");                 // node 5: Efeliah's farewell
-            idx = await ContinueAsync(idx);                                          // node 5 -> node 6
+            // Corolla's and Efeliah's farewells are plain lines now, as in the source: no mood prompt.
+            idx = await ContinueAsync(idx);                                          // node 4: Corolla's whisper, childid line -> node 5
+            idx = await ContinueAsync(idx);                                          // node 5: Efeliah's goodbye, childid line -> node 6
 
             idx = await ChooseAsync(idx, "Hug him back before he lets go.");          // node 6: Smiurl's farewell
             idx = await ContinueAsync(idx);                                          // node 6: "farewellclose" childid line -> node 7
@@ -97,8 +95,13 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("This is my farewell."), "Theo's farewell must land.");
         Assert.IsTrue(output.Contains("the way a hand comes back from something hot."), "Should take Theo's brush-it-off branch.");
         Assert.IsTrue(output.Contains("She smiles at that, and does not deny it,"), "Should press Saberinne about the secret at node 7.");
-        Assert.IsTrue(output.Contains("the composure cracks completely"), "Should take Corolla's held-gaze branch.");
-        Assert.IsTrue(output.Contains("until she is the one who glances away"), "Should take Efeliah's met-look branch.");
+        int whisper = output.IndexOf("Don't get hurt.", StringComparison.Ordinal);
+        int drawsBack = output.IndexOf("Then she draws back slowly, her hands lingering in yours.", StringComparison.Ordinal);
+        Assert.IsTrue(whisper >= 0 && drawsBack > whisper, "Corolla whispers in his ear before she draws back ('Poi si stacco'').");
+        Assert.IsTrue(output.Contains("Efeliah looks at you with infinite melancholy in her eyes."), "'con infinita malinconia negli occhi'.");
+        Assert.IsFalse(output.Contains("the composure cracks completely") || output.Contains("You let her go at her own pace")
+            || output.Contains("until she is the one who glances away") || output.Contains("You say nothing, and she seems to prefer it"),
+            "Corolla's and Efeliah's farewells carry no reply and none of the behaviour the arms invented for them.");
         Assert.IsTrue(output.Contains("You catch him properly this time"), "Should take Smiurl's returned-hug branch.");
         Assert.IsTrue(output.Contains("Neither will I."), "Both Smiurl branches converge on the same closing line.");
         Assert.IsTrue(output.Contains("Time will bring you answers"), "Node 7's \"tomorrow\" line closes the last night.");
@@ -140,15 +143,13 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             "'sparirono' is plural: Saberinne leaves too.");
 
         Assert.IsFalse(output.Contains("because refusing it is the last thing you have left to give him."), "Never Theo's other branch.");
-        Assert.IsFalse(output.Contains("You let her go at her own pace"), "Never Corolla's other branch on this walk.");
-        Assert.IsFalse(output.Contains("You say nothing, and she seems to prefer it"), "Never Efeliah's other branch on this walk.");
         Assert.IsFalse(output.Contains("You let him step back on his own terms"), "Never Smiurl's other branch on this walk.");
         Assert.IsFalse(output.Contains("You leave her the one thing she has asked to keep,"), "Never node 7's other branch.");
         Assert.IsFalse(output.Contains("You ask nothing further."), "Never node 16's other branch.");
     }
 
     /// <summary>
-    /// The other option of every farewell. Stops at the Surge's own prompt rather than replaying
+    /// The other option of every farewell that still has one (Theo's, Smiurl's, the last night). Stops at the Surge's own prompt rather than replaying
     /// the duet, which the walk above already covers.
     /// </summary>
     [TestMethod]
@@ -170,11 +171,8 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ChooseAsync(idx, "Let it land, and refuse it anyway.", ConsoleKey.DownArrow); // node 3 -> "theohold"
             idx = await ContinueAsync(idx);                                          // node 3 -> node 4
 
-            idx = await ChooseAsync(idx, "Let her be the one to step back.", ConsoleKey.DownArrow);
-            idx = await ContinueAsync(idx);                                          // node 4 -> node 5
-
-            idx = await ChooseAsync(idx, "Let the silence answer for you.", ConsoleKey.DownArrow);
-            idx = await ContinueAsync(idx);                                          // node 5 -> node 6
+            idx = await ContinueAsync(idx);                                          // node 4 -> node 5 (no reply)
+            idx = await ContinueAsync(idx);                                          // node 5 -> node 6 (no reply)
 
             idx = await ChooseAsync(idx, "Let him have this on his own terms.", ConsoleKey.DownArrow);
             idx = await ContinueAsync(idx);                                          // node 6 -> node 7
@@ -192,16 +190,14 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
 
         string output = Terminal.GetOutput();
         Assert.IsTrue(output.Contains("because refusing it is the last thing you have left to give him."), "Should take Theo's hold-it branch.");
-        Assert.IsTrue(output.Contains("You let her go at her own pace"), "Should take Corolla's other branch.");
-        Assert.IsTrue(output.Contains("You say nothing, and she seems to prefer it"), "Should take Efeliah's other branch.");
+        Assert.IsTrue(output.Contains("We don't care in the least!"), "Corolla's farewell plays through with no reply to pick.");
+        Assert.IsTrue(output.Contains("I don't know why, but I feel that Theo is right..."), "So does Efeliah's.");
         Assert.IsTrue(output.Contains("You let him step back on his own terms"), "Should take Smiurl's other branch.");
         Assert.IsTrue(output.Contains("You leave her the one thing she has asked to keep,"), "Should take node 7's leave-it branch.");
         Assert.IsTrue(output.Contains("Neither will I."), "The farewells still converge on the same closing line.");
         Assert.IsTrue(output.Contains("It would keep what makes each of us who we are"), "Node 2 plays through with no reply to pick.");
 
         Assert.IsFalse(output.Contains("the way a hand comes back from something hot."), "Never Theo's first branch on this walk.");
-        Assert.IsFalse(output.Contains("the composure cracks completely"), "Never Corolla's first branch on this walk.");
-        Assert.IsFalse(output.Contains("until she is the one who glances away"), "Never Efeliah's first branch on this walk.");
         Assert.IsFalse(output.Contains("You catch him properly this time"), "Never Smiurl's first branch on this walk.");
         Assert.IsFalse(output.Contains("She smiles at that, and does not deny it,"), "Never node 7's first branch on this walk.");
     }

@@ -110,7 +110,7 @@
     {
       "id": 4,
       "type": "Dialogue",
-      "recap": "Corolla's farewell - reply about how Kriss receives it",
+      "recap": "Corolla's farewell - the embrace, the whisper, the drawing back",
       "dialogues": [
         {
           "actor": "Corolla",
@@ -122,25 +122,6 @@
           "precomment": "Against your ear, in a whisper:",
           "line": "Don't get hurt.# Understood?",
           "comment": "Then she draws back slowly, her hands lingering in yours.",
-          "replies": [
-            {
-              "line": "Hold her gaze and say nothing.",
-              "nextline": "corollagaze"
-            },
-            {
-              "line": "Let her be the one to step back.",
-              "nextline": "corollawait"
-            }
-          ]
-        },
-        {
-          "linename": "corollagaze",
-          "comment": "You hold her eyes, and for one unguarded instant\nthe composure cracks completely before she catches it,\nchin lifting, jaw setting itself back into place.",
-          "childid": 5
-        },
-        {
-          "linename": "corollawait",
-          "comment": "You let her go at her own pace, and understand,\nwatching her chin come up and her eyes stay dry,\nthat this, for Corolla, is exactly as much as she has to give.",
           "childid": 5
         }
       ]
@@ -148,31 +129,12 @@
     {
       "id": 5,
       "type": "Dialogue",
-      "recap": "Efeliah's farewell - reply about how Kriss meets her look",
+      "recap": "Efeliah's farewell - infinite melancholy in her eyes",
       "dialogues": [
         {
           "actor": "Efeliah",
           "precomment": "Efeliah looks at you with infinite melancholy in her eyes.",
           "line": "Goodbye, Kriss.#\nI don't know why, but I feel that Theo is right...",
-          "replies": [
-            {
-              "line": "Meet her searching look.",
-              "nextline": "efgaze"
-            },
-            {
-              "line": "Let the silence answer for you.",
-              "nextline": "efsilent"
-            }
-          ]
-        },
-        {
-          "linename": "efgaze",
-          "comment": "You look back at her until she is the one who glances away,\nsomething passing between you that needs no telepathy to read.",
-          "childid": 6
-        },
-        {
-          "linename": "efsilent",
-          "comment": "You say nothing, and she seems to prefer it that way,\nas though the silence itself were the honest answer.",
           "childid": 6
         }
       ]
