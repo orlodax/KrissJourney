@@ -334,7 +334,7 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 7: Theo's childid line -> node 8
 
-            idx = await ChooseAsync(idx, "Tell her you think Math should stay, if that's what he wants.");
+            idx = await ChooseAsync(idx, "Nod with them, and say Math should stay if that's what he wants.");
                                                                                            // node 8 -> node 9 (choice 0)
             idx = await ContinueAsync(idx);                                              // node 9 -> node 12
 

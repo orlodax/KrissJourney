@@ -193,7 +193,7 @@
     {
       "id": 7,
       "type": "Dialogue",
-      "recap": "Math's announcement - 98% probability, pause, Efeliah's expression shifts, his request to stay, her shocked reply, Theo's principle, group nods",
+      "recap": "Math's announcement - 98% probability, pause, Efeliah's expression shifts, his request to stay, her shocked reply, Theo's principle",
       "dialogues": [
         {
           "actor": "Math",
@@ -217,7 +217,6 @@
         {
           "actor": "Theo",
           "line": "We can't force him either way.",
-          "comment": "You and Corolla nod.# Smiurl follows a beat behind.",
           "childid": 8
         }
       ]
@@ -225,11 +224,11 @@
     {
       "id": 8,
       "type": "Choice",
-      "recap": "the room turns to Efeliah - Kriss's stance is polled first [DECISION: choice, tracked for the atrium goodbye via node 9/10/11]",
-      "text": "Everyone turns to look at Efeliah.# Before she can answer, for a moment,\nthey look at you too.",
+      "recap": "Corolla and Smiurl nod to Theo - does Kriss? [DECISION: choice, tracked for the atrium goodbye via node 9/10/11]; the room turns to Efeliah only afterwards, in node 12",
+      "text": "Corolla nods.# Smiurl follows a beat behind.##\n\nAnd you?",
       "choices": [
         {
-          "desc": "Tell her you think Math should stay, if that's what he wants.",
+          "desc": "Nod with them, and say Math should stay if that's what he wants.",
           "childid": 9
         },
         {
@@ -237,7 +236,7 @@
           "childid": 10
         },
         {
-          "desc": "Say nothing, and let it be her decision alone.",
+          "desc": "Say nothing, and let it be Efeliah's decision alone.",
           "childid": 11
         }
       ]
@@ -245,8 +244,8 @@
     {
       "id": 9,
       "type": "Story",
-      "recap": "poll branch: Kriss voices support for Math staying (visited-flag read later at node 24)",
-      "text": "$c\"I think he should stay, if it's what he wants,\"$C# you say.##\n\nMath glances at you, something briefly grateful crossing his composed face.",
+      "recap": "poll branch: Kriss nods with Corolla and Smiurl (the source's beat) and voices support for Math staying (visited-flag read later at node 24)",
+      "text": "You nod with them.# $c\"I think he should stay, if it's what he wants,\"$C# you say.##\n\nMath glances at you, something briefly grateful crossing his composed face.",
       "childid": 12
     },
     {
@@ -270,7 +269,7 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "After a few moments, in a voice not quite steady, she answers.",
+          "precomment": "Everyone looks at Efeliah.# After a few moments, in a voice not quite steady, she answers.",
           "line": "Of course.# If you want to stay, if you feel you must, then you must stay...",
           "comment": "She shrugs, resigned."
         },
