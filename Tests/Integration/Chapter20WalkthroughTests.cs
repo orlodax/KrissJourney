@@ -161,7 +161,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 1 -> node 2
 
             idx = await ActAsync(idx, "count days");                                 // node 2: refused, prompt handed back
-            idx = await DoActionAsync(idx, "steer needle");                          // node 2 -> node 3 (a different verb/object pair for the same object)
+            idx = await DoActionAsync(idx, "hold joysticks");                        // node 2 -> node 3 (c19's steering controls, by name)
 
             idx = await ContinueAsync(idx);                                          // node 3 -> node 4
             idx = await ContinueAsync(idx);                                          // node 4 -> node 5
