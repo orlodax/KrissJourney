@@ -267,7 +267,7 @@
         },
         {
           "actor": "Smiurl",
-          "precomment": "They all look at her, uncomprehending.",
+          "precomment": "You all look at her, uncomprehending.",
           "line": "Is she crazy?",
           "comment": "He asks Corolla, pointing at Efeliah's exalted expression as she processes\nthe apparently shocking discovery that your hearing works perfectly well.#\nCorolla silences him with an elbow."
         },
@@ -764,12 +764,12 @@
         {
           "actor": "Smiurl",
           "line": "You're right, as always!",
-          "comment": "They laugh.",
+          "comment": "You all laugh.",
           "break": true
         },
         {
           "actor": "Theo",
-          "precomment": "They put together a snack that turns out to be somewhere between breakfast\nand a light dinner.# When they finish eating, Theo speaks.",
+          "precomment": "You put together a snack that turns out to be somewhere between breakfast\nand a light dinner.# When you have finished eating, Theo speaks.",
           "line": "I propose we leave at dawn.# In the meantime we can pack, and rest, one last time."
         },
         {
@@ -791,7 +791,7 @@
         {
           "actor": "Smiurl",
           "line": "Does nobody ask MY opinion?!",
-          "comment": "Indignant.# They laugh again.",
+          "comment": "Indignant.# You all laugh again.",
           "childid": 22
         }
       ]
