@@ -328,15 +328,15 @@
     {
       "id": 940,
       "type": "Choice",
-      "recap": "search stage 2 - hub 1, faintest warmth",
+      "recap": "search stage 2 - hub 1, faintest murmur; waiting is right, searching is the wrong turn",
       "text": "Something is there,# barely.# A murmur so faint you could mistake it for nothing at all.",
       "choices": [
         {
-          "desc": "Follow it, patient.",
+          "desc": "Wait, and listen.",
           "childid": 941
         },
         {
-          "desc": "Turn toward something sharper, closer at hand.",
+          "desc": "Search the white for where it comes from.",
           "childid": 9401
         }
       ]
@@ -345,14 +345,14 @@
       "id": 9401,
       "type": "Choice",
       "recap": "search - wrong turn from hub 1",
-      "text": "Whatever you turned toward,# it is not warmth.# It is only static,#\nagitated and empty,# and the murmur you had is already fading behind you.",
+      "text": "The moment you go looking,# it is gone.# There is only static,#\nagitated and empty,# where the murmur was.",
       "choices": [
         {
-          "desc": "Turn back, and find the thread again.",
+          "desc": "Stop searching, and listen again.",
           "childid": 940
         },
         {
-          "desc": "Keep going anyway.",
+          "desc": "Keep searching.",
           "childid": 9491
         }
       ]
@@ -364,11 +364,11 @@
       "text": "Stronger now,# though still tangled,# still hard to place.",
       "choices": [
         {
-          "desc": "Keep moving toward it.",
+          "desc": "Stay still, and let it come.",
           "childid": 943
         },
         {
-          "desc": "Circle, to see if it grows elsewhere.",
+          "desc": "Reach for it.",
           "childid": 9411
         }
       ]
@@ -377,14 +377,14 @@
       "id": 9411,
       "type": "Choice",
       "recap": "search - wrong turn from hub 2",
-      "text": "It doesn't grow.# It thins,# and for a moment there is nothing at all,# only white.",
+      "text": "You reach,# and it thins under your reaching,#\nand for a moment there is nothing at all,# only white.",
       "choices": [
         {
-          "desc": "Turn back, and find the thread again.",
+          "desc": "Let go, and listen again.",
           "childid": 941
         },
         {
-          "desc": "Keep going anyway.",
+          "desc": "Reach further.",
           "childid": 9491
         }
       ]
@@ -392,15 +392,15 @@
     {
       "id": 943,
       "type": "Choice",
-      "recap": "search stage 2 - hub 3, almost resolved; correct choice leads straight into node 945 (old node 93, verbatim)",
+      "recap": "search stage 2 - hub 3, almost resolved; listening only (source: he stops thinking of anything else) leads straight into node 945",
       "text": "Closer still.# You can almost make out its shape.",
       "choices": [
         {
-          "desc": "Go all the way in.",
+          "desc": "Think of nothing else. Only listen.",
           "childid": 945
         },
         {
-          "desc": "Hold here, and listen a while longer.",
+          "desc": "Try to grasp what it is saying.",
           "childid": 9431
         }
       ]
@@ -409,14 +409,14 @@
       "id": 9431,
       "type": "Choice",
       "recap": "search - wrong turn from hub 3",
-      "text": "You hold,# and listen,# and the warmth you had cools by degrees,#\nslipping out of reach the longer you wait.",
+      "text": "You strain after its meaning,# and the meaning does not come,#\nand the warmth you had cools by degrees the harder you try.",
       "choices": [
         {
-          "desc": "Turn back, and find the thread again.",
+          "desc": "Give up the question, and listen again.",
           "childid": 943
         },
         {
-          "desc": "Keep waiting anyway.",
+          "desc": "Keep trying to grasp it.",
           "childid": 9491
         }
       ]
@@ -424,11 +424,11 @@
     {
       "id": 9491,
       "type": "Choice",
-      "recap": "search - deep wander, shared by all three hubs; two pushes in a row lead here, then to the soft pull-out",
-      "text": "The white feels larger than it did,# and emptier,#\nand for the first time you cannot find the thread at all,# in any direction.",
+      "recap": "search - deep wander, shared by all three hubs; two pushes in a row lead here; being still returns to hub 1, searching on leads to the soft pull-out",
+      "text": "The white feels larger than it did,# and emptier,#\nand for the first time you cannot hear the murmur at all,# from any direction.",
       "choices": [
         {
-          "desc": "Try, one more time, to find your way back.",
+          "desc": "Stop. Be still, and listen.",
           "childid": 940
         },
         {

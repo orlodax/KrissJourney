@@ -95,9 +95,9 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 906 -> node 908
             idx = await ContinueAsync(idx);                                              // node 908 -> node 940
 
-            idx = await ChooseAsync(idx, "Follow it, patient.");                          // node 940 -> 941 (correct)
-            idx = await ChooseAsync(idx, "Keep moving toward it.");                       // node 941 -> 943 (correct)
-            idx = await ChooseAsync(idx, "Go all the way in.");                           // node 943 -> 945 (correct)
+            idx = await ChooseAsync(idx, "Wait, and listen.");                          // node 940 -> 941 (correct)
+            idx = await ChooseAsync(idx, "Stay still, and let it come.");                       // node 941 -> 943 (correct)
+            idx = await ChooseAsync(idx, "Think of nothing else. Only listen.");                           // node 943 -> 945 (correct)
 
             idx = await ContinueAsync(idx);                                              // node 945 -> node 946
             idx = await ContinueAsync(idx);                                              // node 946 -> node 95
@@ -246,11 +246,11 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 908 -> node 940
 
             // Hub 1, first visit (selectedRow starts at 0): deliberately pick the WRONG turn
-            // (index 1, "Turn toward something sharper...") -> node 9401.
-            idx = await ChooseAsync(idx, "Follow it, patient.", ConsoleKey.DownArrow);
+            // (index 1, "Search the white for where it comes from.") -> node 9401.
+            idx = await ChooseAsync(idx, "Wait, and listen.", ConsoleKey.DownArrow);
 
             // From the wrong turn, push further rather than backing out -> shared deep wander.
-            idx = await ChooseAsync(idx, "Keep going anyway.", ConsoleKey.DownArrow);      // node 9401 -> 9491 (index 1)
+            idx = await ChooseAsync(idx, "Keep searching.", ConsoleKey.DownArrow);      // node 9401 -> 9491 (index 1)
             idx = await ChooseAsync(idx, "Keep searching, blind.", ConsoleKey.DownArrow);  // node 9491 -> 9490 (index 1)
 
             idx = await ContinueAsync(idx);                                              // node 9490 (soft pull-out) -> loops back to 940
@@ -258,11 +258,11 @@ public class Chapter14And15WalkthroughTests
             // Hub 1, second visit: ChoiceNode.selectedRow is an instance field that is never
             // reset between Load() calls on the same node object, so it is still sitting on
             // index 1 (the wrong turn) from the first visit here. UpArrow moves it back to the
-            // correct index 0 ("Follow it, patient.") before confirming with Enter.
-            idx = await ChooseAsync(idx, "Follow it, patient.", ConsoleKey.UpArrow);        // node 940 -> 941 (index 0, correct)
+            // correct index 0 ("Wait, and listen.") before confirming with Enter.
+            idx = await ChooseAsync(idx, "Wait, and listen.", ConsoleKey.UpArrow);        // node 940 -> 941 (index 0, correct)
 
-            idx = await ChooseAsync(idx, "Keep moving toward it.");                        // node 941 -> 943 (index 0, correct, first visit)
-            idx = await ChooseAsync(idx, "Go all the way in.");                            // node 943 -> 945 (index 0, correct, first visit)
+            idx = await ChooseAsync(idx, "Stay still, and let it come.");                        // node 941 -> 943 (index 0, correct, first visit)
+            idx = await ChooseAsync(idx, "Think of nothing else. Only listen.");                            // node 943 -> 945 (index 0, correct, first visit)
 
             idx = await ContinueAsync(idx);                                              // node 945 -> node 946
             idx = await ContinueAsync(idx);                                              // node 946 -> node 95
@@ -286,8 +286,8 @@ public class Chapter14And15WalkthroughTests
         Assert.AreEqual(0, terminal.KeyQueueCount, "Every queued key should have been consumed exactly once.");
 
         string output = terminal.GetOutput();
-        Assert.IsTrue(output.Contains("It is only static"), "Should have taken the wrong turn at hub 1 (node 9401).");
-        Assert.IsTrue(output.Contains("you cannot find the thread at all"), "Should have reached the shared deep wander (node 9491).");
+        Assert.IsTrue(output.Contains("There is only static"), "Should have taken the wrong turn at hub 1 (node 9401).");
+        Assert.IsTrue(output.Contains("you cannot hear the murmur at all"), "Should have reached the shared deep wander (node 9491).");
         Assert.IsTrue(output.Contains("I'm here."), "Should have reached the soft pull-out (node 9490).");
         Assert.IsTrue(output.Contains("I think I know what to do."), "Re-entering hub 1 and taking the correct path should still finish the chapter.");
     }
