@@ -301,16 +301,16 @@
     {
       "id": 1212,
       "type": "Story",
-      "recap": "steady + hard - reaches the curve, tighter but intact",
-      "text": "You break the rhythm and drive for it, and the reserve you banked\nearlier spends fast but spends clean.# The curve passes beneath you\nwith your lungs already screaming, but screaming is not the same as empty.##\n\nThe ceiling lifts.# The green light overhead spreads wider.# You are still moving.##",
-      "childid": 1220
+      "recap": "steady + hard - past the curve, one last stroke within sight of the air, drowns (the source's swim)",
+      "text": "You break the rhythm and drive for it.# The curve passes beneath you\nand the ceiling lifts, but the pressure in your lungs is unbearable now,\nworse with every instant.##\n\nYou give one last stroke.# It cannot be far now.##",
+      "childid": 13
     },
     {
       "id": 1213,
       "type": "Story",
-      "recap": "hard + ease off - too late to recover, drowns",
-      "text": "You try to rein it in, but the air is already spent,\nspent before you knew you were spending it, and easing off now\nonly means dying slower.# The curve is still ahead of you\nwhen your body stops asking and starts deciding.##",
-      "childid": 13
+      "recap": "hard + ease off - reaches the curve with nothing to spare, survives",
+      "text": "You force your arms to slow, one long stroke and then another,\nand the fist around your chest closes no tighter.# The curve comes at last\nand passes beneath you, and the ceiling lifts away.##\n\nYou have no air left to spare, but you are still moving.##",
+      "childid": 1220
     },
     {
       "id": 1214,
@@ -342,7 +342,7 @@
     {
       "id": 13,
       "type": "Story",
-      "recap": "drowning (both hard-first arms land here, short of the curve) - Theo resuscitates",
+      "recap": "drowning (steady-then-hard lands here past the curve, hard-then-hard short of it) - Theo resuscitates",
       "text": "You don't decide to let the air go.# It leaves,\nand the salt water takes its place,\nand you swallow it and your body\nmakes its own decision about what this means,\nand the decision is that it is finished,\nhere on the bottom of an unknown ocean on this absurd planet,\nand after everything, all the danger and the things witnessed,\nthis is the epilogue.# On Earth they must have given you up\nas lost from the first day you disappeared.##\n\nThe darkness comes in from the edges.# In your chest, a strange heaviness.\nWith the last thread of consciousness you register\nthat this is your final moment.##\n\nThen a great pressure on your chest.# Once.# Twice.# Three times.##\n\nYou open your eyes, gasping, coughing salt water from your lungs,\nand Theo is there, squeezing you like a lemon\nwith his enormous hands, and when you have spat out the last drop\nyou drag yourself upright and look around.##\n\nThey are all here, all of them,\nand their faces carry a fear you have rarely seen on any of them,\nand Efeliah's breath is still short.##\n\nYou reach a hand to Theo.##",
       "childid": 14
     },
@@ -609,20 +609,13 @@
         {
           "actor": "Efeliah",
           "precomment": "The night passes in shifts at the controls.\nBy morning, when you are all awake,\nEfeliah speaks.# She has been quiet since the tunnel,\nquieter than usual, and there is something in the way she chooses\nher words now that tells you she has been sitting with this for hours.",
-          "line": "There is something I need to tell you.",
-          "replies": [
-            {
-              "line": "Go on.",
-              "nextline": "goon"
-            },
-            {
-              "line": "That doesn't sound good.",
-              "nextline": "goon"
-            }
-          ]
+          "line": "There is something I need to tell you."
         },
         {
-          "linename": "goon",
+          "actor": "Kriss",
+          "line": "Which is?"
+        },
+        {
           "actor": "Efeliah",
           "line": "The storm that sank us.# It was not a natural phenomenon.",
           "comment": "She lets that sit a moment.## "

@@ -78,8 +78,7 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 2101: Kriss's childid line -> node 211
             idx = await ContinueAsync(idx);                                          // node 211: Smiurl's childid line -> node 22
 
-            idx = await ChooseAsync(idx, "That doesn't sound good.");                 // node 22: reply index 0, "Go on."
-            idx = await ContinueAsync(idx);                                          // node 22: Smiurl's childid line -> node 23
+            idx = await ContinueAsync(idx);                                          // node 22: no reply now; Smiurl's childid line -> node 23
 
             idx = await ContinueAsync(idx);                                          // node 23 (islast) -> StartNextChapter(20)
         });
@@ -108,6 +107,11 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("School was letting out, down there."), "On the west route Kriss gets as far as the school (node 2101).");
         Assert.IsTrue(output.Contains("South is there!"), "Smiurl finishes the deduction at node 211, as in the source.");
         Assert.IsTrue(output.Contains("It was not a natural phenomenon"), "Should reach Efeliah's storm revelation at node 22.");
+        // Node 22: the source's "Sarebbe?" is a line of Kriss's, not two replies that led to the same place.
+        int toTell = output.IndexOf("There is something I need to tell you.", StringComparison.Ordinal);
+        int whichIs = output.IndexOf("\"Which is?\"", StringComparison.Ordinal);
+        int storm = output.IndexOf("It was not a natural phenomenon", StringComparison.Ordinal);
+        Assert.IsTrue(toTell >= 0 && toTell < whichIs && whichIs < storm, "Kriss asks, and Efeliah answers.");
         Assert.IsTrue(output.Contains("no less human than we are"), "Should reach the closing line at node 23.");
 
         // Node 10, source order: the water appears while the hostage is still held, Kriss sees its grin
@@ -128,16 +132,18 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsFalse(output.Contains("you do not stop, cannot stop"), "The city is not seen on the run.");
 
         Assert.IsFalse(output.Contains("A full day gone"), "Calling west correctly must skip the wrong-bearing node (212).");
-        Assert.IsFalse(output.Contains("only means dying slower"), "The steady swim must not touch the drowning branches.");
+        Assert.IsFalse(output.Contains("You don't decide to let the air go."), "The steady swim must not touch the drowning node.");
     }
 
     /// <summary>
-    /// The other way to survive the swim: bank air early, then spend it in one push. Starts at
-    /// node 12 so the apnea puzzle can be covered without replaying the Surge and the Fight.
+    /// The second stroke decides too. Pacing the swim and then sprinting for the air is the
+    /// source's own swim ("Diede un'ultima bracciata, ormai non doveva mancare molto"): he drowns
+    /// within sight of it and Theo brings him back. Starts at node 12 so the apnea puzzle can be
+    /// covered without replaying the Surge and the Fight.
     /// </summary>
     [TestMethod]
     [Timeout(120000)]
-    public void ApneaSwim_SteadyThenHard_StillSurfaces()
+    public void ApneaSwim_SteadyThenHard_DrownsWithinSightOfTheAir()
     {
         GameEngine engine = BuildScopedEngine(19);
         SetCurrentChapter(engine, 19);
@@ -148,7 +154,42 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ChooseAsync(idx, "Long, steady strokes. Pace yourself.");     // node 12 -> node 1201
             idx = await ChooseAsync(idx, "The curve's close. Push harder now.", ConsoleKey.DownArrow); // node 1201 -> node 1212
-            idx = await ContinueAsync(idx);                                          // node 1212 -> node 1220
+            idx = await ContinueAsync(idx);                                          // node 1212 -> node 13
+            idx = await ContinueAsync(idx);                                          // node 13 -> node 14
+            idx = await ContinueAsync(idx);                                          // node 14: childid line -> node 15
+
+            await WaitForOutputIndexAsync("You make for the portal at the top of the tunnel", idx);
+        });
+
+        RunWalkToUnansweredPrompt(engine, script, startNodeId: 12);
+
+        string output = Terminal.GetOutput();
+        int lastStroke = output.IndexOf("You give one last stroke.", StringComparison.Ordinal);
+        int airGoes = output.IndexOf("You don't decide to let the air go.", StringComparison.Ordinal);
+        Assert.IsTrue(lastStroke >= 0 && lastStroke < airGoes, "Node 1212's last stroke runs into the drowning at node 13.");
+        Assert.IsTrue(output.Contains("If I'm alive, it's because of you."), "Theo brings him back at node 14.");
+        Assert.IsFalse(output.Contains("You haul yourself past the last of the rising rock"),
+            "The clean-exit node must not play on a drowning run.");
+    }
+
+    /// <summary>
+    /// And the other way round: a swimmer who went off too hard can still save himself by easing
+    /// off, so the second menu after a hard start is no longer a choice between two drownings.
+    /// </summary>
+    [TestMethod]
+    [Timeout(120000)]
+    public void ApneaSwim_HardThenEaseOff_SurfacesWithNothingToSpare()
+    {
+        GameEngine engine = BuildScopedEngine(19);
+        SetCurrentChapter(engine, 19);
+
+        Task script = Task.Run(async () =>
+        {
+            int idx = 0;
+
+            idx = await ChooseAsync(idx, "Kick hard, straight for the light.", ConsoleKey.DownArrow); // node 12 -> node 1202
+            idx = await ChooseAsync(idx, "Try to ease off. Save what's left.");       // node 1202 -> node 1213
+            idx = await ContinueAsync(idx);                                          // node 1213 -> node 1220
             idx = await ContinueAsync(idx);                                          // node 1220 -> node 1221
             idx = await ContinueAsync(idx);                                          // node 1221 -> node 15
 
@@ -158,16 +199,15 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         RunWalkToUnansweredPrompt(engine, script, startNodeId: 12);
 
         string output = Terminal.GetOutput();
-        Assert.IsTrue(output.Contains("the reserve you banked"), "Should take node 1212, the banked-then-spent branch.");
-        Assert.IsTrue(output.Contains("entirely, gloriously alive"), "Should surface clean at node 1220.");
-        Assert.IsFalse(output.Contains("Theo resuscitates") || output.Contains("If I'm alive, it's because of you"),
+        Assert.IsTrue(output.Contains("You force your arms to slow"), "Should take node 1213, the eased-off branch.");
+        Assert.IsTrue(output.Contains("You haul yourself past the last of the rising rock"), "Should surface at node 1220.");
+        Assert.IsFalse(output.Contains("If I'm alive, it's because of you"),
             "Surviving the swim must skip the drowning node entirely.");
     }
 
     /// <summary>
-    /// Both hard-first branches drown, and drowning is not a Game Over: Theo brings him back and
-    /// the chapter goes on through the same node 15. Walked here for node 1214; node 1213 is the
-    /// other half of the same fork and is asserted structurally below.
+    /// Sprinting all the way drowns short of the curve, and drowning is not a Game Over: Theo
+    /// brings him back and the chapter goes on through the same node 15.
     /// </summary>
     [TestMethod]
     [Timeout(120000)]
@@ -195,7 +235,7 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("your lungs stop"), "Should take node 1214, the all-out branch.");
         Assert.IsTrue(output.Contains("If I'm alive, it's because of you."), "Drowning must be survivable: Theo brings him back at node 14.");
         Assert.IsFalse(output.Contains("GAME OVER"), "The apnea swim is a branch, not a death.");
-        Assert.IsFalse(output.Contains("entirely, gloriously alive"), "The clean-exit node must not play on a drowning run.");
+        Assert.IsFalse(output.Contains("You haul yourself past the last of the rising rock"), "The clean-exit node must not play on a drowning run.");
         Assert.IsTrue(output.Contains("You don't decide to let the air go."), "Node 13 should open on the loss of air.");
         Assert.IsFalse(output.Contains("Long strokes") || output.Contains("the curve arriving, then past it"),
             "A run that sprinted and gave out short of the curve must not then be told it paced itself past the curve.");
@@ -284,11 +324,14 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         ChapterStructureAssertions.AssertReferencesResolve(chapter);
         ChapterStructureAssertions.AssertChapterEndsAt(chapter, endsAtNodeId: 23);
 
-        // Two survive, two drown, and both drownings rejoin the story rather than ending it.
+        // Two survive, two drown, and both drownings rejoin the story rather than ending it. Each
+        // second menu has one arm of each kind, so neither is a choice between two same outcomes.
         Assert.AreEqual(1220, chapter.Nodes.Single(n => n.Id == 1211).ChildId);
-        Assert.AreEqual(1220, chapter.Nodes.Single(n => n.Id == 1212).ChildId);
-        Assert.AreEqual(13, chapter.Nodes.Single(n => n.Id == 1213).ChildId);
+        Assert.AreEqual(13, chapter.Nodes.Single(n => n.Id == 1212).ChildId);
+        Assert.AreEqual(1220, chapter.Nodes.Single(n => n.Id == 1213).ChildId);
         Assert.AreEqual(13, chapter.Nodes.Single(n => n.Id == 1214).ChildId);
+        Assert.IsFalse(chapter.Nodes.OfType<DialogueNode>().SelectMany(n => n.Dialogues).Any(d => d.Replies?.Count > 0),
+            "No Dialogue of c19 asks the player for a reply: node 22's two both led to the same line.");
         Assert.IsFalse(chapter.Nodes.Single(n => n.Id == 13).IsClosing, "Drowning here is a branch, not a Game Over.");
 
         Assert.IsFalse(chapter.Nodes.Any(n => n is ActionNode),
