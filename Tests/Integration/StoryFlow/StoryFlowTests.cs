@@ -282,8 +282,8 @@ public class StoryFlowTests
     /// <summary>
     /// Every chapter from c11 on ends in exactly one place. Game-over nodes are excluded - an
     /// isclosing Story node returns to the menu instead of starting the next chapter - but as of
-    /// issue 21 no chapter uses one: c18's drowning (node 181) became a survivable near-drowning
-    /// that routes back into node 18, so node 19 is now c18's only islast node.
+    /// issue 21 no chapter uses one: c18's drowning (nodes 18 and 181) was first made survivable and then
+    /// cut altogether, the source sinking the ship with everyone below deck, so node 19 is c18's only islast node.
     /// c1-c10 are canon and are not held to this: c1 deliberately ends on either node 7 or node 8
     /// depending on where the player was standing when the voice called.
     /// </summary>
