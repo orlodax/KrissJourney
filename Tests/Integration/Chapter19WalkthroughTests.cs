@@ -11,7 +11,7 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 namespace KrissJourney.Tests.Integration;
 
 /// <summary>
-/// Drives c19 ("THE SEA MUTANTS"), substantially rewritten by this batch, through a real
+/// Drives c19 ("THE UNDERWATER MUTANTS"), substantially rewritten by this batch, through a real
 /// <see cref="GameEngine"/>/TerminalMock pair on the <see cref="ChapterWalkthroughTestBase"/>
 /// harness. It is the heaviest chapter in the back half to walk: it carries a Surge (the
 /// door-punch at node 5, a random 11-glyph row), a Fight (the grotto at node 19), the apnea

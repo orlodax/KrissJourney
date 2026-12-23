@@ -137,7 +137,7 @@
         "penalty": 10,
         "startingrage": 100,
         "maxrage": 100,
-        "successmessage": "It happens in an instant.# Without realizing what you are doing,\nyou begin to scream, and your hand snaps forward\nas if it were your sword,\nstruck the door with all the force of desperation.##\n\nA detonation fills the room.###\n\nYou open your eyes.# The door is against the opposite wall,\nand two guards are pinned beneath it, motionless.\nThe metal is twisted at the exact point where your fist connected.##\n\nYour head swims. Colored lights streak past your vision.\nYour hand is bleeding, but after a moment you can move it.##\n\nYou stand perfectly still, trying to understand what just happened,\nand cannot, and then the others push past you\nand take the guards' weapons from the floor.##",
+        "successmessage": "It happens in an instant.# Without realizing what you are doing,\nyou begin to scream, and your hand snaps forward\nas if it were your sword,\nand strikes the door with all the force of desperation.##\n\nA detonation fills the room.###\n\nYou open your eyes.# The door is against the opposite wall,\nand two guards are pinned beneath it, motionless.\nThe metal is twisted at the exact point where your fist connected.##\n\nYour head swims. Colored lights streak past your vision.\nYour hand is bleeding, but after a moment you can move it.##\n\nYou stand perfectly still, trying to understand what just happened,\nand cannot, and then the others push past you\nand take the guards' weapons from the floor.##",
         "failuremessage": "The rage slips through your fingers before it becomes anything.#\nThe door does not move.##\n\nEfeliah's pain flares again behind your eyes, and you grit your teeth,\nand try once more."
       }
     },
@@ -391,7 +391,7 @@
           "actor": "Efeliah",
           "precomment": "Efeliah nods.",
           "line": "I'll be the link between both groups.",
-          "comment": "She turns and runs left, with Corolla and you behind her.",
+          "comment": "She dashes into the left corridor, together with Corolla and you.",
           "childid": 17
         }
       ]
@@ -400,14 +400,14 @@
       "id": 17,
       "type": "Story",
       "recap": "the grotto with their ship being dismantled - the technician calls reinforcements and shoots",
-      "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\nyour ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says,\nreading it the same moment you do.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# The technician\nthat calls reinforcements also shoots at you with something like a harpoon gun.##",
+      "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\nyour ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says,\nreading it the same moment you do.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# You look up again:\nwhat must be a technician also knows how to shoot at you,\nwith something like a harpoon gun.##",
       "childid": 18
     },
     {
       "id": 18,
       "type": "Story",
       "recap": "minisub dock found - Corolla clears it",
-      "text": "A side corridor, low and curved, takes you away from the harpoon darts.\nAt its end, an open door: and inside, a dock.##\n\nSeveral minisubs rest in their berths,\nlow and sleek and entirely alien in design,\nbut real, and floating, and connected to the surface\nby water that glints faintly far above.##\n\n$c<<Our ticket to the surface.>>$C##\n\nTwo mutants emerge from behind a row of storage racks,\nreaching for their own prods.#\nThey do not get the chance.# Corolla is already on them,\nand within moments both are on the floor, and their weapons in her hands.\nShe assesses the two new prods with the air of someone\ncalculating how to operate four of a thing simultaneously.\nShe appears to conclude she can.##\n\n$R\"We need Theo and Smiurl.\"$C##\n\nYou double back toward the ship-grotto,\ncautious around the mouth of the dock entrance.\nThe technician in his booth has vanished.##\n\n$g\"They're coming!\"$C##\n\nA mass of mutants pours into the grotto from the same corridor\nyou used. And from the upper walkways, more.##",
+      "text": "A side corridor, low and curved, takes you away from the harpoon darts.\nAt its end, an open door: and inside, a dock.##\n\nSeveral minisubs rest in their berths,\nlow and sleek and entirely alien in design,\nbut real, and floating.##\n\n$c<<Our ticket to the surface.>>$C##\n\nTwo mutants emerge from behind a row of storage racks,\nreaching for their own prods.#\nThey do not get the chance.# Corolla is already on them,\nand within moments both are on the floor, and their weapons in her hands.\nShe assesses the two new prods with the air of someone\ncalculating how to operate four of a thing simultaneously.\nShe appears to conclude she can.##\n\n$R\"We need Theo and Smiurl.\"$C##\n\nYou double back toward the ship-grotto,\ncautious around the mouth of the dock entrance.\nThe technician in its booth has vanished.##\n\n$g\"They're coming!\"$C##\n\nA mass of mutants pours into the grotto from the same corridor\nyou used. And from the upper walkways, more.##",
       "childid": 19
     },
     {
@@ -452,7 +452,7 @@
         {
           "actor": "Kriss",
           "line": "Can't be that complicated.",
-          "comment": "You murmur, almost to yourself, more to reassure yourself than the others.##\n\nYou study the central lever: it can slide vertically.\nYou lower it a few millimeters.##\n\nThe minisub tilts, then begins to descend slowly toward the dock water.",
+          "comment": "You murmur, almost to yourself, more to reassure yourself than the others.##\n\nYou study the central lever: it can slide vertically.\nYou lower it a few millimeters.##\n\nThe minisub begins, slowly, to submerge.",
           "break": true
         },
         {
@@ -647,7 +647,7 @@
       "id": 23,
       "type": "Story",
       "recap": "closing reflection - 'those mutants are no less human than us'",
-      "text": "$c\"Those mutants...# they are no less human than we are,\"$C# you say at last, grimly.##\n\nNobody answers.# Nobody has the courage to add anything.##\n\nThe minisub runs south, its motors quieter now,\nand ahead of you, the sea.##",
+      "text": "$c\"Those mutants...# they are no less human than we are,\"$C# you say at last, grimly.##\n\nNobody answers.# Nobody has the courage to add anything.##\n\nThe minisub runs south, and ahead of you, the sea.##",
       "islast": true
     }
   ]
