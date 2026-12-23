@@ -72,12 +72,15 @@
         },
         {
           "actor": "Efeliah",
+          "precomment": "Efeliah answers too, not aloud but in your mind, from somewhere out of sight.",
           "line": "I was already unconscious, and my mind recorded it anyway.#\nA pulse of psychic energy, enormous.# I think you shorted the shield out.",
+          "istelepathy": true,
           "comment": "\nA pause, and then, quieter:"
         },
         {
           "actor": "Efeliah",
-          "line": "I do not think it was enough to destroy it."
+          "line": "I do not think it was enough to destroy it.",
+          "istelepathy": true
         },
         {
           "actor": "Corolla",
