@@ -6,18 +6,18 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header - waking in the dark, the mutilation of losing her, the fire, dragging clear",
-      "text": "-------------------------------\n|          CHAPTER 24          |\n-------------------------------\n\n\n$CYour head is splitting.##\n\nHundreds of lights dance behind your eyes and a strong pins-and-needles\npervades everything.# You are shaking, in the dark.#\nBefore you are even fully conscious, before the pain makes sense,\nyour first thought is of Saberinne.##\n\nYou feel mutilated.# Your mind has closed back in on itself,\nalone, without the sustaining presence of hers,\nwithout any awareness beyond your own body.#\nIt is worse than going suddenly blind and deaf at once.##\n\nYou groan at the mental pain, which is louder than the physical.#\nYou spend long minutes writhing on the ground,\nlosing consciousness more than once.##\n\nThen the smell of smoke cuts through everything and brings you back:\na tree a few meters away is on fire.# You roll over, and see it,\nand drag yourself clear, coughing.# You crawl through the mud\nunder the relentless rain, struggling to breathe,\nuntil the darkness takes you again, one more time.##\n\n$W----$C##\n\nThe ceiling is white.# A different white from Saberinne's hall,\nhospital white, fluorescent, uniform, smelling of disinfectant,\nwith a monitor beeping at measured, reassuring intervals.##\n\nYou must have been brought here.# And then you hear her voice.",
+      "text": "-------------------------------\n|          CHAPTER 24          |\n-------------------------------\n\n\n$CYour head is splitting.##\n\nHundreds of lights dance behind your eyes and a strong pins-and-needles\npervades everything.# You are shaking, in the dark.#\nBefore you are even fully conscious, before the pain makes sense,\nyour first thought is of Saberinne.##\n\nYou feel mutilated.# Your mind has closed back in on itself,\nalone, without the sustaining presence of hers,\nwithout any awareness beyond your own body.#\nIt is worse than going suddenly blind and deaf at once.##\n\nYou groan at the mental pain, which is louder than the physical.#\nYou spend long minutes writhing on the ground,\nlosing consciousness more than once.##\n\nThen the smell of smoke cuts through everything and brings you back:\na tree a few meters away is on fire.# You roll over, and see it,\nand drag yourself clear, coughing.# You crawl through the mud\nunder the relentless rain, struggling to breathe,\nuntil the darkness takes you again, one more time.",
       "childid": 2
     },
     {
       "id": 2,
       "type": "Dialogue",
-      "recap": "hospital - the lie to spare her [DECISION: reply, tell the truth or spare her, converges] - the storm interrupted - the smile that means his humour is back",
+      "recap": "the mother's voice, the hospital bed - the lie to spare her [DECISION: reply, tell the truth or spare her, converges] - the storm interrupted - the smile that means his humour is back",
       "dialogues": [
         {
           "actor": "Person",
-          "precomment": "Your mother is looking at you from beside the bed, her face open with fear.",
           "line": "Oh my God, Kriss, how are you?",
+          "comment": "Your mother is looking at you, worried.##\n\nYou are in a hospital bed.# They must have brought you to the emergency room.",
           "replies": [
             {
               "line": "Tell her the truth.",
