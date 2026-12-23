@@ -311,13 +311,8 @@
         },
         {
           "linename": "helped",
-          "actor": "Corolla",
-          "line": "No.",
-          "comment": ""
-        },
-        {
           "actor": "Theo",
-          "line": "We helped you because it was right.",
+          "line": "No.# We helped you because it was right.",
           "comment": "He says it from across the fire, his voice unchanged."
         },
         {
