@@ -172,6 +172,9 @@ public class Chapter16WalkthroughTests
             "The camp by the trees exists because the town could not be reached before sunset (source ch. XVI).");
         Assert.IsTrue(output.Contains("part of the planet"), "Should have reached node 14's hilltop beat.");
         Assert.IsTrue(output.Contains("There must be."), "Should have reached node 15's closing line.");
+        Assert.IsFalse(output.Contains("I have a bad feeling about this."),
+            "Smiurl's bad feeling belongs to the next morning (source ch. XVI, c17 node 1), where it is Kriss's thought; "
+            + "said aloud here it would make c17's \"Smiurl has already implied this\" false.");
         Assert.IsTrue(output.Contains("Then, at last, dawn comes."), "Should have flowed all the way to node 16's closing beat.");
     }
 
