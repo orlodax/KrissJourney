@@ -29,10 +29,6 @@
             {
               "line": "\"And once we are inside? Give me the route.\"",
               "nextline": "service"
-            },
-            {
-              "line": "\"Where do we go, exactly, once we are through that door?\"",
-              "nextline": "service"
             }
           ]
         },
