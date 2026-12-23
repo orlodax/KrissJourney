@@ -208,8 +208,8 @@
     {
       "id": 90,
       "type": "Story",
-      "recap": "Kriss sits in seat one and connects to the Projector; Efeliah's safety promise restored here",
-      "text": "You don't know why you do it.##\n\nOr rather, you know why.# Something has been pulling at you since the moment\nyou stepped into this room, a feeling like an obligation,#\nor a memory you cannot quite reach.# Your heart is beating way too fast.##\n\n$c<<Whatever this is, I don't think it's my idea.>>$C##\n\nYou sit down in seat one.# You take the sphere in your left hand,\nthe cylinder in your right.##\n\n$g<<If you have any difficulty,>>$C# Efeliah's voice arrives in your mind,# steady,#\n$g<<I will connect from the secondary terminal, and pull you to safety.>>$C##\n\nYou do not ask yourself how she can promise a thing like that.#\nYou close your hand around the two metal shapes,# and before you can think twice about it,\nthe arm descends and the light strikes you between the eyes.##\n\nYou no longer have a body.##",
+      "recap": "Kriss sits in seat one and connects to the Projector; Efeliah's safety promise spoken aloud, as in the source",
+      "text": "You don't know why you do it.##\n\nOr rather, you know why.# Something has been pulling at you since the moment\nyou stepped into this room, a feeling like an obligation,#\nor a memory you cannot quite reach.# Your heart is beating way too fast.##\n\n$c<<Whatever this is, I don't think it's my idea.>>$C##\n\nYou sit down in seat one.# You take the sphere in your left hand,\nthe cylinder in your right.##\n\n$g\"If you have any difficulty,\"$C# Efeliah says,#\n$g\"I will connect from the secondary terminal, and pull you to 'safety'.\"$C##\n\nYou do not ask yourself how she can promise a thing like that.#\nYou close your hand around the two metal shapes,# and before you can think twice about it,\nthe arm descends and the light strikes you between the eyes.##\n\nYou no longer have a body.##",
       "childid": 900
     },
     {
