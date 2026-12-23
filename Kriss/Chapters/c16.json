@@ -158,7 +158,7 @@
       "id": 20,
       "type": "Story",
       "recap": "Theo's odd line, watched all afternoon",
-      "text": "You look at Efeliah.# She looks back at you, stricken in her quiet way.#\nYou look at Theo.##\n\n$B\"Come.# It'll be dark in a few hours.\"$C##\n\n$c\"But...?\"$C# you start.##\n\n$B\"Don't worry about her\"$C# he answers, in a tone that is somehow not quite his own.##\n\nYou walk.# For the rest of the day you do not see Corolla again, and more than\nonce you catch what looks like movement on the canyon walls to either side,\na shape, a shift of shadow, and turn to find only bare rock.#\nSmiurl does not make a single sound.##\n\nBy sunset there is still no sign of her,\nand her absence weighs on all of you.",
+      "text": "You look at Efeliah.# She looks back at you, stricken in her quiet way.#\nYou look at Theo.# He does not look back.# He is looking at the ground.##\n\n$B\"Come.# It'll be dark in a few hours.\"$C##\n\n$c\"And Corolla?\"$C# you ask.##\n\n$B\"Don't worry about her\"$C# he answers, in a tone that is somehow not quite his own.##\n\nYou walk.# For the rest of the day you do not see Corolla again, and more than\nonce you catch what looks like movement on the canyon walls to either side,\na shape, a shift of shadow, and turn to find only bare rock.#\nSmiurl does not make a single sound.##\n\nBy sunset there is still no sign of her,\nand her absence weighs on all of you.",
       "childid": 8
     },
     {
