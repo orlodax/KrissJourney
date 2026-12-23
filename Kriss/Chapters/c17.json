@@ -492,7 +492,7 @@
           }
         ],
         "victorymessage": "$CIt goes down hard and does not get up,#\nand behind it the hatch is already lifting again.#\nCorolla and Smiurl are still at the opening,\ndriving back whatever tries to come through.##\n\n$g<<Below you,# on the sea.>>$C# Efeliah's voice again, in all your minds.##\n\nYou lean out over the seaward railing, above the drop.# Right beneath you,\npartly hidden by the rock, lies the ship you glimpsed on the way up, still now,\nits sails immense and faintly luminous,\nthe largest of them tilted up toward the sun like a ramp.##\n\nWithout quite knowing why, you begin to back away, slowly, across the roof,\nuntil you are standing at Corolla's side.# Then two strides.# Your foot on the railing.#\nYou go off the edge of the lighthouse into the void,# without a sound.",
-        "defeatmessage": "$CYour arm gives a half-second before the rest of you does, and the last thing\nyou properly register is Corolla's voice, and then nothing at all.$d##\n\n\n-- GAME OVER --#\n\n\n$DThe universe just watched you lose a knife fight to a thousand-year-old dwarf.\nIt is not impressed.# Try again.",
+        "defeatmessage": "$CYour arm gives a half-second before the rest of you does, and the last thing\nyou properly register is Corolla's voice, and then nothing at all.##",
         "qtecycles": 3,
         "qtelength": 6,
         "qtespeedfactor": 1.3,
