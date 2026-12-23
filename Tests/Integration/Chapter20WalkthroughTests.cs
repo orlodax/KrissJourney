@@ -25,7 +25,7 @@ namespace KrissJourney.Tests.Integration;
 ///
 /// They cannot between them cover the chapter, because the forest crossing is a 2x2 grid rather
 /// than a fork: junction 1 routes to a different copy of junction 2 (105 clean, 115 adrift), and
-/// the four leaves land on three arrival tiers. Those two walks are the outer diagonal - nothing
+/// the four leaves land on three arrival tiers (late afternoon as in the novel, dusk, last light). Those two walks are the outer diagonal - nothing
 /// wrong, and everything wrong - so the two mixed walks below take the middle, which is the only
 /// way nodes 107, 109, 116, 118 and the shared late-afternoon arrival 112 are ever seen.
 /// </summary>
@@ -34,7 +34,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
 {
     [TestMethod]
     [Timeout(120000)]
-    public void CarriedFlagsAndCleanCrossing_ReachesTheMonolithWithTheAfternoonToSpare()
+    public void CarriedFlagsAndCleanCrossing_ReachesTheMonolithLateInTheAfternoon()
     {
         GameEngine engine = BuildScopedEngine(20);
         SetCurrentChapter(engine, 20);
@@ -101,8 +101,13 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("a few trees aren't"), "Should speak the confident answer at node 9.");
         Assert.IsTrue(output.Contains("it's the right ground"),
             "Two climbs should reach node 106, the on-track branch.");
-        Assert.IsTrue(output.Contains("with hours of good light still ahead of you"),
-            "The clean crossing should arrive mid-afternoon (node 110).");
+        Assert.IsTrue(output.Contains("Every so often Smiurl has to climb a tree taller than the others"),
+            "Node 10 should carry the novel's routine: Smiurl climbs now and then, before any junction.");
+        Assert.IsTrue(output.Contains("late in the afternoon, with the light still good"),
+            "The clean crossing is the novel's own arrival: late afternoon (node 110).");
+        Assert.IsFalse(output.Contains("hours of good light"),
+            "No tier may arrive with hours of light to spare: node 12, node 13 and c21 all say the day is gone.");
+        Assert.IsTrue(output.Contains("took the whole day"), "Node 12's look back must agree with every arrival tier.");
         Assert.IsTrue(output.Contains("after a short walk you decide to go to sleep"),
             "Node 9 should end the night the way the novel does: a kicked stone, a short walk, bed.");
         Assert.IsTrue(output.Contains("You break camp at dawn"), "Node 9 should hand straight on to node 10.");
@@ -120,13 +125,13 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsFalse(output.Contains("The trees took more of the day than they ever needed to"),
             "Node 12's ragged stock-taking belongs to a crossing that went wrong.");
         Assert.IsFalse(output.Contains("You've walked in a slow, complete circle"), "Never the full circle on this walk (node 117).");
-        Assert.IsFalse(output.Contains("the light is already turning gold and low"), "Never the dusk arrival on this walk (node 111).");
-        Assert.IsFalse(output.Contains("the light already going long and yellow"), "Nor the late-afternoon one (node 112).");
+        Assert.IsFalse(output.Contains("the sun is nearly down"), "Never the last-light arrival on this walk (node 111).");
+        Assert.IsFalse(output.Contains("rocky hilltop at dusk"), "Nor the dusk one (node 112).");
     }
 
     [TestMethod]
     [Timeout(120000)]
-    public void NoFlagsAndLostTwice_TakesEveryOtherBranchAndArrivesAtDusk()
+    public void NoFlagsAndLostTwice_TakesEveryOtherBranchAndArrivesOnTheLastLight()
     {
         GameEngine engine = BuildScopedEngine(20);
         SetCurrentChapter(engine, 20);
@@ -161,7 +166,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 10 -> node 101
 
-            idx = await ChooseAsync(idx, "Keep pushing forward and trust your bearings.", ConsoleKey.DownArrow); // node 101 -> node 103
+            idx = await ChooseAsync(idx, "Keep going a while longer before he climbs again.", ConsoleKey.DownArrow); // node 101 -> node 103
             idx = await ContinueAsync(idx);                                          // node 103 -> node 115, junction 2's adrift copy
 
             idx = await ChooseAsync(idx, "Keep moving; there's no time to keep stopping.", ConsoleKey.DownArrow); // node 115 -> node 117
@@ -188,20 +193,24 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("You spend a while trying to guess which of the sounds"), "Should take node 82 this time.");
         Assert.IsTrue(output.Contains("I'm not thrilled about it, if I'm honest"), "Should speak the reluctant answer at node 9.");
         Assert.IsTrue(output.Contains("You've walked in a slow, complete circle"), "Guessing twice should reach node 117.");
-        Assert.IsTrue(output.Contains("the light is already turning gold and low"),
-            "Only the doubly-lost crossing arrives at dusk, and it gets there through node 119 (node 111).");
+        Assert.IsTrue(output.Contains("the sun is nearly down, and under the branches behind"),
+            "Only the doubly-turned crossing arrives on the last light, and it gets there through node 119 (node 111).");
         Assert.IsTrue(output.Contains("after a short walk you decide to go to sleep"),
             "The reluctant arm ends the night the same way and reaches node 10.");
         Assert.IsTrue(output.Contains("The trees took more of the day than they ever needed to"),
-            "Two wrong turns bank forestLost, so node 12's stock-taking should play its ragged answer.");
+            "Two turnings bank forestLost, so node 12's stock-taking should play its ragged answer.");
+        Assert.IsTrue(output.Contains("The forest turned you around, and that is"),
+            "The ragged answer must put the lost hours on the forest, as the novel's zigzag does.");
+        Assert.IsFalse(output.Contains("whose bearings did it"),
+            "The novel has no error to blame on Kriss: node 12 must not invent one.");
         Assert.IsTrue(output.Contains("I can never repay what I already owe"), "Should frame the offer as a debt at node 15.");
 
         Assert.IsFalse(output.Contains("This laser rifle isn't just an honorific"), "The rifle payoff must stay behind its flag.");
         Assert.IsFalse(output.Contains("We came through that clean."),
             "Node 12's clean refusal belongs to a crossing that went right.");
         Assert.IsFalse(output.Contains("You keep forgetting the one you spent chasing the wrong"), "The day-count payoff must stay behind its flag.");
-        Assert.IsFalse(output.Contains("with hours of good light still ahead of you"), "Never the on-time arrival on this walk.");
-        Assert.IsFalse(output.Contains("the light already going long and yellow"), "Nor the late-afternoon one (node 112).");
+        Assert.IsFalse(output.Contains("late in the afternoon, with the light still good"), "Never the late-afternoon arrival on this walk (node 110).");
+        Assert.IsFalse(output.Contains("rocky hilltop at dusk"), "Nor the dusk one (node 112).");
     }
 
     /// <summary>
@@ -212,7 +221,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
     /// </summary>
     [TestMethod]
     [Timeout(60000)]
-    public void ClimbedThenGuessed_LosesTheAfternoonAtTheSecondJunctionAndArrivesLate()
+    public void ClimbedThenWentOn_IsTurnedAtTheSecondJunctionAndArrivesAtDusk()
     {
         GameEngine engine = BuildScopedEngine(20);
         SetCurrentChapter(engine, 20);
@@ -238,11 +247,11 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("comes back down a minute later utterly certain"), "Junction 1 was climbed, so node 102 confirms the bearing.");
         Assert.IsTrue(output.Contains("the forest quietly takes back"), "Guessing at junction 2 should reach node 107.");
         Assert.IsTrue(output.Contains("how much of the morning went on ground you never"), "Node 109 is the clearing that follows it.");
-        Assert.IsTrue(output.Contains("the light already going long and yellow"),
-            "One mistake, wherever it was made, arrives late afternoon at node 112.");
+        Assert.IsTrue(output.Contains("rocky hilltop at dusk"),
+            "One turning, wherever it happened, arrives at dusk at node 112.");
 
-        Assert.IsFalse(output.Contains("with hours of good light still ahead of you"), "Not the clean arrival: a junction was guessed.");
-        Assert.IsFalse(output.Contains("the light is already turning gold and low"), "Not dusk either: only one junction was guessed.");
+        Assert.IsFalse(output.Contains("late in the afternoon, with the light still good"), "Not the clean arrival: the forest turned you once.");
+        Assert.IsFalse(output.Contains("the sun is nearly down"), "Not the last-light arrival either: only one junction went wrong.");
         Assert.IsFalse(output.Contains("You've walked in a slow, complete circle"), "The full circle needs both guesses.");
     }
 
@@ -263,7 +272,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         {
             int idx = 0;
 
-            idx = await ChooseAsync(idx, "Keep pushing forward and trust your bearings.", ConsoleKey.DownArrow); // node 101 -> node 103
+            idx = await ChooseAsync(idx, "Keep going a while longer before he climbs again.", ConsoleKey.DownArrow); // node 101 -> node 103
             idx = await ContinueAsync(idx);                                          // node 103 -> node 115
 
             idx = await ChooseAsync(idx, "Send Smiurl up once more to fix the bearing."); // node 115 -> node 116
@@ -283,12 +292,12 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             "Junction 1's guess should have banked forestLost on the way through, and nothing at 115 takes it back.");
 
         string output = Terminal.GetOutput();
-        Assert.IsTrue(output.Contains("sense that a particular root or fallen log has already gone by"),
-            "Guessing at junction 1 should play node 103, the walk on instinct.");
+        Assert.IsTrue(output.Contains("uncomfortable sense that a particular root or fallen log"),
+            "Going on at junction 1 should play node 103, where the forest does the bending.");
         Assert.IsTrue(output.Contains("he tells it to you straight"), "Climbing at 115 should reach node 116, the late correction.");
         Assert.IsTrue(output.Contains("just as certain the certainty"), "Node 118 is the clearing that follows it.");
-        Assert.IsTrue(output.Contains("the light already going long and yellow"),
-            "Both single-mistake branches converge on node 112's late-afternoon arrival.");
+        Assert.IsTrue(output.Contains("rocky hilltop at dusk"),
+            "Both single-turning branches converge on node 112's dusk arrival.");
 
         Assert.IsFalse(output.Contains("comes back down a minute later utterly certain"), "Node 102 belongs to the other junction-1 branch.");
         Assert.IsFalse(output.Contains("it's the right ground"), "Node 106 is junction 2's clean copy, which this walk never reaches.");
@@ -343,10 +352,10 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
 
         foreach ((int leaf, int clearing, int arrival) in new[]
         {
-            (106, 108, 110), // no mistakes    -> mid-afternoon
-            (107, 109, 112), // guessed at 105 -> late afternoon
-            (116, 118, 112), // guessed at 101 -> late afternoon, the same tier
-            (117, 119, 111), // guessed twice  -> dusk
+            (106, 108, 110), // both climbs     -> late afternoon, the novel's arrival
+            (107, 109, 112), // went on at 105  -> dusk
+            (116, 118, 112), // went on at 101  -> dusk, the same tier
+            (117, 119, 111), // went on twice   -> last light, dark under the trees
         })
         {
             Assert.AreEqual(clearing, chapter.Nodes.Single(n => n.Id == leaf).ChildId, $"Leaf {leaf} should lead to clearing {clearing}.");

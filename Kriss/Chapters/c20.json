@@ -310,21 +310,21 @@
       "id": 10,
       "type": "Story",
       "recap": "dawn, breaking camp, heading into the forest",
-      "text": "$CYou break camp at dawn and start toward the hills to the south, and\nwithin the first hour you understand exactly what Corolla meant.##\n\nVines, low branches, fallen trunks and thick undergrowth close off\nyour view after no more than two meters in any direction, and the\nforest turns into a maze of green that gives up nothing for free.",
+      "text": "$CYou break camp at dawn and start toward the hills to the south, and\nwithin the first hour you understand exactly what Corolla meant.##\n\nVines, low branches, fallen trunks and thick undergrowth close off\nyour view after no more than two meters in any direction, and the\nforest turns into a maze of green that gives up nothing for free.##\n\nEvery so often Smiurl has to climb a tree taller than the others\nto check the direction.",
       "childid": 101
     },
     {
       "id": 101,
       "type": "Choice",
-      "recap": "FOREST CROSSING PUZZLE - junction 1 of 2: climb costs nothing but time, guessing costs the afternoon by routing you to the adrift copy of junction 2 (115)",
-      "text": "There is no way to tell if you're still heading the right way, and\nthe trees are too dense at ground level to check anything by eye.",
+      "recap": "FOREST CROSSING - junction 1 of 2: Smiurl climbs now and then as in the source; sending him up now costs nothing but time, going on a while longer lets the forest turn you (routes to 115, the adrift copy of junction 2)",
+      "text": "The last tree Smiurl climbed is some way behind you now.# From the\nground there is no way to tell if you're still heading the right\nway: the trees are too dense to check anything by eye.",
       "choices": [
         {
           "desc": "Send Smiurl scrambling up the tallest tree in reach.",
           "childid": 102
         },
         {
-          "desc": "Keep pushing forward and trust your bearings.",
+          "desc": "Keep going a while longer before he climbs again.",
           "childid": 103,
           "effect": {
             "gainitem": "forestLost"
@@ -342,8 +342,8 @@
     {
       "id": 103,
       "type": "Story",
-      "recap": "junction 1 - guessed, forestLost gained on the choice; routes to 115, the adrift copy of junction 2, so the mistake cannot be undone for free",
-      "text": "Nobody feels like stopping to climb anything yet, so you keep\nwalking on instinct, choosing whichever gap in the undergrowth\nlooks most like a path.# More than once you have the uncomfortable\nsense that a particular root or fallen log has already gone by\nonce before.",
+      "recap": "junction 1 - went on without a climb, forestLost gained on the choice; routes to 115, the adrift copy of junction 2: the forest, not anyone's error, does the turning",
+      "text": "You keep walking, through whichever gap in the undergrowth the\nforest leaves open.# It bends you left around a fallen trunk and\nright around a wall of vines, and more than once you have the\nuncomfortable sense that a particular root or fallen log has\nalready gone by once before.",
       "childid": 115
     },
     {
@@ -376,7 +376,7 @@
       "id": 107,
       "type": "Story",
       "recap": "junction 1 climbed, junction 2 guessed - one mistake: you drift off a line you started the day certain of",
-      "text": "You push on without checking, and the forest quietly takes back\neverything Smiurl bought you this morning.# Nothing announces it.#\nThe ground simply stops agreeing with the line you thought you\nwere walking, and by the time anyone says so out loud there is no\ntelling how far off it has carried you.",
+      "text": "You push on, and the forest quietly takes back\neverything Smiurl bought you this morning.# Nothing announces it.#\nThe ground simply stops agreeing with the line you thought you\nwere walking, and by the time anyone says so out loud there is no\ntelling how far off it has carried you.",
       "childid": 109
     },
     {
@@ -396,29 +396,29 @@
     {
       "id": 110,
       "type": "Story",
-      "recap": "arrival, on time (mid-afternoon) - both climbs made",
-      "text": "You cross the last stretch of forest at a pace that feels almost\neasy after the morning, and reach the base of a rocky hill in the\nmid-afternoon, with hours of good light still ahead of you.",
+      "recap": "arrival, late afternoon as in the source - both climbs made",
+      "text": "You cross the last stretch of forest at a pace that feels almost\neasy after the morning, and come out onto the rocky top of the hill\nlate in the afternoon, with the light still good.",
       "childid": 12
     },
     {
       "id": 111,
       "type": "Story",
-      "recap": "arrival, dusk - both junctions guessed",
-      "text": "The rest of the crossing costs you the afternoon along with the\nmorning, and by the time the trees finally start to thin around a\nrocky hill, the light is already turning gold and low.# There will\nbe no time to waste once you're up there.",
+      "recap": "arrival, last light with the dark already under the trees - the forest turned you at both junctions",
+      "text": "The rest of the crossing costs you the afternoon along with the\nmorning, and by the time the trees finally start to thin around a\nrocky hilltop the sun is nearly down, and under the branches behind\nyou it is already dark.# There will be no time to waste once you're\nup there.",
       "childid": 12
     },
     {
       "id": 112,
       "type": "Story",
-      "recap": "arrival, late afternoon - exactly one junction guessed, whichever one it was",
-      "text": "The rest of the crossing costs you nothing you hadn't already\nspent, but the morning is not coming back, and the trees thin out\naround a rocky hill with the light already going long and yellow.#\nThere's enough of the day left to climb it, and not a great deal\nmore than that.",
+      "recap": "arrival, dusk - the forest turned you at exactly one junction, whichever one it was",
+      "text": "The rest of the crossing costs you nothing you hadn't already\nspent, but the morning is not coming back, and the trees thin out\naround a rocky hilltop at dusk, with the light already going long\nand yellow.# There's enough of the day left to climb the rock, and\nnot a great deal more than that.",
       "childid": 12
     },
     {
       "id": 115,
       "type": "Choice",
       "recap": "FOREST CROSSING PUZZLE - junction 2, reached having already guessed at junction 1; same two options as 105, worse ground under them",
-      "text": "The canopy opens for a moment overhead, just enough to catch the\nangle of the sun before it closes again.# Nobody can say how far\nthe morning's guessing has pulled you off the line, and this is\nyour last real chance before midday to find out.",
+      "text": "The canopy opens for a moment overhead, just enough to catch the\nangle of the sun before it closes again.# Nobody can say how far\nthe forest has pulled you off the line since dawn, and this is\nyour last real chance before midday to find out.",
       "choices": [
         {
           "desc": "Send Smiurl up once more to fix the bearing.",
@@ -434,14 +434,14 @@
       "id": 116,
       "type": "Story",
       "recap": "junction 1 guessed, junction 2 climbed - one mistake, recovered late",
-      "text": "Smiurl goes up, and takes longer coming back down than he should.#\nWhen he does, he tells it to you straight: you have drifted a good\nway west of where you meant to be, and everything walked since dawn\nwas bought at a poor rate.# You turn onto the right line at last,\nknowing exactly what it has cost to find it.",
+      "text": "Smiurl goes up, and takes longer coming back down than he should.#\nWhen he does, he tells it to you straight: the forest has carried\nyou a good way west of where you meant to be, and half of what you\nhave walked since dawn went sideways.# You turn onto the right line\nat last.",
       "childid": 118
     },
     {
       "id": 117,
       "type": "Story",
       "recap": "both junctions guessed - the full circle",
-      "text": "You push on without checking, and it costs you.# Sometime later,\nworking your way around a stand of fallen trunks, you all stop\ndead: they're the same trunks you climbed over an hour before.#\nYou've walked in a slow, complete circle, and none of you noticed.",
+      "text": "You push on, and the forest turns you without a sign.# Sometime later,\nworking your way around a stand of fallen trunks, you all stop\ndead: they're the same trunks you climbed over an hour before.#\nYou've walked in a slow, complete circle, and none of you noticed.",
       "childid": 119
     },
     {
@@ -455,7 +455,7 @@
       "id": 119,
       "type": "Story",
       "recap": "midday clearing - both junctions guessed, hopelessly lost",
-      "text": "By midday, exhausted and more than a little frustrated, you\nstumble into a small natural clearing and stop to eat, all too\naware of how much of the morning you've already burned going in\ncircles.# An hour later you push on, no more certain of the way\nthan you were before you stopped.",
+      "text": "By midday, exhausted and more than a little frustrated, you\nstumble into a small natural clearing and stop to eat, all too\naware of how much of the morning has already gone in circles.# An\nhour later you push on, no more certain of the way than you were\nbefore you stopped.",
       "childid": 111
     },
     {
@@ -473,7 +473,7 @@
             "up",
             "continue"
           ],
-          "answer": "You climb, glad for once of a climb that doesn't ask you to guess\nat anything, until you come out onto a kind of platform, wide and\nflat enough for all five of you to stand on without anyone risking\na fall.##\n\nWith your backs to the south, you look out over the sea and the\ndistance you actually covered on foot, a handful of kilometers that\ntook every hour of daylight you had, and privately agree it was no\nsmall thing to manage.# Then you turn around.",
+          "answer": "You climb, glad for once of a climb that doesn't ask you to guess\nat anything, until you come out onto a kind of platform, wide and\nflat enough for all five of you to stand on without anyone risking\na fall.##\n\nWith your backs to the south, you look out over the sea and the\ndistance you actually covered on foot, a handful of kilometers that\ntook the whole day, and privately agree it was no\nsmall thing to manage.# Then you turn around.",
           "childid": 13
         },
         {
@@ -496,9 +496,9 @@
               ],
               "condition": {
                 "item": "forestLost",
-                "refusal": "We came through that clean.# Nobody is limping, nobody is arguing\nabout the way, and there is still a good deal of daylight sitting\non that rock."
+                "refusal": "We came through that clean.# Nobody is limping, nobody is arguing\nabout the way, and there is still light on that rock."
               },
-              "answer": "You look back at the forest before you climb.# Everyone is\nscratched to the elbow, Smiurl has stopped complaining, which is\nconsiderably worse than the complaining, and Corolla keeps looking\nat the light on the rock and not saying out loud what she is\ncounting.##\n\nThe trees took more of the day than they ever needed to, and every\none of you knows precisely whose bearings did it."
+              "answer": "You look back at the forest before you climb.# Everyone is\nscratched to the elbow, Smiurl has stopped complaining, which is\nconsiderably worse than the complaining, and Corolla keeps looking\nat the light on the rock and not saying out loud what she is\ncounting.##\n\nThe trees took more of the day than they ever needed to.# Nobody\nblames anybody for it.# The forest turned you around, and that is\nall."
             }
           ]
         }
