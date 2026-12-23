@@ -426,7 +426,7 @@ public class Chapter14And15WalkthroughTests
         Assert.IsTrue(output.Contains("You've slept more than sixteen hours..."),
             "Node 21 should open on the sunset waking, which node 46 (the long sleep) hands it.");
         Assert.IsTrue(output.Contains("Math and Riff are there too, waiting for you."), "Should have reached node 22 (the atrium gathering).");
-        Assert.IsTrue(output.Contains("Something in the look he gives you"),
+        Assert.IsTrue(output.Contains("The look he gives you thanks you for it."),
             "Node 41 should play the callback tied to node 9 (the branch this walk took at node 8).");
         Assert.IsFalse(output.Contains("Tell him you hope the doubt you raised was misplaced."),
             "Node 24's node-10 choice should not be listed: this walk never visited node 10.");

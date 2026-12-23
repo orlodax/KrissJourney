@@ -16,7 +16,7 @@
       "dialogues": [
         {
           "actor": "Riff",
-          "precomment": "Running footsteps in the corridor outside, more than one pair, and then\nthe infirmary door bangs open.# Riff staggers in, followed by three of his fighters,\nall of them bloodied and out of breath, grinning with the bewildered relief\nof people who had stopped expecting to win.",
+          "precomment": "All of a sudden, Riff bursts in.",
           "line": "Hail to the saviors!"
         },
         {
@@ -46,7 +46,7 @@
         {
           "actor": "Riff",
           "line": "We've already sent a squad of our best after him.# He'll be brought here soon,#\nand justice will be done...",
-          "comment": "As he says the last of it, something darkens in him.#\nAn old resentment surfaces on his face.",
+          "comment": "As he says those last words, Riff darkens.#\nA wave of old resentment rises in his face.",
           "childid": 5
         }
       ]
@@ -124,7 +124,7 @@
           "actor": "Kriss",
           "precomment": "Not knowing what else to do, you shake her hand and repeat the formula.",
           "line": "Friends.# For life.",
-          "comment": "\nYou don't know what kind of greeting, ritual, or common phrase it is, exactly.#\nBut it carries itself like something that matters.",
+          "comment": "\nYou don't know what kind of greeting, ritual, or common phrase it is, exactly.#\nBut it has the air of being very important.",
           "childid": 7
         }
       ]
@@ -184,7 +184,7 @@
       "id": 9,
       "type": "Story",
       "recap": "poll branch: Kriss nods with Corolla and Smiurl (the source's beat) and voices support for Math staying (visited-flag read later at node 24)",
-      "text": "You nod with them.# $c\"I think he should stay, if it's what he wants,\"$C# you say.##\n\nMath glances at you, something briefly grateful crossing his composed face.",
+      "text": "You nod with them.# $c\"I think he should stay, if it's what he wants,\"$C# you say.##\n\nMath glances at you, briefly grateful.",
       "childid": 12
     },
     {
@@ -198,7 +198,7 @@
       "id": 11,
       "type": "Story",
       "recap": "poll branch: Kriss says nothing, leaves it to Efeliah (visited-flag read later at node 24)",
-      "text": "You say nothing.# This one is not yours to decide, and you know it.##\n\nEfeliah catches your silence, and something in her shoulders eases, just slightly.",
+      "text": "You say nothing.# This one is not yours to decide, and you know it.##\n\nEfeliah catches your silence, and her shoulders ease, just slightly.",
       "childid": 12
     },
     {
@@ -911,14 +911,14 @@
       "id": 41,
       "type": "Story",
       "recap": "goodbye branch: Kriss backed Math staying (node 9) - Math's silent thanks",
-      "text": "You tell him you meant it, back in the infirmary, and that you are glad\nhe is staying where the work is.##\n\nMath inclines his head, very slightly.# Something in the look he gives you\nthanks you for it, and does not trouble itself to say so out loud.",
+      "text": "You tell him you meant it, back in the infirmary, and that you are glad\nhe is staying where the work is.##\n\nMath inclines his head, very slightly.# The look he gives you thanks you for it.",
       "childid": 25
     },
     {
       "id": 42,
       "type": "Story",
       "recap": "goodbye branch: Kriss doubted Ayonn's safety (node 10) - Math takes the doubt seriously and does not resent it",
-      "text": "You tell him you hope the doubt you raised was misplaced, and that you would\nbe glad to be wrong about it.##\n\nMath considers that the way he considers everything, without hurry.#\nHe does not hold the question against you.# You get the impression\nhe has already answered it for himself, several times over.",
+      "text": "You tell him you hope the doubt you raised was misplaced, and that you would\nbe glad to be wrong about it.##\n\nMath considers that without hurry.#\nHe does not hold the question against you.# You get the impression\nhe has already answered it for himself, several times over.",
       "childid": 25
     },
     {
