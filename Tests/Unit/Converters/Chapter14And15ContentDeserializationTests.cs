@@ -218,12 +218,11 @@ public class Chapter14And15ContentDeserializationTests
                 "A companion's prize only appears once Kriss has taken both of his own; the four are then free in any order.");
         }
 
-        // Two of the companion prizes set a flag. corollaArmed is read back: c20 node 6 gates
-        // "ask about the rifle" on it, as an item condition, so the scene is still offered without
-        // the flag and answers with a refusal. mathAmplifier is awarded and knowingly unspent, like
-        // daggerReplica: the c16 scene that read it had no source and was cut.
+        // Two of the companion prizes set a flag, and both are knowingly unspent, like
+        // daggerReplica. corollaArmed: every save has it, so c20 no longer gates its rifle exchange
+        // on it. mathAmplifier: the c16 scene that read it had no source and was cut.
         Assert.AreEqual("corollaArmed", companions[0].Effect?.GainItem,
-            "Corolla's branch must set the flag c20's rifle payoff gates on.");
+            "Corolla's branch still records the rifle, though nothing later gates on it.");
         Assert.AreEqual("mathAmplifier", companions[3].Effect?.GainItem,
             "Efeliah and Math's branch still records the amplifier, though nothing later spends it.");
         foreach (Choice companion in companions.Skip(1).Take(2))

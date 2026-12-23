@@ -77,7 +77,7 @@
     {
       "id": 5,
       "type": "Dialogue",
-      "recap": "waking on the beach to Theo and Corolla - water found, game mentioned but not yet explained (rifle payoff moves to node 6)",
+      "recap": "waking on the beach to Theo and Corolla - water, game, the rifle that is not just a decoration; the Ayonn gala comes back and the cramp with it",
       "dialogues": [
         {
           "actor": "Theo",
@@ -86,8 +86,16 @@
         },
         {
           "actor": "Corolla",
-          "line": "There's a lovely little stream a few hundred meters that way.# I\neven managed to wash.# And we've got a bit of game, too...",
-          "comment": "She trails off, one hand resting on the laser rifle at her hip.",
+          "line": "There's a lovely little stream a few hundred meters that way...# I\neven managed to wash."
+        },
+        {
+          "actor": "Corolla",
+          "line": "And we've got a bit of game, too...# This laser rifle isn't just a\ndecoration...",
+          "comment": "She nods at the showy weapon hanging at her side."
+        },
+        {
+          "actor": "Kriss",
+          "precomment": "All at once the gala evening in Ayonn comes back to you, the night\nyou were all given your prizes, and a terrible cramp takes you in\nthe stomach, with a remarkable noise to go with it.",
           "childid": 6
         }
       ]
@@ -95,40 +103,30 @@
     {
       "id": 6,
       "type": "Action",
-      "recap": "the rifle payoff for c15's award (corollaArmed) - gated optional object; a fallback verb always advances so nobody gets stuck",
-      "text": "You sit up too fast and your head spins.# Whatever they've found,\nyou want it, immediately and without conditions.",
+      "recap": "water first [required verb: drink] - the meat line follows at node 61",
+      "text": "Theo has water with him.# Your throat is burning.",
       "actions": [
         {
           "verbs": [
-            "ask",
-            "examine",
-            "look"
-          ],
-          "objects": [
-            {
-              "objs": [
-                "rifle",
-                "gun",
-                "weapon",
-                "corolla"
-              ],
-              "condition": {
-                "item": "corollaArmed",
-                "refusal": "Whatever brought down dinner, Corolla isn't explaining it right\nnow, and you're too hungry to insist."
-              },
-              "answer": "\"This laser rifle isn't just an honorific,\" she finishes, patting\nit once.##\n\nThe memory arrives before you can stop it: the stage in Ayonn, the\ncrowd, the moment they pressed that very rifle into her hands.# It\nfeels like it happened to somebody else, in another life, and your\nstomach seizes so hard and so loudly that everyone within ten feet\nof you hears it.##\n\n\"Give it to me raw, whatever it is, or I swear I'll die right here,\"\nyou say, after drinking for what feels like a full minute straight."
-            }
-          ]
-        },
-        {
-          "verbs": [
-            "eat",
             "drink",
-            "wake",
-            "rise",
-            "continue"
+            "gulp",
+            "swallow",
+            "sip"
           ],
-          "answer": "You drink long and hard, then tear into whatever they've managed\nto cook, not particular anymore about how well done it is.",
+          "answer": "You drink for a long time.",
+          "childid": 61
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "Dialogue",
+      "recap": "Kriss asks for the meat raw; everyone drinks again and Corolla lights the fire with the rifle at its lowest setting",
+      "dialogues": [
+        {
+          "actor": "Kriss",
+          "line": "Give me that meat, even raw, or I'll die!",
+          "comment": "You wake the others and all of you drink again, then set about\nlighting a fire.# Corolla turns the rifle down to its lowest setting\nand sets a dry trunk alight.",
           "childid": 7
         }
       ]

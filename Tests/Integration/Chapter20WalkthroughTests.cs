@@ -15,11 +15,12 @@ namespace KrissJourney.Tests.Integration;
 /// <see cref="ChapterWalkthroughTestBase"/>.
 ///
 /// The first two walks take both options of every one of the chapter's decision points, and
-/// differ in one more thing: the first is played by a Kriss who watched Corolla take the rifle
-/// at c15's ceremony and burned a day on the wrong bearing in c19, the second by one who did
-/// neither. Both flags are inventory conditions rather than isNodeVisited ones, so the gated
-/// scenes are still offered either way and answer with their refusals instead - which is
-/// exactly what those two walks check. (c15's lightSphere is not read here any more: the
+/// differ in one more thing: the first is played by a Kriss who burned a day on the wrong
+/// bearing in c19, the second by one who did not. That flag is an inventory condition rather
+/// than an isNodeVisited one, so the gated scene is still offered either way and answers with
+/// its refusal instead - which is exactly what those two walks check. (c15's corollaArmed is
+/// not read here any more: every save has it, and the rifle exchange it gated is the novel's
+/// own and now plays for everyone at nodes 5, 6 and 61. Nor is c15's lightSphere: the
 /// forest-eve scene that spent it was not in the novel and was cut; Kriss kicks a stone and
 /// goes to bed, and node 9 hands straight on to the dawn at node 10.)
 ///
@@ -39,8 +40,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         GameEngine engine = BuildScopedEngine(20);
         SetCurrentChapter(engine, 20);
 
-        // What c15's award ceremony and c19's bearing puzzle would have left in the bag by now.
-        engine.AddItemToInventory(new Effect { GainItem = "corollaArmed" });
+        // What c19's bearing puzzle would have left in the bag by now.
         engine.AddItemToInventory(new Effect { GainItem = "lostDayAtSea" });
 
         Task script = Task.Run(async () =>
@@ -54,10 +54,10 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 3 -> node 4
             idx = await ContinueAsync(idx);                                          // node 4 -> node 5
-            idx = await ContinueAsync(idx);                                          // node 5: Corolla's childid line -> node 6
+            idx = await ContinueAsync(idx);                                          // node 5: the Ayonn memory, childid -> node 6
 
-            idx = await ActAsync(idx, "ask rifle");                                  // node 6: the c15 payoff, no childid
-            idx = await DoActionAsync(idx, "eat");                                   // node 6 -> node 7
+            idx = await DoActionAsync(idx, "drink");                                 // node 6 -> node 61
+            idx = await ContinueAsync(idx);                                          // node 61: "even raw", the fire -> node 7
 
             idx = await ContinueAsync(idx);                                          // node 7 -> node 8
 
@@ -94,8 +94,15 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("CHAPTER 20"), "Should have rendered c20's own header at node 1.");
         Assert.IsTrue(output.Contains("You keep forgetting the one you spent chasing the wrong"),
             "With lostDayAtSea in the bag, node 2's day-counting flavour should play its answer, not its refusal.");
-        Assert.IsTrue(output.Contains("This laser rifle isn't just an honorific"),
-            "With corollaArmed in the bag, node 6 should pay off c15's award ceremony.");
+        Assert.IsTrue(output.Contains("This laser rifle isn't just a"),
+            "Node 5: Corolla finishes her sentence about the rifle for every player, as in the novel.");
+        Assert.IsTrue(output.Contains("the gala evening in Ayonn comes back to you"),
+            "Node 5: the memory of the gala and the cramp are on the spine, not behind an optional verb.");
+        Assert.IsTrue(output.Contains("You drink for a long time."), "Node 6: Kriss drinks once, before he speaks.");
+        Assert.IsTrue(output.Contains("Give me that meat, even raw, or I'll die!"), "Node 61: Kriss's line from the novel.");
+        Assert.IsTrue(output.Contains("sets a dry trunk alight"),
+            "Node 61: Corolla lights the fire with the rifle, the novel's proof that it is not just a decoration.");
+        Assert.IsFalse(output.Contains("You drink long and hard"), "Kriss must not drink twice.");
         Assert.IsTrue(output.Contains("Fear."), "Node 3's reveal - the call is afraid - must survive.");
         Assert.IsTrue(output.Contains("You watch the flames for a long time"), "Should take node 81, the first campfire branch.");
         Assert.IsTrue(output.Contains("a few trees aren't"), "Should speak the confident answer at node 9.");
@@ -121,7 +128,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("We won't leave you, boy."), "Should reach Theo's refusal, the chapter's last beat.");
 
         Assert.IsFalse(output.Contains("It stopped mattering a while ago"), "The day-counting refusal must not play with the flag set.");
-        Assert.IsFalse(output.Contains("you're too hungry to insist"), "The rifle refusal must not play with the flag set.");
+        Assert.IsFalse(output.Contains("you're too hungry to insist"), "The rifle exchange is no longer gated, so its refusal is gone.");
         Assert.IsFalse(output.Contains("Smiurl is awake too."),
             "The invented forest-eve scene (old nodes 16-18) is gone.");
         Assert.IsFalse(output.Contains("The trees took more of the day than they ever needed to"),
@@ -138,7 +145,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         GameEngine engine = BuildScopedEngine(20);
         SetCurrentChapter(engine, 20);
 
-        // Nothing seeded: both gated scenes must still be offered, and must answer with a refusal.
+        // Nothing seeded: the day-counting must still be offered, and must answer with its refusal.
+        // The rifle exchange is not gated any more and must play all the same.
 
         Task script = Task.Run(async () =>
         {
@@ -153,8 +161,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 4 -> node 5
             idx = await ContinueAsync(idx);                                          // node 5 -> node 6
 
-            idx = await ActAsync(idx, "ask rifle");                                  // node 6: refused, prompt handed back
-            idx = await DoActionAsync(idx, "drink");                                 // node 6 -> node 7
+            idx = await DoActionAsync(idx, "gulp water");                            // node 6 -> node 61 (another verb for the same action)
+            idx = await ContinueAsync(idx);                                          // node 61 -> node 7
 
             idx = await ContinueAsync(idx);                                          // node 7 -> node 8
 
@@ -190,8 +198,9 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         string output = Terminal.GetOutput();
         Assert.IsTrue(output.Contains("It stopped mattering a while ago"),
             "Without lostDayAtSea the day-counting object must still be offered and must refuse.");
-        Assert.IsTrue(output.Contains("you're too hungry to insist"),
-            "Without corollaArmed the rifle object must still be offered and must refuse.");
+        Assert.IsTrue(output.Contains("This laser rifle isn't just a"),
+            "Without corollaArmed in the bag the rifle exchange plays all the same: nothing gates it now.");
+        Assert.IsTrue(output.Contains("Give me that meat, even raw, or I'll die!"), "And so does Kriss's line at node 61.");
         Assert.IsTrue(output.Contains("You spend a while trying to guess which of the sounds"), "Should take node 82 this time.");
         Assert.IsTrue(output.Contains("I'm not thrilled about it, if I'm honest"), "Should speak the reluctant answer at node 9.");
         Assert.IsTrue(output.Contains("You've walked in a slow, complete circle"), "Guessing twice should reach node 117.");
@@ -207,7 +216,6 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             "The novel has no error to blame on Kriss: node 12 must not invent one.");
         Assert.IsTrue(output.Contains("I can never repay what I already owe"), "Should frame the offer as a debt at node 15.");
 
-        Assert.IsFalse(output.Contains("This laser rifle isn't just an honorific"), "The rifle payoff must stay behind its flag.");
         Assert.IsFalse(output.Contains("We came through that clean."),
             "Node 12's clean refusal belongs to a crossing that went right.");
         Assert.IsFalse(output.Contains("You keep forgetting the one you spent chasing the wrong"), "The day-count payoff must stay behind its flag.");
@@ -370,32 +378,36 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
     }
 
     /// <summary>
-    /// Node 6 is the one place in the chapter where a gate could strand the player: its only
-    /// interesting object is behind corollaArmed. The fallback verbs must therefore carry the
-    /// childid unconditionally, so a player without the flag still gets out of the scene.
+    /// Node 6 used to hide the end of Corolla's sentence, the Ayonn memory and Kriss's line behind
+    /// an optional "ask rifle" gated on corollaArmed, a flag every save holds. Those beats are the
+    /// novel's and now sit on the spine (nodes 5 and 61); node 6 is left with the one thing Kriss
+    /// does there, which is drink. It must be ungated and need no object, and nothing in the
+    /// chapter may read corollaArmed any more (StoryFlowTests lists it as knowingly unspent).
     /// </summary>
     [TestMethod]
-    public void Chapter20Node6_HasAnUnconditionalWayOutOfTheRiflePayoff()
+    public void Chapter20Node6_DrinkingIsTheOnlyVerbAndNothingGatesTheRifleExchange()
     {
         Chapter chapter = GetScopedChapters(BuildScopedEngine(20)).Single();
         ActionNode node6 = (ActionNode)chapter.Nodes.Single(n => n.Id == 6);
 
-        List<Kriss.Models.Action> advancing = [.. node6.Actions.Where(a => a.ChildId.HasValue)];
+        Assert.AreEqual(1, node6.Actions.Count, "Node 6 has one action: drinking.");
+        Assert.AreEqual("drink", node6.Actions[0].Verbs[0], "TAB shows the first verb, so it must be the plain one.");
+        Assert.IsTrue(node6.Actions[0].Verbs.Count > 1, "Several plain verbs should reach it.");
+        Assert.AreEqual(61, node6.Actions[0].ChildId);
+        Assert.IsNull(node6.Actions[0].Condition, "The way out must never be gated.");
+        Assert.AreEqual(0, node6.Actions[0].Objects.Count, "The way out must not need an object to be guessed by name.");
 
-        Assert.AreEqual(1, advancing.Count, "Exactly one action should leave node 6.");
-        Assert.AreEqual(7, advancing[0].ChildId);
-        Assert.AreEqual(0, advancing[0].Objects.Count, "The way out must not need an object to be guessed by name.");
-        Assert.IsTrue(advancing[0].Verbs.Count > 1, "Several plain verbs should reach it.");
+        DialogueNode node5 = (DialogueNode)chapter.Nodes.Single(n => n.Id == 5);
+        Assert.IsTrue(node5.Dialogues.Any(l => l.Actor == EnCharacter.Corolla && l.Line is not null && l.Line.Contains("laser rifle")),
+            "Corolla's rifle line is speech, in a Dialogue node, in her own colour.");
 
-        ActionObject rifle = node6.Actions.SelectMany(a => a.Objects).Single(o => o.Objs.Contains("rifle"));
-        Assert.AreEqual("corollaArmed", rifle.Condition.Item);
-        Assert.IsFalse(string.IsNullOrWhiteSpace(rifle.Condition.Refusal),
-            "An item condition still lists its object, so it needs a refusal to play when it is not met.");
-        Assert.IsFalse(rifle.ChildId.HasValue, "The payoff is flavour: it must hand the prompt back, not advance.");
+        DialogueNode node61 = (DialogueNode)chapter.Nodes.Single(n => n.Id == 61);
+        Assert.AreEqual(EnCharacter.Kriss, node61.Dialogues[0].Actor, "The 'even raw' line is Kriss's.");
+        Assert.AreEqual(7, node61.Dialogues[0].ChildId);
     }
 
     /// <summary>
-    /// The same shape at node 12, which this batch turned from a Story node into an Action: the
+    /// Node 12, which this batch turned from a Story node into an Action: the
     /// stock-taking is optional and reads forestLost, so the climb has to be the unconditional way
     /// out. It is the chapter's last node before the monolith, so a gate on it would strand the
     /// player at the summit with nowhere to go.

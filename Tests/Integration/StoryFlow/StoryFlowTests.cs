@@ -326,6 +326,9 @@ public class StoryFlowTests
                                    // (ch. XIV), and the c20 scene invented to spend it was cut.
             "securedMedbay",       // c18 storm prep: the c19 wreck search that read these two gave
             "securedGalley",       // nothing and contradicted the novel (ch. XX), so it was cut.
+            "corollaArmed",        // c15 award: granted on a mandatory choice, so a gate on it is
+                                   // always open. c20's rifle exchange is the novel's and plays
+                                   // for everyone, ungated.
         ];
 
         Dictionary<string, List<int>> awarded = [];
