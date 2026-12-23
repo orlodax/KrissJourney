@@ -110,6 +110,8 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
             "Node 20: the dream is the one thing Saberinne did not know.");
         Assert.IsTrue(output.Contains("That seems really surprising to me, given the circumstances..."),
             "Node 20: Kriss's remark is printed as his own line.");
+        Assert.IsTrue(output.Contains("Saberinne leads you all to your quarters"),
+            "Node 22: she takes them indoors before she withdraws, so the window and the bed have a room to be in.");
         Assert.IsTrue(output.Contains("In the garden we did nothing but exchange our thoughts"),
             "Node 22: Kriss volunteers the garden line himself.");
         Assert.IsTrue(output.Contains("I heard you!"),

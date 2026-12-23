@@ -396,11 +396,11 @@
     {
       "id": 22,
       "type": "Dialogue",
-      "recap": "return to the others - Corolla's explosion, Ef's anxiety, kindred souls explained; Kriss (not Ef) claims they only exchanged thoughts, Corolla doubts, Ef's shielded 'He's lying' to Corolla is overheard",
+      "recap": "return to the others, Saberinne leads them to their quarters and withdraws (the scene is indoors from here: Theo's window, Corolla's bed) - Corolla's explosion, Ef's anxiety, kindred souls explained; Kriss (not Ef) claims they only exchanged thoughts, Corolla doubts, Ef's shielded 'He's lying' to Corolla is overheard",
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "You walk back to the others, arm in arm, well into the afternoon.##\n\nSaberinne takes her leave with the same composure she carries\nin everything, though she holds your gaze a half-second longer\nthan anyone else's - a farewell only you can read.##\n\nThe moment she is gone, Corolla says, loudly, without the smallest\nconcern about being overheard:",
+          "precomment": "You walk back to the others, arm in arm, well into the afternoon.##\n\nSaberinne leads you all to your quarters, rooms fit for kings, and\nthere she withdraws, her eyes lingering on yours, imperceptibly to\nthe others: a farewell only the two of you can understand.##\n\nThe moment she is gone, Corolla explodes, without the smallest\nconcern about being overheard:",
           "line": "Will you tell us what the hell she was saying to you\nfor all that time?!"
         },
         {
@@ -475,7 +475,7 @@
         {
           "actor": "Kriss",
           "line": "We are one thing, now.# Two faces of the same coin.# My life\nis hers, her city is mine, and our hearts, our breath, have become\none and the same...",
-          "comment": "Corolla drops onto the edge of the nearest bed and stares\nat the ceiling."
+          "comment": "Corolla lets herself fall onto the bed."
         },
         {
           "actor": "Corolla",
