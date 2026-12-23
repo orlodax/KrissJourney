@@ -24,8 +24,7 @@
         {
           "actor": "Smiurl",
           "precomment": "You are deep in one of the canyon passages, the walls close on either side,\nseveral hours into the march, when Smiurl breaks the silence.",
-          "line": "Where is it we must go, exactly?",
-          "comment": "He asks it the way a man might ask about the weather at his own execution."
+          "line": "Where is it we must go, exactly?"
         },
         {
           "actor": "Kriss",
@@ -349,7 +348,7 @@
           "linename": "forgiven",
           "actor": "Corolla",
           "line": "You couldn't have.",
-          "comment": "She says it without looking up.# She tries to smile, or something close to it.##\n\nThe fire burns low.# Nobody says anything for a long time.##\n\nSmiurl crosses without a word and sits down directly beside Corolla,\nclose enough that his shoulder is against her arm.# He does not speak.\nAfter a moment his skin shifts from its motionless amber to something warmer:\na slow, steady glow, like firelight from inside.##\n\nCorolla does not look at him.# But she stops turning the stone in her fingers,\nand she is still.",
+          "comment": "She tries to smile, or something close to it.##\n\nThe fire burns low.# Nobody says anything for a long time.##\n\nSmiurl crosses without a word and sits down directly beside Corolla,\nclose enough that his shoulder is against her arm.# He does not speak.\nAfter a moment his skin shifts from its motionless amber to something warmer:\na slow, steady glow, like firelight from inside.##\n\nCorolla does not look at him.# But she stops turning the stone in her fingers,\nand she is still.",
           "childid": 12
         }
       ]
