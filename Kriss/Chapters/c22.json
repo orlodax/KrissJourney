@@ -495,8 +495,8 @@
     {
       "id": 24,
       "type": "Story",
-      "recap": "night falls - quarters - retire to rooms - chapter end",
-      "text": "$CWith that, you each retire to your rooms.##\n\nSaberinne has arranged everything: quiet quarters, warm water,\nclean clothes, a silence that is not the silence of a besieged\ncity but of one that has decided, somewhere deep down, that it\nmeans to survive the morning.##\n\nYou wash, change, and stand a long while at the window, looking\nout over the gardens in the day's last light, over the walls,\nover the campfires of an army that has no idea what is waiting\nfor it.##\n\n$c<<Tomorrow.>>$C##\n\nSleep takes you before you finish the thought.",
+      "recap": "chapter end, as source ch. XXIII ends: each retires to their own room, late afternoon; no bath, no night, no 'tomorrow' - c23 opens on dinner the same evening and announces the plan there",
+      "text": "$CWith that, you each retire to your own rooms.##",
       "islast": true
     }
   ]

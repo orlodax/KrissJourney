@@ -110,7 +110,11 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("Nothing bad has happened to me, Corolla, I promise you."),
             "Kriss's reassurance at node 23 is part of his spoken line, not a reply the engine never echoes.");
         Assert.IsTrue(output.Contains("is bound to Saberinne's"), "Should reach the binding at node 23.");
-        Assert.IsTrue(output.Contains("Sleep takes you before you finish the thought."), "Should reach the chapter's last line at node 24.");
+        Assert.IsTrue(output.Contains("With that, you each retire to your own rooms."), "Should reach the chapter's last line at node 24.");
+        // c23 opens on dinner the same evening and announces the plan there ("Tomorrow, at dawn...").
+        // c22 must not spend that a chapter early, nor put Kriss to bed before the dinner.
+        Assert.IsFalse(output.Contains("Tomorrow"), "c22 must not announce tomorrow: that is c23's reveal.");
+        Assert.IsFalse(output.Contains("Sleep takes you"), "Kriss does not sleep at the end of c22: c23 opens the same evening.");
 
         Assert.IsFalse(output.Contains("You veer wide, aiming for the gap"), "Never node 6 on this walk.");
         Assert.IsFalse(output.Contains("You abandon caution entirely"), "Never node 9 on this walk.");
