@@ -294,7 +294,7 @@ public class Chapter14And15WalkthroughTests
 
     /// <summary>
     /// Walks the whole 31-node chapter issue 8 authored: both flavor choices (nodes 2/4), the
-    /// "Friends? For life." handshake and both revelation dialogues' replies (nodes 6, 14, 15),
+    /// "Friends? For life." handshake (node 6, a spoken line, no reply), both revelation dialogues' replies (nodes 14, 15),
     /// the first node-8 poll (branch: Math should stay), node 17's gated table-talk Action (ask
     /// math before wait is allowed to advance), node 19's award-ceremony Action (all four items,
     /// then leave), the dawn-departure reply (node 21), and node 24's isNodeVisited-gated
@@ -330,9 +330,7 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 6: Corolla's "did they hit me" break
             idx = await ContinueAsync(idx);                                              // node 6: Corolla's "that's what counts" break
-            idx = await ChooseAsync(idx, "\"Friends. For life.\" You repeat it, unsure what exactly you've just agreed to.");
-                                                                                           // node 6: "Friends? For life." reply 0 -> handshakeDone
-            idx = await ContinueAsync(idx);                                              // node 6: handshakeDone childid -> node 7
+            idx = await ContinueAsync(idx);                                              // node 6: Kriss repeats "Friends. For life.", childid -> node 7
 
             idx = await ContinueAsync(idx);                                              // node 7: Theo's childid line -> node 8
 

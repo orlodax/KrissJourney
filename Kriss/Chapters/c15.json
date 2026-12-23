@@ -131,7 +131,7 @@
     {
       "id": 6,
       "type": "Dialogue",
-      "recap": "Corolla wakes, hugs, debt banter, sits up despite Efeliah, offers hand - 'Friends? For life.' [DECISION: reply]",
+      "recap": "Corolla wakes, hugs, debt banter, sits up despite Efeliah, offers hand - 'Friends? For life.', and Kriss repeats the formula",
       "dialogues": [
         {
           "actor": "Corolla",
@@ -179,26 +179,13 @@
         },
         {
           "actor": "Corolla",
-          "line": "Friends?# For life.",
-          "replies": [
-            {
-              "line": "\"Friends. For life.\" You repeat it, unsure what exactly you've just agreed to.",
-              "nextline": "handshakeDone"
-            },
-            {
-              "line": "\"...For life?\" you ask, but you shake her hand anyway.",
-              "nextline": "handshakeDone"
-            },
-            {
-              "line": "You say nothing, and just shake her hand.",
-              "nextline": "handshakeDone"
-            }
-          ]
+          "line": "Friends?# For life."
         },
         {
-          "linename": "handshakeDone",
           "actor": "Kriss",
-          "comment": "Not knowing what else to do, you take her hand and repeat the formula back to her.#\nYou don't know what kind of greeting, ritual, or common phrase it is, exactly.#\nBut it carries itself like something that matters.",
+          "precomment": "Not knowing what else to do, you shake her hand and repeat the formula.",
+          "line": "Friends.# For life.",
+          "comment": "\nYou don't know what kind of greeting, ritual, or common phrase it is, exactly.#\nBut it carries itself like something that matters.",
           "childid": 7
         }
       ]
