@@ -134,7 +134,7 @@ public class Chapter17WalkthroughTests
         Assert.IsTrue(output.Contains("pulled itself up onto the roof"), "Should reach the fast-path duel setup (node 131).");
         Assert.IsFalse(output.Contains("It comes straight at you."), "Fast path must not pass through the slow-path hatch fight (nodes 130/140).");
         Assert.IsTrue(output.Contains("where she was burned in Ayonn."), "The wound lands on the Ayonn scar in Corolla's relayed duel (node 14).");
-        Assert.IsTrue(output.Contains("Corolla is always fine."), "Should reach the shared ending (node 15).");
+        Assert.IsTrue(output.Contains("Corolla has not woken up."), "Should reach the shared ending (node 15).");
     }
 
     /// <summary>
@@ -222,7 +222,7 @@ public class Chapter17WalkthroughTests
         Assert.IsTrue(output.Contains("she has used its back to push off"), "Corolla's duel is relayed on the slow track as well (node 141), as c18 node 1 assumes.");
         Assert.IsTrue(output.Contains("where she was burned in Ayonn."), "The wound comes from the relayed duel (node 14), on the Ayonn scar.");
         Assert.IsFalse(output.Contains("stray blade"), "The slow-path fight no longer wounds Corolla.");
-        Assert.IsTrue(output.Contains("Corolla is always fine."), "Should converge on the shared ending (node 15).");
+        Assert.IsTrue(output.Contains("Corolla has not woken up."), "Should converge on the shared ending (node 15).");
     }
 
     // ---- helpers -------------------------------------------------------------------

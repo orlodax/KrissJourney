@@ -486,7 +486,7 @@
       "id": 15,
       "type": "Story",
       "recap": "end of chapter - away from the town, Corolla unconscious",
-      "text": "The lighthouse diminishes behind you, and the wretched town with it,\nuntil the promontory is only a dark finger against the pale sky.##\n\nCorolla has not woken up.##\n\nEfeliah is beside her, and has not moved from beside her,\nand Smiurl has arranged himself at a distance that is trying very hard\nnot to look like hovering.##\n\n$c<<She got hit on the old burn scar.#\nShe'll be fine.# Corolla is always fine.#\nI am saying this with full confidence and no anxiety whatsoever.>>$C##",
+      "text": "The lighthouse diminishes behind you, and the wretched town with it,\nuntil the promontory is only a dark finger against the pale sky.##\n\nCorolla has not woken up.##\n\nEfeliah is beside her, and has not moved from beside her,\nand Smiurl has arranged himself at a distance that is trying very hard\nnot to look like hovering.##",
       "islast": true
     }
   ]
