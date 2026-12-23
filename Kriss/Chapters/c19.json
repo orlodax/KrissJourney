@@ -256,8 +256,8 @@
     {
       "id": 10,
       "type": "Story",
-      "recap": "scientist released - the flood trap begins",
-      "text": "The tunnel continues ahead in a straight line,\nnarrowing with distance into a point of darkness.##\n\nAfter another minute of running, Efeliah says:\n$g<<There is a slight downgrade ahead.>>$C# And then:\n$g<<They are coming.>>$C##\n\nYou shove the scientist toward the tunnel wall\nand release it.# It stands very still where you leave it,\nwatching you run, the pride-expression fading into something\nyou cannot name and do not have the time to study.##\n\nYou run.##\n\nA few minutes in, you feel it: water under your feet.\nRising, not from above but creeping along the tunnel floor,\ncold and inexorable.# You look back.\nThe scientist has closed its mouth into something like\na sharp-toothed smile.##\n\n$Y\"They want to drown us,\"$C# Smiurl says,\nin a tone of simple, defeated fact.\n\nYou all look at Efeliah, who gives one short nod.##\n\n$c<<Of course.# Of course they do.>>$C##\n\n$c\"Then there's no time to waste,\"$C# you say.\n\nYou run harder.##",
+      "recap": "the tunnel slopes toward a drowned height - water underfoot, the hostage grins, then Kriss lets it go",
+      "text": "The glass tube seems to go on forever without ever curving,\nfading into the dark ahead.##\n\nAfter some minutes you make out, against the faint glow from the surface,\na drowned height standing in front of you.# The tunnel now seems to slope\nslowly down, toward one flank of the height.# Looking closely, you can see\na vague light rising from that side.##\n\nYou stop at once when you hear it: a sound of water, under your feet.#\nIt comes up toward you like a veil, slowly but inexorably.##\n\nYou look at each other, alarmed.# Then you see that the mutant in your grip\nhas parted its mouth in a kind of grin, all sharp teeth.##\n\n$Y\"They want to drown us...\"$C# Smiurl says, in a stricken voice.##\n\nYou all look at Efeliah, who nods.##\n\n$c\"Then there's no time to lose!\"$C# You let the mutant go.##\n\nYou run as fast as you can.##",
       "childid": 11
     },
     {

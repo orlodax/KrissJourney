@@ -107,6 +107,14 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("It was not a natural phenomenon"), "Should reach Efeliah's storm revelation at node 22.");
         Assert.IsTrue(output.Contains("no less human than we are"), "Should reach the closing line at node 23.");
 
+        // Node 10, source order: the water appears while the hostage is still held, Kriss sees its grin
+        // beside him ("schiuso": parted, not closed), and only then lets it go.
+        int water = output.IndexOf("a sound of water, under your feet", StringComparison.Ordinal);
+        int grin = output.IndexOf("has parted its mouth in a kind of grin", StringComparison.Ordinal);
+        int release = output.IndexOf("You let the mutant go.", StringComparison.Ordinal);
+        Assert.IsTrue(water >= 0 && water < grin && grin < release,
+            "In the tunnel the water comes first, then the hostage's grin, then its release.");
+
         Assert.IsFalse(output.Contains("A full day gone"), "Calling west correctly must skip the wrong-bearing node (212).");
         Assert.IsFalse(output.Contains("only means dying slower"), "The steady swim must not touch the drowning branches.");
     }
