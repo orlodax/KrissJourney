@@ -112,6 +112,15 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             "The old reading gave the brother to Corolla alone and left Smiurl out of the vision.");
         Assert.IsTrue(output.Contains("You go looking, and she does not stop you,"), "Should take node 16's first reply.");
         Assert.IsTrue(output.Contains("Never."), "Should reach the chapter's last exchange.");
+        Assert.IsTrue(output.Contains("It is your own world you belong to..."),
+            "'E' al tuo mondo che appartieni': Saberinne, on Noi-Hert, must not call this world his.");
+        Assert.IsTrue(output.Contains("Great pain in that sentence."), "The source counts no words ('in quella frase').");
+        Assert.IsTrue(output.Contains("You say it together, both of you, not without fear."),
+            "'dissero entrambi, non senza timore' belongs to the leap into the unknown.");
+        Assert.IsTrue(output.Contains("You say it in a single voice,"),
+            "'dissero in una sola voce' belongs to the vow, which is one line said by both.");
+        Assert.IsTrue(output.Contains("the two of you vanish in a blinding flash of light."),
+            "'sparirono' is plural: Saberinne leaves too.");
 
         Assert.IsFalse(output.Contains("because refusing it is the last thing you have left to give him."), "Never Theo's other branch.");
         Assert.IsFalse(output.Contains("You let her go at her own pace"), "Never Corolla's other branch on this walk.");
@@ -265,7 +274,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("the way her pain reaches you:"),
             "Refusing to ask must not cost the revelation: it arrives unoffered instead.");
         Assert.IsTrue(output.Contains("The same risks you run, I run."), "Both replies converge on 'risksrun'.");
-        Assert.IsTrue(output.Contains("Never."), "The chapter still ends on the last exchange.");
+        Assert.IsTrue(output.Contains("the two of you vanish in a blinding flash of light."), "The chapter still ends on the joint vow and the flash.");
 
         Assert.IsFalse(output.Contains("You go looking, and she does not stop you,"), "Never the reaching branch on this walk.");
     }

@@ -452,12 +452,12 @@
           "actor": "Kriss",
           "istelepathy": true,
           "line": "But I don't want to go back.",
-          "comment": "Great pain in those five words."
+          "comment": "Great pain in that sentence."
         },
         {
           "actor": "Saberinne",
           "istelepathy": true,
-          "line": "Kriss, you must.# This is your world, not that one...#\nDon't think it is easy for me.# You know exactly what I feel.",
+          "line": "Kriss, you must go back.# It is your own world you belong to...#\nOh, don't think it is easy for me.# You know exactly how I feel.",
           "comment": "And you do.# Her mind is open to you,\nand her pain is your pain, exact and equal."
         },
         {
@@ -509,18 +509,7 @@
           "line": "But this sacrifice is necessary.#\nDo you remember what you said to me last night?#\nNothing can separate us.# Keep this with you always:#\nwe will be united, wherever in space and time\nwe find ourselves, across any distance, across any universe."
         },
         {
-          "precomment": "$W\"And now, with that knowledge in our hearts,\nwe throw ourselves toward this unknown\nand hope that all will be well.\"$C##\n\nYou say it together, both of you,\nin one voice and not without fear."
-        },
-        {
-          "actor": "Kriss",
-          "istelepathy": true,
-          "line": "I will not forget you.# I will not let you go.# Never."
-        },
-        {
-          "actor": "Saberinne",
-          "istelepathy": true,
-          "line": "Never.",
-          "comment": "Weeping without tears, you vanish in a blinding flash of light.##\n\nThe translucent drapes of the elliptical hall\nare blasted to dust.# A strong wind\nruns through the city of Saberinne.##\n\nThe echo of that explosion of grief\ncircles the planet multiple times,\nand drowns, in its intensity and passion,\nevery other emotion in the entire solar system of Noi-Hert."
+          "precomment": "$W<<And now, with this knowledge in our hearts,\nwe can throw ourselves toward this unknown,\nand hope that all goes well.>>$C##\n\nYou say it together, both of you, not without fear.##\n\n$W<<I will not forget you.# I will not leave you.# Never.>>$C##\n\nYou say it in a single voice, moved to the depths of your souls.##\n\nWeeping without tears, the two of you vanish in a blinding flash of light.##\n\nThe translucent drapes of the elliptical hall\nare blasted to dust.# A strong wind\nruns through the city of Saberinne.##\n\nThe echo of that explosion of grief\ncircles the planet multiple times,\nand drowns, in its intensity and passion,\nevery other emotion in the entire solar system of Noi-Hert."
         }
       ]
     }
