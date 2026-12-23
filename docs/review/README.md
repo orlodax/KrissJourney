@@ -33,6 +33,46 @@ Not built, as recommended: question 6 (c14's door), 14 ("THE END"), 15 (Smiurl's
 decision counts needs no change). Still open and worth the author's eye first: c22 F1/F2 (Efeliah still speaks Kriss's
 alibi), c19 F3/F4 (the two broken branches), c15 F1-F6, c23 F1, c18 F4 is resolved by the c17 commit.
 
+## Second batch built: the remaining top-severity findings (one commit per finding)
+
+Built on top of the first batch at the author's request. Full suite on the combined tip: **212 passed, 0 failed**.
+Each commit was tested alone on top of the first batch before stacking; nothing was played on a real terminal. The
+commit bodies and the list below carry the judgment calls.
+
+| Commit | Change | Call the author may want to reverse |
+|---|---|---|
+| `03bbd1f` | c14: the search in the white rewards waiting, not pursuit | Right answer is still the first option at all three hubs, so the puzzle is now easy |
+| `4e7be68` | c14: the second Surge calls the glyphs that are on screen |  |
+| `bae3b05` | c16: Corolla's account ends on Kriss turning up out of nowhere |  |
+| `d2ea748` | c16: Corolla is gone from the camp until her voice cuts into Theo's story | **Changes one sentence in the fireside scene** ("Then at Corolla, who has gone very still at the edge of the firelight." is now "Then at the edge of the firelight."): she is no longer at the camp on the push branch. The wording was the draft's; `2421014` had only re-wrapped it |
+| `6b38c7e` | c16: the Horde scaled the palace to kill, and lost ten more men doing it | F4 ("A hundred and forty people") not fixed: different sentence, still contradicts her "handful" |
+| `12050db` | c19: the wrong bearing really loses a day, and Smiurl reads a sun that is in the sky | Nobody checks the stars the first night, though Corolla and Efeliah know them; "We could have used that yesterday." kept |
+| `b7fbccf` | c19: the drowning node no longer narrates the steady swim |  |
+| `8dc7a0d` | c19: the hostage is let go after the water appears, and its mouth parts into the grin |  |
+| `33e6985` | c19: the party stops to watch the mutant city | New Story node 91. The daylight clue the bearing puzzle depends on is kept word for word |
+| `d2f226e` | c19: nine slips out of second person | "with Corolla and you behind her" is the literal fix |
+| `fded1ec` | c20: Efeliah, not Kriss, says aloud that he wants to enter the city |  |
+| `26c1844` | c21: nobody speaks between the waking and the stair | c21 now has no player input after the dream's last hub |
+| `25453b7` | c22: the garden alibi is Kriss's line again, and Ef's "He's lying" has something to call a lie |  |
+| `0f89d51` | c22: "surprising, given the circumstances" goes back to Kriss, and the Master's dream stays unexplained |  |
+| `c4eb0e0` | c22: Saberinne says what brought you all into the city, and why her call came in half-sleep |  |
+| `94f281f` | c22: the chapter ends where the novel's does, on going to your rooms |  |
+| `4f52f02` | c23: Kriss announces the merge himself, and no longer asks what it is |  |
+| `a2f7cea` | c23: the companions' minds - a brother to all of them, and Smiurl's own heart |  |
+| `8ea9816` | c23: the farewell - one vow in one voice, both vanish, and it is his own world | The joint vow is now `<<telepathy>>` in white |
+| `b57fa30` | c15: Math's farewell loses the invented goodbye, and Kriss can't wait to leave |  |
+| `5801c41` | c15: the banquet gets back the councillors' thanks and the silent exchange about the shield | New Dialogue node 45, plain telepathy, no choice |
+| `ba864c4` | c15: the atrium loses the invented "Ayonn is changed" passage; Math and Riff are waiting |  |
+| `61e28e2` | c15: the chapter ends where the novel does, on "Then you all set off again." | Node 27 deleted; ids no longer contiguous |
+| `1f45fc2` | c15: "Friends? For life." is answered by Kriss, not by three replies |  |
+| `6749e2e` | c15: Kriss no longer nods to Theo before being asked whether he agrees | The poll is kept (nodes 24, 41-43 read it), so nodes 10 and 11 remain invented departures |
+
+Left out on purpose: c14 F2 (the door opened by resonance is in hand-revised text). After this batch every S1 finding
+in the chapter files is either built or left to the author by recommendation. The S2 and S3 findings are open, among
+them: c16 F4, c20 F4 (rifle callback), c22 F11 ("Saberinne is defeated!" before a text where she wins) and F13 (long
+screens), c23 F10 (node 16 has no break), c24 F1 (the teacher's line clears after a second), the "says it" tic
+throughout, and c22/c23's handover (the source's bath and change of clothes before dinner is now in neither chapter).
+
 ## How this was produced, and how far to trust it
 
 - The defect classes come from reading every commit after the bulk draft `ced2e90`, with its diff.
