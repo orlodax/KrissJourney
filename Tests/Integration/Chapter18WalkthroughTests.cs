@@ -155,7 +155,7 @@ public class Chapter18WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 9: Theo's cut-off line and the sky, break
             idx = await ContinueAsync(idx);                                              // node 9: Smiurl's childid line -> node 13 (Dialogue: Corolla at the hatch)
 
-            idx = await ChooseAsync(idx, "Leave her to Efeliah, and help Theo with the rigging.", ConsoleKey.DownArrow);
+            idx = await ChooseAsync(idx, "Say nothing, and leave her to Efeliah.", ConsoleKey.DownArrow);
                                                                                            // node 13: reply -> node 15; neither reply grants a flag
             idx = await ContinueAsync(idx);                                              // node 15 -> node 16
 
@@ -200,7 +200,8 @@ public class Chapter18WalkthroughTests
         Assert.IsFalse(output.Contains("Three days pass") || output.Contains("fifth day"),
             "The voyage lasts one night: nothing may count days at sea.");
         Assert.IsTrue(output.Contains("a camel with diarrhoea"), "Corolla's own line from the source at the hatch (node 13).");
-        Assert.IsTrue(output.Contains("Good"), "Should have taken the rigging branch at node 13 (node 15's Theo line).");
+        Assert.IsTrue(output.Contains("walks her back down by the elbow"), "Should have taken node 13's second reply (node 15: Efeliah takes her below).");
+        Assert.IsFalse(output.Contains("rigging"), "The solar ship has no rigging to fight: its sails fold into the masts (node 16).");
         Assert.IsFalse(output.Contains("To hell with it!"), "The other reply's exchange was not taken.");
         Assert.IsTrue(output.Contains("you all withdraw to your cabins"), "Everyone goes below before the ship is lost (node 16).");
         Assert.IsTrue(output.Contains("The ship is almost upside down when the water pours in."),
@@ -305,7 +306,7 @@ public class Chapter18WalkthroughTests
         List<Reply> replies = [.. node13.Dialogues.Where(d => d.Replies != null).SelectMany(d => d.Replies)];
         Assert.AreEqual(2, replies.Count, "Node 13 asks once: talk Corolla down, or leave her to Efeliah.");
         Assert.AreEqual("day", replies[0].NextLine, "The first reply plays the source's exchange inside node 13.");
-        Assert.AreEqual(15, replies[1].ChildId, "The second reply goes to the rigging with Theo (node 15).");
+        Assert.AreEqual(15, replies[1].ChildId, "The second reply leaves her to Efeliah (node 15).");
         Assert.AreEqual(16, node13.Dialogues[^1].ChildId, "Corolla's exit rejoins the common line at node 16.");
         // Dialogue replies cannot carry an effect, so no flag is awarded here: Corolla is below
         // either way, and there is nothing for c19 to read.
