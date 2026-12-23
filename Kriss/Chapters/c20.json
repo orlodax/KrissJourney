@@ -512,7 +512,7 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah says it aloud.",
+          "precomment": "Efeliah speaks, aloud.",
           "line": "Kriss wants to enter the city.",
           "comment": "Theo, beside her, shakes his head."
         },
@@ -572,9 +572,8 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "You look at the city a moment longer, then lower your head.",
-          "line": "Thank you.",
-          "comment": "You say it quietly, and mean every part of it."
+          "precomment": "You look at the city a moment longer, then lower your head and\nsay, under your breath:",
+          "line": "Thank you."
         }
       ],
       "islast": true

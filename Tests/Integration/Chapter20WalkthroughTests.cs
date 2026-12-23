@@ -126,7 +126,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("I can't see\nmany defenders"),
             "Node 15: Corolla's objection keeps its second half, the one Kriss's 'you don't understand why' answers.");
         Assert.IsTrue(output.Contains("You don't need to come with me"), "Should offer to go alone at node 15.");
-        Assert.IsTrue(output.Contains("Efeliah says it aloud."), "Node 15: it is Efeliah who announces what Kriss wants, not Kriss.");
+        Assert.IsTrue(output.Contains("Efeliah speaks, aloud."), "Node 15: it is Efeliah who announces what Kriss wants, not Kriss.");
         Assert.IsFalse(output.Contains("You say it aloud"), "Node 15: the narration must not give Efeliah's line to Kriss.");
         Assert.IsTrue(output.Contains("We won't leave you, boy."), "Should reach Theo's refusal, the chapter's last beat.");
 
