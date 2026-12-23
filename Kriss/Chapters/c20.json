@@ -6,7 +6,7 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header + the ordeal begins: five more days south, food and water gone, motors weakening",
-      "text": "-------------------------------\n|          CHAPTER 20          |\n-------------------------------\n\n\n$CThe minisub runs south for five more days.##\n\nYou keep to a few meters below the surface, since the motors, whatever\nthey were built for, were never meant to push a hull through open air.#\nThey groan and falter the moment the hatch breaks water, and running\nsubmerged is the only way to make any real distance at all.##\n\nBy the second day the last of your food is gone.# Theo takes to diving\nwith a fishing spear scavenged from the wreck, guided by Efeliah, who\ncan feel the shape of every living thing moving through the dark water\naround you and calls it out to him before he goes under.# The catch,\nwhen there is one, is thin and strange and eaten raw.# More often there\nis no catch at all.##\n\nThe water lasts a little longer than the food, rationed out in careful\nsips, but not much longer.# Then it, too, is gone.##\n\nHour by hour the motors seem to hold less charge than they did at the\nstart, and the minisub's pace bleeds away with them.# You wonder, in\nthe quiet, whether you survived everything behind you only to starve\nto death in an ocean with no name, thousands of kilometers from\nwherever it is you are actually going.##\n\nYou lie in the cramped metal berths built into the hull, saving your\nstrength, saying little, because there is little worth saying.",
+      "text": "-------------------------------\n|          CHAPTER 20          |\n-------------------------------\n\n\n$CThe minisub runs south for five more days.##\n\nYou keep to a few meters below the surface, since the motors, whatever\nthey were built for, were never meant to push a hull through open air.#\nThey groan and falter the moment the hatch breaks water, and running\nsubmerged is the only way to make any real distance at all.##\n\nBy the second day the last of your food is gone.# You stop at set\nhours of the day, and Theo dives with a harpoon found on board, guided\nby Efeliah, who can feel the shape of every living thing moving through\nthe dark water around you and calls it out to him before he goes\nunder.# The catch, when there is one, is thin and strange.# More often\nthere is no catch at all.##\n\nThe water lasts a little longer than the food, rationed out in careful\nsips, but not much longer.# Then it, too, is gone.##\n\nHour by hour the motors seem to hold less charge than they did at the\nstart, and the minisub's pace bleeds away with them.# You wonder, in\nthe quiet, whether you survived everything behind you only to starve\nto death in an ocean with no name, thousands of kilometers from\nwherever it is you are actually going.##\n\nYou lie in the cramped metal berths built into the hull, saving your\nstrength, saying little, because there is little worth saying.",
       "childid": 2
     },
     {
@@ -223,13 +223,8 @@
           "break": true
         },
         {
-          "actor": "Kriss",
-          "precomment": "Theo goes on staring at the fire, unmoved.# Smiurl has started\nplaying with a stick and a few dying embers.# You look at Efeliah,\nquestioningly.",
-          "line": "So?",
-          "istelepathy": true
-        },
-        {
           "actor": "Efeliah",
+          "precomment": "Theo goes on staring at the fire, unmoved.# Smiurl has started\nplaying with a stick and a few dying embers.# You look at Efeliah,\nquestioningly.# She answers at once, in your mind.",
           "line": "I think she's satisfied with you.# That she approves of your...\napproach.# At least in part, certainly.",
           "istelepathy": true
         },
