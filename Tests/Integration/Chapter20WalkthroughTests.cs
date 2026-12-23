@@ -62,7 +62,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 7 -> node 9 (the wait for dinner is not a menu)
 
             idx = await ContinueAsync(idx);                                          // node 9: Corolla's "By the way," break
-            idx = await ChooseAsync(idx, "After everything I've been through, a few trees won't stop me."); // -> "confident"
+            idx = await ContinueAsync(idx);                                          // node 9: the break after Corolla's warning; Kriss's one answer follows, no reply
             idx = await ContinueAsync(idx);                                          // node 9: Corolla's verdict break
             idx = await ContinueAsync(idx);                                          // node 9: Kriss's childid line -> node 10
 
@@ -105,6 +105,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsFalse(output.Contains("You watch the flames for a long time"),
             "The flavour menu while waiting for dinner (old nodes 8, 81, 82) is gone: node 7 hands straight on to the campfire.");
         Assert.IsTrue(output.Contains("a few trees aren't"), "Should speak the novel's answer at node 9.");
+        Assert.IsFalse(output.Contains("a few trees won't stop me"),
+            "Node 9 must not offer Kriss's answer as a reply and then have him say it again.");
         Assert.IsTrue(output.Contains("She is almost"), "Corolla is almost smiling, satisfied, as in the novel.");
         Assert.IsTrue(output.Contains("it's the right ground"),
             "Two climbs should reach node 106, the on-track branch.");
@@ -171,7 +173,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 7 -> node 9
 
             idx = await ContinueAsync(idx);                                          // node 9: "By the way," break
-            idx = await ChooseAsync(idx, "After everything I've been through, a few trees won't stop me."); // the only reply: the novel gives Kriss one answer
+            idx = await ContinueAsync(idx);                                          // node 9: the break after Corolla's warning; Kriss's one answer follows, no reply
             idx = await ContinueAsync(idx);                                          // node 9: Corolla's verdict break
             idx = await ContinueAsync(idx);                                          // node 9 -> node 10
 

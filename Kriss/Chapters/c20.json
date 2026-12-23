@@ -200,15 +200,9 @@
           "actor": "Corolla",
           "precomment": "Corolla explains.",
           "line": "What he means is: skirting the forest to the east or west is one\nthing.# Crossing it is another matter entirely.# We don't know\nwhat's in there.# It could be dangerous.",
-          "replies": [
-            {
-              "line": "After everything I've been through, a few trees won't stop me.",
-              "nextline": "confident"
-            }
-          ]
+          "break": true
         },
         {
-          "linename": "confident",
           "actor": "Kriss",
           "precomment": "You look at her, feeling vaguely guilty as well.",
           "line": "After everything I've already been through, a few trees aren't\ngoing to stop me.",
