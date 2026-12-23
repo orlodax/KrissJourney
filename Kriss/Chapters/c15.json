@@ -902,7 +902,7 @@
           "childid": 43
         },
         {
-          "desc": "Say nothing, and let him have the first word.",
+          "desc": "Wait for him to speak. You want to be on the road.",
           "childid": 44
         }
       ]
@@ -925,14 +925,14 @@
       "id": 43,
       "type": "Story",
       "recap": "goodbye branch: Kriss stayed silent for Efeliah (node 11) - the nod, and Math's reading of that silence",
-      "text": "You give him a small nod, and nothing more than that.##\n\nHe returns it.# He remembers the silence you left Efeliah in the infirmary,\nand something in his face says he understood exactly what it had been for.",
+      "text": "You give him a small nod, and nothing more than that.##\n\nHe returns it.# From the look on his face, he has not forgotten your silence in the infirmary,\nor what it was for.",
       "childid": 25
     },
     {
       "id": 44,
       "type": "Story",
-      "recap": "goodbye branch: Kriss says nothing at all, always available",
-      "text": "You say nothing at all, and leave him the first word.##\n\nHe takes his time about it, and does not appear to mind the wait.",
+      "recap": "goodbye branch: Kriss waits for Math to speak, his mind already on the road (the source's impatience to leave); always available",
+      "text": "You wait for him to speak.# Your mind is already on the road.",
       "childid": 25
     },
     {
