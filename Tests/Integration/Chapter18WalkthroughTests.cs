@@ -191,6 +191,7 @@ public class Chapter18WalkthroughTests
         Assert.IsTrue(output.Contains("an old-style helm"), "Looking at the stern cabin at node 2 should describe the helm.");
         Assert.IsTrue(output.Contains("something move"), "Looking at the portholes at node 2 should give the movement in the water.");
         Assert.IsTrue(output.Contains("Stay."), "Going through the door at node 2 should lead to Efeliah in the glass room (node 5).");
+        Assert.IsTrue(output.Contains("like sunflowers"), "The solar sails turn to the sun like sunflowers, as in the source (node 3).");
         Assert.IsTrue(output.Contains("I just want to go home"), "Should have reached Kriss's homesickness reveal (node 6).");
         Assert.IsTrue(output.Contains("It looks like a storm is coming."),
             "The scene in the glass room ends on Smiurl and Theo, overhead, sighting the storm (node 6).");
@@ -325,8 +326,8 @@ public class Chapter18WalkthroughTests
         string[] telepathic =
         [
             "I am listening.",
-            "The sea.# Its depths.#",
-            "It would be a superb sight.",
+            "The sea, its depths...",
+            "On Noi-Hert,",
             "You don't have to ask.#",
             "Your mind, though exceptional,",
         ];

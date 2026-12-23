@@ -21,8 +21,7 @@
         },
         {
           "actor": "Smiurl",
-          "line": "She's also bandaged your wound!# You'll be better soon!",
-          "comment": "He is practically glowing with the satisfaction of having useful information to deliver."
+          "line": "She's also bandaged your wound!# You'll be better soon!"
         },
         {
           "actor": "Efeliah",
@@ -37,7 +36,7 @@
         },
         {
           "actor": "Theo",
-          "precomment": "Theo, standing in the doorway, which he barely fits in,\nhas the look of a man who has just been given an enormous gift and is not\nentirely sure what to do with the feeling.",
+          "precomment": "Theo is standing in the doorway, which he barely fits in.",
           "line": "Solar energy.# The sails collect sunlight, feed electric motors below the waterline.#\nElectric motors.# We had examples of this technology at Øder,\nbut very few.# Very limited examples.#\nNothing like this.",
           "comment": "He looks over his shoulder, back at the ship around him,\nwith an expression you rarely see on Theo's face: something close to wonder.",
           "break": true
@@ -63,8 +62,8 @@
     {
       "id": 3,
       "type": "Story",
-      "recap": "open sea - the coast gone, the solar sails",
-      "text": "You are on the open sea by now, and the coast to the north\ndisappeared a while ago.##\n\nThe sails track the sun with a slow, almost imperceptible patience,\nrotating a few degrees as the afternoon moves,\nthe way a flower tilts its face without appearing to move at all.#\nThe motors push the hull through calm water with a low, clean vibration\nthat you feel more than hear, and the ship eases through the sea\nwithout drama, the bow leaving a long white line.##",
+      "recap": "open sea - the coast gone, the solar sails turning like sunflowers",
+      "text": "You are on the open sea by now, and the coast to the north\ndisappeared a while ago.##\n\nThe solar sails have nothing to do with ordinary sails: their task is not\nto gather the wind.# They turn toward the sun by themselves, like sunflowers,\nand they shine now greenish blue, now yellow, when the wind pushes them\nbetween the sun and your eyes.#\nThe motors push the hull through calm water with a low, clean vibration\nthat you feel more than hear, and the bow leaves a long white line.##",
       "childid": 4
     },
     {
@@ -215,13 +214,13 @@
         },
         {
           "actor": "Efeliah",
-          "line": "The sea.# Its depths.#\nOn Noi-Hert, the sea is far more populous than the land.#\nFish of every kind, invertebrates, micro-organisms, and colossal mammals...#\nListening to their minds is like hearing a boundless chorus of vibrations\non every note of the scale:# from the smallest to the largest each one takes part,\nand together they make one great field of mental energy, just like the humans' own,\nbut spread below the level of the sea...#\nIf you could see it...",
-          "comment": "She pauses, and the pause has a kind of reverence in it.",
+          "line": "The sea, its depths...",
+          "comment": "Her thought trails off, like a murmur among the waves in the light of sunset.#\nThen she resumes.",
           "istelepathy": true
         },
         {
           "actor": "Efeliah",
-          "line": "It would be a superb sight.",
+          "line": "On Noi-Hert, the sea is far more populous than the land.#\nFish of every kind, invertebrates, micro-organisms, and colossal mammals...#\nListening to their minds is like hearing a boundless chorus of vibrations\non every note of the scale:# from the smallest to the largest each one takes part,\nand together they make one great field of mental energy, just like the humans' own,\nbut spread below the level of the sea...#\nIf you could see it, it would be a superb sight.",
           "istelepathy": true,
           "replies": [
             {
@@ -237,7 +236,7 @@
         {
           "linename": "share",
           "actor": "Kriss",
-          "precomment": "You look at the water spreading around you in every direction.\nYou cannot hear what she describes, or not exactly, but there is something:\na faint, sourceless sense of presence, vast and unhurried,\nmoving underneath the surface like a tide that has nothing to do with the moon.",
+          "precomment": "You look at the water spreading around you in every direction.#\nYou cannot hear what she describes.",
           "line": "Can you try to share it with me?# What you're hearing?",
           "istelepathy": true,
           "childid": 6
@@ -270,11 +269,11 @@
         {
           "actor": "Kriss",
           "line": "Honestly?# I don't much care what's in my head.#\nI just want to go home.",
-          "comment": "You are surprised to find that your eyes have filled without your permission,\nwhich is not the effect you were looking for.##"
+          "comment": "At the thought a wave of melancholy runs through you, and your eyes grow bright.##"
         },
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah puts an arm around your shoulders.# She whispers, low, at your ear,\nand with the words she projects into your mind\na sense of peace, something warm, placed gently, like a hand on a fever.",
+          "precomment": "Efeliah puts an arm around your shoulders.# She whispers, low, at your ear,\nand with the words she projects into your mind a sense of peace.",
           "line": "Perhaps you will find an answer to that too.#\nWe don't know what awaits us.# You'll see.# It will all work out.",
           "comment": "But there is something unsure under the peace she sends,# as if she herself\ndid not understand how she can say such things to someone who is light-years\nfrom his planet and millennia from his time.##\n\nShe closes her eyes.# She keeps her arm around your shoulders.#\nYou go on staring straight ahead, into the ocean depths of this mysterious planet.##",
           "break": true
@@ -331,13 +330,12 @@
         {
           "actor": "Corolla",
           "line": "I did not expect us to make it this far.",
-          "comment": "Nobody speaks for a moment.# It is not a complaint,\nbut simply the truth, offered plainly,\nthe way Corolla sometimes offers things when her guard slips."
+          "comment": "Nobody speaks for a moment."
         },
         {
           "actor": "Theo",
           "precomment": "Theo, sitting with his back against the hull and his eyes half-closed, says:",
-          "line": "We keep going.",
-          "comment": "It is not a reassurance, but a statement of fact, the way gravity is a fact."
+          "line": "We keep going."
         },
         {
           "actor": "Corolla",
