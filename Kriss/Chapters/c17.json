@@ -20,7 +20,7 @@
       "id": 3,
       "type": "Story",
       "recap": "the building - Frankenstein construction, they go inside",
-      "text": "On the right: a building three stories tall: wood, but not the rotted wood\nof everything else around it.# Still standing, or at least maintaining\nthe pretense of standing, constructed from boards of different origins,\nnailed together with the logic of someone who had six ships' worth of timber\nand a single axe and a great deal of time.##\n\nA ship's tiller hangs above the entrance like an amputated limb.##\n\nThe door is ajar.# From inside comes the flicker of firelight.##\n\nYou approach the entrance, under a crooked portico,\nand a fetid smell of fish is stronger here.##\n\n$c<<I am walking into a building in an abandoned port town\nthat smells of fish and is built from cannibalized ships.#\nThis will probably be fine.>>$C##\n\nYou take the handle and push the door open.# You go in first,\nand the others follow.##",
+      "text": "On the right: a building three stories tall: wood, but not the rotted wood\nof everything else around it.# Still standing, or at least maintaining\nthe pretense of standing, constructed from boards of different origins,\nnailed together with the logic of someone who had six ships' worth of timber\nand a single axe and a great deal of time.##\n\nA ship's tiller hangs above the entrance like an amputated limb.##\n\nThe door is ajar.# From inside comes the flicker of firelight.##\n\nYou approach the entrance, under a crooked portico,\nand a fetid smell of fish is stronger here.##\n\nYou gather your courage, take the handle and push the door open.# You go in first,\nand the others follow.##",
       "childid": 4
     },
     {
