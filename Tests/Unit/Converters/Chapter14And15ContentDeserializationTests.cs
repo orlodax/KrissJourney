@@ -44,6 +44,11 @@ public class Chapter14And15ContentDeserializationTests
         Assert.AreEqual("LURDLURD", node20.Challenge.Sequence);
         Assert.AreEqual(8, node20.Challenge.SequenceLength);
         Assert.AreEqual(18f, node20.Challenge.DrainRate);
+        // The door is opened by holding a pattern with the telepaths, not by an outburst:
+        // the Surge must not show the default "Let it out!" over a red RAGE bar.
+        Assert.AreEqual("Hold the shape.", node20.Challenge.Prompt);
+        Assert.AreEqual("HOLD", node20.Challenge.BarLabel);
+        Assert.AreEqual("DarkCyan", node20.Challenge.Color);
         Assert.AreEqual(8f, node20.Challenge.Restore);
         Assert.AreEqual(5f, node20.Challenge.Penalty);
         Assert.AreEqual(100f, node20.Challenge.StartingRage);
@@ -66,6 +71,11 @@ public class Chapter14And15ContentDeserializationTests
         int[] positions = called.Select(word => node22.Text.IndexOf(word, System.StringComparison.Ordinal)).ToArray();
         Assert.IsTrue(positions.All(p => p >= 0) && positions.SequenceEqual(positions.OrderBy(p => p)),
             "Node 22's text must call the glyphs in the order of its own sequence, DRUL.");
+        // The door is opened by holding a pattern with the telepaths, not by an outburst:
+        // the Surge must not show the default "Let it out!" over a red RAGE bar.
+        Assert.AreEqual("Hold the shape.", node22.Challenge.Prompt);
+        Assert.AreEqual("HOLD", node22.Challenge.BarLabel);
+        Assert.AreEqual("DarkCyan", node22.Challenge.Color);
         Assert.AreEqual(25f, node22.Challenge.DrainRate);
         Assert.AreEqual(6f, node22.Challenge.Restore);
         Assert.AreEqual(8f, node22.Challenge.Penalty);

@@ -69,6 +69,9 @@
         "penalty": 5,
         "startingrage": 100,
         "maxrage": 100,
+        "prompt": "Hold the shape.",
+        "barlabel": "HOLD",
+        "color": "DarkCyan",
         "successmessage": "The pattern locks into place all at once,# and you hold it there,# with them.",
         "failuremessage": "The pattern slips through your grip at the last glyph,#\nand the ward snaps back like a plucked wire,# humming furiously behind your eyes.",
         "failurechildid": 21
@@ -95,6 +98,9 @@
         "penalty": 8,
         "startingrage": 100,
         "maxrage": 100,
+        "prompt": "Hold the shape.",
+        "barlabel": "HOLD",
+        "color": "DarkCyan",
         "successmessage": "This time the pattern holds.# You keep it there,# with them.",
         "failuremessage": "The pattern comes apart again,# but the ward holds this time, straining, not snapping."
       }

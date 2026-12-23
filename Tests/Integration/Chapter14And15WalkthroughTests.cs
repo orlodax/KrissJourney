@@ -62,7 +62,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 2: Efeliah's break line
             idx = await ContinueAsync(idx);                                              // node 2: Kriss's childid line -> node 20
 
-            idx = await ContinueAsync(idx);                                              // node 20: "Let it out!"
+            idx = await ContinueAsync(idx);                                              // node 20: "Hold the shape."
             idx = await PlaySurgeToVictoryAsync(idx, "LURDLURD");
             idx = await WaitForOutputIndexAsync("The pattern locks into place all at once", idx);
             idx = await ContinueAsync(idx);                                              // node 20 success -> node 3
@@ -150,7 +150,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 2: Efeliah's break line
             idx = await ContinueAsync(idx);                                              // node 2: Kriss's childid line -> node 20
 
-            idx = await ContinueAsync(idx);                                              // node 20: "Let it out!"
+            idx = await ContinueAsync(idx);                                              // node 20: "Hold the shape."
             // Deliberately no arrow keys: node 20's drainrate (18/s against startingrage 100)
             // guarantees a loss on its own, exactly like SurgeTests' HighDrainRate test.
             idx = await WaitForOutputIndexAsync(
@@ -159,7 +159,7 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 21 -> node 22
 
-            idx = await ContinueAsync(idx);                                              // node 22: "Let it out!"
+            idx = await ContinueAsync(idx);                                              // node 22: "Hold the shape."
             idx = await PlaySurgeToVictoryAsync(idx, "DRULDRUL");
             idx = await WaitForOutputIndexAsync("This time the pattern holds.", idx);
             idx = await ContinueAsync(idx);                                              // node 22 success -> node 3
@@ -207,7 +207,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 2: Efeliah's break line
             idx = await ContinueAsync(idx);                                              // node 2: Kriss's childid line -> node 20
 
-            idx = await ContinueAsync(idx);                                              // node 20: "Let it out!"
+            idx = await ContinueAsync(idx);                                              // node 20: "Hold the shape."
             idx = await PlaySurgeToVictoryAsync(idx, "LURDLURD");
             idx = await WaitForOutputIndexAsync("The pattern locks into place all at once", idx);
             idx = await ContinueAsync(idx);                                              // node 20 success -> node 3
@@ -564,7 +564,8 @@ public class Chapter14And15WalkthroughTests
     }
 
     /// <summary>
-    /// Plays a whole authored Surge row in one go. Waits for "RAGE" (the first drawn frame,
+    /// Plays a whole authored Surge row in one go. Waits for the bar label - "HOLD" at c14's
+    /// psychic door, whose two Surges set "barlabel" - (the first drawn frame,
     /// which only appears after SurgeNode.PlayRow has discarded any stale queued keys and
     /// started its Stopwatch) before queuing anything, exactly as SurgeTests does for its
     /// first key - see PlayRow's own comment on why keys sent before that would be dropped.
@@ -575,7 +576,7 @@ public class Chapter14And15WalkthroughTests
     /// </summary>
     async Task<int> PlaySurgeToVictoryAsync(int startIndex, string sequence)
     {
-        int idx = await WaitForOutputIndexAsync("RAGE", startIndex);
+        int idx = await WaitForOutputIndexAsync("HOLD", startIndex);
 
         foreach (char c in sequence)
             terminal.EnqueueKeys(DirectionKey(c));
