@@ -166,6 +166,10 @@ public class Chapter16WalkthroughTests
             "The plain is reached the morning after the fire (source ch. XVI), which is the morning node 13 is already set in.");
         Assert.IsFalse(output.Contains("the next morning"),
             "Node 14 must not add a second morning after node 13's.");
+        Assert.IsTrue(output.Contains("it meets the sea"),
+            "The plain slopes down to the sea (source ch. XVI): the first sight of what the whole chapter walks toward.");
+        Assert.IsTrue(output.Contains("you cannot reach it before the sun goes down"),
+            "The camp by the trees exists because the town could not be reached before sunset (source ch. XVI).");
         Assert.IsTrue(output.Contains("part of the planet"), "Should have reached node 14's hilltop beat.");
         Assert.IsTrue(output.Contains("There must be."), "Should have reached node 15's closing line.");
         Assert.IsTrue(output.Contains("Then, at last, dawn comes."), "Should have flowed all the way to node 16's closing beat.");
