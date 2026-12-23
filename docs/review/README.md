@@ -73,6 +73,137 @@ them: c16 F4, c20 F4 (rifle callback), c22 F11 ("Saberinne is defeated!" before 
 screens), c23 F10 (node 16 has no break), c24 F1 (the teacher's line clears after a second), the "says it" tic
 throughout, and c22/c23's handover (the source's bath and change of clothes before dinner is now in neither chapter).
 
+## Third batch built: the second-tier findings (one commit per finding, plus one "says it" commit per chapter)
+
+Built on top of the second batch at the author's request: 88 commits. Full suite on the combined tip:
+**215 passed, 0 failed**. Each commit was tested alone in its chapter's worktree; the intermediate stacked states were
+not each re-run. Nothing was played on a real terminal. Each commit body states what the source says and what changed.
+
+**The calls most worth the author's eye**
+
+- **c12** `Theo, not Kriss, asks for a guard` : Theo now speaks in the cells; the author's "He has not said a word." just
+  before still reads true, but if Theo's silence was deliberate, revert this one. Riff's despair at the map table still
+  comes after node 10's "Hope." (reduced, not removed, because moving it means editing the author's text).
+- **c14** the failed first Surge no longer brings guards (they were never mentioned again); the three agent lines that
+  spoke of "the tone" before node 3 introduces it are reworded and are invented wording for an invented scene.
+- **c15** six nodes of rewording menus are deleted; the banquet's three topics set one flag and any one opens the exit;
+  Math's "superficial burn" line is cut from node 1 and is now said nowhere (the source has it in ch. XIII).
+- **c16** only lines that pre-date the author's Oder pass were touched. One of his kept tags in node 3 ("He asks it the
+  way a man might ask about the weather at his own execution.") was removed; node 13 is kept and only its extra day fixed.
+- **c17** node 15 is now a three-sentence stub (its c18 overlaps removed); `climb` at the lighthouse door leads to the
+  slow track; "fight" is answered in place. None of the author's own lines were changed.
+- **c18** the source's Corolla scene at the hatch (the camel line, "not even twenty-four hours") replaces invented lines,
+  kept after the medbay/galley choice so it stays a decision; one pursuing ship, not two or three.
+- **c19** the bearing puzzle: school letting out is the clue, Smiurl finishes the deduction, only East costs the day;
+  node 4 has no player input now; nobody searches the wreck, so c18's medbay/galley choice pays off nowhere.
+- **c20** the rifle exchange plays for everyone as speech; only `drink` works at node 6 (typing "eat" gets the stock
+  refusal); the campfire scene has no decision left.
+- **c22** the one game-code change: `Encounter.FoeDefeatedMessage` (optional; unset behaves as before) lets c22 suppress
+  "Saberinne is defeated!". The fight UI still prints "You deal N damage to Saberinne." each round.
+- **c23** the bath and change of clothes open the chapter (handover from c22); the two army beats are Story nodes; no
+  Choice node is left in the chapter.
+- **c24** the classroom is "on an ordinary Monday morning" ("ordinary" has no source).
+
+**Skipped on purpose** (the author's text or the author's call): c12 F2 (the vote is taken twice), c13 F5 (top floor
+or sixth), c14 F2 (the door), c16 node 13's deletion, c17 F5 ("Ma si e' visto?" survives only as an unprinted reply),
+and the "says it" tags inside text the author wrote or reviewed (18 remain across c12-c24, all in such text).
+
+**Honest state after three batches** (script counts, real decisions only): words per decision is c12 1,133, c13 844,
+c15 1,131, c16 1,050, c19 923, c22 907; the other chapters are under 700. Removing fake choices did what the review
+said it would. Flags awarded and never read: corollaArmed, daggerReplica, lightSphere, mathAmplifier, securedGalley,
+securedMedbay (all on the test's reasoned list). All S3 findings are open.
+
+| Commit | Change |
+|---|---|
+| `29d4e1d` | c12: Theo, not Kriss, asks for a guard to be brought (F3) |
+| `0d39a3c` | c12: Math no longer gives away that the guard's mind is human (F4) |
+| `62bc5fc` | c12: Kriss's unfinished sentence is spoken, so Efeliah has one to finish (F5) |
+| `e9ef435` | c12: the shield recap gets its own screen (F6) |
+| `32d1fec` | c12: Efeliah's part of the shield recap comes by mind, as her next line does (F7) |
+| `85e366b` | c12: Riff at the map table says what the novel has him say, and no more (F8) |
+| `551809d` | c12: two reply pairs that were one line in two wordings become spoken lines (F9) |
+| `e478558` | c12: Smiurl votes glittering with excitement, not terror (F10) |
+| `c17c5cd` | c12: the telepaths no longer exchange a look Kriss could not see (F11) |
+| `d5aaec1` | c12: the "says it" stage directions come out of the restored scenes (D14) |
+| `8d5a60c` | c13: the briefing's two rewordings of one question become one prompt (F3) |
+| `6f19eed` | c13: the "says it" stage directions come out of the parting from Riff (D14) |
+| `34078d7` | c14: the tone is first heard in node 3, not before the Surge (F3) |
+| `4afd715` | c14: a failed first attempt at the door no longer brings guards (F5) |
+| `3f44182` | c14: Kriss says "Well..." himself instead of picking one of three rewordings (F6) |
+| `886c229` | c14: node 5 loses its two questions with one answer (F7) |
+| `01b52f2` | c14: the ascent no longer asks which way to look first (F8) |
+| `0634e76` | c16: the palace survivors lose their invented head-count (F4) |
+| `7e3b5e2` | c16: nobody eats a second supper after Corolla's story (F5) |
+| `fe3e9d6` | c16: Efeliah shrugs, and Kriss is sure she is reading Corolla (F6) |
+| `7ddba45` | c16: the plain is reached the morning after the fire, not a day later (F7) |
+| `9c36c7c` | c16: the sea comes into sight from the plain, and the town is out of reach by sunset (F9) |
+| `bdf5ee6` | c16: the evening camp ends on the restless night, without Smiurl's bad feeling (F10) |
+| `667d424` | c16: "Is something wrong?" / "No. Nothing." (F11) |
+| `e26d2c4` | c16: two "says it" stage directions go, outside the Oder scene |
+| `861b97b` | c17: the closing node leaves the coast, the motors and the computer to c18 (A5) |
+| `a93e0be` | c17: the glimpsed movement comes before the building, and leads to it (F1) |
+| `aee4f80` | c17: Kriss gathers his courage at the door instead of joking (F2) |
+| `ff45419` | c17: the chapter no longer closes on a joke in Kriss's head (F3) |
+| `5684a63` | c17: the tribunal's second reply no longer promises a draw the story takes back (F4) |
+| `58f5423` | c17: at the lighthouse door, fight is answered in place and the stair is a verb (F6) |
+| `f8987be` | c18: Efeliah's doubt is something Kriss senses, not a thought the narrator reads (F8) |
+| `11dc480` | c18: the bedside pauses twice instead of running as one screen (F10) |
+| `ab93561` | c18: Corolla at the hatch says her own lines from the novel (F12) |
+| `f1da3a2` | c18: the bottle has lain aboard "for years", not two hundred (F13) |
+| `bbc6c26` | c18: one ship follows, and Kriss asks Theo whether it can catch them (F14) |
+| `d8c6b9e` | c18: the "says it" stage directions go (D14) |
+| `21af424` | c19: Kriss refuses the booth, and Theo thunders in down the stairs (F7) |
+| `0a5665b` | c19: leaving the probe room, Kriss threatens the hostage and Theo says to run (F8) |
+| `23c2389` | c19: the bearing: school letting out is the clue, and Smiurl finishes the deduction (F10) |
+| `881bd21` | c19: Smiurl bets the joysticks are for steering before he claims the credit (F11) |
+| `fab339f` | c19: Corolla's test-tube slip is hers again, not the player's pick (F12) |
+| `4030372` | c19: nobody searches the wreck under harpoon fire (F13) |
+| `3a4345c` | c19: Kriss remembers the scientist's disgust, not an arm nobody held (F15) |
+| `b75ab9a` | c19: "Maledizione" is translated, and shouted once (F17, first item) |
+| `c1fa8f4` | c19: the "says it" stage directions go (D14) |
+| `8b5ff45` | c20: the rifle exchange plays for everyone, as speech, and Corolla lights the fire with it (F4) |
+| `49d0b21` | c20: the day-counting refusal is Kriss's own thought (F5) |
+| `b6978b8` | c20: Kriss gives Corolla the novel's one answer, and she is plainly satisfied (F6) |
+| `aab2092` | c20: the horde is where Kriss found his friends, not their jailer (F7) |
+| `9f1cbbf` | c20: Corolla's objection gets its second half back (F8) |
+| `95a3ccf` | c20: the last "says it" stage directions go (D14) |
+| `5ed7615` | c21: the friends are lying on the ground, not "where they went to sleep" (F2) |
+| `cf7bab4` | c21: in the dream Kriss reaches the foot of the stair and does not climb it (F4) |
+| `35d917d` | c21: the one "You say it" stage direction goes (D14) |
+| `37594c4` | c22: Ef's aside is shielded, and Saberinne answers it aloud (F5) |
+| `605187e` | c22: the creature is the Oxengutter here too (F6) |
+| `1094984` | c22: Saberinne reads his mind herself, and says what her own is (F7) |
+| `07532a4` | c22: the unmasking shows her face, not her age (F8) |
+| `683be19` | c22: Saberinne leads them to their quarters before she withdraws (F10) |
+| `4fbb7dd` | c22: winning the first exchange no longer prints "Saberinne is defeated!" (F11) |
+| `788f385` | c22: the maze keeps the burning lips, and the others just walk away (F12) |
+| `7578094` | c22: the long Dialogue nodes break at their beats (F13) |
+| `7ee9411` | c22: the "says it" stage directions go (D14) |
+| `805bd36` | c15: the awards no longer claim a stage order the hub does not keep (F7) |
+| `ca618c3` | c15: Theo's platinum maul is the size of his own, not the weight (F8) |
+| `1b55687` | c15: the chapter opens in the infirmary, with Kriss in mid-sentence (F9) |
+| `f163a12` | c15: four rewording menus go; Kriss says what he overheard (F10) |
+| `5d4b0de` | c15: any topic of the table talk lets the banquet move on (F11) |
+| `9495ebd` | c15: the atrium at three in the morning, not "the third hour of the night" (F12) |
+| `dd9246e` | c15: Corolla and Efeliah urge Kriss to his feet, not "you both" (F13) |
+| `db39abb` | c15: four "they" for a group that includes Kriss become "you" (F14) |
+| `7a03953` | c15: Efeliah asks for a word before Kriss says "by the way" (F15) |
+| `301ca8b` | c15: the ceremony night and the next evening are no longer one screen (F16) |
+| `f06fa18` | c15: the "says it" stage directions go (D14) |
+| `0112587` | c23: handover fix - the bath and the change of clothes open the chapter |
+| `dc0aaee` | c23: the army sequence stops at the source's two moments of volition (F5) |
+| `16abf73` | c23: "Why?" is Kriss's own thought, not an unattributed spoken line (F6) |
+| `21386d4` | c23: Efeliah says her own two sentences, and the narrator keeps his (F7) |
+| `59b0313` | c23: Saberinne is waiting in the hall, and Kriss has no foreboding (F8) |
+| `4586e9f` | c23: the separation is told in the second person (F9) |
+| `041f9b7` | c23: the last scene pauses between its reveals (F10) |
+| `a771b38` | c23: the "says it" stage directions go (D14) |
+| `75fb742` | c24: the line that introduces "Sabrina" waits for a key (F1) |
+| `f48ac1b` | c24: the classroom is neither rain-soaked nor full of sixteen-year-olds (F2) |
+| `d8584c6` | c24: the resist arm at the window gets its date and its decision right (F3) |
+| `6ff11ce` | c24: the one "says it" stage direction goes (D14) |
+| `16e9667` | c23: the two army beats are Story nodes, not one-option menus (F5) |
+
 ## How this was produced, and how far to trust it
 
 - The defect classes come from reading every commit after the bulk draft `ced2e90`, with its diff.
