@@ -40,7 +40,7 @@
     {
       "id": 5,
       "type": "Dialogue",
-      "recap": "Efeliah translates the tribunal - the party heckles, player picks when to draw steel",
+      "recap": "Efeliah translates the tribunal - the party heckles, or the player stops answering and the fight comes sooner",
       "dialogues": [
         {
           "actor": "Kriss",
@@ -59,7 +59,7 @@
               "nextline": "theobit"
             },
             {
-              "line": "Enough talk. Draw your sword.",
+              "line": "Say nothing. Keep your hand on the sword.",
               "childid": 6
             }
           ]
@@ -87,7 +87,7 @@
               "nextline": "corollabit"
             },
             {
-              "line": "Enough talk. Draw your sword.",
+              "line": "Say nothing. Keep your hand on the sword.",
               "childid": 6
             }
           ]
