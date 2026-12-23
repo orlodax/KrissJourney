@@ -157,10 +157,9 @@
           "nextline": "silence"
         },
         {
-          "actor": "Math",
+          "actor": "Narrator",
           "linename": "band",
-          "precomment": "You keep your eyes on the circlet, on the dull metal and the small steady\npulse of it, and you try to fix the shape of the thing in your memory.",
-          "line": "I would want a longer look at that thing than she will give us.#\nAnd I am too dulled, tonight, to take one."
+          "comment": "You keep your eyes on the circlet, on the dull metal and the small steady\npulse of it, and you try to fix the shape of the thing in your memory.##"
         },
         {
           "actor": "Narrator",
@@ -877,8 +876,11 @@
         },
         {
           "actor": "Corolla",
-          "line": "You have to admit that he is right.# We know which building, and we know which floor,#\nand that is all we know.# Nobody in this room has ever seen this Projector,#\nnor has the faintest idea how such a thing is turned off.##\nAnd suppose we manage it.# How do we come out again?#\nThis Joe will have men who follow him without a band on their heads.",
-          "comment": "\nRiff nods slowly. He does not enjoy agreeing with her.",
+          "line": "You have to admit that he is right.# We know which building, and we know which floor,#\nand that is all we know.# Nobody in this room has ever seen this Projector,#\nnor has the faintest idea how such a thing is turned off.##\nAnd suppose we manage it.# How do we come out again?#\nThis Joe will have men who follow him without a band on their heads."
+        },
+        {
+          "actor": "Riff",
+          "line": "Corolla is right.",
           "break": true
         },
         {

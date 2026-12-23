@@ -124,7 +124,10 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
         string output = Terminal.GetOutput();
         Assert.IsTrue(output.Contains("CHAPTER 12"), "Should have rendered c12's own header at node 1.");
         Assert.IsTrue(output.Contains("You went through it."), "Node 2's 'shield' reply branch should have played.");
-        Assert.IsTrue(output.Contains("I would want a longer look at that thing"), "Node 32's 'band' reply branch should have played.");
+        Assert.IsTrue(output.Contains("fix the shape of the thing in your memory"), "Node 32's 'band' reply branch should have played.");
+        Assert.IsFalse(output.Contains("I would want a longer look at that thing"),
+            "Node 32: Kriss only looks at the band, so Math has nothing said aloud to answer.");
+        Assert.IsTrue(output.Contains("Corolla is right."), "Node 30: Riff agrees with Corolla aloud, as in the novel.");
         Assert.IsTrue(output.Contains("Can you bring one of them here?"), "Node 25: Theo, not Kriss, asks for the guard to be brought.");
         Assert.IsTrue(output.Contains("it is not easy to speak to one of them"), "Node 25: Math's answer to Theo should have played.");
         Assert.IsTrue(output.Contains("I have no idea what he intends to do."), "Node 25's 'corolla' reply branch should have played.");
