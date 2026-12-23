@@ -42,8 +42,7 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 2 -> node 3
             idx = await ContinueAsync(idx);                                          // node 3: childid line -> node 4
 
-            idx = await ChooseAsync(idx, "Test-tube crossbreeds, then?");             // node 4 -> "blunt"
-            idx = await ContinueAsync(idx);                                          // node 4: Smiurl's childid line -> node 5
+            idx = await ContinueAsync(idx);                                          // node 4: no reply now; Smiurl's childid line -> node 5
 
             idx = await ContinueAsync(idx);                                          // node 5: "Let it out!"
             idx = await PlaySurgeToVictoryAsync(idx, glyphCount: 11);
@@ -97,8 +96,11 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
 
         string output = Terminal.GetOutput();
         Assert.IsTrue(output.Contains("CHAPTER 19"), "Should have rendered c19's own header at node 1.");
-        Assert.IsTrue(output.Contains("You mean these monsters were grown in a test tube?"), "Should take node 4's blunt reply.");
-        Assert.IsFalse(output.Contains("So he's kin to your own people"), "Should not take node 4's gentle reply.");
+        // Node 4: Corolla's slip is hers, as in the source; no reply of the player's picks her line.
+        int slip = output.IndexOf("You mean these monsters are crossbreeds made in a test tube?", StringComparison.Ordinal);
+        int sorry = output.IndexOf("\"I'm sorry...\"", StringComparison.Ordinal);
+        int leaveIt = output.IndexOf("Leave it, it's nothing...", StringComparison.Ordinal);
+        Assert.IsTrue(slip >= 0 && slip < sorry && sorry < leaveIt, "Corolla slips, apologises, and Smiurl waves it off.");
         Assert.IsTrue(output.Contains("you begin to scream, and your hand snaps forward"), "The Surge at node 5 should have been won.");
         Assert.IsTrue(output.Contains("The medical case you lashed down is still intact"),
             "With securedMedbay in the bag, node 17's search should pay off c18's storm prep.");

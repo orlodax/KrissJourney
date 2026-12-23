@@ -44,7 +44,7 @@
     {
       "id": 4,
       "type": "Dialogue",
-      "recap": "cell - Ef's warning from the other room, Smiurl's lore (reply: walk into or avoid Corolla's slip)",
+      "recap": "cell - Ef's warning from the other room, Smiurl's lore, Corolla's slip and apology",
       "dialogues": [
         {
           "actor": "Kriss",
@@ -82,53 +82,22 @@
           "actor": "Smiurl",
           "precomment": "Smiurl does not answer immediately. After a moment he begins, slowly.",
           "line": "My grandfather used to tell me the history of our people, when I was small.#\nThere is something that has come back to me just now.\n\nHe said our race was created by the people from Earth\nthrough manipulation of the genome of normal men.#\nBut alongside ours, other races were created too.#\nOne of them was that of the mysterious sea mutants,\nwhom we believed to be a legend...",
-          "comment": "",
-          "replies": [
-            {
-              "line": "Test-tube crossbreeds, then?",
-              "nextline": "blunt"
-            },
-            {
-              "line": "That must be strange to carry.",
-              "nextline": "gentle"
-            }
-          ]
-        },
-        {
-          "linename": "blunt",
-          "actor": "Corolla",
-          "precomment": "Corolla doesn't dress it up.",
-          "line": "You mean these monsters were grown in a test tube?",
-          "comment": "Smiurl darkens, and Corolla sees it at once."
+          "comment": ""
         },
         {
           "actor": "Corolla",
-          "line": "I'm sorry.",
+          "precomment": "Corolla interrupts him.",
+          "line": "You mean these monsters are crossbreeds made in a test tube?",
+          "comment": "Smiurl darkens, and at once she realizes she must have offended him."
+        },
+        {
+          "actor": "Corolla",
+          "line": "I'm sorry...",
           "comment": ""
         },
         {
           "actor": "Smiurl",
-          "precomment": "He waves it away, though it has landed.",
-          "line": "Leave it. It doesn't matter.",
-          "comment": "",
-          "nextline": "resume"
-        },
-        {
-          "linename": "gentle",
-          "actor": "Corolla",
-          "line": "So he's kin to your own people, in a way?",
-          "comment": "Smiurl doesn't darken at all. If anything, he looks glad someone finally asked."
-        },
-        {
-          "actor": "Smiurl",
-          "line": "In a way, yes.",
-          "comment": "",
-          "nextline": "resume"
-        },
-        {
-          "linename": "resume",
-          "actor": "Smiurl",
-          "line": "But yes: they are modified-DNA beings,\nand I'd wager that like my people they can reproduce naturally.##\n\nThe story said, also, that those men without morals wanted\nto create intelligent beings capable of living in hostile environments,\nlike the sea floor. To exploit the energies and resources\nhidden in the planet: that was their purpose.##\n\nThey say they built a submarine city from which one could access\nthe fire beneath the earth beneath the sea.",
+          "line": "Leave it, it's nothing...#\nAnyway, yes: they are beings with modified DNA,\nand I bet that like my people they are able to reproduce.##\n\nThe story said, also, that those men without morals wanted\nto create intelligent beings capable of living in hostile environments,\nlike the sea floor. To exploit the energies and resources\nhidden in the planet: that was their purpose.##\n\nThey say they built a submarine city from which one could access\nthe fire beneath the earth beneath the sea.",
           "comment": ""
         },
         {
