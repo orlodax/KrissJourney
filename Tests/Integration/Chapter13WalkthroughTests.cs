@@ -47,7 +47,7 @@ public class Chapter13WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 3 -> node 14
 
             idx = await ContinueAsync(idx);                                          // node 14: Riff's "Good luck." break
-            idx = await ChooseAsync(idx, "\"Wait. What does 'we cannot hold for long' mean?\""); // node 14: reply -> "maximum"
+            idx = await ChooseAsync(idx, "\"Wait.\"");                              // node 14: the one reply -> Kriss's question ("wait")
             idx = await ContinueAsync(idx);                                          // node 14: "Maximum risk." break
             idx = await ContinueAsync(idx);                                          // node 14: Kriss's childid line -> node 4
 

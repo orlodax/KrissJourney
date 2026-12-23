@@ -128,19 +128,20 @@
           "line": "Come on.",
           "replies": [
             {
-              "line": "\"Wait. What does 'we cannot hold for long' mean?\"",
-              "nextline": "maximum"
-            },
-            {
-              "line": "\"Not yet. How much risk are they taking out there?\"",
-              "nextline": "maximum"
+              "line": "\"Wait.\"",
+              "nextline": "wait"
             }
           ]
         },
         {
+          "actor": "Kriss",
+          "linename": "wait",
+          "line": "They will not be able to hold for long, he said.#\nJust how great is the risk they are running out there?"
+        },
+        {
           "actor": "Corolla",
           "linename": "maximum",
-          "precomment": "She looks at you for a moment.# Then she turns and looks at the rebels\nas they thin out into the side streets, and at the little three-wheeled\ncarts they have pulled up behind them, ready to run.",
+          "precomment": "She looks at you for a moment.# Then she turns and looks at the rebels\nas they thin out into the side streets, knives and clubs in their hands.",
           "line": "Maximum.##\n\nMaximum risk.",
           "comment": "\nShe says it twice, and the second time is much worse than the first.",
           "break": true
@@ -157,7 +158,7 @@
         {
           "actor": "Efeliah",
           "precomment": "Efeliah steps up beside you, and her voice is not gentle at all.",
-          "line": "Which is exactly why we have to be quick.# Shut the Projector down in time\nand the troops sent after them will lose their orders in the middle of the chase.##\nRiff's people will reach the Mazerock alive."
+          "line": "Which is exactly why we have to be quick.# Shut the Projector down in time\nand the guards at those doors will fall into confusion, every one of them.##\nThe sooner we do it, the more of Riff's people come out of this alive."
         },
         {
           "actor": "Kriss",
