@@ -142,8 +142,9 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("you do not interrupt"), "The hub should have played Efeliah's vignette (node 27).");
         Assert.IsTrue(output.Contains("cluster of rebel children"), "The hub should have played Smiurl's vignette (node 33).");
         // Node 28 has no reply block and no invented closing line: Riff's speech is the novel's
-        // (ch. XII, p. 50) and ends on the telepaths comforting him.
-        Assert.IsTrue(output.Contains("We have lost everything.") && output.Contains("they try to comfort him"),
+        // (ch. XII, p. 50), put in the past because node 10 has already given him hope back, and
+        // ends on the telepaths comforting him.
+        Assert.IsTrue(output.Contains("Until tonight we did not even have hope any more.") && output.Contains("they try to comfort him"),
             "The hub should have played the map-table dialogue to its end (node 28).");
         Assert.IsFalse(output.Contains("I had forgotten I was allowed to want it."),
             "Node 28 must not replay the 'Hope.' beat that node 10 already closes on.");
