@@ -173,7 +173,8 @@ public class Chapter17WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 7 -> node 8
 
-            idx = await DoActionAsync(idx, "climbs into the dark.", "wait");              // node 8 (shared): fumble -> node 90 (slow)
+            idx = await TypeCommandAsync(idx, "climbs into the dark.", "fight");          // node 8 (shared): fight has no childid, it only points back at the door
+            idx = await DoActionAsync(idx, "The door has to hold first.", "wait");        // node 8 (shared): fumble -> node 90 (slow)
 
             idx = await DoActionAsync(idx, "thin and urgent.", "climb");                  // node 90 (slow): climb -> node 100
             idx = await DoActionAsync(idx, "you would call reassuring.", "open");         // node 100 (slow): through the hatch -> node 110
@@ -211,6 +212,7 @@ public class Chapter17WalkthroughTests
         Assert.AreEqual(0, terminal.KeyQueueCount, "Every queued key should have been consumed exactly once.");
 
         string output = terminal.GetOutput();
+        Assert.IsTrue(output.Contains("The door has to hold first."), "Typing fight at node 8 should be answered in place, not routed down the slow track.");
         Assert.IsTrue(output.Contains("shove Smiurl toward the stair instead."), "The fumble at node 8 should have fired.");
         Assert.IsTrue(output.Contains("It comes straight at you."), "Should reach the slow-path confrontation (node 130).");
         Assert.IsTrue(output.Contains("It goes down hard and does not get up,"), "Should win the roof Fight (node 140), not a Game Over.");

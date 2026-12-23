@@ -151,7 +151,14 @@
             "barricade",
             "wedge",
             "brace",
-            "jam"
+            "jam",
+            "close",
+            "shut",
+            "lock",
+            "tie",
+            "lash",
+            "push",
+            "use"
           ],
           "answer": "You wedge the timber through the iron ring and lash it fast with the rope,\nCorolla throwing her whole weight against it as the door groans and holds.##\n\nIt will not hold forever.# Up the spiral stair, then, and no time to admire the work.",
           "childid": 9
@@ -171,11 +178,22 @@
             "hide",
             "rest",
             "stay",
+            "climb",
+            "go",
+            "up",
+            "run",
+            "stairs",
+            "flee"
+          ],
+          "answer": "The door takes a blow that splits one plank clean through.##\n\nThere is no time left to do this properly.# You shove Smiurl toward the stair instead.",
+          "childid": 90
+        },
+        {
+          "verbs": [
             "fight",
             "attack"
           ],
-          "answer": "You hesitate half a second too long, weighing rope against ring against timber,\nand in that half second the door takes a blow that splits one plank clean through.##\n\nThere is no time left to do this properly.# You shove Smiurl toward the stair instead.",
-          "childid": 90
+          "answer": "There are far too many of them to fight.# The door has to hold first."
         }
       ]
     },
