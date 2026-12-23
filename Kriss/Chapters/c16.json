@@ -326,13 +326,13 @@
     {
       "id": 11,
       "type": "Dialogue",
-      "recap": "Corolla's childhood memory, Efeliah crying - apology becomes a reply",
+      "recap": "Corolla's childhood memory - apology as a reply - the night ends on Efeliah crying",
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "A long silence.# The fire pops, and somewhere in the canyon\nsomething moves in the dark, once, and then is still.##\n\nCorolla picks up a small stone and turns it in her fingers.\nWhen she speaks again her voice has changed.# It is quieter,\nsomewhere further back inside herself.",
+          "precomment": "A long silence.# The fire pops, and somewhere in the canyon\nsomething moves in the dark, once, and then is still.##\n\nCorolla keeps her eyes fixed on the fire.\nWhen she speaks again her voice has changed.# It is quieter,\nsomewhere further back inside herself.",
           "line": "When I was a child, every afternoon I went to my father's study.#\nHe would sit me on his knee, and let me play with his things.##\n\nThe thing I loved most was an old globe of Noi-Hert.#\nI would choose a spot at random, pointing with my finger,\nand my father would invent a fairy tale about that place, improvising...",
-          "comment": "Her voice drops.# Falls away entirely.##\n\nYou do not move.# None of you do.##\n\nYou look at Efeliah.##\n\nShe is crying.# Silently, her head down, tears falling freely,\nnot with any drama, just the quiet fact of it, impossible to look away from.",
+          "comment": "Her voice drops.# Falls away entirely.##\n\nYou do not move.# None of you do.##\n\nIt was you who called all of this back out of the past.",
           "replies": [
             {
               "line": "\"I'm sorry. I didn't know.\"",
@@ -344,7 +344,7 @@
           "linename": "forgiven",
           "actor": "Corolla",
           "line": "You couldn't have.",
-          "comment": "She tries to smile, or something close to it.##\n\nThe fire burns low.# Nobody says anything for a long time.##\n\nSmiurl crosses without a word and sits down directly beside Corolla,\nclose enough that his shoulder is against her arm.# He does not speak.\nAfter a moment his skin shifts from its motionless amber to something warmer:\na slow, steady glow, like firelight from inside.##\n\nCorolla does not look at him.# But she stops turning the stone in her fingers,\nand she is still.",
+          "comment": "She tries to smile, or something close to it.##\n\nYou look at Efeliah.##\n\nShe is crying.",
           "childid": 12
         }
       ]

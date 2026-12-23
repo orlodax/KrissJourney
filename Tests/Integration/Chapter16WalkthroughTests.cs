@@ -164,6 +164,8 @@ public class Chapter16WalkthroughTests
         Assert.IsFalse(output.Contains("nothing to do with us"),
             "Corolla must not say the Horde's end had nothing to do with them before Kriss asks: that is her answer, two lines later.");
         Assert.IsTrue(output.Contains("We helped you because it was right."), "Should have reached Theo's line in node 10's Øder exchange.");
+        Assert.IsTrue(output.IndexOf("You couldn't have.", StringComparison.Ordinal) < output.IndexOf("She is crying.", StringComparison.Ordinal),
+            "The fire scene ends on Kriss finding Efeliah in tears, after the apology and its answer (source ch. XVI).");
         Assert.IsFalse(output.Contains("You eat."),
             "The meal is over before Theo speaks (node 8, as in the source); nobody eats a second supper after the story.");
         Assert.IsTrue(output.Contains("That same morning the canyon walls fall back"),
