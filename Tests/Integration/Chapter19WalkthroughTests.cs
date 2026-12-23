@@ -53,7 +53,8 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 6 -> node 7
             idx = await ContinueAsync(idx);                                          // node 7: Kriss's childid line -> node 8
             idx = await ContinueAsync(idx);                                          // node 8 -> node 9
-            idx = await ContinueAsync(idx);                                          // node 9 -> node 10
+            idx = await ContinueAsync(idx);                                          // node 9 -> node 91
+            idx = await ContinueAsync(idx);                                          // node 91 -> node 10
             idx = await ContinueAsync(idx);                                          // node 10 -> node 11
             idx = await ContinueAsync(idx);                                          // node 11 -> node 12
 
@@ -114,6 +115,15 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         int release = output.IndexOf("You let the mutant go.", StringComparison.Ordinal);
         Assert.IsTrue(water >= 0 && water < grin && grin < release,
             "In the tunnel the water comes first, then the hostage's grin, then its release.");
+
+        // Nodes 9 and 91: in the source the party cannot go on and stands watching the city, until
+        // Efeliah tears them away. They do not take it in at a run.
+        int school = output.IndexOf("Children coming out of school...", StringComparison.Ordinal);
+        int stop = output.IndexOf("You cannot go on.", StringComparison.Ordinal);
+        int resume = output.IndexOf("You start running again.", StringComparison.Ordinal);
+        Assert.IsTrue(school >= 0 && school < stop && stop < resume && resume < water,
+            "The party stops to watch the city after the children come out, and runs again before the water.");
+        Assert.IsFalse(output.Contains("you do not stop, cannot stop"), "The city is not seen on the run.");
 
         Assert.IsFalse(output.Contains("A full day gone"), "Calling west correctly must skip the wrong-bearing node (212).");
         Assert.IsFalse(output.Contains("only means dying slower"), "The steady swim must not touch the drowning branches.");
