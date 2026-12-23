@@ -92,7 +92,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsFalse(output.Contains("And what would we become?") || output.Contains("And what would that let us do?"),
             "Kriss announced the merge himself: he must not ask what it is.");
         Assert.IsTrue(output.Contains("This is my farewell."), "Theo's farewell must land.");
-        Assert.IsTrue(output.Contains("the way a hand comes back from something hot."), "Should take Theo's brush-it-off branch.");
+        Assert.IsTrue(output.Contains("You answer him straight away,"), "Should take Theo's brush-it-off branch.");
         Assert.IsTrue(output.Contains("She smiles at that, and does not deny it,"), "Should press Saberinne about the secret at node 7.");
         int whisper = output.IndexOf("Don't get hurt.", StringComparison.Ordinal);
         int drawsBack = output.IndexOf("Then she draws back slowly, her hands lingering in yours.", StringComparison.Ordinal);
@@ -145,7 +145,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("the two of you vanish in a blinding flash of light."),
             "'sparirono' is plural: Saberinne leaves too.");
 
-        Assert.IsFalse(output.Contains("because refusing it is the last thing you have left to give him."), "Never Theo's other branch.");
+        Assert.IsFalse(output.Contains("You let it settle exactly where he meant it to,"), "Never Theo's other branch.");
         Assert.IsFalse(output.Contains("You let him step back on his own terms"), "Never Smiurl's other branch on this walk.");
         Assert.IsFalse(output.Contains("You leave her the one thing she has asked to keep,"), "Never node 7's other branch.");
         Assert.IsFalse(output.Contains("You ask nothing further."), "Never node 16's other branch.");
@@ -191,7 +191,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         RunWalkToUnansweredPrompt(engine, script, startNodeId: 1);
 
         string output = Terminal.GetOutput();
-        Assert.IsTrue(output.Contains("because refusing it is the last thing you have left to give him."), "Should take Theo's hold-it branch.");
+        Assert.IsTrue(output.Contains("You let it settle exactly where he meant it to,"), "Should take Theo's hold-it branch.");
         Assert.IsTrue(output.Contains("We don't care in the least!"), "Corolla's farewell plays through with no reply to pick.");
         Assert.IsTrue(output.Contains("I don't know why, but I feel that Theo is right..."), "So does Efeliah's.");
         Assert.IsTrue(output.Contains("You let him step back on his own terms"), "Should take Smiurl's other branch.");
@@ -199,7 +199,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("Neither will I."), "The farewells still converge on the same closing line.");
         Assert.IsTrue(output.Contains("It would keep what makes each of us who we are"), "Node 2 plays through with no reply to pick.");
 
-        Assert.IsFalse(output.Contains("the way a hand comes back from something hot."), "Never Theo's first branch on this walk.");
+        Assert.IsFalse(output.Contains("You answer him straight away,"), "Never Theo's first branch on this walk.");
         Assert.IsFalse(output.Contains("You catch him properly this time"), "Never Smiurl's first branch on this walk.");
         Assert.IsFalse(output.Contains("She smiles at that, and does not deny it,"), "Never node 7's first branch on this walk.");
     }
@@ -300,7 +300,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
 
         string output = Terminal.GetOutput();
         Assert.IsTrue(output.Contains("You ask nothing further."), "Should take node 16's second reply.");
-        Assert.IsTrue(output.Contains("the way her pain reaches you:"),
+        Assert.IsTrue(output.Contains("It reaches you anyway, unoffered:"),
             "Refusing to ask must not cost the revelation: it arrives unoffered instead.");
         Assert.IsTrue(output.Contains("The same risks you run, I run."), "Both replies converge on 'risksrun'.");
         Assert.IsTrue(output.Contains("the two of you vanish in a blinding flash of light."), "The chapter still ends on the joint vow and the flash.");

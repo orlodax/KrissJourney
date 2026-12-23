@@ -6,7 +6,7 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header + the bath and change of clothes, down to dinner + the banquet hall, Saberinne waiting; the companions dreamstruck, Kriss immune; 'I will never leave her'",
-      "text": "-------------------------------\n|          CHAPTER 23          |\n-------------------------------\n\n\n$CAfter a restoring bath and a change of clothes,\nyou all go down to dinner.##\n\nSaberinne is waiting for you in the banquet hall,\nwhich has nothing in common with the Municipal building of Ayonn,\nthough that had seemed grand to all of you.##\n\nThat is saying something.# The table, very small relative\nto the enormity of the room, stands at the foot of a wide staircase\ncarpeted in red.# Hundreds of lights nest in the crevices\nof the stone walls, casting a warm diffuse glow,\nand from the vaulted ceiling an enormous chandelier\nof gems and gold lights the center of the room\nlike a controlled star.# Stone pillars rise from the polished floor\nto take the shapes of colossi and unknown creatures\nthat seem to hold the richly decorated ceiling on their shoulders.##\n\nThe others reach the table still dreamstruck, yet again,\ngazing around open-mouthed.# Only you are immune\nto that kind of spell by now, when hers is opening\nbefore your eyes and your mind.##\n\nShe is wearing a green dress with a train that seems to you,\nirrational as it is, like the dress of a bride.#\nEarrings, a necklace that falls toward her collarbone.#\nHer face radiant with a warmth she is not containing\nbecause she has stopped trying to.##\n\n$c<<I will never leave her.>>$C##\n\nYou think it once more, with all your strength,\nand in the same instant you feel that she feels the same for you.##\n\nYou all sit, and are soon served.##",
+      "text": "-------------------------------\n|          CHAPTER 23          |\n-------------------------------\n\n\n$CAfter a restoring bath and a change of clothes,\nyou all go down to dinner.##\n\nSaberinne is waiting for you in the banquet hall,\nwhich has nothing in common with the Municipal building of Ayonn,\nthough that had seemed grand to all of you.##\n\nThe table, very small relative\nto the enormity of the room, stands at the foot of a wide staircase\ncarpeted in red.# Hundreds of lights nest in the crevices\nof the stone walls, casting a warm diffuse glow,\nand from the vaulted ceiling an enormous chandelier\nof gems and gold lights the center of the room\nlike a controlled star.# Stone pillars rise from the polished floor\nto take the shapes of colossi and unknown creatures\nthat seem to hold the richly decorated ceiling on their shoulders.##\n\nThe others reach the table still dreamstruck, yet again,\ngazing around open-mouthed.# Only you are immune\nto that kind of spell by now, when hers is opening\nbefore your eyes and your mind.##\n\nShe is wearing a green dress with a train that seems to you,\nirrational as it is, like the dress of a bride.#\nEarrings, a necklace that falls toward her collarbone.#\nThe beauty of her face and the radiance of her expression\nare dazzling.##\n\n$c<<I will never leave her.>>$C##\n\nYou think it once more, with all your strength,\nand in the same instant you feel that she feels the same for you.##\n\nYou all sit, and are soon served.##",
       "childid": 2
     },
     {
@@ -64,7 +64,7 @@
         {
           "actor": "Smiurl",
           "line": "You're right.",
-          "comment": "He bows his head.##\n\nAnd then Theo stands and crosses to you in two steps\nand closes his arms around you,\nand briefly reorganizes your spine.",
+          "comment": "He bows his head.##\n\nSuddenly Theo comes over to you\nand nearly crushes you in his embrace.",
           "childid": 3
         }
       ]
@@ -76,7 +76,7 @@
       "dialogues": [
         {
           "actor": "Theo",
-          "precomment": "He holds on for one second, two, then releases you\nand takes one step back and looks at you\nwith the expression you know now as Theo's everything:",
+          "precomment": "Then he lets you go, and says:",
           "line": "This is my farewell.#\nI have a strange presentiment, boy.#\nIn case we should not meet again.",
           "replies": [
             {
@@ -91,12 +91,12 @@
         },
         {
           "linename": "theobrush",
-          "comment": "You answer him straight away, before the thing he has said\ncan find anywhere in you to settle,\nthe way a hand comes back from something hot.",
+          "comment": "You answer him straight away, before the thing he has said\ncan find anywhere in you to settle.",
           "nextline": "theoreply"
         },
         {
           "linename": "theohold",
-          "comment": "You let it settle exactly where he meant it to,\nand you hold it there a moment before you say anything,\nbecause refusing it is the last thing you have left to give him.",
+          "comment": "You let it settle exactly where he meant it to,\nand you hold it there a moment before you say anything.",
           "nextline": "theoreply"
         },
         {
@@ -146,7 +146,7 @@
       "dialogues": [
         {
           "actor": "Smiurl",
-          "precomment": "They have all spoken now,# moved without quite understanding why,\nand that only makes it worse.##\n\nSmiurl says nothing.# He launches himself at you\nwith enough force to nearly knock you over,\nhis arms around your neck, his skin\nflooding a quiet and complicated pattern of light:\nevery color, none of them quite settling.##\n\nWhen he comes back down to earth:",
+          "precomment": "You are all moved,# without fully understanding why.##\n\nSmiurl says nothing.# He launches himself at you\nwith enough force to nearly knock you over,\nhis arms around your neck, his skin\nflooding a quiet and complicated pattern of light:\nevery color, none of them quite settling.##\n\nWhen he comes back down to earth:",
           "line": "We will never forget you.",
           "replies": [
             {
@@ -173,7 +173,7 @@
           "linename": "farewellclose",
           "actor": "Kriss",
           "line": "Neither will I.# Not any of you.",
-          "comment": "You embrace them all one last time,\nand then they go to their rooms,\nheart-heavy in ways none of you have quite named.##\n\nYou and Saberinne walk away arm in arm,\nand she is quieting, gently, the storm that farewell has stirred in you.",
+          "comment": "You embrace them all one last time,\nand then they go to their rooms,\ntheir hearts heavy with sadness.##\n\nYou and Saberinne walk away arm in arm,\nand she is quieting, gently, the storm that farewell has stirred in you.",
           "childid": 7
         }
       ]
@@ -341,7 +341,7 @@
       "islast": true,
       "dialogues": [
         {
-          "precomment": "Done.##\n\nThe city is safe.# Gradually, the immense energies are released,\nand it diminishes, withdraws, folding back toward the hall\nwhere two bodies breathe quietly, waiting.##\n\nSlowly, with an immense pain that passes through you\nto the smallest fiber of your being, the two of you begin to separate.#\nYour thoughts divide, your perception diverges,\nand you fall back, each toward your own body.##\n\nYou feel yourself returning, on the edge of opening your eyes,\nwhen a new surge of energy engulfs you."
+          "precomment": "Done.##\n\nThe city is safe.# Gradually you let go of the immense energies\nthat have sustained you.# You shrink, you fade, drawing back toward the hall\nwhere your two bodies breathe quietly, waiting.##\n\nSlowly, with an immense pain that passes through you\nto the smallest fiber of your being, the two of you begin to separate.#\nYour thoughts divide, your perception diverges,\nand you fall back, each toward your own body.##\n\nYou feel yourself returning, on the edge of opening your eyes,\nwhen a new surge of energy engulfs you."
         },
         {
           "actor": "Kriss",
@@ -412,7 +412,7 @@
         },
         {
           "linename": "whywait",
-          "comment": "You ask nothing further.# It reaches you anyway, unoffered,\nthe way her pain reaches you:# the city put into hands\nthat will still be holding it long after hers have let go of it.",
+          "comment": "You ask nothing further.# It reaches you anyway, unoffered:#\nthe city put into hands that will still be holding it\nlong after hers have let go of it.",
           "nextline": "risksrun"
         },
         {
