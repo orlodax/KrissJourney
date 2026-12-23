@@ -204,6 +204,129 @@ securedMedbay (all on the test's reasoned list). All S3 findings are open.
 | `6ff11ce` | c24: the one "says it" stage direction goes (D14) |
 | `16e9667` | c23: the two army beats are Story nodes, not one-option menus (F5) |
 
+## Fourth batch built: the third-tier (polish) findings, the last tier
+
+The review has three tiers (S1, S2, S3). This batch is S3: 82 commits, one per finding plus one per chapter for
+the remaining writer-agent mannerisms. Full suite on the combined tip: **216 passed, 0 failed**. Each commit was tested
+alone in its chapter's worktree; the intermediate stacked states were not each re-run. Nothing was played on a real
+terminal.
+
+**The calls most worth the author's eye**
+
+- **c16** the first commit restores "He asks it the way a man might ask about the weather at his own execution.", which
+  the previous batch had removed. The mannerism commit (`c16: ... voice tics`) trims four narrator comments INSIDE the
+  fireside scene (nodes 9-10): draft lines the author had left in place, not lines he wrote. Revert that one commit if
+  they were kept on purpose. The Smiurl coda after Corolla's story (invented, warm) is cut.
+- **c18 now has no real decision.** The medbay/galley choice is gone (after the wreck search was cut it paid off
+  nowhere, and the novel has no medical bay) and the same-target replies are collapsed. What remains are prompts that
+  change nothing. Faithful, and a chapter to read rather than play: adding play back is a design job.
+- **c24 the last line of the game changed** to the novel's: "You know, Kriss... I have the impression I've seen you
+  before, somewhere...". No "THE END" was added.
+- **c22** the Fight calls its foe "Armored Warrior" until the unmasking; three silent one-row prompts became key presses.
+- **c19** the apnea swim's second stroke now decides (steady then hard drowns, as in the source's own swim; hard then
+  ease off survives, with new text). The daylight thought in node 9 is reduced to the source's one clause, which makes
+  the bearing puzzle slightly harder.
+- **c23** Corolla's and Efeliah's farewell reply blocks are removed (the review called it a taste call).
+- **c17** node 140's defeat message loses its joke and its "-- GAME OVER --" banner, matching node 6.
+- **c20** the flavour menu (nodes 8/81/82) is deleted and Kriss's offer in node 15 is one spoken line; after node 9 the
+  only decisions are the two forest junctions.
+
+**Held back from this batch:** two c14 commits (F10, F11) that reworded prose in nodes 906, 908 and 945. The review
+identifies that prose as the author's, only re-cut by the agent. They exist on the worker branch and are not in this
+pull request.
+
+**Skipped on purpose** (the author's text or a design call): c12 F12 (free-night hub design) and F14 (his Action node),
+c13 F7-F9, c14 node 5 ("they comes", a one-letter fix), c16 F19 and F21, c17 A6 and F5.
+
+**What is left after all four batches:** only what was skipped as the author's own text or his design calls (listed in
+each batch above), the density of c12, c13, c15, c16, c19 and c22 (over 800 words per real decision) and c18's lack of
+play, and whatever the author's own read turns up. The chapter files `c12.md`-`c24.md` still describe `272e724`.
+
+| Commit | Change |
+|---|---|
+| `916dde2` | c14: Efeliah makes her promise aloud (F12) |
+| `9a1ddb3` | c14: the pull-out is two minds at once, not two people (F13) |
+| `0ae392e` | c14: the recoil loses "something in them sharpens" (voice tics) |
+| `9da1920` | c15: six small mistranslations in the revelation and the table talk (F17) |
+| `6b6ff67` | c15: Smiurl gets his gold collar, and loses the colour gag (F18) |
+| `5c79861` | c15: outside the south gate Kriss laughs, and the shield is a jewel (F19) |
+| `299cdb8` | c15: three render and continuity slips: the roll call, "Incredible!", the first bow (F20) |
+| `c0c10f2` | c15: Kriss reads Math's face instead of his memory; the fourth goodbye is no longer a second silence (F21) |
+| `5fe04b1` | c15: Theo says they can't force Math to stay with them, not "either way" (F22) |
+| `76bdfe1` | c15: the remaining voice tics go: "something in his...", Riff's invented entrance, two glosses |
+| `db193d5` | c16: restore the author's "weather at his own execution" line |
+| `062eeb5` | c16: the "No." is Theo's (F12) |
+| `b0de9d6` | c16: Corolla does not stop twice for the same question (F13) |
+| `2592be0` | c16: the fire scene ends on Efeliah crying, after the apology (F14) |
+| `bf91dcd` | c16: Kriss asks "And Corolla?", and Theo is looking at the ground (F15) |
+| `5fee593` | c16: "others" on the whole planet, and Theo taken for his strength (F16) |
+| `c6ada72` | c16: the hearth from before Joe's rule, and the solitary lives of Oder (F17) |
+| `514c1a5` | c16: the chapter no longer opens under "the weight of the city" (F18) |
+| `91b2ef1` | c16: leftover fragments go: an empty comment, and "She considers it." (F20) |
+| `4b0134c` | c16: writer-agent tics go from the lines the author has not rewritten |
+| `3e8f92d` | c16: the walkthrough test header no longer says c17 does not exist |
+| `92f2b0a` | c17: Smiurl protests at the edge of town, and the street smells acrid (F7) |
+| `8602cc1` | c17: in the bar fight Corolla and Smiurl cover Efeliah, Kriss and Theo hold the rear (F8) |
+| `b9c809e` | c17: the refusal to jump blind is Kriss's own thought (F10) |
+| `f2f9193` | c17: the roof fight's defeat message stays in the scene (F11) |
+| `5f924c4` | c17: no failing light in the lighthouse on a bright morning (F12) |
+| `c9a4164` | c17: in the closing node Smiurl is still at Corolla's side, as node 142 left him |
+| `8b758b5` | c17: the wry asides go out of the fight and the lighthouse turns |
+| `0a08f07` | c17 tests: the walkthrough's comments catch up with the chapter |
+| `1092722` | c18: Corolla wakes to "all of you", not "all of them" (F15) |
+| `18c2ec7` | c18: the storm sighted from the deck, and the energy Efeliah cannot read (F16) |
+| `a10f883` | c18: the medbay-or-galley choice goes, Theo's order follows the source (F17) |
+| `d5168f9` | c18: nodes 6 and 7 stop asking questions with one answer (F18) |
+| `4de26f6` | c18: the chorus of the sea, retranslated (F20) |
+| `8223cbe` | c18: no rigging on the solar ship; Kriss helps nobody with it (F21) |
+| `23a8464` | c18: voice tics out; the sails like sunflowers, the wave of melancholy |
+| `639d38f` | c19: the second stroke of the swim decides, and Kriss asks "Which is?" himself (F16) |
+| `b8362c4` | c19: the remaining language slips (F17) |
+| `88a27c9` | c19: Kriss shouts at the door first, then Efeliah's voice stops him (F18) |
+| `d56ebb7` | c19: the city's daylight is the source's one clause, not a planted deduction |
+| `e2bff6d` | c19: "Fingerprints?" is said aloud, and the run to the door is the source's |
+| `c644808` | c19: the minisub's controls are the source's joypad, and Kriss has not tried the joysticks yet |
+| `35eba47` | c19: the remaining voice tics go |
+| `860c02b` | c20: waiting for dinner is no longer a two-option menu (F9) |
+| `32106f4` | c20: Kriss's offer to go on alone is one speech again (F10) |
+| `4426365` | c20: the call says little is left, and loses two glosses and the shoes (F11) |
+| `4afea52` | c20: Efeliah is out of the pilot's seat when Kriss takes the wheel (F12) |
+| `a698a56` | c20: Corolla goes into one of several tents, not "the tent you all put up together" (F13) |
+| `a10a794` | c20: a harpoon found on board, no "eaten raw", and no telepathic "So?" (F14) |
+| `c3a5b24` | c20: the city walls are white in the sunlight, on every arrival |
+| `9983d8a` | c20: the remaining narrator glosses go (voice tics) |
+| `7ad7ad0` | c21: Kriss's second answer about the gates is as absent as the other two (F5) |
+| `9336835` | c21: the forest under the army was not standing "yesterday" (F6) |
+| `9ca58c9` | c21: three embroideries come out of the dream (F7) |
+| `0bb4dd4` | c21: it is the veils that dance like ethereal creatures, not the wind that is "alive" (F8) |
+| `2f8e695` | c21: the last narrator asides go (voice tics) |
+| `9771e56` | c22: the sword vanishes from the wall, and Kriss's time stops (F14) |
+| `8dbe0e8` | c22: "they follow her" and "They stop" include you (F15) |
+| `ee0b20d` | c22: small mistranslations in the exposition (F16) |
+| `c5babf8` | c22: the Fight calls its foe "Armored Warrior", not "Saberinne" |
+| `ad7f596` | c22: Kriss asks about the legend aloud, and the others ask which one |
+| `203a3ea` | c22: her finger on his lips, his question to Corolla, and nobody following the lecture |
+| `cc63004` | c22: three one-row prompts where Kriss says nothing become a key press |
+| `07868e4` | c22: the remaining narrator glosses go (voice tics) |
+| `18f3eee` | c23: Corolla whispers in Kriss's ear before she draws back (F12) |
+| `ad15d88` | c23: five translation slips, from the Municipal building to the nova (F13) |
+| `b23dd3a` | c23: Efeliah's melancholy is back, and Smiurl is not "not looking" (F14) |
+| `9dd8711` | c23: "We cannot lose each other" is said once, by the narrator (F15) |
+| `ce8981e` | c23: Corolla's and Efeliah's farewells are plain lines, with no mood prompt (F16) |
+| `c0cac66` | c23: Saberinne's answer shares the screen with Kriss's question (F17) |
+| `29b9730` | c23: the remaining writer-agent tics give way to the source's plain sentences |
+| `9f14ada` | c24: the last line trails off, and Kriss's heart bursts instead of tearing (F4) |
+| `6bb4115` | c24: the classmate whispers and points before the girl is said to have come in (F5) |
+| `6982436` | c24: the hospital opens on the mother's voice, with no invented ceiling (F6) |
+| `9fced58` | c24: the green of her eyes is said once, in c22's own words (F7) |
+| `95f8623` | c24: two narration tails sit after the line they belong to (F8) |
+| `efd5102` | c24: the last added flourishes of the classroom scene go |
+| `f4ac211` | c12: Kriss reaches for a sword that is not there, not one "locked in a cupboard" (F13) |
+| `1708b1e` | c12: Riff agrees with Corolla aloud, and Math no longer answers a look (F15) |
+| `14d5247` | c12: the remaining quips and glosses come out of the restored scenes (voice tics) |
+| `de197e9` | c13: Kriss says it is his fault, and that is what Efeliah cuts across (F4) |
+| `657c623` | c13: Riff asks if they are ready and Theo answers; the handclasp is gone (F6) |
+
 ## How this was produced, and how far to trust it
 
 - The defect classes come from reading every commit after the bulk draft `ced2e90`, with its diff.
