@@ -358,4 +358,66 @@ public class ChoiceNodeTests : NodeTestBase
         Assert.IsTrue(output.Contains("Leave the stage"), "The exit joins the list on the return visit.");
         Assert.IsTrue(output.Contains("Take the prize"), "A spent choice stays listed (greyed out), it does not vanish.");
     }
+
+    /// <summary>
+    /// A hub that carries an alttext flows it on the return visit instead of its long first-visit
+    /// text (c12 node 26, c15 node 19, c18 node 18). Every key redraws the node, and each of
+    /// those redraws has to repeat what the visit opened with: moving the highlight, picking a
+    /// spent choice and being refused must all leave the alttext on screen.
+    /// </summary>
+    [TestMethod]
+    public void RevisitedHub_KeepsItsAltTextThroughEveryRedraw()
+    {
+        const string firstVisit = "The long text of the first visit.";
+        const string returnVisit = "Back at the hub.";
+
+        ChoiceNode hub = CreateNode<ChoiceNode>(nodeId: 10, configure: n =>
+        {
+            n.Text = firstVisit;
+            n.AltText = returnVisit;
+            n.IsVisited = true; // what GameEngine.LoadNode sets on the way back in
+            n.Choices =
+            [
+                new() { Desc = "Already done", ChildId = 2, IsPlayed = true, IsNotRepeatable = true },
+                new()
+                {
+                    Desc = "Locked",
+                    ChildId = 3,
+                    Condition = new Condition { Type = "item", Item = "not_in_inventory" },
+                    Refusal = "Cannot pick"
+                }
+            ];
+        });
+
+        // Enter on the spent choice, down, Enter on the locked one, a key to dismiss the refusal,
+        // then up: every redraw path the node has, and it is still waiting when the keys run out.
+        SimulateUserInput(ConsoleKey.Enter, ConsoleKey.DownArrow, ConsoleKey.Enter, ConsoleKey.Spacebar, ConsoleKey.UpArrow);
+
+        LoadNode(hub);
+
+        string output = TerminalMock.GetOutput();
+        Assert.IsTrue(output.Contains("Cannot pick"), "The refusal path has to have been walked.");
+        Assert.IsFalse(output.Contains(firstVisit), "No redraw may fall back to the first-visit text.");
+
+        // Init, one redraw per arrow or Enter (4), and RedrawNode after the spent choice and the refusal.
+        int shown = output.Split(returnVisit).Length - 1;
+        Assert.AreEqual(7, shown, "The alttext should be on screen after Init and after every redraw.");
+    }
+
+    /// <summary>
+    /// The alttext is for the return visit only: the first time through, the redraws keep the text.
+    /// </summary>
+    [TestMethod]
+    public void FirstVisitToAHub_RedrawsItsTextNotItsAltText()
+    {
+        choiceNode.Text = "The long text of the first visit.";
+        choiceNode.AltText = "Back at the hub.";
+        SimulateUserInput(ConsoleKey.DownArrow, ConsoleKey.UpArrow);
+
+        LoadNode(choiceNode);
+
+        string output = TerminalMock.GetOutput();
+        Assert.IsTrue(output.Contains("The long text of the first visit."));
+        Assert.IsFalse(output.Contains("Back at the hub."));
+    }
 }

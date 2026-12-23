@@ -5,38 +5,8 @@
     {
       "id": 1,
       "type": "Story",
-      "recap": "chapter header - aftermath of the Projector, Corolla treated, Kriss recounts the call to the group",
-      "text": "-------------------------------\n|          CHAPTER 15          |\n-------------------------------\n\n\nNobody speaks for a moment.##\n\nTheo is looking at you with his brow very slightly furrowed,\nwhich on Theo is the equivalent of a dropped jaw.#\nSmiurl has crept out from behind Corolla and is staring at you from roughly the height of your knee,\nhis skin running through small rapid pulses of uncertain orange.##\n\nEfeliah says nothing.# She already knows.##\n\nFrom the floor, a sound.# And then Corolla shifts, her hand moving first,\nfingers pressing flat against the ground.##\n\n$m\"She will be all right,\"$C# Math says quietly, his eyes not leaving you.#\n$m\"It is a superficial burn.# We have already contained the pain.\"$C##\n\nYou look at her, and believe him.##\nSmiurl's skin flushes, slowly, into a relieved and luminous gold.##\nTheo puts one hand briefly on Math's shoulder as he passes, crouching beside Corolla.#\nNo words.# He doesn't need them.##\n\nThey carry her two floors down, to the Municipal infirmary, and lay her on a cot\nwhile Efeliah dresses the burn with salve and steady hands.#\nYou sit close by, and somewhere in the telling, the door, the pull, the white, the voice that called\nyou south, you find yourself walking them through all of it, the only way you know how.##",
-      "childid": 2
-    },
-    {
-      "id": 2,
-      "type": "Choice",
-      "recap": "flavor choice - trail off vs. push through, routes to distinct beats 28/29 before Riff arrives",
-      "text": "You are still trying to put words to something that never really had them,#\nwhen your own sentence runs out from under you.##\n\nWhat do you say, when you don't have the language for it?",
-      "choices": [
-        {
-          "desc": "Let the sentence trail off, unfinished.",
-          "childid": 28
-        },
-        {
-          "desc": "Try, uselessly, to finish it anyway.",
-          "childid": 29
-        }
-      ]
-    },
-    {
-      "id": 28,
-      "type": "Story",
-      "recap": "branch: Kriss lets the sentence die, nobody minds",
-      "text": "You let the sentence die where it stands, and say nothing more.##\n\nNobody seems to mind.# Words were never going to be enough for it, anyway.",
-      "childid": 3
-    },
-    {
-      "id": 29,
-      "type": "Story",
-      "recap": "branch: Kriss keeps groping for the word, gives up, nobody minds either way",
-      "text": "You keep going, groping for the word that isn't there,#\nuntil even you can hear how little sense you're making, and you stop.##\n\nNobody seems to mind that either.",
+      "recap": "chapter header - the infirmary, where Corolla is being looked after (Math: out of danger, a superficial burn); Kriss is describing the Projector's call to the others",
+      "text": "-------------------------------\n|          CHAPTER 15          |\n-------------------------------\n\n\nYou are in the Municipal infirmary, where Corolla is being looked after.#\nShe is out of danger, Math has told you: a superficial burn,\nand the pain already isolated.##\n\n$c\"It was like a kind of call...\"$C# you are explaining to the others,\ndescribing your experience with the Projector.",
       "childid": 3
     },
     {
@@ -46,7 +16,7 @@
       "dialogues": [
         {
           "actor": "Riff",
-          "precomment": "Running footsteps in the corridor outside, more than one pair, and then\nthe infirmary door bangs open.# Riff staggers in, followed by three of his fighters,\nall of them bloodied and out of breath, grinning with the bewildered relief\nof people who had stopped expecting to win.",
+          "precomment": "All of a sudden, Riff bursts in.",
           "line": "Hail to the saviors!"
         },
         {
@@ -76,40 +46,10 @@
         {
           "actor": "Riff",
           "line": "We've already sent a squad of our best after him.# He'll be brought here soon,#\nand justice will be done...",
-          "comment": "As he says the last of it, something darkens in him.#\nAn old resentment surfaces on his face.",
-          "childid": 4
+          "comment": "As he says those last words, Riff darkens.#\nA wave of old resentment rises in his face.",
+          "childid": 5
         }
       ]
-    },
-    {
-      "id": 4,
-      "type": "Choice",
-      "recap": "flavor choice - wait vs. watch, routes to distinct beats 30/31 before Riff's mercy speech",
-      "text": "Something old moves behind Riff's eyes, and for a moment none of you say anything.",
-      "choices": [
-        {
-          "desc": "Wait, and let him say what he needs to say.",
-          "childid": 30
-        },
-        {
-          "desc": "Watch his face, and say nothing at all.",
-          "childid": 31
-        }
-      ]
-    },
-    {
-      "id": 30,
-      "type": "Story",
-      "recap": "branch: Kriss waits him out",
-      "text": "You wait.# Whatever this is, it isn't yours to hurry.",
-      "childid": 5
-    },
-    {
-      "id": 31,
-      "type": "Story",
-      "recap": "branch: Kriss watches his face instead of speaking",
-      "text": "You watch him instead of speaking, and something in his shoulders eases at the silence,#\nas if he'd braced himself for questions.",
-      "childid": 5
     },
     {
       "id": 5,
@@ -123,7 +63,6 @@
         {
           "actor": "Riff",
           "line": "I don't think so...# I am tired of seeing people die.#\nIf it were up to me, he would end his days in those 'privileged' quarters\nhe kept reserved for us, for years.",
-          "comment": "He says it flatly, without triumph.",
           "childid": 6
         }
       ]
@@ -131,7 +70,7 @@
     {
       "id": 6,
       "type": "Dialogue",
-      "recap": "Corolla wakes, hugs, debt banter, sits up despite Efeliah, offers hand - 'Friends? For life.' [DECISION: reply]",
+      "recap": "Corolla wakes, hugs, debt banter, sits up despite Efeliah, offers hand - 'Friends? For life.', and Kriss repeats the formula",
       "dialogues": [
         {
           "actor": "Corolla",
@@ -144,7 +83,7 @@
           "actor": "Efeliah",
           "precomment": "Efeliah watches, openly amused.",
           "line": "These two valiant heroes carried you here and there\nthe whole time you were unconscious.# You owe them your life as much as anyone's.",
-          "comment": "She says it with unmistakable irony."
+          "comment": "Her irony is unmistakable."
         },
         {
           "actor": "Corolla",
@@ -168,7 +107,7 @@
         {
           "actor": "Corolla",
           "line": "But it was you.# That's what counts.",
-          "comment": "She says it, smiling.# You feel your face go warm and look away,\nbut of course Efeliah and Math both notice.",
+          "comment": "She smiles.# You feel your face go warm and look away,\nbut of course Efeliah and Math both notice.",
           "break": true
         },
         {
@@ -179,26 +118,13 @@
         },
         {
           "actor": "Corolla",
-          "line": "Friends?# For life.",
-          "replies": [
-            {
-              "line": "\"Friends. For life.\" You repeat it, unsure what exactly you've just agreed to.",
-              "nextline": "handshakeDone"
-            },
-            {
-              "line": "\"...For life?\" you ask, but you shake her hand anyway.",
-              "nextline": "handshakeDone"
-            },
-            {
-              "line": "You say nothing, and just shake her hand.",
-              "nextline": "handshakeDone"
-            }
-          ]
+          "line": "Friends?# For life."
         },
         {
-          "linename": "handshakeDone",
           "actor": "Kriss",
-          "comment": "Not knowing what else to do, you take her hand and repeat the formula back to her.#\nYou don't know what kind of greeting, ritual, or common phrase it is, exactly.#\nBut it carries itself like something that matters.",
+          "precomment": "Not knowing what else to do, you shake her hand and repeat the formula.",
+          "line": "Friends.# For life.",
+          "comment": "\nYou don't know what kind of greeting, ritual, or common phrase it is, exactly.#\nBut it has the air of being very important.",
           "childid": 7
         }
       ]
@@ -206,7 +132,7 @@
     {
       "id": 7,
       "type": "Dialogue",
-      "recap": "Math's announcement - 98% probability, pause, Efeliah's expression shifts, his request to stay, her shocked reply, Theo's principle, group nods",
+      "recap": "Math's announcement - 98% probability, pause, Efeliah's expression shifts, his request to stay, her shocked reply, Theo's principle",
       "dialogues": [
         {
           "actor": "Math",
@@ -225,12 +151,11 @@
         {
           "actor": "Efeliah",
           "line": "So THIS is what you were hiding from me!",
-          "comment": "She says it half amused, half devastated."
+          "comment": "She is half amused, half devastated."
         },
         {
           "actor": "Theo",
-          "line": "We can't force him either way.",
-          "comment": "You and Corolla nod.# Smiurl follows a beat behind.",
+          "line": "We can't force him to stay with us.",
           "childid": 8
         }
       ]
@@ -238,11 +163,11 @@
     {
       "id": 8,
       "type": "Choice",
-      "recap": "the room turns to Efeliah - Kriss's stance is polled first [DECISION: choice, tracked for the atrium goodbye via node 9/10/11]",
-      "text": "Everyone turns to look at Efeliah.# Before she can answer, for a moment,\nthey look at you too.",
+      "recap": "Corolla and Smiurl nod to Theo - does Kriss? [DECISION: choice, tracked for the atrium goodbye via node 9/10/11]; the room turns to Efeliah only afterwards, in node 12",
+      "text": "Corolla nods.# Smiurl follows a beat behind.##\n\nAnd you?",
       "choices": [
         {
-          "desc": "Tell her you think Math should stay, if that's what he wants.",
+          "desc": "Nod with them, and say Math should stay if that's what he wants.",
           "childid": 9
         },
         {
@@ -250,7 +175,7 @@
           "childid": 10
         },
         {
-          "desc": "Say nothing, and let it be her decision alone.",
+          "desc": "Say nothing, and let it be Efeliah's decision alone.",
           "childid": 11
         }
       ]
@@ -258,8 +183,8 @@
     {
       "id": 9,
       "type": "Story",
-      "recap": "poll branch: Kriss voices support for Math staying (visited-flag read later at node 24)",
-      "text": "$c\"I think he should stay, if it's what he wants,\"$C# you say.##\n\nMath glances at you, something briefly grateful crossing his composed face.",
+      "recap": "poll branch: Kriss nods with Corolla and Smiurl (the source's beat) and voices support for Math staying (visited-flag read later at node 24)",
+      "text": "You nod with them.# $c\"I think he should stay, if it's what he wants,\"$C# you say.##\n\nMath glances at you, briefly grateful.",
       "childid": 12
     },
     {
@@ -273,7 +198,7 @@
       "id": 11,
       "type": "Story",
       "recap": "poll branch: Kriss says nothing, leaves it to Efeliah (visited-flag read later at node 24)",
-      "text": "You say nothing.# This one is not yours to decide, and you know it.##\n\nEfeliah catches your silence, and something in her shoulders eases, just slightly.",
+      "text": "You say nothing.# This one is not yours to decide, and you know it.##\n\nEfeliah catches your silence, and her shoulders ease, just slightly.",
       "childid": 12
     },
     {
@@ -283,7 +208,7 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "After a few moments, in a voice not quite steady, she answers.",
+          "precomment": "Everyone looks at Efeliah.# After a few moments, in a voice not quite steady, she answers.",
           "line": "Of course.# If you want to stay, if you feel you must, then you must stay...",
           "comment": "She shrugs, resigned."
         },
@@ -291,7 +216,7 @@
           "actor": "Riff",
           "precomment": "Then it is Riff's turn.",
           "line": "Fine by me, assuming I really do have the authority to grant it.",
-          "comment": "He says it, raising his shoulders."
+          "comment": "He shrugs."
         },
         {
           "actor": "Math",
@@ -313,47 +238,55 @@
       "id": 13,
       "type": "Story",
       "recap": "transition - later, gathered in Corolla's quarters before going down for dinner",
-      "text": "Later, you all gather in Corolla's quarters, before going down for dinner.##\n\n$c\"Oh, that reminds me,\"$C# you say to Efeliah,# $c\"we were talking about leaving.#\nWe think tomorrow at dawn is the best time.\"$C##\n\nEfeliah sighs.##\n\n$g\"All right,\"$C# she says.# $g\"But now listen.# This is about your mind.\"$C",
+      "text": "Later, you all gather in Corolla's quarters, before going down for dinner.",
       "childid": 14
     },
     {
       "id": 14,
       "type": "Dialogue",
-      "recap": "Efeliah's revelation part 1 [DECISION: replies] - expanded functions during the Projector link, the overheard private conversation",
+      "recap": "Efeliah asks for a word, Kriss mentions the dawn departure; revelation part 1 - expanded functions during the Projector link; Kriss says he overheard the private conversation",
       "dialogues": [
+        {
+          "actor": "Efeliah",
+          "line": "I'd like to speak with you a moment.",
+          "comment": "\nShe has turned to you."
+        },
+        {
+          "actor": "Kriss",
+          "line": "Oh, by the way: we were arranging the departure...#\nWe think dawn tomorrow is the best time."
+        },
+        {
+          "actor": "Efeliah",
+          "precomment": "Efeliah sighs.",
+          "line": "All right.# But now listen.# This is about your mind."
+        },
         {
           "actor": "Kriss",
           "line": "What's wrong?"
         },
         {
           "actor": "Efeliah",
-          "line": "It isn't that anything is wrong...# While you were connected to the Projector,#\nMath and I could not help but examine it, study every point of it.#\n\nDuring the connection to the machine, in fact, your brain's functions 'expanded', so to speak,\nin every direction.# We didn't need to work around the blocks you've had since birth.#\n\nYour mind laid itself open before us, like a painting at an exhibition.#\nA few days ago, right after we left the Rock, I spoke with Math about something in your mind\nthat puzzled us both, and I proposed examining you.",
-          "replies": [
-            {
-              "line": "\"Actually... I remember. You didn't notice, but I was right behind you. I was listening.\"",
-              "nextline": "efShocked"
-            },
-            {
-              "line": "\"Funny you say that. I heard the whole thing. I was right there.\"",
-              "nextline": "efShocked"
-            }
-          ]
+          "line": "It isn't that anything is wrong...# While you were connected to the Projector,#\nMath and I could not help but examine it, study every point of it.#\n\nDuring the connection to the machine, in fact, your brain's functions 'expanded', so to speak,\nin every direction.# We didn't need to work around the blocks you've had since birth.#\n\nYour mind laid itself open before us, like a painting at an exhibition.#\nA few days ago, right after we left the Rock, I spoke with Math about something in your mind\nthat puzzled us both, and I proposed examining you."
         },
         {
-          "linename": "efShocked",
+          "actor": "Kriss",
+          "line": "Of course.# I remember.# You didn't notice, but I was behind you, listening.",
+          "break": true
+        },
+        {
           "actor": "Efeliah",
           "precomment": "At that, her eyes go wide.# After a few seconds she recovers, and says:",
           "line": "You were listening?!# You have no idea what that means!"
         },
         {
           "actor": "Smiurl",
-          "precomment": "They all look at her, uncomprehending.",
+          "precomment": "You all look at her, uncomprehending.",
           "line": "Is she crazy?",
-          "comment": "He asks Corolla, pointing at Efeliah's exalted expression as she processes\nthe apparently shocking discovery that your hearing works perfectly well.#\nCorolla silences him with an elbow."
+          "comment": "He asks Corolla, pointing at Efeliah's over-excited expression as she processes\nthe apparently shocking discovery that your hearing works perfectly well.#\nCorolla silences him with an elbow."
         },
         {
           "actor": "Efeliah",
-          "line": "I wasn't speaking!# It was a telepathic exchange!"
+          "line": "We weren't speaking!# It was a telepathic exchange!"
         },
         {
           "actor": "Corolla",
@@ -375,7 +308,7 @@
     {
       "id": 15,
       "type": "Dialogue",
-      "recap": "Efeliah's revelation part 2 [DECISION: replies] - two structures per hemisphere, the Oxengutter night explained, the 'vague impression' of change",
+      "recap": "Efeliah's revelation part 2 - two structures per hemisphere, the Oxengutters' night explained, the 'vague impression' of change",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -387,31 +320,25 @@
         },
         {
           "actor": "Efeliah",
-          "line": "Do you remember that night, when we were attacked by the Oxengutter?",
-          "replies": [
-            {
-              "line": "\"Sure...\"",
-              "nextline": "efSword"
-            },
-            {
-              "line": "\"Yeah, how could I forget it?\"",
-              "nextline": "efSword"
-            }
-          ]
+          "line": "Do you remember that night, when we were attacked by the Oxengutters?"
         },
         {
-          "linename": "efSword",
+          "actor": "Kriss",
+          "line": "Of course."
+        },
+        {
           "actor": "Efeliah",
           "line": "Do you remember suddenly running for the sword, and killing the beast?",
           "comment": "\nYou nearly startle at the memory, so close and so sudden.# You hadn't thought of it since."
         },
         {
           "actor": "Kriss",
-          "line": "Yes."
+          "line": "Yes.",
+          "break": true
         },
         {
           "actor": "Efeliah",
-          "line": "I fainted...# under the shock of an empathic overload.#\nSomehow you partook in my sensations.# That alone would be remarkable,\nbut the point is that from that moment, until you collapsed at Smiurl's side,\nthose areas I mentioned went,\nso to speak, wild.# They received energy tens, perhaps hundreds times above normal.#\nWhat happened after that, we don't know.# We found you beside the Oxengutter's smashed skull.#\nYour mental activity had ceased, but those areas were, in a way, 'burning',\nfrom the sudden discharge of energy they'd received.#\n\nThat's why you had the fever, and the delirium, all that night.# It's understandable."
+          "line": "I fainted...# under the shock of an empathic overload.#\nSomehow you partook in my sensations.# That alone would be remarkable,\nbut the point is that from that moment, until you collapsed at Smiurl's side,\nthose areas I mentioned went,\nso to speak, wild.# They received energy tens, perhaps a hundred times above normal.#\nWhat happened after that, we don't know.# We found you beside the Oxengutter's smashed skull.#\nYour mental activity had ceased, but those areas were, in a way, 'burning',\nfrom the sudden discharge of energy they'd received.#\n\nThat's why you had the fever, and the delirium, all that night.# It's understandable."
         },
         {
           "actor": "Corolla",
@@ -439,7 +366,7 @@
         {
           "actor": "Efeliah",
           "line": "I don't know.",
-          "comment": "She says it, letting her head drop.",
+          "comment": "She shakes her head.",
           "childid": 16
         }
       ]
@@ -447,28 +374,91 @@
     {
       "id": 16,
       "type": "Story",
-      "recap": "banquet setup 1/3 - the hall itself, and the walk to the seats of honor",
-      "text": "Dinner comes.##\n\nYou change into the clothes provided by the household staff assigned to look after you,\nand go down to the ground floor, at the rear of the Municipal building.##\n\nThe largest hall in Ayonn has been dressed in record time, to hold as many\npeople as it can for an occasion this size, and perhaps this singular:\nthe day that will go down in Ayonn's history as $Wthe Liberation$C.##\n\nYou and the others walk in, and stop, looking around, plainly amazed.#\nImpossibly long tables fill nearly the whole floor of the hall, set with hundreds\nof dishes the city's cooks have spent the entire day preparing.# Enormous crystal\nchandeliers hang from above, throwing colored light across the room and carving\nstrange shadows into the farthest, highest reaches of the vaulted ceiling.#\nAlong the sides, two colonnades descend from the roof, and they remind you,\nmore than anything, of the naves of a church.# There is no altar, though.#\nOnly a great, beautifully lit fountain.##\n\nWhile you are still taking it in, a cluster of men in black, the most elegantly\ndressed in the whole hall, approach and lead you to the seats of honor kept for you.##",
-      "childid": 32
+      "recap": "banquet setup 1/4 - the hall itself, and the men in black approaching",
+      "text": "Dinner comes.##\n\nYou change into the clothes provided by the household staff assigned to look after you,\nand go down to the ground floor, at the rear of the Municipal building.##\n\nThe largest hall in Ayonn has been dressed in record time, to hold as many\npeople as it can for an occasion this size, and perhaps this singular:\nthe day that will go down in Ayonn's history as $Wthe Liberation$C.##\n\nYou and the others walk in, and stop, looking around, plainly amazed.#\nImpossibly long tables fill nearly the whole floor of the hall, set with hundreds\nof dishes the city's cooks have spent the entire day preparing.# Enormous crystal\nchandeliers hang from above, throwing colored light across the room and carving\nstrange shadows into the farthest, highest reaches of the vaulted ceiling.#\nAlong the sides, two colonnades descend from the roof, and they remind you,\nmore than anything, of the naves of a church.# There is no altar, though.#\nOnly a great, beautifully lit fountain.##\n\nWhile you are still taking it in, a cluster of men in black, the most elegantly\ndressed in the whole hall, approach you.##",
+      "childid": 45
+    },
+    {
+      "id": 45,
+      "type": "Dialogue",
+      "recap": "banquet setup 2/4 - the councillors' thanks; Efeliah's silent exchange with Kriss: the shield was impenetrable, only he crossed it, 'was it destiny?'; the invitation to the seats of honor",
+      "dialogues": [
+        {
+          "actor": "Person",
+          "line": "We will never find words enough to thank you.",
+          "comment": "\nThe eldest of them bows."
+        },
+        {
+          "actor": "Person",
+          "line": "Your names will remain immortal in the annals of Ayonn.#\nYou will be the city's 'liberating heroes'...",
+          "comment": "\nAnother of them goes on.##\n\nYou feel very uneasy before so many honors.#\nYou don't think you have done such great things, after all.",
+          "break": true
+        },
+        {
+          "actor": "Efeliah",
+          "precomment": "In an instant a thought of Efeliah's reaches you.",
+          "line": "Don't underestimate what we did.# The idea was yours: it is thanks to you\nthat all these people are finally their own masters again.#\nFreedom is a very precious thing, when all is said and done.# Or isn't it?",
+          "istelepathy": true
+        },
+        {
+          "actor": "Kriss",
+          "line": "Yes...# but anyone else could have done it, in my place...#\nHow many obstacles did we meet inside the Municipal building?#\nLet's be honest, it was almost a stroll.# Theo didn't even get out of breath...",
+          "istelepathy": true,
+          "comment": "\nYou answer back, without speaking the words."
+        },
+        {
+          "actor": "Efeliah",
+          "line": "You are leaving out one detail.# The emotional shield the Projector generates\nis impenetrable.# Only you managed to cross it.",
+          "istelepathy": true
+        },
+        {
+          "actor": "Kriss",
+          "line": "My peculiar mind again?",
+          "istelepathy": true
+        },
+        {
+          "actor": "Efeliah",
+          "line": "I do believe so.",
+          "istelepathy": true
+        },
+        {
+          "actor": "Kriss",
+          "line": "Then...# was it destiny?",
+          "istelepathy": true
+        },
+        {
+          "actor": "Efeliah",
+          "line": "Something like that...",
+          "istelepathy": true,
+          "comment": "\n\nThe exchange of thoughts has lasted only a few seconds, and nobody notices.",
+          "break": true
+        },
+        {
+          "actor": "Person",
+          "line": "In the name of the Municipal council of Ayonn, we invite you to sit\nin the seats of honor reserved for you...",
+          "comment": "\n\nStill uneasy at these formal manners, you set off with the others,\naccepting the invitation with a slight bow, following the example of the two telepaths.#\nThey always know how to behave, and they know all the customs of any people\nfrom the moment they meet them.",
+          "childid": 32
+        }
+      ]
     },
     {
       "id": 32,
       "type": "Story",
-      "recap": "banquet setup 2/3 - Corolla, Theo and Smiurl in formal clothes (best characterization in the novel, let it breathe)",
+      "recap": "banquet setup 3/4 - Corolla, Theo and Smiurl in formal clothes (best characterization in the novel, let it breathe)",
       "text": "Corolla lowers herself into her chair with care, favoring the burn.#\nEven with a bandage clashing violently against a gown of black silk,\nshe loses none of her presence.# Her eyes look ready to throw sparks, amused, as always.##\n\nTheo sits rigid and plainly uncomfortable without a weapon within reach,\nsqueezed into an enormous suit of dark gray.##\n\nSmiurl draws laughter from half the room.# The only clothes small enough for him\nwere a child's: gray jacket and trousers, a red waistcoat, a white shirt.#\nNobody has told him so, of course, but he seems to be working it out for himself,\none amused glance at a time.##",
       "childid": 33
     },
     {
       "id": 33,
       "type": "Story",
-      "recap": "banquet setup 3/3 - Math and Efeliah transformed, Kriss keeping the Oxengutter fangs, the waiters' dance",
+      "recap": "banquet setup 4/4 - Math and Efeliah transformed, Kriss keeping the Oxengutter fangs, the waiters' dance",
       "text": "Math and Efeliah look transformed.# Out of their tunics at last, he wears\nan elegant black suit, evidently the latest word in ayonnese fashion, and she wears\na beautiful dress, long behind and short in front, that finally does justice\nto her shape.# It is the same color as her eyes, which some expert makeup artist\nhas brought out, along with her mouth.##\n\nYou, for your part, wear black trousers and a white shirt open at the collar.#\nYou have not, even for this, taken off the Oxengutter fangs.# You would never\ndo Theo an insult like that.# Somewhere underneath it all, it feels like\nthe right thing to do.##\n\nThe waiters' dance begins soon after: there is no other way to describe it.#\nDozens of young men and women stream through the hall, delivering full plates\nand collecting empty ones, all in the same uniform, moving with a precision\nthat looks choreographed.##",
       "childid": 17
     },
     {
       "id": 17,
       "type": "Action",
-      "recap": "banquet table talk [DECISION: action] - councillors, Riff, Math's wine-loosened motive (heardMathMotive), Efeliah's Rock history + the drunk councillor's joke (heardRockHistory)",
+      "recap": "banquet table talk [DECISION: action] - councillors and Riff, Math's wine-loosened motive, Efeliah's Rock history + the fat councillor's joke; any one of the three sets heardTableTalk, which opens wait",
       "text": "Within a few hours you become something of a scholar of ayonnese cuisine:#\ndozens of courses arrive at your table alone.# You have never sat down\nto a banquet this rich, not even close to any wedding feast you ever attended,#\nback home.# Dozens of wines accompany the courses, and it isn't long before\nSmiurl wears an expression that says everything about his blood alcohol.##\n\nThere is time to talk, before whatever comes next.",
       "alttext": "The table talk continues around you, warm and unhurried.",
       "actions": [
@@ -487,7 +477,10 @@
                 "story",
                 "journey"
               ],
-              "answer": "You find yourself telling the councillors, and Riff, seated among them,\nyour whole story again, how you felt the irresistible pull toward this city.#\n$c\"...and now we'll be leaving again,\"$y you finish.# They wish you well, and one\nof them remarks that having friends willing to follow you to the end of the world\nis luck enough on its own.# $c\"It is,\"$y you agree, nodding at all of them in turn.#\n$c\"I wouldn't be anywhere, right now, if it weren't for every one of them.\"$y"
+              "answer": "You find yourself telling the councillors, and Riff, seated among them,\nyour whole story again, and how you felt the irresistible pull toward this city.#\n$c\"...and now we'll be leaving again,\"$y you say, at the end.##\n\n\"It is an incredible story,\" the eldest councillor says.# He pauses,\npeering into the emptiness of his goblet.# \"But I wish you good luck.\"##\n\n\"It is luck already, I mean, to have friends so trusted,\nready to follow you 'to the end of the world', isn't it?\" another asks.##\n\n$c\"Of course.# It is exactly so.# I wouldn't be anywhere, right now,\nif it weren't for all of them,\"$y you agree, pointing at the whole company.",
+              "effect": {
+                "gainitem": "heardTableTalk"
+              }
             },
             {
               "objs": [
@@ -496,7 +489,7 @@
               ],
               "answer": "One of the councillors asks whether it's true that Math will be joining them soon.#\nLoosened by the wine, Math admits it plainly, in his own voice:# $m\"I must confess it,\"$y\nhe says,# $m\"I am dying to study the Projector up close, so it can be put to a wiser use\nthan the one that tyrant made of it.\"$y",
               "effect": {
-                "gainitem": "heardMathMotive"
+                "gainitem": "heardTableTalk"
               }
             },
             {
@@ -506,9 +499,9 @@
                 "founder",
                 "master"
               ],
-              "answer": "Another councillor asks whether your community, on that spire in the desert,\nwas founded by the same scholar who built the Projector.# Efeliah confirms it,#\nnodding, loose strands of hair moving around her eyes as she talks.#\n$g\"He left us a code,\"$y she says,# $g\"a set of rules that are our principles\nand our laws.# There is almost never a need to apply any penal sanction.\"$y##\n\nA heavyset councillor nearby, who has so far preferred listening while working\nthrough a second and then a third generous course of meat cooked, as you would\nput it, $Wgod knows how$y, cackles into his cup:# \"What a fine place!\"$y",
+              "answer": "Another councillor asks the two telepaths whether their community, up on that Rock,\nwas founded by the same scholar who built the Projector.# Efeliah confirms it,#\nnodding, loose strands of hair moving around her eyes as she talks.#\nYou find her adorable.#\n$g\"He left us a code,\"$y she says,# $g\"a set of rules that are our principles\nand our laws.# There is almost never a need to apply any penal sanction.\"$y##\n\nA heavyset councillor nearby, who has so far preferred listening while working\nthrough a second and then a third generous course of meat cooked, as you would\nput it, $Wgod knows how$y, cackles into his cup:# \"What a fine place!\"$y",
               "effect": {
-                "gainitem": "heardRockHistory"
+                "gainitem": "heardTableTalk"
               }
             }
           ],
@@ -521,8 +514,8 @@
             "listen"
           ],
           "condition": {
-            "item": "heardMathMotive",
-            "refusal": "There's still more table talk worth hearing, before the night moves on."
+            "item": "heardTableTalk",
+            "refusal": "You have hardly exchanged a word with anyone at the table yet."
           },
           "childid": 18
         }
@@ -532,14 +525,14 @@
       "id": 18,
       "type": "Story",
       "recap": "lights dim, music, stage appears at the fountain, names called to the stage",
-      "text": "You are still talking when the lights drop, all at once, and music spreads\nthrough the hall, calling for silence.## Everyone turns toward the fountain.#\nA stage seems to have appeared out of nowhere, ringing the water jets, now lit\nmore brightly than ever by lights you can't quite place.##\n\nOne of the councillors, who had slipped away from your table a moment before,\nclimbs onto it, and speaks:##\n\n$y\"We will now hold the award ceremony.# I invite to join me on stage\nMr. Riff of Ayonn, Kriss of Earth\"$C# (a murmur runs through the hall)$y\",#\nCorolla and Theo of Øder, Smiurl of Desert City,\nEfeliah and Math of Seer's Rock.\"$C##\n\nYou are bewildered.# It sounds like the drawing of some country club lottery,\nnot the ceremony you were half expecting, something closer to a medal for valor.#\nCorolla and Efeliah nudge you both up onto your feet from behind.##\n\nYou make your way to the stage, where you find yourselves lifted, one at a time,\nby some mysterious force rising from the floor.##",
+      "text": "You are still talking when the lights drop, all at once, and music spreads\nthrough the hall, calling for silence.## Everyone turns toward the fountain.#\nA stage seems to have appeared out of nowhere, ringing the water jets, now lit\nmore brightly than ever by lights you can't quite place.##\n\nOne of the councillors, who had slipped away from your table a moment before,\nclimbs onto it, and speaks:##\n\n$y\"We will now hold the award ceremony.# I invite to join me on stage\nMr. Riff of Ayonn, Kriss of Earth,\"$C# (a murmur runs through the hall)#\n$y\"Corolla and Theo of Øder, Smiurl of Desert City,\nEfeliah and Math of Seer's Rock.\"$C##\n\nYou are bewildered.# It sounds like the drawing of some country club lottery,\nnot the ceremony you were half expecting, something closer to a medal for valor.#\nCorolla and Efeliah come up behind you, urging you onto your feet.##\n\nYou make your way to the stage, where you find yourselves lifted, one at a time,\nby some mysterious force rising from the floor.##",
       "childid": 19
     },
     {
       "id": 19,
       "type": "Choice",
       "recap": "awards ceremony [DECISION: choice hub] - progressive unlock: the first prize is the only choice on offer, it opens the second (lightSphere, daggerReplica), which opens the four companion branches in any order, and only all four together open the exit",
-      "text": "The prizes are handed out in the order you appeared on stage.##\n\nRiff receives a small gold sceptre, a single stone set into its head.#\nYou blink when you realize the stone is a diamond, and a large one.##\n\nThen it is your turn.",
+      "text": "They really do give you prizes.##\n\nRiff receives a small gold sceptre, a single stone set into its head.#\nYou blink when you realize the stone is a diamond, and a large one.##\n\nThen it is your turn.",
       "alttext": "The stage is still crowded, the councillor still at your elbow,\nand the prizes are still catching the light.",
       "choices": [
         {
@@ -658,9 +651,9 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "Four men wheel in Theo's prize on a metal cart: a platinum maul, identical\nin size and heft to the one he already carries.# He raises it afterward\nlike a man showing off a bouquet of flowers.",
+          "precomment": "Four men wheel in Theo's prize on a metal cart: a maul exactly the size of his own,\nonly made entirely of platinum.# He lifts it high, like a bunch of flowers.",
           "line": "He'll probably have the nerve to carry two now.",
-          "comment": "Corolla says it to no one in particular.# Theo hears her, and turns."
+          "comment": "Theo hears her, and turns."
         },
         {
           "actor": "Theo",
@@ -673,8 +666,8 @@
     {
       "id": 38,
       "type": "Story",
-      "recap": "Smiurl's prize: a coffer of gold earrings",
-      "text": "Smiurl is handed a small coffer.# Inside, a scatter of gold earrings, enough\nto multiply his collection several times over.# His skin runs through every\ncolor he owns, twice.",
+      "recap": "Smiurl's prize: a coffer of gold earrings and a gold collar",
+      "text": "Smiurl is handed a small coffer.# Inside he finds several gold earrings\nto add to his collection, and a collar, gold as well.",
       "childid": 19
     },
     {
@@ -684,19 +677,23 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "For Efeliah, a diadem of diamonds and sapphires set in gold, and a necklace\nto match Corolla's.# Math is handed a smaller necklace, and beside it,\na strange device neither of them seems to recognize right away.",
+          "precomment": "For Efeliah, a diadem of diamonds and sapphires set in gold, and a finely wrought\ngold necklace.# Math is handed a smaller necklace, and beside it,\na strange device neither of them seems to recognize right away.",
           "line": "What is it?",
           "comment": "She asks, while Math is already turning it over in his hands."
         },
         {
+          "actor": "Math",
+          "line": "Incredible!",
+          "comment": "Efeliah exclaims it with him, in a single voice."
+        },
+        {
           "actor": "Kriss",
-          "precomment": "\"Incredible!\" they both exclaim, at the exact same moment, in a single voice.",
           "line": "What is it?"
         },
         {
           "actor": "Efeliah",
           "line": "Another of the Master's creations!",
-          "comment": "She says, delighted."
+          "comment": "She exclaims, delighted."
         },
         {
           "actor": "Math",
@@ -709,18 +706,41 @@
     {
       "id": 20,
       "type": "Story",
-      "recap": "leaving the stage, then the long sleep - through the night and the following day; wake at sunset to Efeliah's tease and Theo's deadpan",
-      "text": "You turn to the applauding crowd and bow, then lift what you've been given\nso everyone can see it properly.# After being interviewed, photographed, and hugged\nnearly to death, you are finally allowed to retire to your rooms, where,\ndeep into the night, exhausted, you collapse.##\n\nYou sleep through the night.# You sleep through the whole next day, too.##\n\nWhen you finally stir, you stretch your limbs and make your way down\nto find something to eat.# You vaguely register that something is off\nwhen you notice the lights are lit in the corridor outside.##\n\nYou make your way downstairs, through the halls, to the banquet room,\nwhere you find Efeliah and Theo waiting for you.##\n\n$g\"Good morning, Kriss!\"$C# she says when she sees you, laughing.#\n$g\"Or rather, good evening!\"$C##\n\nYou stare at her, uncomprehending.# You look at Theo instead, impassive as ever.#\nAfter about ten seconds, while Efeliah is still laughing to herself, he says:##\n\n$B\"It's sunset.# You've slept more than sixteen hours.\"$C##\n\nYou stand there a moment, blinking at him.# Then you go to a window to check,\nand have to surrender to the plain fact of it.##\n\n$g\"Perhaps our efforts turned out to be a little more tiring than you'd estimated,\"$C#\nshe says.",
+      "recap": "leaving the stage: the bow, the interviews, the collapse (end of the novel's ch. XIV)",
+      "text": "You turn to the applauding crowd and bow, then lift what you've been given\nso everyone can see it properly.# After being interviewed, photographed, and hugged\nnearly to death, you are finally allowed to retire to your rooms, where,\ndeep into the night, exhausted, you collapse.",
+      "childid": 46
+    },
+    {
+      "id": 46,
+      "type": "Story",
+      "recap": "the long sleep (ch. XV opens) - through the night and the following day; Kriss goes down to breakfast and finds Efeliah and Theo",
+      "text": "You sleep through the night.# You sleep through the whole of the next day as well.##\n\nYou get up from your bed, stretching your limbs, and get ready to go down to breakfast.#\nYou vaguely realize that something is off when you see that the lights\nin the corridor are lit.##\n\nYou go down the stairs to the ground floor and through the corridors\nto the banquet hall, where you find Efeliah and Theo waiting for you.",
       "childid": 21
     },
     {
       "id": 21,
       "type": "Dialogue",
-      "recap": "councillor's provisions message; Corolla+Smiurl arrive, banter, Efeliah names his fear, Theo proposes dawn [DECISION: reply on Kriss's agreement]",
+      "recap": "'Good morning... or rather, good evening', sixteen hours of sleep; councillor's provisions message; Corolla+Smiurl arrive, banter, Efeliah names his fear, Theo proposes dawn [DECISION: reply on Kriss's agreement]",
       "dialogues": [
         {
+          "actor": "Efeliah",
+          "line": "Good morning, Kriss!# Or rather, good evening!",
+          "comment": "\nShe laughs as she sees you."
+        },
+        {
+          "actor": "Theo",
+          "precomment": "You don't understand.# You frown at her, then look at Theo, impassive as ever.#\nAfter some ten seconds, while Efeliah goes on chuckling, he speaks.",
+          "line": "It's sunset.# You've slept more than sixteen hours..."
+        },
+        {
+          "actor": "Efeliah",
+          "precomment": "You stand there a moment, dazed, staring at him.# Then you go to a window to check,\nand have to surrender to the plain fact of it.",
+          "line": "Perhaps our efforts turned out to be a little more tiring\nthan you had estimated...",
+          "break": true
+        },
+        {
           "actor": "Person",
-          "precomment": "One of the councillors appears, drawing your attention.",
+          "precomment": "One of the councillors appears, drawing your attention.# He bows.",
           "line": "It's a pleasure to see you again.# We've prepared everything you might need\nfor the journey.# You'll find the provisions there,",
           "comment": "\nHe gestures at one of the tables still standing from the night before."
         },
@@ -749,7 +769,7 @@
         {
           "actor": "Corolla",
           "line": "You can stay here if you want...# Math will be here with you anyway...",
-          "comment": "She says it partly to test him."
+          "comment": "She is partly testing him."
         },
         {
           "actor": "Smiurl",
@@ -784,12 +804,12 @@
         {
           "actor": "Smiurl",
           "line": "You're right, as always!",
-          "comment": "They laugh.",
+          "comment": "You all laugh.",
           "break": true
         },
         {
           "actor": "Theo",
-          "precomment": "They put together a snack that turns out to be somewhere between breakfast\nand a light dinner.# When they finish eating, Theo speaks.",
+          "precomment": "You put together a snack that turns out to be somewhere between breakfast\nand a light dinner.# When you have finished eating, Theo speaks.",
           "line": "I propose we leave at dawn.# In the meantime we can pack, and rest, one last time."
         },
         {
@@ -811,7 +831,7 @@
         {
           "actor": "Smiurl",
           "line": "Does nobody ask MY opinion?!",
-          "comment": "Indignant.# They laugh again.",
+          "comment": "Indignant.# You all laugh again.",
           "childid": 22
         }
       ]
@@ -819,8 +839,8 @@
     {
       "id": 22,
       "type": "Story",
-      "recap": "atrium gathering before the council farewell",
-      "text": "Close to the third hour of the night, you gather in the great municipal atrium,\nto say goodbye to the council.##\n\nAyonn is changed.##\n\nNot the buildings, not the streets, which are the same gray and concrete\nthey always were, but the people are different, and you see it in every one you pass:\nguards sitting against walls with their headbands removed, staring at their hands,#\ncivilians emerging from doorways, blinking, uncertain, as if waking\nfrom a long sleep they did not choose and cannot quite place.#\n\nSmall knots of people finding each other, arms around shoulders,\nthe kind of stillness that comes just before someone starts to cry.",
+      "recap": "atrium gathering before the council farewell - Math and Riff waiting",
+      "text": "Around three in the morning you gather in the great municipal atrium,\nto say goodbye to the council.#\nMath and Riff are there too, waiting for you.",
       "childid": 23
     },
     {
@@ -882,7 +902,7 @@
           "childid": 43
         },
         {
-          "desc": "Say nothing, and let him have the first word.",
+          "desc": "Wait for him to speak. You want to be on the road.",
           "childid": 44
         }
       ]
@@ -891,34 +911,34 @@
       "id": 41,
       "type": "Story",
       "recap": "goodbye branch: Kriss backed Math staying (node 9) - Math's silent thanks",
-      "text": "You tell him you meant it, back in the infirmary, and that you are glad\nhe is staying where the work is.##\n\nMath inclines his head, very slightly.# Something in the look he gives you\nthanks you for it, and does not trouble itself to say so out loud.",
+      "text": "You tell him you meant it, back in the infirmary, and that you are glad\nhe is staying where the work is.##\n\nMath inclines his head, very slightly.# The look he gives you thanks you for it.",
       "childid": 25
     },
     {
       "id": 42,
       "type": "Story",
       "recap": "goodbye branch: Kriss doubted Ayonn's safety (node 10) - Math takes the doubt seriously and does not resent it",
-      "text": "You tell him you hope the doubt you raised was misplaced, and that you would\nbe glad to be wrong about it.##\n\nMath considers that the way he considers everything, without hurry.#\nHe does not hold the question against you.# You get the impression\nhe has already answered it for himself, several times over.",
+      "text": "You tell him you hope the doubt you raised was misplaced, and that you would\nbe glad to be wrong about it.##\n\nMath considers that without hurry.#\nHe does not hold the question against you.# You get the impression\nhe has already answered it for himself, several times over.",
       "childid": 25
     },
     {
       "id": 43,
       "type": "Story",
       "recap": "goodbye branch: Kriss stayed silent for Efeliah (node 11) - the nod, and Math's reading of that silence",
-      "text": "You give him a small nod, and nothing more than that.##\n\nHe returns it.# He remembers the silence you left Efeliah in the infirmary,\nand something in his face says he understood exactly what it had been for.",
+      "text": "You give him a small nod, and nothing more than that.##\n\nHe returns it.# From the look on his face, he has not forgotten your silence in the infirmary,\nor what it was for.",
       "childid": 25
     },
     {
       "id": 44,
       "type": "Story",
-      "recap": "goodbye branch: Kriss says nothing at all, always available",
-      "text": "You say nothing at all, and leave him the first word.##\n\nHe takes his time about it, and does not appear to mind the wait.",
+      "recap": "goodbye branch: Kriss waits for Math to speak, his mind already on the road (the source's impatience to leave); always available",
+      "text": "You wait for him to speak.# Your mind is already on the road.",
       "childid": 25
     },
     {
       "id": 25,
       "type": "Dialogue",
-      "recap": "Math's farewell - good luck, amplifier confirmation, Projector reactivated note, 'take care of yourself'",
+      "recap": "Math's farewell - good luck, amplifier confirmation, 'sentimentality' and Kriss's impatience to leave, Projector reactivated note",
       "dialogues": [
         {
           "actor": "Math",
@@ -930,19 +950,13 @@
         },
         {
           "actor": "Math",
-          "line": "Of course.# I'll make myself heard often.##\nI don't want to hold you too long: too much sentiment now could cause hesitation,#\nand that is the last thing you need.",
-          "comment": "\n\nHe glances toward the Projector room above.# Then, as if remembering:"
+          "line": "Of course.# I'll make myself heard often.##\nI don't want to hold you too long: too much sentiment now could cause hesitation...",
+          "comment": "\n\nYou wonder what he means.# You don't feel you are growing too sentimental, with these people.#\nAnd in any case you can't wait to leave.# At the back of your mind you still feel a vague sense\nof urgency, the same call that so far has seemed to be your guide."
         },
         {
           "actor": "Math",
           "line": "The Projector has been reactivated, but your minds will be ignored\nby the machine.# Do not worry about it.",
-          "comment": "He walks you to the door.# At the threshold he stops, and you understand\nwithout being told that this is where he stays."
-        },
-        {
-          "actor": "Kriss",
-          "precomment": "You look at him: the scholar from Seer's Rock, the man who opened the psychic door.",
-          "line": "Take care of yourself, Math.",
-          "comment": "He nods once.# Something in his expression closes into the particular stillness\nof a man who finds it better not to speak.",
+          "comment": "Math adds, walking you all to the door.",
           "childid": 26
         }
       ]
@@ -950,15 +964,8 @@
     {
       "id": 26,
       "type": "Story",
-      "recap": "departure through the south gate - the shield seen from outside, 'the hemispheric glory of Ayonn'",
-      "text": "You set off along the main street just before dawn,\nleaving the Municipal building behind, and Ayonn with it.#\nYou pass through the south gate while a gap is opened in the holographic shield,\nand the guard on duty raises a hand as you step out,\nand the moment your feet leave the city perimeter the shield closes\nand takes its shape again behind you.##\n\nYou walk a few hundred meters and turn to look at it.#\nFrom out here, without the dread the machine once projected, it is simply beautiful,\na hemisphere of shifting light sitting over the city like a second dawn.##\n\n$c<<The hemispheric glory of Ayonn.>>$C#\n$C$c<<I could not forget a place like this, even if I tried.>>$C##\n\n$C\"$cAnd come to think of it,\"$C# you say aloud,\nsurprising yourself, $c\"I could not forget any of the rest, either.\"$C##\n\n$CThey look at you.# Then they turn back to the road.",
-      "childid": 27
-    },
-    {
-      "id": 27,
-      "type": "Story",
-      "recap": "chapter end - party of five departs south",
-      "text": "Smiurl walks between Corolla and Theo, his skin cycling\nthrough slow, warm colors: amber, rose, a satisfied cream.#\nCorolla walks steadily, a little stiffly, the burn on her back a reminder\nshe is not going to dwell on.# Efeliah walks in silence,\nher eyes already moving south.##\n\nYou walk.##\n\n$c<<South.>>#$C\n\nThat is what you know.# That is what the machine told you,\nor what something through the... machine? told you, and you are\nnot going to examine it too closely right now.##\n\nAhead: the road, and whatever comes next.##",
+      "recap": "chapter end - departure through the south gate, the shield seen from outside, 'the hemispheric glory of Ayonn'",
+      "text": "You set off along the main street just before dawn,\nleaving the Municipal building behind, and Ayonn with it.#\nYou pass through the south gate while a gap is opened in the holographic shield,\nand the guard on duty raises a hand as you step out,\nand the moment your feet leave the city perimeter the shield closes\nand takes its shape again behind you.##\n\nYou walk a few hundred meters and turn to look at it.#\nNow you can admire it without feeling any dread at all.# It really is a superb jewel.##\n\n$c<<The hemispheric glory of Ayonn>>$C# you think, in the tone of someone quoting a song title,\nand you realize you could never forget a place like this.##\n\n$c\"Come to think of it, I won't be able to forget any of the rest, either!\"$C#\nyou exclaim out loud, laughing.##\n\nThey look at you.# Then you all set off again.",
       "islast": true
     }
   ]

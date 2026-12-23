@@ -39,6 +39,7 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 2: Corolla's "when I get my hands free" break
             idx = await ChooseAsync(idx, "\"What happened out there? At the shield?\""); // node 2: reply -> linename "shield"
+            idx = await ContinueAsync(idx);                                          // node 2: Smiurl's "cursed city" break, end of the recap
             idx = await ContinueAsync(idx);                                          // node 2: Kriss's childid line -> node 3
 
             idx = await ContinueAsync(idx);                                          // node 3 -> node 32
@@ -51,7 +52,9 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 25
 
-            idx = await ChooseAsync(idx, "Ask Math and Efeliah to bring the guard back here.", ConsoleKey.DownArrow); // node 25 -> "lure"
+            // Node 25: asking for the guard is Theo's line (as in the novel), so it plays on every
+            // path; the replies are only what Kriss does about it.
+            idx = await ChooseAsync(idx, "Ask Corolla what Theo is planning.");      // node 25 -> "corolla"
             idx = await ContinueAsync(idx);                                          // node 25: "watch" childid line -> node 4
 
             idx = await ContinueAsync(idx);                                          // node 4 -> node 6
@@ -72,7 +75,6 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ActAsync(idx, "open prisoners");                             // gated on fieldsDown; no answer, so it advances
                                                                                      // straight to node 9 with no pause of its own
 
-            idx = await ChooseAsync(idx, "\"That was mostly him.\"");                // node 9: reply -> linename "respect"
             idx = await ContinueAsync(idx);                                          // node 9: Riff's "My name is Riff" break
             idx = await ContinueAsync(idx);                                          // node 9: Riff's childid line -> node 10
 
@@ -97,7 +99,6 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 33 -> back to node 26
 
             idx = await ChooseAsync(idx, "Go over to the map table, where Corolla and Riff are.", ConsoleKey.DownArrow);
-            idx = await ChooseAsync(idx, "\"You are still fighting. That is not nothing.\""); // node 28: reply -> "answer"
             idx = await ContinueAsync(idx);                                          // node 28: Riff's childid line -> back to node 26
 
             idx = await ChooseAsync(idx, "Look for Math.", ConsoleKey.DownArrow);    // node 26 -> node 29
@@ -107,10 +108,11 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
                                                                                      // node 26 -> node 30, now that all four are visited
 
             idx = await ContinueAsync(idx);                                          // node 30: Kriss's "surprisingly simple" break
-            idx = await ChooseAsync(idx, "\"I know that we will manage it.\"");      // node 30: reply -> "conviction"
+            idx = await ContinueAsync(idx);                                          // node 30: Corolla's objections break
             idx = await ContinueAsync(idx);                                          // node 30: Kriss's childid line -> node 31
 
-            idx = await ChooseAsync(idx, "\"I want to see the Projector. I want to know what it is.\""); // node 31: reply -> "answers"
+            // Node 31 has no reply block: Kriss's half-sentence is a spoken line, so that Efeliah
+            // has something on screen to finish.
             idx = await ContinueAsync(idx);                                          // node 31: Efeliah's "vague presentiment" break
             idx = await ContinueAsync(idx);                                          // node 31: Riff's childid line -> node 24
 
@@ -122,17 +124,32 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
         string output = Terminal.GetOutput();
         Assert.IsTrue(output.Contains("CHAPTER 12"), "Should have rendered c12's own header at node 1.");
         Assert.IsTrue(output.Contains("You went through it."), "Node 2's 'shield' reply branch should have played.");
-        Assert.IsTrue(output.Contains("I would want a longer look at that thing"), "Node 32's 'band' reply branch should have played.");
-        Assert.IsTrue(output.Contains("a hypnotized mind is not easy to speak to"), "Node 25's 'lure' reply branch should have played.");
+        Assert.IsTrue(output.Contains("fix the shape of the thing in your memory"), "Node 32's 'band' reply branch should have played.");
+        Assert.IsFalse(output.Contains("I would want a longer look at that thing"),
+            "Node 32: Kriss only looks at the band, so Math has nothing said aloud to answer.");
+        Assert.IsTrue(output.Contains("Corolla is right."), "Node 30: Riff agrees with Corolla aloud, as in the novel.");
+        Assert.IsTrue(output.Contains("Can you bring one of them here?"), "Node 25: Theo, not Kriss, asks for the guard to be brought.");
+        Assert.IsTrue(output.Contains("it is not easy to speak to one of them"), "Node 25: Math's answer to Theo should have played.");
+        Assert.IsTrue(output.Contains("I have no idea what he intends to do."), "Node 25's 'corolla' reply branch should have played.");
         Assert.IsTrue(output.Contains("a control panel mounted beside the sealed door"), "'search corridor' should have found the panel.");
         Assert.IsTrue(output.Contains("The effect is immediate."), "'use panel' should have dropped every barrier.");
         Assert.IsTrue(output.Contains("You missed a spot."), "'treat theo' should have paid off the medkit found in the alcove.");
-        Assert.IsTrue(output.Contains("Then he has my respect."), "Node 9's reply should have reached Riff's answer.");
+        Assert.IsTrue(output.Contains("That was mostly him.") && output.Contains("Then he has my respect."),
+            "Node 9: Kriss's line is spoken, not a reply, and Riff answers it.");
+        Assert.IsTrue(output.Contains("I know that we will manage it.") && output.Contains("It is the right thing to do!"),
+            "Node 30: both of Kriss's answers to the objections are spoken lines, in the novel's order.");
         Assert.IsTrue(output.Contains("A psi-lock."), "Node 10 should have set up the psychic door c13 opens.");
         Assert.IsTrue(output.Contains("you do not interrupt"), "The hub should have played Efeliah's vignette (node 27).");
         Assert.IsTrue(output.Contains("cluster of rebel children"), "The hub should have played Smiurl's vignette (node 33).");
-        Assert.IsTrue(output.Contains("Hope.") && output.Contains("I had forgotten I was allowed to want it."),
-            "The hub should have played the map-table dialogue and its reply (node 28).");
+        // Node 28 has no reply block and no invented closing line: Riff's speech is the novel's
+        // (ch. XII, p. 50), put in the past because node 10 has already given him hope back, and
+        // ends on the telepaths comforting him.
+        Assert.IsTrue(output.Contains("Until tonight we did not even have hope any more.") && output.Contains("they try to comfort him"),
+            "The hub should have played the map-table dialogue to its end (node 28).");
+        Assert.IsFalse(output.Contains("I had forgotten I was allowed to want it."),
+            "Node 28 must not replay the 'Hope.' beat that node 10 already closes on.");
+        Assert.IsTrue(output.Contains("I want to see this Projector.") && output.Contains("...it will answer some of your questions."),
+            "Node 31: Kriss's unfinished sentence must be printed for Efeliah to finish it.");
         Assert.IsTrue(output.Contains("Master's Memories"), "The hub should have played Math's vignette (node 29).");
         Assert.IsTrue(output.Contains("But tonight, just for tonight, you are free."), "Should have flowed all the way to node 24's closing beat.");
 

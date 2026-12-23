@@ -12,7 +12,7 @@
     {
       "id": 2,
       "type": "Dialogue",
-      "recap": "Math and Efeliah prepare to open the door - the resonance will not settle, a third key is needed, Kriss steps up",
+      "recap": "Math and Efeliah prepare to open the door - the door does not answer, a third key is needed, Kriss steps up; no tone yet, node 3 introduces it",
       "dialogues": [
         {
           "actor": "Math",
@@ -35,7 +35,7 @@
         },
         {
           "actor": "Efeliah",
-          "precomment": "The tone should resolve.# It doesn't.##\n\nIt circles instead, straining toward some pitch neither of them can\nquite supply, the way a chord strains for a missing note.",
+          "precomment": "They hold it.# The door does not answer.##\n\nWhatever they are reaching for stays just beyond the two of them.",
           "line": "There is a third key in this lock.# Not ours.",
           "istelepathy": true,
           "comment": "Her eyes stay closed, but the words arrive edged with effort."
@@ -58,7 +58,7 @@
     {
       "id": 20,
       "type": "Surge",
-      "recap": "psychic door - Surge attempt 1 (tutorial, Math/Efeliah call the glyphs); success skips straight to the door opening, failure snaps the ward and brings guards",
+      "recap": "psychic door - Surge attempt 1 (tutorial, Math/Efeliah call the glyphs); success skips straight to the door opening, failure snaps the ward back",
       "text": "Math and Efeliah's voices settle into a low unison beside you,#\ncalling the shape of the key as it forms:##\n\n$m\"Left,\"$C# Math murmurs.# $g\"Up,\"$C# Efeliah answers,# half a breath behind him.#\n$m\"Right.\"$C# $g\"Down.\"$C##\n\nYou reach for the same shape in your own mind,# and hold it,#\ntracing it again,# and again,# letting their rhythm carry you.",
       "childid": 3,
       "challenge": {
@@ -69,7 +69,10 @@
         "penalty": 5,
         "startingrage": 100,
         "maxrage": 100,
-        "successmessage": "The pattern locks into place all at once,# and something deep\nwithin the door answers: a note, finally, fully resolved.",
+        "prompt": "Hold the shape.",
+        "barlabel": "HOLD",
+        "color": "DarkCyan",
+        "successmessage": "The pattern locks into place all at once,# and you hold it there,# with them.",
         "failuremessage": "The pattern slips through your grip at the last glyph,#\nand the ward snaps back like a plucked wire,# humming furiously behind your eyes.",
         "failurechildid": 21
       }
@@ -77,15 +80,15 @@
     {
       "id": 21,
       "type": "Story",
-      "recap": "door Surge attempt 1 fails - ward recoils, guards heard approaching in the corridor",
-      "text": "Somewhere back down the corridor,# a sound.##\n\nBoots.# More than one pair,# moving with purpose,# still distant but not distant enough.##\n\nMath's eyes come open,# just for a second,# and something in them sharpens.##\n\n$m\"Again,\"$C# he says,# not loudly,# $m\"now.\"$C##\n\nEfeliah does not open her eyes at all.# Her hand finds the air beside her,#\nand for a moment you feel her effort as if it were your own,#\nholding the frequency steady while you find it again.",
+      "recap": "door Surge attempt 1 fails - the ward recoils, Math calls for a second attempt (no guards: nodes 3-8 assume a quiet corridor)",
+      "text": "The recoil goes through all three of you.##\n\nMath's eyes come open,# just for a second.##\n\n$m\"Again,\"$C# he says,# not loudly,# $m\"now.\"$C##\n\nEfeliah does not open her eyes at all.# Her hand finds the air beside her,#\nand for a moment you feel her effort as if it were your own,#\nholding the frequency steady while you find it again.",
       "childid": 22
     },
     {
       "id": 22,
       "type": "Surge",
-      "recap": "door Surge attempt 2 - escalated, no failurechildid, retries in place; success converges with attempt 1 on node 3",
-      "text": "The boots are closer now.# You can hear voices,# short and clipped,#\nthe particular cadence of people who are about to be very unhappy to find you.##\n\n$m\"Left,\"$C# Math says again,# quicker this time.# $g\"Up.\"$C $m\"Right.\"$C $g\"Down.\"$C##\n\nYou shut everything else out,# the boots,# the voices,# the ache building behind your own eyes,#\nand reach for the shape again.",
+      "recap": "door Surge attempt 2 - escalated, no failurechildid, retries in place; success converges with attempt 1 on node 3; the called glyphs are the node's own sequence (DRUL), not attempt 1's",
+      "text": "$m\"Down,\"$C# Math says,# quicker this time.# $g\"Right.\"$C $m\"Up.\"$C $g\"Left.\"$C##\n\nYou shut everything else out,# the hum of the ward,# the ache building behind your own eyes,#\nand reach for the shape again.",
       "childid": 3,
       "challenge": {
         "sequencelength": 8,
@@ -95,8 +98,11 @@
         "penalty": 8,
         "startingrage": 100,
         "maxrage": 100,
-        "successmessage": "This time the pattern holds.# The tone behind your eyes resolves\ninto something whole,# and the ward finally,# fully,# lets go.",
-        "failuremessage": "The pattern comes apart again,# but the ward holds this time, straining, not snapping.#\nThe boots are close enough now that you can hear the words in them."
+        "prompt": "Hold the shape.",
+        "barlabel": "HOLD",
+        "color": "DarkCyan",
+        "successmessage": "This time the pattern holds.# You keep it there,# with them.",
+        "failuremessage": "The pattern comes apart again,# but the ward holds this time, straining, not snapping."
       }
     },
     {
@@ -123,7 +129,7 @@
     {
       "id": 5,
       "type": "Dialogue",
-      "recap": "Math recognizes the Master's work - Kriss pulls the explanation via replies",
+      "recap": "Math recognizes the Master's work",
       "dialogues": [
         {
           "actor": "Math",
@@ -139,19 +145,9 @@
           "actor": "Efeliah",
           "line": "Because this Projector is the Master's work.",
           "comment": "She says it like a name spoken inside a temple.##\n\nNobody answers.# What stands in front of you is the work of a long gone science.\nAll it left, in all this time, this machine and another singular monument:\na rock in the middle of a desert, full of people like these two.##\n\n$c<<What kind of Earth would build something like this?>>$C#\nYou find yourself wondering.",
-          "replies": [
-            {
-              "line": "\"What happened to it?\"",
-              "nextline": "joeExplains"
-            },
-            {
-              "line": "\"How did Joe get his hands on something like this?\"",
-              "nextline": "joeExplains"
-            }
-          ]
+          "break": true
         },
         {
-          "linename": "joeExplains",
           "actor": "Math",
           "line": "Joe took it and turned it against the very people it was built for.#\nThere is so much that was left out of the Seer's Rock Memories...\nSo many things we don't know!",
           "comment": "#\n\nHe rests a hand on the frame beside him for a moment, then takes it away."
@@ -185,7 +181,7 @@
     {
       "id": 8,
       "type": "Dialogue",
-      "recap": "Math/Efeliah say task is done; Efeliah says not done yet and defers to Kriss; Kriss's own decision to sit is a reply",
+      "recap": "Math/Efeliah say task is done; Efeliah says not done yet and defers to Kriss; Kriss says \"Well...\", falls silent and walks to seat one (no reply: the source offers no decision here)",
       "dialogues": [
         {
           "actor": "Theo",
@@ -205,27 +201,12 @@
         },
         {
           "actor": "Efeliah",
-          "line": "Right,# Kriss?#",
-          "replies": [
-            {
-              "line": "\"Well...\"",
-              "nextline": "krissRises"
-            },
-            {
-              "line": "\"I mean...\"",
-              "nextline": "krissRises"
-            },
-            {
-              "line": "\"Actually...\"",
-              "nextline": "krissRises"
-            }
-          ]
+          "line": "Right,# Kriss?#"
         },
         {
-          "linename": "krissRises",
           "actor": "Kriss",
-          "precomment": "The word dies before you finish it.",
-          "comment": "You are already crossing the platform,# toward seat number one.",
+          "line": "Well...",
+          "comment": "You fall silent.#\nYou are already crossing the platform,# toward seat number one.",
           "childid": 90
         }
       ]
@@ -233,8 +214,8 @@
     {
       "id": 90,
       "type": "Story",
-      "recap": "Kriss sits in seat one and connects to the Projector; Efeliah's safety promise restored here",
-      "text": "You don't know why you do it.##\n\nOr rather, you know why.# Something has been pulling at you since the moment\nyou stepped into this room, a feeling like an obligation,#\nor a memory you cannot quite reach.# Your heart is beating way too fast.##\n\n$c<<Whatever this is, I don't think it's my idea.>>$C##\n\nYou sit down in seat one.# You take the sphere in your left hand,\nthe cylinder in your right.##\n\n$g<<If you have any difficulty,>>$C# Efeliah's voice arrives in your mind,# steady,#\n$g<<I will connect from the secondary terminal, and pull you to safety.>>$C##\n\nYou do not ask yourself how she can promise a thing like that.#\nYou close your hand around the two metal shapes,# and before you can think twice about it,\nthe arm descends and the light strikes you between the eyes.##\n\nYou no longer have a body.##",
+      "recap": "Kriss sits in seat one and connects to the Projector; Efeliah's safety promise spoken aloud, as in the source",
+      "text": "You don't know why you do it.##\n\nOr rather, you know why.# Something has been pulling at you since the moment\nyou stepped into this room, a feeling like an obligation,#\nor a memory you cannot quite reach.# Your heart is beating way too fast.##\n\n$c<<Whatever this is, I don't think it's my idea.>>$C##\n\nYou sit down in seat one.# You take the sphere in your left hand,\nthe cylinder in your right.##\n\n$g\"If you have any difficulty,\"$C# Efeliah says,#\n$g\"I will connect from the secondary terminal, and pull you to 'safety'.\"$C##\n\nYou do not ask yourself how she can promise a thing like that.#\nYou close your hand around the two metal shapes,# and before you can think twice about it,\nthe arm descends and the light strikes you between the eyes.##\n\nYou no longer have a body.##",
       "childid": 900
     },
     {
@@ -247,38 +228,8 @@
     {
       "id": 901,
       "type": "Story",
-      "recap": "Municipal building and Ayonn fall away",
-      "text": "The Municipal building falls away beneath you.# Then all of Ayonn,\nits streets and rooftops and the faint threads of light where people\nare beginning to move again.",
-      "childid": 902
-    },
-    {
-      "id": 902,
-      "type": "Choice",
-      "recap": "flight stage 1 - the desert, Rock and sea, order chosen by the player",
-      "text": "Then the desert opens beneath you,# vast and red,#\nand for a moment you can choose where to look first.",
-      "choices": [
-        {
-          "desc": "Look to the Rock.",
-          "childid": 9021
-        },
-        {
-          "desc": "Look to the sea.",
-          "childid": 9022
-        }
-      ]
-    },
-    {
-      "id": 9021,
-      "type": "Story",
-      "recap": "Rock first, then sea",
-      "text": "The Seer's Rock stands somewhere off to your right,# a dark spire\nlost in red distance,# and only then do you notice the sea,\npale and glittering,# somewhere to your left.",
-      "childid": 903
-    },
-    {
-      "id": 9022,
-      "type": "Story",
-      "recap": "sea first, then Rock",
-      "text": "The sea catches your eye first,# pale and glittering,# somewhere to your left,#\nand only then do you notice the Seer's Rock,# a dark spire lost in red distance\nsomewhere to your right.",
+      "recap": "Municipal building and Ayonn fall away, then the desert with the Rock to the right and the sea to the left (one sweep, as in the source)",
+      "text": "The Municipal building falls away beneath you.# Then all of Ayonn,\nits streets and rooftops and the faint threads of light where people\nare beginning to move again.# Then the desert,# and the Seer's Rock somewhere\nto the right, and the sea somewhere to the left.",
       "childid": 903
     },
     {
@@ -328,15 +279,15 @@
     {
       "id": 940,
       "type": "Choice",
-      "recap": "search stage 2 - hub 1, faintest warmth",
+      "recap": "search stage 2 - hub 1, faintest murmur; waiting is right, searching is the wrong turn",
       "text": "Something is there,# barely.# A murmur so faint you could mistake it for nothing at all.",
       "choices": [
         {
-          "desc": "Follow it, patient.",
+          "desc": "Wait, and listen.",
           "childid": 941
         },
         {
-          "desc": "Turn toward something sharper, closer at hand.",
+          "desc": "Search the white for where it comes from.",
           "childid": 9401
         }
       ]
@@ -345,14 +296,14 @@
       "id": 9401,
       "type": "Choice",
       "recap": "search - wrong turn from hub 1",
-      "text": "Whatever you turned toward,# it is not warmth.# It is only static,#\nagitated and empty,# and the murmur you had is already fading behind you.",
+      "text": "The moment you go looking,# it is gone.# There is only static,#\nagitated and empty,# where the murmur was.",
       "choices": [
         {
-          "desc": "Turn back, and find the thread again.",
+          "desc": "Stop searching, and listen again.",
           "childid": 940
         },
         {
-          "desc": "Keep going anyway.",
+          "desc": "Keep searching.",
           "childid": 9491
         }
       ]
@@ -364,11 +315,11 @@
       "text": "Stronger now,# though still tangled,# still hard to place.",
       "choices": [
         {
-          "desc": "Keep moving toward it.",
+          "desc": "Stay still, and let it come.",
           "childid": 943
         },
         {
-          "desc": "Circle, to see if it grows elsewhere.",
+          "desc": "Reach for it.",
           "childid": 9411
         }
       ]
@@ -377,14 +328,14 @@
       "id": 9411,
       "type": "Choice",
       "recap": "search - wrong turn from hub 2",
-      "text": "It doesn't grow.# It thins,# and for a moment there is nothing at all,# only white.",
+      "text": "You reach,# and it thins under your reaching,#\nand for a moment there is nothing at all,# only white.",
       "choices": [
         {
-          "desc": "Turn back, and find the thread again.",
+          "desc": "Let go, and listen again.",
           "childid": 941
         },
         {
-          "desc": "Keep going anyway.",
+          "desc": "Reach further.",
           "childid": 9491
         }
       ]
@@ -392,15 +343,15 @@
     {
       "id": 943,
       "type": "Choice",
-      "recap": "search stage 2 - hub 3, almost resolved; correct choice leads straight into node 945 (old node 93, verbatim)",
+      "recap": "search stage 2 - hub 3, almost resolved; listening only (source: he stops thinking of anything else) leads straight into node 945",
       "text": "Closer still.# You can almost make out its shape.",
       "choices": [
         {
-          "desc": "Go all the way in.",
+          "desc": "Think of nothing else. Only listen.",
           "childid": 945
         },
         {
-          "desc": "Hold here, and listen a while longer.",
+          "desc": "Try to grasp what it is saying.",
           "childid": 9431
         }
       ]
@@ -409,14 +360,14 @@
       "id": 9431,
       "type": "Choice",
       "recap": "search - wrong turn from hub 3",
-      "text": "You hold,# and listen,# and the warmth you had cools by degrees,#\nslipping out of reach the longer you wait.",
+      "text": "You strain after its meaning,# and the meaning does not come,#\nand the warmth you had cools by degrees the harder you try.",
       "choices": [
         {
-          "desc": "Turn back, and find the thread again.",
+          "desc": "Give up the question, and listen again.",
           "childid": 943
         },
         {
-          "desc": "Keep waiting anyway.",
+          "desc": "Keep trying to grasp it.",
           "childid": 9491
         }
       ]
@@ -424,11 +375,11 @@
     {
       "id": 9491,
       "type": "Choice",
-      "recap": "search - deep wander, shared by all three hubs; two pushes in a row lead here, then to the soft pull-out",
-      "text": "The white feels larger than it did,# and emptier,#\nand for the first time you cannot find the thread at all,# in any direction.",
+      "recap": "search - deep wander, shared by all three hubs; two pushes in a row lead here; being still returns to hub 1, searching on leads to the soft pull-out",
+      "text": "The white feels larger than it did,# and emptier,#\nand for the first time you cannot hear the murmur at all,# from any direction.",
       "choices": [
         {
-          "desc": "Try, one more time, to find your way back.",
+          "desc": "Stop. Be still, and listen.",
           "childid": 940
         },
         {
@@ -441,7 +392,7 @@
       "id": 9490,
       "type": "Story",
       "recap": "soft fail - Efeliah pulls Kriss out from the secondary terminal, exactly as promised at node 90; never a Game Over",
-      "text": "A hand closes around something in you that is not a hand.##\n\n$g<<I'm here.>>$C# Efeliah's voice, close and certain, arrives from the secondary terminal,\nexactly as she said it would.##\n\nThe white folds away, and for a moment you are two people at once,# hers and yours,#\nand then just yours again.##\n\nYou open your eyes.# Everyone is watching you.# You close them again, and go back in.",
+      "text": "A hand closes around something in you that is not a hand.##\n\n$g<<I'm here.>>$C# Efeliah's voice, close and certain, arrives from the secondary terminal,\nexactly as she said it would.##\n\nThe white folds away, and for a moment you are two minds at once,# hers and yours,#\nand then just yours again.##\n\nYou open your eyes.# Everyone is watching you.# You close them again, and go back in.",
       "alttext": "$g<<Still here.>>$C# Efeliah pulls you clear again,# patient as the first time.##\n\nYou close your eyes,# and go back in.",
       "childid": 940
     },

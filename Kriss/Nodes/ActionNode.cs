@@ -279,7 +279,7 @@ public partial class ActionNode : NodeBase
     protected void RedrawNode(bool isDeleting = false)
     {
         Clear();
-        Typist.InstantText(Text);
+        Typist.InstantText(DisplayText); // same trap as the Choice redraw: c15 node 17 is re-entered with an alttext. 2026-12-23
 
         if (isDeleting)
             if (!string.IsNullOrWhiteSpace(BottomMessage))                      //decide if there is a Bottom Message and of which type

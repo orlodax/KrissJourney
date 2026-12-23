@@ -51,7 +51,7 @@ public class Chapter24WalkthroughTests
     /// her" window choice, and the "hold the name back" ending choice (which still says it).
     /// Exercises one option of each of the chapter's three decision points and every node the
     /// happy path touches, in order: 1 -> 2 (dialogue, reply) -> 3 -> 4 (dialogue) -> 5 -> 6
-    /// (choice) -> 7 -> 9 -> 10 (dialogue, no pause) -> 11 -> 12 (choice) -> 13 -> 15 (dialogue).
+    /// (choice) -> 7 -> 9 -> 10 (dialogue) -> 11 -> 12 (choice) -> 13 -> 15 (dialogue).
     /// Node 11 ends with its own "press a key" prompt just like any other Story node, separate
     /// from node 12's choice prompt right after it.
     /// </summary>
@@ -82,7 +82,9 @@ public class Chapter24WalkthroughTests
 
             idx = await ContinueAsync(idx);                                                  // node 7 -> node 9 (node 8 is the untaken branch)
 
-            idx = await ContinueAsync(idx);                                                  // node 9 -> node 10 (no pause) -> node 11
+            idx = await ContinueAsync(idx);                                                  // node 9 -> node 10
+
+            idx = await ContinueAsync(idx);                                                  // node 10: the break after "Please, sit down, Sabrina." -> node 11
 
             idx = await ContinueAsync(idx);                                                  // node 11 -> node 12
 
@@ -90,7 +92,7 @@ public class Chapter24WalkthroughTests
 
             idx = await ContinueAsync(idx);                                                  // node 13 -> node 15 (dialogue runs straight through to the closing line)
 
-            await WaitForOutputIndexAsync("I have the impression I've seen you somewhere before.", idx);
+            await WaitForOutputIndexAsync("I have the impression I've seen you before, somewhere...", idx);
         });
 
         try
@@ -124,12 +126,12 @@ public class Chapter24WalkthroughTests
         Assert.IsTrue(output.Contains("The alarm rings earlier"), "Should render the restored morning-routine beat.");
         Assert.IsTrue(output.Contains("carry the scar of this"), "Should render the scarred tree.");
         Assert.IsTrue(output.Contains("come in and greet you warmly"), "Should render the restored classmates-greeting beat.");
-        Assert.IsTrue(output.Contains("There's a new student today"), "Should render the classmate's whisper.");
+        Assert.IsTrue(output.Contains("There's a new girl today"), "Should render the classmate's whisper.");
         Assert.IsTrue(output.Contains("Her eyes are green"), "The final scene's green eyes must survive intact.");
         Assert.IsTrue(output.Contains("Saberinne!"), "The final scene's exclamation must survive intact.");
         Assert.IsTrue(output.Contains("my name is Sabrina"), "The final scene's correction must survive intact.");
         Assert.IsTrue(output.Contains("Do you mind if I sit here?"), "Should render the restored empty-seat beat.");
-        Assert.IsTrue(output.Contains("I have the impression I've seen you somewhere before"), "The final scene's closing line must survive intact.");
+        Assert.IsTrue(output.Contains("I have the impression I've seen you before, somewhere..."), "The final scene's closing line must survive intact.");
         Assert.IsFalse(output.Contains("You tell yourself it is pointless"), "Should never take the untaken window-choice branch (node 8).");
         Assert.IsFalse(output.Contains("You do not even try to stop it"), "Should never take the untaken ending-choice branch (node 14).");
         Assert.AreEqual(0, terminal.KeyQueueCount, "Every queued key should have been consumed exactly once.");
@@ -166,14 +168,15 @@ public class Chapter24WalkthroughTests
             idx = await ChooseAsync(idx, "Reach for her, one more time.", ConsoleKey.DownArrow); // node 6: window choice -> node 8
 
             idx = await ContinueAsync(idx);                                                  // node 8 -> node 9
-            idx = await ContinueAsync(idx);                                                  // node 9 -> node 10 (no pause) -> node 11
+            idx = await ContinueAsync(idx);                                                  // node 9 -> node 10
+            idx = await ContinueAsync(idx);                                                  // node 10: the break -> node 11
             idx = await ContinueAsync(idx);                                                  // node 11 -> node 12
 
             idx = await ChooseAsync(idx, "Hold the name back.", ConsoleKey.DownArrow);        // node 12: ending choice -> node 14
 
             idx = await ContinueAsync(idx);                                                  // node 14 -> node 15
 
-            await WaitForOutputIndexAsync("I have the impression I've seen you somewhere before.", idx);
+            await WaitForOutputIndexAsync("I have the impression I've seen you before, somewhere...", idx);
         });
 
         try
@@ -199,7 +202,7 @@ public class Chapter24WalkthroughTests
         Assert.IsTrue(output.Contains("Your mind has gone mute again"), "Should still fail either way.");
         Assert.IsTrue(output.Contains("You do not even try to stop it"), "Should take the let-it-out branch this time (node 14).");
         Assert.IsTrue(output.Contains("Saberinne!"), "Should still say the name either way.");
-        Assert.IsTrue(output.Contains("I have the impression I've seen you somewhere before"), "The closing line must still survive.");
+        Assert.IsTrue(output.Contains("I have the impression I've seen you before, somewhere..."), "The closing line must still survive.");
         Assert.IsFalse(output.Contains("You throw your thought outward, with an immense"), "Should never take the untaken window-choice branch (node 7).");
         Assert.IsFalse(output.Contains("You try.# You clamp down on it") || output.Contains("You try. You clamp down on it"), "Should never take the untaken ending-choice branch (node 13).");
         Assert.AreEqual(0, terminal.KeyQueueCount, "Every queued key should have been consumed exactly once.");
@@ -255,6 +258,11 @@ public class Chapter24WalkthroughTests
                 }
             }
         }
+
+        // Node 10's last line is the first time the name "Sabrina" is spoken. Without a break the
+        // node advances about a second after printing it and node 11 clears the screen.
+        DialogueNode introduction = (DialogueNode)chapter.Nodes.Single(n => n.Id == 10);
+        Assert.IsTrue(introduction.Dialogues[^1].Break, "The line that introduces Sabrina must wait for a key.");
 
         // node 24-15 is the game's actual ending: last chapter, last node.
         NodeBase closingNode = chapter.Nodes.Single(n => n.IsClosing);

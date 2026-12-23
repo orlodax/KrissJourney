@@ -62,7 +62,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 2: Efeliah's break line
             idx = await ContinueAsync(idx);                                              // node 2: Kriss's childid line -> node 20
 
-            idx = await ContinueAsync(idx);                                              // node 20: "Let it out!"
+            idx = await ContinueAsync(idx);                                              // node 20: "Hold the shape."
             idx = await PlaySurgeToVictoryAsync(idx, "LURDLURD");
             idx = await WaitForOutputIndexAsync("The pattern locks into place all at once", idx);
             idx = await ContinueAsync(idx);                                              // node 20 success -> node 3
@@ -71,33 +71,30 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 4 -> node 40
             idx = await ContinueAsync(idx);                                              // node 40 -> node 5
 
-            idx = await ChooseAsync(idx, "\"What happened to it?\"");                     // node 5: Efeliah's reply prompt
-            // "joeExplains" (the reply target) has no break of its own in c14.json - it chains
+            idx = await ContinueAsync(idx);                                              // node 5: Efeliah's break line
+            // Math's "Joe took it" line has no break of its own in c14.json - it chains
             // straight through Efeliah's "terminals" line into Math's childid line, whose own
-            // transition is the only "press a key" prompt between the reply and node 6.
+            // transition is the only "press a key" prompt between the break and node 6.
             idx = await ContinueAsync(idx);                                              // node 5: Math's childid line -> node 6
 
             idx = await ContinueAsync(idx);                                              // node 6 -> node 7
             idx = await ContinueAsync(idx);                                              // node 7 -> node 8
 
-            idx = await ChooseAsync(idx, "\"Well...\"");                                  // node 8: Efeliah's reply prompt
-            idx = await ContinueAsync(idx);                                              // node 8: krissRises childid -> node 90
+            idx = await ContinueAsync(idx);                                              // node 8: Kriss's "Well..." childid line -> node 90
 
             idx = await ContinueAsync(idx);                                              // node 90 -> node 900
 
             idx = await ContinueAsync(idx);                                              // node 900 (Story since issue 24) -> node 901
-            idx = await ContinueAsync(idx);                                              // node 901 -> node 902
-            idx = await ChooseAsync(idx, "Look to the Rock.");                            // node 902 -> 9021
-            idx = await ContinueAsync(idx);                                              // node 9021 -> node 903
+            idx = await ContinueAsync(idx);                                              // node 901 -> node 903
             idx = await ContinueAsync(idx);                                              // node 903 -> node 904
             idx = await ChooseAsync(idx, "Try to reach toward Earth.");                   // node 904 -> 905
             idx = await ContinueAsync(idx);                                              // node 905 -> node 906
             idx = await ContinueAsync(idx);                                              // node 906 -> node 908
             idx = await ContinueAsync(idx);                                              // node 908 -> node 940
 
-            idx = await ChooseAsync(idx, "Follow it, patient.");                          // node 940 -> 941 (correct)
-            idx = await ChooseAsync(idx, "Keep moving toward it.");                       // node 941 -> 943 (correct)
-            idx = await ChooseAsync(idx, "Go all the way in.");                           // node 943 -> 945 (correct)
+            idx = await ChooseAsync(idx, "Wait, and listen.");                          // node 940 -> 941 (correct)
+            idx = await ChooseAsync(idx, "Stay still, and let it come.");                       // node 941 -> 943 (correct)
+            idx = await ChooseAsync(idx, "Think of nothing else. Only listen.");                           // node 943 -> 945 (correct)
 
             idx = await ContinueAsync(idx);                                              // node 945 -> node 946
             idx = await ContinueAsync(idx);                                              // node 946 -> node 95
@@ -105,14 +102,12 @@ public class Chapter14And15WalkthroughTests
 
             // ---- c14's islast hands off into c15's node 1, same call stack ----
 
-            idx = await ContinueAsync(idx);                                              // c15 node 1 -> node 2
-            idx = await ChooseAsync(idx, "Let the sentence trail off, unfinished.");      // c15 node 2 -> node 28 (choice 0)
-            idx = await ContinueAsync(idx);                                              // c15 node 28 -> node 3
+            idx = await ContinueAsync(idx);                                              // c15 node 1 -> node 3
 
             // Node 3's opening line (Riff's greeting) flows immediately, before its first
             // "press a key" prompt; finding it is proof enough the cascade landed on c15's own
             // content. That next prompt is deliberately left unanswered - walking the whole new
-            // 31-node chapter is Chapter15Standalone's job below, not this cascade test's.
+            // chapter is Chapter15Standalone's job below, not this cascade test's.
             await WaitForOutputIndexAsync("Hail to the saviors!", idx);
         });
 
@@ -155,7 +150,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 2: Efeliah's break line
             idx = await ContinueAsync(idx);                                              // node 2: Kriss's childid line -> node 20
 
-            idx = await ContinueAsync(idx);                                              // node 20: "Let it out!"
+            idx = await ContinueAsync(idx);                                              // node 20: "Hold the shape."
             // Deliberately no arrow keys: node 20's drainrate (18/s against startingrage 100)
             // guarantees a loss on its own, exactly like SurgeTests' HighDrainRate test.
             idx = await WaitForOutputIndexAsync(
@@ -164,7 +159,7 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 21 -> node 22
 
-            idx = await ContinueAsync(idx);                                              // node 22: "Let it out!"
+            idx = await ContinueAsync(idx);                                              // node 22: "Hold the shape."
             idx = await PlaySurgeToVictoryAsync(idx, "DRULDRUL");
             idx = await WaitForOutputIndexAsync("This time the pattern holds.", idx);
             idx = await ContinueAsync(idx);                                              // node 22 success -> node 3
@@ -191,7 +186,7 @@ public class Chapter14And15WalkthroughTests
 
         string output = terminal.GetOutput();
         Assert.IsTrue(output.Contains("The pattern slips through your grip at the last glyph"), "Node 20 should have failed.");
-        Assert.IsTrue(output.Contains("Somewhere back down the corridor"), "Should have reached node 21 (guards approaching).");
+        Assert.IsTrue(output.Contains("The recoil goes through all three of you."), "Should have reached node 21 (the ward's recoil).");
         Assert.IsTrue(output.Contains("This time the pattern holds."), "Node 22 should have succeeded.");
         Assert.IsTrue(output.Contains("The door does not glow"), "Should have converged on node 3, same target as a first-attempt win.");
     }
@@ -212,7 +207,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 2: Efeliah's break line
             idx = await ContinueAsync(idx);                                              // node 2: Kriss's childid line -> node 20
 
-            idx = await ContinueAsync(idx);                                              // node 20: "Let it out!"
+            idx = await ContinueAsync(idx);                                              // node 20: "Hold the shape."
             idx = await PlaySurgeToVictoryAsync(idx, "LURDLURD");
             idx = await WaitForOutputIndexAsync("The pattern locks into place all at once", idx);
             idx = await ContinueAsync(idx);                                              // node 20 success -> node 3
@@ -221,24 +216,21 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 4 -> node 40
             idx = await ContinueAsync(idx);                                              // node 40 -> node 5
 
-            idx = await ChooseAsync(idx, "\"What happened to it?\"");
-            // "joeExplains" (the reply target) has no break of its own in c14.json - it chains
+            idx = await ContinueAsync(idx);                                              // node 5: Efeliah's break line
+            // Math's "Joe took it" line has no break of its own in c14.json - it chains
             // straight through Efeliah's "terminals" line into Math's childid line, whose own
-            // transition is the only "press a key" prompt between the reply and node 6.
+            // transition is the only "press a key" prompt between the break and node 6.
             idx = await ContinueAsync(idx);                                              // node 5: Math's childid line -> node 6
 
             idx = await ContinueAsync(idx);                                              // node 6 -> node 7
             idx = await ContinueAsync(idx);                                              // node 7 -> node 8
 
-            idx = await ChooseAsync(idx, "\"Well...\"");
-            idx = await ContinueAsync(idx);                                              // node 8: krissRises childid -> node 90
+            idx = await ContinueAsync(idx);                                              // node 8: Kriss's "Well..." childid line -> node 90
 
             idx = await ContinueAsync(idx);                                              // node 90 -> node 900
 
             idx = await ContinueAsync(idx);                                              // node 900 (Story since issue 24) -> node 901
-            idx = await ContinueAsync(idx);                                              // node 901 -> node 902
-            idx = await ChooseAsync(idx, "Look to the Rock.");                            // node 902 -> 9021
-            idx = await ContinueAsync(idx);                                              // node 9021 -> node 903
+            idx = await ContinueAsync(idx);                                              // node 901 -> node 903
             idx = await ContinueAsync(idx);                                              // node 903 -> node 904
             idx = await ChooseAsync(idx, "Try to reach toward Earth.");                   // node 904 -> 905
             idx = await ContinueAsync(idx);                                              // node 905 -> node 906
@@ -246,11 +238,11 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 908 -> node 940
 
             // Hub 1, first visit (selectedRow starts at 0): deliberately pick the WRONG turn
-            // (index 1, "Turn toward something sharper...") -> node 9401.
-            idx = await ChooseAsync(idx, "Follow it, patient.", ConsoleKey.DownArrow);
+            // (index 1, "Search the white for where it comes from.") -> node 9401.
+            idx = await ChooseAsync(idx, "Wait, and listen.", ConsoleKey.DownArrow);
 
             // From the wrong turn, push further rather than backing out -> shared deep wander.
-            idx = await ChooseAsync(idx, "Keep going anyway.", ConsoleKey.DownArrow);      // node 9401 -> 9491 (index 1)
+            idx = await ChooseAsync(idx, "Keep searching.", ConsoleKey.DownArrow);      // node 9401 -> 9491 (index 1)
             idx = await ChooseAsync(idx, "Keep searching, blind.", ConsoleKey.DownArrow);  // node 9491 -> 9490 (index 1)
 
             idx = await ContinueAsync(idx);                                              // node 9490 (soft pull-out) -> loops back to 940
@@ -258,11 +250,11 @@ public class Chapter14And15WalkthroughTests
             // Hub 1, second visit: ChoiceNode.selectedRow is an instance field that is never
             // reset between Load() calls on the same node object, so it is still sitting on
             // index 1 (the wrong turn) from the first visit here. UpArrow moves it back to the
-            // correct index 0 ("Follow it, patient.") before confirming with Enter.
-            idx = await ChooseAsync(idx, "Follow it, patient.", ConsoleKey.UpArrow);        // node 940 -> 941 (index 0, correct)
+            // correct index 0 ("Wait, and listen.") before confirming with Enter.
+            idx = await ChooseAsync(idx, "Wait, and listen.", ConsoleKey.UpArrow);        // node 940 -> 941 (index 0, correct)
 
-            idx = await ChooseAsync(idx, "Keep moving toward it.");                        // node 941 -> 943 (index 0, correct, first visit)
-            idx = await ChooseAsync(idx, "Go all the way in.");                            // node 943 -> 945 (index 0, correct, first visit)
+            idx = await ChooseAsync(idx, "Stay still, and let it come.");                        // node 941 -> 943 (index 0, correct, first visit)
+            idx = await ChooseAsync(idx, "Think of nothing else. Only listen.");                            // node 943 -> 945 (index 0, correct, first visit)
 
             idx = await ContinueAsync(idx);                                              // node 945 -> node 946
             idx = await ContinueAsync(idx);                                              // node 946 -> node 95
@@ -286,24 +278,24 @@ public class Chapter14And15WalkthroughTests
         Assert.AreEqual(0, terminal.KeyQueueCount, "Every queued key should have been consumed exactly once.");
 
         string output = terminal.GetOutput();
-        Assert.IsTrue(output.Contains("It is only static"), "Should have taken the wrong turn at hub 1 (node 9401).");
-        Assert.IsTrue(output.Contains("you cannot find the thread at all"), "Should have reached the shared deep wander (node 9491).");
+        Assert.IsTrue(output.Contains("There is only static"), "Should have taken the wrong turn at hub 1 (node 9401).");
+        Assert.IsTrue(output.Contains("you cannot hear the murmur at all"), "Should have reached the shared deep wander (node 9491).");
         Assert.IsTrue(output.Contains("I'm here."), "Should have reached the soft pull-out (node 9490).");
         Assert.IsTrue(output.Contains("I think I know what to do."), "Re-entering hub 1 and taking the correct path should still finish the chapter.");
     }
 
     /// <summary>
-    /// Walks the whole 31-node chapter issue 8 authored: both flavor choices (nodes 2/4), the
-    /// "Friends? For life." handshake and both revelation dialogues' replies (nodes 6, 14, 15),
+    /// Walks the whole chapter: the
+    /// "Friends? For life." handshake (node 6, a spoken line, no reply), both revelation dialogues (nodes 14, 15, spoken lines, no replies),
     /// the first node-8 poll (branch: Math should stay), node 17's gated table-talk Action (ask
-    /// math before wait is allowed to advance), node 19's award-ceremony Action (all four items,
+    /// about any one topic before wait is allowed to advance), node 19's award-ceremony Action (all four items,
     /// then leave), the dawn-departure reply (node 21), and node 24's isNodeVisited-gated
     /// farewell choice - which, since this walk took node 8's "Math should stay" branch (-> node
     /// 9), lists that choice plus the ungated fallback, and nothing else. Its answer narrates at
-    /// node 41 before rejoining node 25. Ends at node 27 (islast).
+    /// node 41 before rejoining node 25. Ends at node 26 (islast).
     /// </summary>
     [TestMethod]
-    public void Chapter15Standalone_WalksFromNode1ThroughNode27_CollectsAllFourAwardItems()
+    public void Chapter15Standalone_WalksFromNode1ThroughNode26_CollectsAllFourAwardItems()
     {
         GameEngine engine = BuildScopedEngine(15);
         SetCurrentChapter(engine, 15);
@@ -315,49 +307,43 @@ public class Chapter14And15WalkthroughTests
         {
             int idx = 0;
 
-            idx = await ContinueAsync(idx);                                              // node 1 -> node 2
-
-            idx = await ChooseAsync(idx, "Let the sentence trail off, unfinished.");      // node 2 -> node 28 (choice 0)
-            idx = await ContinueAsync(idx);                                              // node 28 -> node 3
+            idx = await ContinueAsync(idx);                                              // node 1 -> node 3
 
             idx = await ContinueAsync(idx);                                              // node 3: Riff's "still catching his breath" break
-            idx = await ContinueAsync(idx);                                              // node 3: Riff's childid line -> node 4
-
-            idx = await ChooseAsync(idx, "Wait, and let him say what he needs to say.");  // node 4 -> node 30 (choice 0)
-            idx = await ContinueAsync(idx);                                              // node 30 -> node 5
+            idx = await ContinueAsync(idx);                                              // node 3: Riff's childid line -> node 5
 
             idx = await ContinueAsync(idx);                                              // node 5: Riff's childid line -> node 6
 
             idx = await ContinueAsync(idx);                                              // node 6: Corolla's "did they hit me" break
             idx = await ContinueAsync(idx);                                              // node 6: Corolla's "that's what counts" break
-            idx = await ChooseAsync(idx, "\"Friends. For life.\" You repeat it, unsure what exactly you've just agreed to.");
-                                                                                           // node 6: "Friends? For life." reply 0 -> handshakeDone
-            idx = await ContinueAsync(idx);                                              // node 6: handshakeDone childid -> node 7
+            idx = await ContinueAsync(idx);                                              // node 6: Kriss repeats "Friends. For life.", childid -> node 7
 
             idx = await ContinueAsync(idx);                                              // node 7: Theo's childid line -> node 8
 
-            idx = await ChooseAsync(idx, "Tell her you think Math should stay, if that's what he wants.");
+            idx = await ChooseAsync(idx, "Nod with them, and say Math should stay if that's what he wants.");
                                                                                            // node 8 -> node 9 (choice 0)
             idx = await ContinueAsync(idx);                                              // node 9 -> node 12
 
             idx = await ContinueAsync(idx);                                              // node 12: Math's childid line -> node 13
             idx = await ContinueAsync(idx);                                              // node 13 -> node 14
 
-            // Marker deliberately avoids the reply's leading punctuation: c15's ellipses were
-            // normalised from "…" to "..." for CP437, and a marker spanning them broke this walk.
-            idx = await ChooseAsync(idx, "I was right behind you. I was listening.");
-                                                                                           // node 14: reply 0 on Efeliah's line -> efShocked
+            // Nodes 14 and 15 carry no replies any more: "Of course. I remember..." and "Of course."
+            // are lines Kriss speaks (novel p. 59), each followed by a plain break.
+            idx = await ContinueAsync(idx);                                              // node 14: Kriss's "I was behind you, listening" break
             idx = await ContinueAsync(idx);                                              // node 14: Corolla's childid line -> node 15
 
-            idx = await ChooseAsync(idx, "\"Sure...\"");                                  // node 15: reply 0 on Efeliah's Oxengutter line -> efSword
+            idx = await ContinueAsync(idx);                                              // node 15: Kriss's "Yes." break
             idx = await ContinueAsync(idx);                                              // node 15: Efeliah's "back in shape now" break
             idx = await ContinueAsync(idx);                                              // node 15: Efeliah's childid line -> node 16
 
-            idx = await ContinueAsync(idx);                                              // node 16 -> node 32
+            idx = await ContinueAsync(idx);                                              // node 16 -> node 45
+            idx = await ContinueAsync(idx);                                              // node 45: the councillors' thanks break
+            idx = await ContinueAsync(idx);                                              // node 45: Efeliah's "Something like that..." break
+            idx = await ContinueAsync(idx);                                              // node 45: the invitation's childid line -> node 32
             idx = await ContinueAsync(idx);                                              // node 32 -> node 33
             idx = await ContinueAsync(idx);                                              // node 33 -> node 17 (Action)
 
-            idx = await ActAsync(idx, "ask math");                                       // node 17: grants heardMathMotive
+            idx = await ActAsync(idx, "ask math");                                       // node 17: grants heardTableTalk
             idx = await ActAsync(idx, "wait");                                           // node 17: condition met -> node 18 (no extra prompt)
 
             idx = await ContinueAsync(idx);                                              // node 18 -> node 19 (Choice hub)
@@ -381,12 +367,14 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 39: Math's childid line -> back to node 19
             idx = await ChooseAsync(idx, "Bow to the crowd, and let them lead you off the stage.", ConsoleKey.DownArrow);
 
-            idx = await ContinueAsync(idx);                                              // node 20 -> node 21
+            idx = await ContinueAsync(idx);                                              // node 20 -> node 46
+            idx = await ContinueAsync(idx);                                              // node 46 -> node 21
 
             // Node 21 carries no replies: "Sure. At dawn." is a line Kriss SPEAKS, not one the
-            // player picks, so all three of its breaks are plain "press a key" prompts. Waiting
+            // player picks, so all four of its breaks are plain "press a key" prompts. Waiting
             // on the text of a spoken line instead would deadlock - that line only renders once
             // the third break has been answered, and answering it is what this step is for.
+            idx = await ContinueAsync(idx);                                              // node 21: Efeliah's "more tiring than you had estimated" break
             idx = await ContinueAsync(idx);                                              // node 21: the councillor's break
             idx = await ContinueAsync(idx);                                              // node 21: Efeliah's "That's not everything, is it?" break
             idx = await ContinueAsync(idx);                                              // node 21: "You're right, as always!" break
@@ -406,11 +394,9 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 41 -> node 25
 
-            idx = await ContinueAsync(idx);                                              // node 25: Kriss's childid line -> node 26
+            idx = await ContinueAsync(idx);                                              // node 25: Math's childid line -> node 26
 
-            idx = await ContinueAsync(idx);                                              // node 26 -> node 27
-
-            idx = await ContinueAsync(idx);                                              // node 27 -> StartNextChapter(16), out of scope
+            idx = await ContinueAsync(idx);                                              // node 26 -> StartNextChapter(16), out of scope
         });
 
         try
@@ -433,21 +419,27 @@ public class Chapter14And15WalkthroughTests
         Assert.IsTrue(output.Contains("CHAPTER 15"), "Should have rendered c15's own header at node 1.");
         Assert.IsTrue(output.Contains("Hail to the saviors!"), "Should have reached node 3 (Riff's arrival).");
         Assert.IsTrue(output.Contains("So THIS is what you were hiding from me!"), "Should have reached node 7 (Math's announcement).");
-        Assert.IsTrue(output.Contains("Ayonn is changed."), "Should have reached node 22 (the atrium gathering).");
-        Assert.IsTrue(output.Contains("Something in the look he gives you"),
+        Assert.IsTrue(output.Contains("You didn't notice, but I was behind you, listening."),
+            "Node 14: what Kriss overheard is the point of the scene, so he must say it on screen rather than in an unechoed reply.");
+        Assert.IsTrue(output.Contains("Only you managed to cross it."),
+            "Should have played node 45 (the silent exchange about the shield, on the way to the seats of honor).");
+        Assert.IsTrue(output.Contains("You've slept more than sixteen hours..."),
+            "Node 21 should open on the sunset waking, which node 46 (the long sleep) hands it.");
+        Assert.IsTrue(output.Contains("Math and Riff are there too, waiting for you."), "Should have reached node 22 (the atrium gathering).");
+        Assert.IsTrue(output.Contains("The look he gives you thanks you for it."),
             "Node 41 should play the callback tied to node 9 (the branch this walk took at node 8).");
         Assert.IsFalse(output.Contains("Tell him you hope the doubt you raised was misplaced."),
             "Node 24's node-10 choice should not be listed: this walk never visited node 10.");
         Assert.IsFalse(output.Contains("Give him a small nod, and nothing more."),
             "Node 24's node-11 choice should not be listed: this walk never visited node 11.");
-        Assert.IsTrue(output.Contains("Ahead: the road, and whatever comes next."), "Should have flowed all the way to node 27's closing beat.");
+        Assert.IsTrue(output.Contains("Then you all set off again."), "Should have flowed all the way to node 26's closing line, the novel's last.");
 
-        Assert.IsTrue(statusManager.IsItemInInventory("heardMathMotive"), "Node 17's 'ask math' should have granted heardMathMotive.");
+        Assert.IsTrue(statusManager.IsItemInInventory("heardTableTalk"), "Node 17's 'ask math' should have granted heardTableTalk.");
         Assert.IsTrue(statusManager.IsItemInInventory("lightSphere"), "Node 19's first prize should have granted lightSphere.");
         Assert.IsTrue(statusManager.IsItemInInventory("daggerReplica"), "Node 19's second prize should have granted daggerReplica.");
         Assert.IsFalse(statusManager.IsItemInInventory("laserRifle"), "Corolla's rifle is hers; watching her receive it grants Kriss nothing.");
         Assert.IsTrue(statusManager.IsItemInInventory("mathAmplifier"),
-            "Watching Math and Efeliah receive the amplifier is what unlocks c16 node 17's canyon-camp scene.");
+            "Watching Math and Efeliah receive the amplifier still records it, though nothing later spends it.");
     }
 
     /// <summary>
@@ -477,11 +469,9 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 42 -> node 25
 
-            idx = await ContinueAsync(idx);                                              // node 25: Kriss's childid line -> node 26
+            idx = await ContinueAsync(idx);                                              // node 25: Math's childid line -> node 26
 
-            idx = await ContinueAsync(idx);                                              // node 26 -> node 27
-
-            idx = await ContinueAsync(idx);                                              // node 27 -> StartNextChapter(16), out of scope
+            idx = await ContinueAsync(idx);                                              // node 26 -> StartNextChapter(16), out of scope
         });
 
         try
@@ -574,7 +564,8 @@ public class Chapter14And15WalkthroughTests
     }
 
     /// <summary>
-    /// Plays a whole authored Surge row in one go. Waits for "RAGE" (the first drawn frame,
+    /// Plays a whole authored Surge row in one go. Waits for the bar label - "HOLD" at c14's
+    /// psychic door, whose two Surges set "barlabel" - (the first drawn frame,
     /// which only appears after SurgeNode.PlayRow has discarded any stale queued keys and
     /// started its Stopwatch) before queuing anything, exactly as SurgeTests does for its
     /// first key - see PlayRow's own comment on why keys sent before that would be dropped.
@@ -585,7 +576,7 @@ public class Chapter14And15WalkthroughTests
     /// </summary>
     async Task<int> PlaySurgeToVictoryAsync(int startIndex, string sequence)
     {
-        int idx = await WaitForOutputIndexAsync("RAGE", startIndex);
+        int idx = await WaitForOutputIndexAsync("HOLD", startIndex);
 
         foreach (char c in sequence)
             terminal.EnqueueKeys(DirectionKey(c));

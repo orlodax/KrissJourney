@@ -6,69 +6,14 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header - walking south from Ayonn",
-      "text": "-------------------------------\n|          CHAPTER 16          |\n-------------------------------\n\n\n$CAyonn is behind you.#\n\nThe road south is unpaved and wide and empty, and the first day\nyou walk it in almost complete silence, the weight of the city\nstill sitting in your chest.# The real sky above, Ayonn's real sky,\nwithout the golden shimmer, is pale and ordinary and\nextraordinarily welcome.##\n\nSmiurl walks with his face tilted upward at regular intervals,\nchecking that the sky is still real.# You notice this, and you do not comment,\nbecause you have been doing the same thing.##",
+      "text": "-------------------------------\n|          CHAPTER 16          |\n-------------------------------\n\n\n$CAyonn is behind you.#\n\nThe road south is unpaved and wide and empty.# The sky above it,\nwithout the golden shimmer of the shield, is pale and ordinary and\nextraordinarily welcome.",
       "childid": 2
     },
     {
       "id": 2,
       "type": "Story",
-      "recap": "days of travel south through the southern labyrinths",
-      "text": "The land south of Ayonn is cut through by long canyon passages,\nthe southern labyrinths: deep-walled gullies of pale rock\nthat channel the wind and swallow sound and make the days feel both faster\nand smaller than they are.##\n\nYou cover ground.# The party moves efficiently, automatically,\nthe rhythms of travel long since internalized.# Corolla reads the\ndistances with easy competence, Theo sets the pace,\nand Efeliah walks and listens, as she always does, to things\nyou cannot hear.##\n\nSmiurl has not yet recovered from the discovery that south means sea.##",
-      "childid": 17
-    },
-    {
-      "id": 17,
-      "type": "Choice",
-      "recap": "camp in the labyrinths [DECISION: choice] - the payoff for Math's amplifier (c15 award) and for his promise to make himself heard; the ask is gated on mathAmplifier and the other option always advances",
-      "text": "$COn the third evening you camp against the canyon wall,\nand eat what Ayonn packed for you with your backs to the rock.##\n\nEfeliah is sitting a little apart from the light, her eyes open\nand not looking at anything in the canyon.# You have seen her do this\nbefore, at the Rock, and you know better than to walk in front of her\nwhile she is doing it.##\n\nThen she comes back into her own face, and blinks at the fire.",
-      "choices": [
-        {
-          "desc": "Ask her what she was listening to.",
-          "condition": {
-            "item": "mathAmplifier"
-          },
-          "refusal": "She only shakes her head.# Nothing that carries a name, she says.#\nJust the country, listening back.",
-          "childid": 18
-        },
-        {
-          "desc": "Leave her to it, and take what sleep the rock allows.",
-          "childid": 19
-        }
-      ]
-    },
-    {
-      "id": 18,
-      "type": "Dialogue",
-      "recap": "Math keeps his promise: the amplifier reaches them, and his 98% prediction lands - Riff is mayor",
-      "dialogues": [
-        {
-          "actor": "Efeliah",
-          "precomment": "She looks over at you, and there is something pleased sitting\nunderneath the composure.",
-          "line": "Math.# The device works.# It reaches further than he expected it to,\nand he is unbearably pleased with himself about it."
-        },
-        {
-          "actor": "Efeliah",
-          "line": "They held the vote yesterday.# Riff is mayor of Ayonn."
-        },
-        {
-          "actor": "Corolla",
-          "precomment": "Corolla does not look up from the blade she is cleaning.",
-          "line": "Ninety-eight percent.",
-          "comment": "She says it flatly, and Smiurl laughs out loud for the first time\nsince the gates closed behind you."
-        },
-        {
-          "actor": "Efeliah",
-          "line": "He says he will make himself heard again.# He was quite firm about that.",
-          "comment": "\nThen she closes her eyes and is gone again, briefly, somewhere several days north of here.",
-          "childid": 3
-        }
-      ]
-    },
-    {
-      "id": 19,
-      "type": "Story",
-      "recap": "the player left Efeliah alone - the contact goes unreported",
-      "text": "You leave her to it.# Whatever she is listening to, she will say so\nif it wants saying, and the fire is warm, and tomorrow is more canyon.##\n\nYou are asleep before you finish deciding not to ask.",
+      "recap": "the march south through the southern labyrinths",
+      "text": "The land south of Ayonn is cut through by long canyon passages,\nthe southern labyrinths: deep-walled gullies of pale rock\nthat channel the wind and swallow sound and make the hours feel both faster\nand smaller than they are.##\n\nYou cover ground.# The party moves efficiently, automatically,\nthe rhythms of travel long since internalized.# Corolla reads the\ndistances with easy competence, Theo sets the pace,\nand Efeliah walks and listens, as she always does, to things\nyou cannot hear.",
       "childid": 3
     },
     {
@@ -97,7 +42,7 @@
         },
         {
           "actor": "Corolla",
-          "precomment": "Corolla raises a finger, the way she does when she's about to\npoint out something obvious.",
+          "precomment": "Corolla raises a finger.",
           "line": "You know, that will probably be a problem.",
           "break": true
         },
@@ -115,7 +60,7 @@
         },
         {
           "actor": "Efeliah",
-          "line": "That doesn't mean there isn't more.# In the whole planet."
+          "line": "Well, that doesn't mean there aren't others.# On the whole planet."
         },
         {
           "actor": "Corolla",
@@ -163,7 +108,7 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "You look at the back of her head.# Something in the way she said it,\nthe precision of it, the ease, catches your attention.",
+          "precomment": "You look at the back of her head.",
           "line": "How do you know that?# Did your Horde reach that far?",
           "comment": "It is an innocent question,#\nasked easily, the way you might ask someone how they know a shortcut.##\n\nCorolla stops walking.##",
           "childid": 4
@@ -177,18 +122,18 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "She stops, and for a moment she does not turn around.##\n\nWhen she does, her expression has changed.# Something has closed\nbehind her eyes, something that was not there a moment ago,\nand she looks at you with a flatness you have not seen from her before.",
+          "precomment": "For a moment she does not turn around.##\n\nWhen she does, her expression has changed.# Her face has darkened,\nand she looks at you with a flatness you have not seen from her before.",
           "line": "It's just a detail.",
-          "comment": "She turns back to the path and starts walking again.##\n\nEfeliah, a half-step behind you, does not speak.#\nYou glance at her.# She gives you a look that is neither warning nor\nencouragement, only a very slight, almost imperceptible stillness."
+          "comment": "She turns back to the path and starts walking again.##\n\nYou do not know what to think.# You look at Efeliah.# She is concentrating.#\n$c<<She must be going through Corolla's mind.>>$C#\nShe looks back at you, and her face does the equivalent of a shrug.#\nYou sigh, and turn back to Corolla."
         },
         {
           "actor": "Kriss",
-          "line": "I said something wrong?"
+          "line": "Is something wrong?"
         },
         {
           "actor": "Corolla",
-          "line": "No, we're good.",
-          "comment": "She says it without turning around, her voice flat.##\n\nTheo, walking ahead at the front, turns his head a few degrees, just enough\nto look sideways with the corner of his eye.# Then he turns back to the path.##\n\nYou feel the words already climbing your throat...",
+          "line": "No.# Nothing.",
+          "comment": "She does not look at you.##\n\nTheo, walking ahead at the front, turns his head a few degrees, just enough\nto look sideways with the corner of his eye.# Then he turns back to the path.##\n\nYou feel the words already climbing your throat...",
           "replies": [
             {
               "line": "\"Come on. It's obvious you're hiding something.\"",
@@ -213,21 +158,21 @@
       "id": 20,
       "type": "Story",
       "recap": "Theo's odd line, watched all afternoon",
-      "text": "You look at Efeliah.# She looks back at you, stricken in her quiet way.#\nYou look at Theo.##\n\n$B\"Come.# It'll be dark in a few hours.\"$C##\n\n$c\"But...?\"$C# you start.##\n\n$B\"Don't worry about her\"$C# he answers, in a tone that is somehow not quite his own.##\n\nYou walk.# For the rest of the day you do not see Corolla except as\na distant shape ahead of you, never within speaking distance, and more than\nonce you catch what looks like movement on the canyon walls to either side,\na shape, a shift of shadow, and turn to find only bare rock.#\nSmiurl does not make a single sound.",
+      "text": "You look at Efeliah.# She looks back at you, stricken in her quiet way.#\nYou look at Theo.# He does not look back.# He is looking at the ground.##\n\n$B\"Come.# It'll be dark in a few hours.\"$C##\n\n$c\"And Corolla?\"$C# you ask.##\n\n$B\"Don't worry about her\"$C# he answers, in a tone that is somehow not quite his own.##\n\nYou walk.# For the rest of the day you do not see Corolla again, and more than\nonce you catch what looks like movement on the canyon walls to either side,\na shape, a shift of shadow, and turn to find only bare rock.#\nSmiurl does not make a single sound.##\n\nBy sunset there is still no sign of her,\nand her absence weighs on all of you.",
       "childid": 8
     },
     {
       "id": 7,
       "type": "Story",
       "recap": "back-off branch (sparse) - Kriss lets it go, Corolla stays closed off but present",
-      "text": "You let the words die before they reach your mouth.# Whatever it is, it can wait.##\n\nYou keep walking.# Corolla stays a half-step ahead of the rest of you\nfor the remainder of the day, her jaw set, her eyes on the path,\nand nobody tries to close the distance.#\nEven Smiurl, for once, finds nothing to say.##\n\nBy the time the light starts to fail, she still hasn't spoken again.",
+      "text": "You let the words die before they reach your mouth.# Whatever it is, it can wait.##\n\nYou keep walking.# Corolla stays a half-step ahead of the rest of you\nfor the remainder of the day, her jaw set, her eyes on the path,\nand nobody tries to close the distance.#\nEven Smiurl, for once, finds nothing to say.##\n\nBy the time the light starts to fail, she still hasn't spoken again.#\nWhen Theo calls the halt she sits down apart from the rest of you,\nher back half turned, and nobody speaks to her.",
       "childid": 8
     },
     {
       "id": 8,
       "type": "Story",
       "recap": "evening camp in the canyon - Corolla's absence/withdrawal",
-      "text": "You find a natural clearing where the canyon widens\naround a junction of three gullies, old stones arranged in a circle\nfor a fire: the remnant of someone else's camp, long ago.##\n\nTheo makes the fire without ceremony.# Corolla is already there\nwhen you arrive, sitting at the far edge of the firelight with her back\npartly to the group, tending to her pack.# She does not speak,\nand nobody speaks to her.##\n\nYou cook the meat from the Ayonn stores in silence.#\nEfeliah sits with her eyes half-closed, and you are not sure if she is\nlistening to anyone's thoughts or simply doing them the courtesy\nof not listening.# Smiurl eats very quietly, which is not a thing\nhe does naturally, and the effort of it is visible.##\n\nThe fire settles.# Night comes in from the canyon walls above.##\n\nNobody seems to want to sleep.# Nobody seems to want to speak.##\n\nAnd then Theo speaks.##",
+      "text": "You make camp in a natural clearing where the canyon widens\naround a junction of three gullies, old stones arranged in a circle\nfor a fire.# They must have been left by the last traveller to come this way\nbefore Joe the tyrant took power.##\n\nTheo makes the fire without ceremony.##\n\nYou cook the meat from the Ayonn stores in silence.#\nEfeliah sits with her eyes half-closed, and you are not sure if she is\nlistening to anyone's thoughts or simply doing them the courtesy\nof not listening.# Smiurl eats very quietly, which is not a thing\nhe does naturally, and the effort of it is visible.##\n\nThe fire settles.# Night comes in from the canyon walls above.##\n\nNobody seems to want to sleep.# Nobody seems to want to speak.##\n\nAnd then Theo speaks.##",
       "childid": 9
     },
     {
@@ -237,21 +182,20 @@
       "dialogues": [
         {
           "actor": "Theo",
-          "precomment": "He does not look up from the fire.# His voice is low, and even,\nand carries the weight of something that has not been said for a long time.",
+          "precomment": "He does not look up from the fire.# His voice is low, and even.",
           "line": "It's time we told you our story.",
-          "comment": "You look at him.#\nThen at Corolla, who has gone very still at the edge of the firelight."
+          "comment": "You look at him."
         },
         {
           "actor": "Theo",
-          "precomment": "He looks at the fire, not at you.#\nHe speaks the way he does everything: steadily, without decoration,\nputting one word after the next the way you put one foot after another\nwhen there is no other option.",
-          "line": "I was born in the city of Øder.# Alone on the mountain range of the same name.#\nCorolla is from that city too.# But there is a great difference between us.#\nI am the son of laborers.# Mountain workers, for generations.\nMy people knew nothing but hard work.# They were born for it.#\nThey loved the mountains above all things.",
+          "line": "I was born in the city of Øder.# Alone on the mountain range of the same name.#\nCorolla is from that city too.# But there is a great difference between us.#\nI am the son of laborers.# Mountain workers, for generations.\nMy people knew nothing but hard work.# They were born for it.#\nThey loved the mountains above all things.#\nWe led solitary lives, each tending the land assigned to us.",
           "comment": "He says it without sentiment.#\nBut you hear what is underneath it, as you hear most things underneath Theo's words:\nthe size of what he is describing by not describing it.",
           "break": true
         },
         {
           "actor": "Theo",
           "line": "She is a noble.# The last of Øder.# Firstborn of the king,\nand heir to the throne by right.# She was loved by the people.#\nIntelligent and beautiful, and she had no shortage of suitors.#\nNaturally she chose none of them.# She deserved better than any of them.#\nShe would have been the queen of Øder.##\n\nProbably the best ruler the city had ever had.",
-          "comment": "He stops.# The fire settles.##\n\nSmiurl's skin is a deep, motionless amber, not his anxious amber\nbut something deeper, older, as if his light has gone still.",
+          "comment": "He stops.##\n\nSmiurl's skin is a deep, motionless amber, not his anxious amber\nbut something deeper, older, as if his light has gone still.",
           "replies": [
             {
               "line": "\"Born for it? Like your people were born for the mountains?\"",
@@ -273,7 +217,7 @@
         {
           "linename": "attack",
           "actor": "Theo",
-          "line": "None of that would come to pass.##\n\nØder had never known war.# High and alone, it was avoided by the Hordes\nthat had long since spread like a sickness through the colonies of Noi-Hert.\nSo when they came, we were taken by surprise.# The Horde attacked without warning.#\nIt was a massacre.# They were many, but by the end of the battle\nthey were reduced to a few dozen.##\n\nI was taken prisoner, for my usefulness.# I killed two dozen of them first.#\nThey wanted to persuade me to join them.# I would have died before accepting.#\nBut something changed my mind.",
+          "line": "None of that would come to pass.##\n\nØder had never known war.# High and alone, it was avoided by the Hordes\nthat had long since spread like a sickness through the colonies of Noi-Hert.\nSo when they came, we were taken by surprise.# The Horde attacked without warning.#\nIt was a massacre.# They were many, but by the end of the battle\nthey were reduced to a few dozen.##\n\nI was taken prisoner, for my strength.# I killed two dozen of them first.#\nThey wanted to persuade me to join them.# I would have died before accepting.#\nBut something changed my mind.",
           "comment": "He looks at the fire.# He does not say what that something was.",
           "replies": [
             {
@@ -285,13 +229,18 @@
         {
           "linename": "silence",
           "actor": "Corolla",
-          "precomment": "He does not answer.# He only looks at the fire, and says nothing more.##\n\nShe has moved without sound.# You did not hear her cross the camp.\nShe is sitting now within the warmth of the fire, not quite beside anyone,\nbut present, her arms around her knees, her eyes on the ground.\nWhen she speaks her voice is flat, and absolutely level,\nand it costs her something you cannot fully see.",
-          "line": "We barricaded ourselves in the royal palace, me and the servants,\npractically the only survivors.# A hundred and forty people:\ncooks, attendants, guards, people who had lived there their whole lives.##\n\nThe palace held most of Øder's treasures.# That was what the Horde wanted.\nReduced to less than half their number, they couldn't besiege us.#\nSo I proposed an exchange.# The freedom of the servants and the prisoners\nfor the royal treasury.# They accepted.",
+          "precomment": "He does not answer.# He only looks at the fire, and says nothing more.",
+          "line": "We barricaded ourselves in the royal palace, me and the servants,\npractically the only survivors.",
+          "comment": "It is Corolla's voice.##\n\nShe has come up without a sound while Theo was speaking.# You did not hear her cross the camp.\nShe is sitting now within the warmth of the fire, not quite beside anyone,\nbut present, her arms around her knees, her eyes on the ground.\nHer voice is flat, and absolutely level."
+        },
+        {
+          "actor": "Corolla",
+          "line": "The palace held most of Øder's treasures.# That was what the Horde wanted.\nReduced to less than half their number, they couldn't besiege us.#\nSo I proposed an exchange.# The freedom of the servants and the prisoners\nfor the royal treasury.# They accepted.",
           "comment": "She stops.# Her throat moves."
         },
         {
           "actor": "Corolla",
-          "line": "They had the impudence to try to climb the palace walls to take more\nbefore the deal was done.# They hadn't counted on me.#\nAll the royal line is trained in combat, mind and body both.#\nThose crude men were no match for me.##\n\nThey freed the servants.",
+          "line": "Only after losing ten more men, though.##\n\nThey had the impudence to scale the palace,\nto crush more defenceless men and women.# But they hadn't counted on me.#\nAll the royal line is trained in combat, mind and body both.#\nThose crude barbarians were no match for me.##\n\nThey freed the servants.",
           "comment": "She says it simply.",
           "childid": 10
         }
@@ -317,7 +266,6 @@
           "linename": "father",
           "actor": "Corolla",
           "line": "My father had been among the first to fall in battle.",
-          "comment": "",
           "break": true
         },
         {
@@ -350,7 +298,7 @@
         },
         {
           "actor": "Corolla",
-          "line": "We rode with them for years.# Fought beside them, ate with them,\nwaited for the Chief to make a mistake.##\n\nHe did not make mistakes.# He was many things, but not careless.##\n\nAnd then the canyon happened, and he died,\nand it had nothing to do with us.",
+          "line": "Over the years we took part in countless battles, raids and all the rest,#\nbut the chance we longed for never came.##\n\nWe were trapped in that scum, with no way out but death,#\nwhen you appeared out of nowhere.",
           "comment": "She looks at the fire.# Not at you.",
           "replies": [
             {
@@ -361,19 +309,13 @@
         },
         {
           "linename": "helped",
-          "actor": "Corolla",
-          "line": "No.",
-          "comment": ""
-        },
-        {
           "actor": "Theo",
-          "line": "We helped you because it was right.",
+          "line": "No.# We helped you because it was right.",
           "comment": "He says it from across the fire, his voice unchanged."
         },
         {
           "actor": "Corolla",
           "line": "The Horde met its fate regardless of you.#\nThey paid, every last one of them who remained, and especially the Chief.#\nHe wasn't particularly surprised to see us there, at the end.#\nHe'll have thought we arranged the ambush.##\n\nAnd the greatest symbol of his defeat is exactly the sword\nthat's become yours now.",
-          "comment": "The ghost of something crosses her face.# Not a smile, something older, and very tired.",
           "childid": 11
         }
       ]
@@ -381,13 +323,13 @@
     {
       "id": 11,
       "type": "Dialogue",
-      "recap": "Corolla's childhood memory, Efeliah crying - apology becomes a reply",
+      "recap": "Corolla's childhood memory - apology as a reply - the night ends on Efeliah crying",
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "A long silence.# The fire pops, and somewhere in the canyon\nsomething moves in the dark, once, and then is still.##\n\nCorolla picks up a small stone and turns it in her fingers.\nWhen she speaks again her voice has changed.# It is quieter,\nsomewhere further back inside herself.",
+          "precomment": "A long silence.# The fire pops, and somewhere in the canyon\nsomething moves in the dark, once, and then is still.##\n\nCorolla keeps her eyes fixed on the fire.\nWhen she speaks again her voice has changed.# It is quieter,\nsomewhere further back inside herself.",
           "line": "When I was a child, every afternoon I went to my father's study.#\nHe would sit me on his knee, and let me play with his things.##\n\nThe thing I loved most was an old globe of Noi-Hert.#\nI would choose a spot at random, pointing with my finger,\nand my father would invent a fairy tale about that place, improvising...",
-          "comment": "Her voice drops.# Falls away entirely.##\n\nYou do not move.# None of you do.##\n\nYou look at Efeliah.##\n\nShe is crying.# Silently, her head down, tears falling freely,\nnot with any drama, just the quiet fact of it, impossible to look away from.",
+          "comment": "Her voice drops.# Falls away entirely.##\n\nYou do not move.# None of you do.##\n\nIt was you who called all of this back out of the past.",
           "replies": [
             {
               "line": "\"I'm sorry. I didn't know.\"",
@@ -399,7 +341,7 @@
           "linename": "forgiven",
           "actor": "Corolla",
           "line": "You couldn't have.",
-          "comment": "She says it without looking up.# She tries to smile, or something close to it.##\n\nThe fire burns low.# Nobody says anything for a long time.##\n\nSmiurl crosses without a word and sits down directly beside Corolla,\nclose enough that his shoulder is against her arm.# He does not speak.\nAfter a moment his skin shifts from its motionless amber to something warmer:\na slow, steady glow, like firelight from inside.##\n\nCorolla does not look at him.# But she stops turning the stone in her fingers,\nand she is still.",
+          "comment": "She tries to smile.##\n\nYou look at Efeliah.##\n\nShe is crying.",
           "childid": 12
         }
       ]
@@ -408,7 +350,7 @@
       "id": 12,
       "type": "Story",
       "recap": "aftermath - silence, everyone settling for the night",
-      "text": "The fire settles.##\n\nNobody speaks for a long time.# The canyon walls breathe and click,\nand somewhere distant something calls once and then is quiet.##\n\nEfeliah dries her face without fuss and takes her food\nfrom the pot without looking up, her eyes soft and distant.#\nTheo watches the dark beyond the fire's reach with the usual absolute patience.##\n\nYou eat.# The fire burns down.##\n\nBefore sleep, in the low last glow of the embers,\nyou look at the sword planted in the ground at your side,\nthe Chief's sword, yours now, its metal throwing back a dull red.",
+      "text": "Nobody speaks for a long time.# The canyon walls breathe and click.##\n\nEfeliah dries her face without fuss, her eyes soft and distant.#\nTheo watches the dark beyond the fire's reach with the usual absolute patience.##\n\nThe fire burns down.##\n\nBefore sleep, in the low last glow of the embers,\nyou look at the sword planted in the ground at your side,\nthe Chief's sword, yours now, its metal throwing back a dull red.",
       "childid": 13
     },
     {
@@ -438,7 +380,12 @@
         {
           "actor": "Corolla",
           "line": "What I told you last night: that is not who I am now.#\nIt is why I am who I am now.# There is a difference.",
-          "comment": "She ties off her pack and stands.##\n\nBehind you, Smiurl has woken up and is already complaining about his back,\nTheo is putting out the fire, and the morning is gray and cool\nand smells of earth and distant water.##\n\nCorolla brushes past you.#\n\n$R\"Come on.# We're losing daylight.\"$C##",
+          "comment": "She ties off her pack and stands.##\n\nBehind you, Smiurl has woken up and is already complaining about his back,\nTheo is putting out the fire, and the morning is gray and cool\nand smells of earth and distant water."
+        },
+        {
+          "actor": "Corolla",
+          "precomment": "Corolla brushes past you.",
+          "line": "Come on.# We're losing daylight.",
           "childid": 14
         }
       ]
@@ -447,7 +394,7 @@
       "id": 14,
       "type": "Story",
       "recap": "leaving the labyrinths - the great plain, Kriss runs, the first hint of the unease/pull",
-      "text": "The canyon walls fall back the next morning, and the world opens.##\n\nYou step out of the last gully into a vast plain that slopes gently downward\nfor as far as you can see, and for the first time since you arrived on Noi-Hert\nthe landscape in front of you is $Wnot$C barren.# Great meadows stretch ahead,\nreal grass, and further out, at the edges of sight, the dark shapes of trees.##\n\nYou run.##\n\nYou do it without thinking, without deciding to, just breaking into a run\nbecause the ground is flat and green and the sun is warm and the wind\nis coming up from the south, and you run until you reach the top\nof a low hill and stop there, breathing hard, with your arms out.#\nThere is only the warmth of the sun and the voice of the wind.#\nFor a moment you feel like part of the planet.##\n\nYou feel the others catching up behind you, and Efeliah's presence\nbrushing against your mind, but there is something else too:\na faint, sourceless unease, just past the edge of what you can perceive,\na shadow without a shape.##\n\nThe spell breaks.# You become Kriss on a hill again, with your companions,\nlooking south.# You look at Efeliah; her expression is faintly puzzled.",
+      "text": "That same morning the canyon walls fall back, and the world opens.##\n\nYou step out of the last gully into a vast plain that slopes gently down\nuntil, far off, it meets the sea, and for the first time since you arrived on Noi-Hert\nthe landscape in front of you is $Wnot$C barren.# Great meadows stretch ahead,\nreal grass, and further out, at the edges of sight, the dark shapes of trees.##\n\nYou run.##\n\nYou do it without thinking, without deciding to, just breaking into a run\nbecause the ground is flat and green and the sun is warm and the wind\nis coming up from the south, and you run until you reach the top\nof a low hill and stop there, breathing hard, with your arms out.#\nThere is only the warmth of the sun and the voice of the wind.#\nFor a moment you feel like part of the planet.##\n\nYou feel the others catching up behind you, and Efeliah's presence\nbrushing against your mind, but there is something else too:\na faint, sourceless unease, just past the edge of what you can perceive,\na shadow without a shape.##\n\nThe spell breaks.# You become Kriss on a hill again, with your companions,\nlooking south.# You look at Efeliah; her expression is faintly puzzled.",
       "childid": 15
     },
     {
@@ -469,7 +416,6 @@
           "linename": "resign",
           "actor": "Efeliah",
           "line": "I'll have to make my peace with that.# Perhaps only by waiting,\nif we're lucky, will we find answers.",
-          "comment": "She considers it.",
           "replies": [
             {
               "line": "\"I think it has to do with the call.\"",
@@ -502,7 +448,7 @@
       "id": 16,
       "type": "Story",
       "recap": "end of chapter - the sea visible, the coastal town sighted",
-      "text": "Proceeding faster than expected, in the late afternoon\nyou make camp near a small stand of trees like nothing you have seen on Noi-Hert before:\ntall, with a shape almost like conifers, their needles dark in the fading light.##\n\nA couple of kilometers further south a town is visible, crouched in a bay,\nabandoned-looking, or nearly so, but several ships ride at anchor in the harbor\nin what appears to be reasonable condition, which suggests someone must be\nkeeping them that way.##\n\nEfeliah looks at it from a distance.# Her expression does not change,\nbut something in her posture closes.##\n\nSmiurl looks at it too.# Then he looks at the ships.# Then at the town.##\n\n$Y\"I have a bad feeling about this.\"$C##\n\nYou say nothing.# You look at the town in the darkening bay,\nand you think he may not be wrong.##\n\nThe night that follows is a restless one.# Then, at last, dawn comes.",
+      "text": "Proceeding faster than expected, in the late afternoon\nyou make camp near the coast, by a small stand of trees like nothing you have seen on Noi-Hert before:\ntall, with a shape almost like conifers, their needles dark in the fading light.##\n\nA couple of kilometers further south a town is visible, crouched in a bay,\nbut you cannot reach it before the sun goes down.#\nIt looks abandoned, or nearly so, but several ships ride at anchor in the harbor\nin what appears to be reasonable condition, which suggests someone must be\nkeeping them that way.##\n\nThe night that follows is a restless one.# Then, at last, dawn comes.",
       "islast": true
     }
   ]

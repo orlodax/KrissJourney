@@ -34,9 +34,15 @@ public class SurgeNode : NodeBase
     const string DefaultSuccessMessage = "The rage goes out of you all at once, and something gives.";
     const string DefaultFailureMessage = "The rage gutters out before it can break anything.";
 
+    // What every Surge shows unless its challenge says otherwise. The mind-merge in c23 is not
+    // rage, so the prompt, the bar label and the colour can be set per challenge. 2026-12-23
+    const string DefaultPrompt = "Let it out!";
+    const string DefaultBarLabel = "RAGE";
+    const ConsoleColor DefaultColor = ConsoleColor.Red;
+
     const char RageBlock = '\u2588'; // the same block the FightNode cursor is drawn with
     const int RageBarWidth = 20;
-    const int RageBarTotalWidth = RageBarWidth + 8; // "RAGE  [" ... "]"
+    const int BarLabelGap = 2;                      // "RAGE" + "  " + "[" ... "]"
     const int FrameDelayMs = 10;                    // same tick as the FightNode QTE
     const int DisplayLines = 4;                     // glyph row, caret, blank, rage bar
     const int OutcomeHoldMs = 350;                  // let the finished row be seen before it goes
@@ -48,11 +54,20 @@ public class SurgeNode : NodeBase
     int caretRowWidth;
     int barIndent;
 
+    string prompt;
+    string barLabel;
+    ConsoleColor color;
+
     public SurgeChallenge Challenge { get; set; }
 
     public override void Load()
     {
         Challenge ??= new SurgeChallenge();
+
+        prompt = string.IsNullOrWhiteSpace(Challenge.Prompt) ? DefaultPrompt : Challenge.Prompt;
+        // A shorter label is padded to the default's width, so the bar stays where every other Surge draws it.
+        barLabel = (string.IsNullOrWhiteSpace(Challenge.BarLabel) ? DefaultBarLabel : Challenge.BarLabel.Trim()).PadRight(DefaultBarLabel.Length);
+        color = ParseColor(Challenge.Color);
 
         Init();
         WriteLine();
@@ -66,13 +81,13 @@ public class SurgeNode : NodeBase
         // is entered more than once on purpose.
         while (true)
         {
-            Typist.InstantText("Let it out!", ConsoleColor.Red);
+            Typist.InstantText(prompt, color);
             Typist.WaitForKey(2);
             RedrawNode();
 
             if (PlayRow() is SurgeOutcome.Won)
             {
-                Typist.RenderText(isFlowing: true, Challenge.SuccessMessage ?? DefaultSuccessMessage, ConsoleColor.Red);
+                Typist.RenderText(isFlowing: true, Challenge.SuccessMessage ?? DefaultSuccessMessage, color);
                 Typist.WaitForKey(3);
 
                 AdvanceToNext(ChildId);
@@ -93,6 +108,18 @@ public class SurgeNode : NodeBase
             RedrawNode();
         }
     }
+
+    /// <summary>
+    /// "color" is a ConsoleColor name ("DarkCyan"), case-insensitive. Missing or unknown, it is
+    /// the rage's red, so a typo can never leave a Surge unreadable.
+    /// </summary>
+    static ConsoleColor ParseColor(string name) =>
+        !string.IsNullOrWhiteSpace(name)
+        && !int.TryParse(name, out _)
+        && Enum.TryParse(name.Trim(), ignoreCase: true, out ConsoleColor parsed)
+        && Enum.IsDefined(parsed)
+            ? parsed
+            : DefaultColor;
 
     static void ShowTutorial()
     {
@@ -187,7 +214,7 @@ public class SurgeNode : NodeBase
 
         rowIndent = Math.Max(0, (usableWidth - rowWidth) / 2);
         caretRowWidth = Math.Min(usableWidth, rowIndent + rowWidth);
-        barIndent = Math.Max(0, (usableWidth - RageBarTotalWidth) / 2);
+        barIndent = Math.Max(0, (usableWidth - (barLabel.Length + BarLabelGap + RageBarWidth + 2)) / 2);
     }
 
     static int RowWidth(int glyphCount, int gap) => glyphCount + (Math.Max(0, glyphCount - 1) * gap);
@@ -267,11 +294,11 @@ public class SurgeNode : NodeBase
     void WriteRageBar(int filled)
     {
         Write(new string(' ', barIndent));
-        Write("RAGE  ", ConsoleColor.Red);
+        Write(barLabel + new string(' ', BarLabelGap), color);
         Write("[", ConsoleColor.DarkGray);
 
         if (filled > 0)
-            Write(new string(RageBlock, filled), ConsoleColor.Red);
+            Write(new string(RageBlock, filled), color);
 
         if (filled < RageBarWidth)
             Write(new string('-', RageBarWidth - filled), ConsoleColor.DarkGray);

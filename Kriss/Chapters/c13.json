@@ -29,10 +29,6 @@
             {
               "line": "\"And once we are inside? Give me the route.\"",
               "nextline": "service"
-            },
-            {
-              "line": "\"Where do we go, exactly, once we are through that door?\"",
-              "nextline": "service"
             }
           ]
         },
@@ -113,8 +109,16 @@
       "dialogues": [
         {
           "actor": "Riff",
-          "line": "This is where we separate.# Take that road,# then the first turning left,#\nand you will be standing at the side of the Municipal building.##\nWhen you hear our signal, move.# We will not be able to hold for long.",
-          "comment": "\nHe puts out a hand, grips Theo's forearm once, and lets it go."
+          "line": "This is where we separate.# Take that road,# then the first turning left,#\nand you will be standing at the side of the Municipal building.##\nAre you ready?"
+        },
+        {
+          "actor": "Theo",
+          "line": "Whenever you like."
+        },
+        {
+          "actor": "Riff",
+          "line": "Good.# When you hear our signal, move.# We will not be able to hold for long.",
+          "comment": "\nHe starts to walk away, then stops."
         },
         {
           "actor": "Riff",
@@ -128,36 +132,40 @@
           "line": "Come on.",
           "replies": [
             {
-              "line": "\"Wait. What does 'we cannot hold for long' mean?\"",
-              "nextline": "maximum"
-            },
-            {
-              "line": "\"Not yet. How much risk are they taking out there?\"",
-              "nextline": "maximum"
+              "line": "\"Wait.\"",
+              "nextline": "wait"
             }
           ]
         },
         {
+          "actor": "Kriss",
+          "linename": "wait",
+          "line": "They will not be able to hold for long, he said.#\nJust how great is the risk they are running out there?"
+        },
+        {
           "actor": "Corolla",
           "linename": "maximum",
-          "precomment": "She looks at you for a moment.# Then she turns and looks at the rebels\nas they thin out into the side streets, and at the little three-wheeled\ncarts they have pulled up behind them, ready to run.",
+          "precomment": "She looks at you for a moment.# Then she turns and looks at the rebels\nas they thin out into the side streets, knives and clubs in their hands.",
           "line": "Maximum.##\n\nMaximum risk.",
-          "comment": "\nShe says it twice, and the second time is much worse than the first.",
           "break": true
         },
         {
           "actor": "Kriss",
           "line": "Then perhaps we really should not have come.",
-          "comment": "\nYou say it to the ground between your boots."
+          "comment": "\nYou lower your head."
         },
         {
           "actor": "Corolla",
           "line": "Don't.# They said it themselves, remember?# They have no other choice.##\nThis was going to be their ending either way."
         },
         {
+          "actor": "Kriss",
+          "line": "No.# It is my fault..."
+        },
+        {
           "actor": "Efeliah",
-          "precomment": "Efeliah steps up beside you, and her voice is not gentle at all.",
-          "line": "Which is exactly why we have to be quick.# Shut the Projector down in time\nand the troops sent after them will lose their orders in the middle of the chase.##\nRiff's people will reach the Mazerock alive."
+          "precomment": "Efeliah does not let you finish.",
+          "line": "Which is exactly why we have to be quick.# When they cannot hold those doors any longer\nthey will have to run, and Joe will send his troops after them.##\nShut the Projector down in time, and those troops will fall into confusion,#\nand Riff's people will be safe."
         },
         {
           "actor": "Kriss",

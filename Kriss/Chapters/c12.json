@@ -67,27 +67,29 @@
         {
           "actor": "Math",
           "linename": "shield",
-          "line": "You went through it.# I was holding on to you and I still cannot tell you how.##\nThen the light went out of the world, and so did we.",
-          "comment": "\nHe reports it the way a man reports something he watched happen\nand does not believe he watched."
+          "line": "You went through it.# I was holding on to you and I still cannot tell you how.##\nThen the light went out of the world, and so did we."
         },
         {
           "actor": "Efeliah",
+          "precomment": "Efeliah answers too, not aloud but in your mind, from somewhere out of sight.",
           "line": "I was already unconscious, and my mind recorded it anyway.#\nA pulse of psychic energy, enormous.# I think you shorted the shield out.",
+          "istelepathy": true,
           "comment": "\nA pause, and then, quieter:"
         },
         {
           "actor": "Efeliah",
-          "line": "I do not think it was enough to destroy it."
+          "line": "I do not think it was enough to destroy it.",
+          "istelepathy": true
         },
         {
           "actor": "Corolla",
-          "line": "And then somebody scraped us up off the ground and carried us in here.",
-          "comment": "\nShe says it flatly, the way you would read out a list."
+          "line": "And then somebody scraped us up off the ground and carried us in here."
         },
         {
           "actor": "Smiurl",
           "line": "I said we should not come!# I said it!# A cursed city, I said!##\nAnd now we are going to die down here and nobody will ever know it.",
-          "comment": "\nNobody argues with him. That is the worst part."
+          "comment": "\nNobody argues with him.",
+          "break": true
         },
         {
           "actor": "Corolla",
@@ -98,7 +100,7 @@
         {
           "actor": "Math",
           "line": "It is an electric field.# Whoever touches it takes a shock.#\nI can promise you that much.",
-          "comment": "\nYou cradle your wrist, which is still not entirely on speaking terms with you,\nand say nothing.##\n\nIt occurs to you, slowly, that Math knows what an electric field is.#\nNobody at Seer's Rock ever mentioned a wire.# The decay of this planet\nis beginning to show you its seams."
+          "comment": "\nYou cradle your wrist and say nothing.##\n\nIt occurs to you, slowly, that Math knows what an electric field is.#\nNobody at Seer's Rock ever mentioned a wire.# The decay of this planet\nis beginning to show you its seams."
         },
         {
           "actor": "Efeliah",
@@ -131,8 +133,7 @@
         {
           "actor": "Math",
           "precomment": "Math's voice comes low and flat from the cell on your left.",
-          "line": "She is not a machine.# I am dulled and half blind tonight\nand I can still tell you that much.##\nWhatever has been done to her, the mind inside there is a human mind.",
-          "comment": "\nHe does not sound comforted by that, and neither are you.",
+          "line": "I cannot read her.# I am still too dazed.##\nI would need another look at her, and a better one.",
           "replies": [
             {
               "line": "Call out to her.",
@@ -151,14 +152,13 @@
         {
           "actor": "Narrator",
           "linename": "callout",
-          "comment": "You call to her through the shimmer.# You ask her name.##\n\nHer stride does not change by so much as a fraction.# Not a flinch,#\nnot a glance, not the smallest hitch anywhere in her.# Whatever the word\nfor what she is doing is, it is not ignoring you.##",
+          "comment": "You call to her through the shimmer.# You ask her name.##\n\nHer stride does not change by so much as a fraction.# Not a flinch,#\nnot a glance, not the smallest hitch anywhere in her.##",
           "nextline": "silence"
         },
         {
-          "actor": "Math",
+          "actor": "Narrator",
           "linename": "band",
-          "precomment": "You keep your eyes on the circlet, on the dull metal and the small steady\npulse of it, and you try to fix the shape of the thing in your memory.",
-          "line": "I would want a longer look at that thing than she will give us.#\nAnd I am too dulled, tonight, to take one."
+          "comment": "You keep your eyes on the circlet, on the dull metal and the small steady\npulse of it, and you try to fix the shape of the thing in your memory.##"
         },
         {
           "actor": "Narrator",
@@ -185,21 +185,28 @@
     {
       "id": 25,
       "type": "Dialogue",
-      "recap": "the cells: what Kriss does while Theo prepares [DECISION: replies]",
-      "text": "Nobody says anything for a while.##\n\nTheo has not moved from the front of his cell.# The expression is still there,\nthe hard one, and his eyes are still travelling the corridor, slowly,\nmeasuring something none of the rest of you can see.##\n\nMath and Efeliah look at each other across the width of the passage, and say\nnothing at all.# You find yourself straining to hear it, the thing that must be\npassing between them,# and for half a second you would swear that you almost do.##",
+      "recap": "the cells: Theo asks for a guard to be brought; what Kriss does while Theo prepares [DECISION: replies]",
+      "text": "Nobody says anything for a while.##\n\nTheo has not moved from the front of his cell.# The expression is still there,\nthe hard one, and his eyes are still travelling the corridor, slowly,\nmeasuring something none of the rest of you can see.##",
       "dialogues": [
         {
           "actor": "Smiurl",
           "precomment": "Smiurl's light has gone a thin, unhappy blue.",
-          "line": "Why is he doing that?# Why is nobody saying anything about it?",
+          "line": "Why is he doing that?# Why is nobody saying anything about it?"
+        },
+        {
+          "actor": "Theo",
+          "precomment": "Nobody answers him.# Then, after a moment of silence, Theo speaks,#\nfor the first time since you woke.",
+          "line": "Can you bring one of them here?"
+        },
+        {
+          "actor": "Math",
+          "precomment": "For a moment neither Math nor Efeliah answers.# You cannot see either of them\nfrom where you are,# and you catch yourself straining your ears all the same,\nfor the words that must be passing between them through the walls of your cell.##\n\nYou have barely had the thought when Math speaks.",
+          "line": "Perhaps we can.# Their minds are as if hypnotized,\nand it is not easy to speak to one of them.",
+          "comment": "\nNeither of them makes another sound.",
           "replies": [
             {
               "line": "Ask Corolla what Theo is planning.",
               "nextline": "corolla"
-            },
-            {
-              "line": "Ask Math and Efeliah to bring the guard back here.",
-              "nextline": "lure"
             },
             {
               "line": "Say nothing, and watch him.",
@@ -212,15 +219,7 @@
           "linename": "corolla",
           "precomment": "You catch Corolla's eye across the corridor\nand tip your head toward Theo's cell.",
           "line": "Don't look at me.# I have no idea what he intends to do.",
-          "comment": "\nShe does not look worried, though, and somehow that is worse.#\nWhatever it is, she has already decided to let him do it.",
-          "nextline": "watch"
-        },
-        {
-          "actor": "Math",
-          "linename": "lure",
-          "precomment": "The two telepaths confer, briefly, without a sound.",
-          "line": "Perhaps.# His mind is hypnotized, and a hypnotized mind is not easy to speak to.##\nBut we can try.",
-          "comment": "\nEfeliah closes her eyes. A moment later, so does Math."
+          "comment": "\nThe look that goes with it says the rest:# wait and see,# he knows what he is doing."
         },
         {
           "actor": "Narrator",
@@ -604,22 +603,16 @@
           "actor": "Riff",
           "precomment": "The freed prisoners stir like sleepwalkers. Most sit where they are,#\nblinking, confused, the headbands dark and lifeless on their foreheads.#\nSome pull at the bands with trembling hands, others simply stare.##\n\nBut one figure stands.##\n\nHe is wiry, medium height, with close-cropped hair and a jaw-length scar\nthat pulls the left side of his mouth into a permanent half-grimace.#\nHis eyes are sharp and alert, and $Whe is not wearing a headband.$C##\n\nHe steps out of his cell and looks at your group with the expression of a man\nwho has been waiting for something impossible and just watched it walk through the door.",
           "line": "You.# You brought the barrier down.",
-          "comment": "His voice is rough, cracked from disuse, but underneath the rasp\nthere is something fierce, something unbroken.",
-          "replies": [
-            {
-              "line": "\"That was mostly him.\"",
-              "nextline": "respect"
-            },
-            {
-              "line": "\"Him, mostly. He put his arm through it.\"",
-              "nextline": "respect"
-            }
-          ]
+          "comment": "His voice is rough, cracked from disuse, but underneath the rasp\nthere is something fierce, something unbroken."
+        },
+        {
+          "actor": "Kriss",
+          "line": "That was mostly him.",
+          "comment": "You gesture at Theo, who is leaning against the wall,#\ncradling his burned arm with quiet stoicism."
         },
         {
           "actor": "Riff",
-          "linename": "respect",
-          "precomment": "You gesture at Theo, who is leaning against the wall,#\ncradling his burned arm with quiet stoicism.##\n\nThe man looks at Theo, taking in the burn marks, the size of him,\nthe fact that he is standing at all.",
+          "precomment": "The man looks at Theo, taking in the burn marks, the size of him,\nthe fact that he is standing at all.",
           "line": "Then he has my respect. And my thanks.",
           "comment": "He turns back to you and studies your face."
         },
@@ -834,39 +827,19 @@
     {
       "id": 28,
       "type": "Dialogue",
-      "recap": "the map table, and what Riff has lost [DECISION: replies]",
+      "recap": "the map table, and what Riff has lost",
       "text": "Corolla and Riff are bent over the map table, heads close together.#\nShe is pointing at something, and he is shaking his head. She insists.#\nHe pauses, looks at her with narrowed eyes, then nods, slowly.#\nSomething has just been decided.##",
       "dialogues": [
         {
           "actor": "Riff",
-          "precomment": "Corolla straightens, taps the map once more with two fingers,\nand goes off to see what the rebels can spare in the way of a blade.##\n\nRiff stays where he is, both hands flat on the table, looking down at a city\nhe has drawn from memory more times than he can possibly remember.",
-          "line": "We had wives.# Children.# Houses with doors that locked from the inside.##\nJoe took all of it, one piece at a time.",
-          "comment": "\nHe does not look up while he says it."
+          "precomment": "Riff keeps both hands flat on the table, looking down at a city\nhe has drawn from memory more times than he can possibly remember.##\n\nHis eyes wander, as if they were following something far off,#\nsomething lost in time.",
+          "line": "Before Joe found out how to control minds, there was still a hope.#\nA glimmer that all of us could make out through the dark around us.# But then...",
+          "comment": "\nHe lets the sentence fall, and holds back a sob."
         },
         {
           "actor": "Riff",
-          "line": "And the taking is not the worst of it.# Before he found the signal\nthere was still a light out there somewhere, small, but there.##\nNow there is not even that."
-        },
-        {
-          "actor": "Riff",
-          "line": "We have lost everything.# Even the hope of it.",
-          "comment": "\nHe stops.# His throat works, once.",
-          "replies": [
-            {
-              "line": "\"You are still fighting. That is not nothing.\"",
-              "nextline": "answer"
-            },
-            {
-              "line": "\"Then we will bring you back something better.\"",
-              "nextline": "answer"
-            }
-          ]
-        },
-        {
-          "actor": "Riff",
-          "linename": "answer",
-          "line": "Hope.# I had forgotten I was allowed to want it.",
-          "comment": "\nMath has come to stand at his shoulder without anybody noticing him do it,\nand Efeliah is already there on the other side.# Neither of them says a word.##\n\nRiff lets out a breath that has clearly been inside him a long time.##",
+          "line": "We lost everything.# Wives, children, homes.##\nUntil tonight we did not even have hope any more.",
+          "comment": "\nMath and Efeliah have come over to him, and they try to comfort him.##",
           "childid": 26
         }
       ]
@@ -881,18 +854,18 @@
     {
       "id": 30,
       "type": "Dialogue",
-      "recap": "Kriss proposes the diversion, and the objections [DECISION: replies]",
+      "recap": "Kriss proposes the diversion, and the objections",
       "text": "You have been holding it since the cells, turning it over,#\nlooking for the place where it comes apart in your hands.##\n\nIt has not come apart yet.# So you say it out loud.##",
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "The room goes quiet in the particular way a room goes quiet when everybody\nin it has decided to pretend they were not listening.",
+          "precomment": "Corolla stares at you, incredulous.",
           "line": "Let me be sure I have understood.# That is your plan?##\nPerhaps you had better say it to me again."
         },
         {
           "actor": "Kriss",
-          "line": "It is surprisingly simple.# Your people pull the municipal guard to the front\nof that building,# we go in from the side,# we find the machine,#\nwe shut it off.# Everything after that takes care of itself.",
-          "comment": "\nYou say it to all of them, one at a time, and it sounds better out loud\nthan it has any right to.",
+          "line": "It is surprisingly simple.# Your people pull the municipal guard to the front\nof that building,# we go in from the side,# Math and Efeliah open that door,#\nwe shut the machine off.# Everything after that takes care of itself.",
+          "comment": "\nYou are answering all of them, not only her.",
           "break": true
         },
         {
@@ -902,23 +875,29 @@
         },
         {
           "actor": "Corolla",
-          "line": "You have to admit that he is right.# You have not the faintest idea where the\nMunicipal building is, nor where this Projector sits inside it, nor how anybody\nturns such a thing off once they have found it.##\nAnd suppose you manage all three.# How do we come out again?#\nThis Joe will have men who follow him without a band on their heads.",
-          "comment": "\nRiff nods slowly. He does not enjoy agreeing with her.",
-          "replies": [
-            {
-              "line": "\"I know that we will manage it.\"",
-              "nextline": "conviction"
-            },
-            {
-              "line": "\"Because it is the right thing to do.\"",
-              "nextline": "conviction"
-            }
-          ]
+          "line": "You have to admit that he is right.# We know which building, and we know which floor,#\nand that is all we know.# Nobody in this room has ever seen this Projector,#\nnor has the faintest idea how such a thing is turned off.##\nAnd suppose we manage it.# How do we come out again?#\nThis Joe will have men who follow him without a band on their heads."
+        },
+        {
+          "actor": "Riff",
+          "line": "Corolla is right.",
+          "break": true
+        },
+        {
+          "actor": "Kriss",
+          "precomment": "You are silent for a moment.# You shift your weight from one foot to the other,\nand your hands go looking for the pommel of a sword that is not there.",
+          "line": "I know that we will manage it.",
+          "comment": "\nYou put into it all the conviction your voice can carry.#\nEfeliah gives you a strange look at those words."
+        },
+        {
+          "actor": "Corolla",
+          "line": "And what is that supposed to mean?"
+        },
+        {
+          "actor": "Kriss",
+          "line": "Come on.# It is the right thing to do!#\nHow can you think of leaving this city, and these people,# in the hands of this Joe?##\nAnd besides, I feel that we will not fail."
         },
         {
           "actor": "Math",
-          "linename": "conviction",
-          "precomment": "You shift your weight from one foot to the other, and your hands go looking\nfor the pommel of a sword that is locked in a cupboard somewhere in this city.##\n\nHow could anybody walk out and leave this place, and these people, in the hands\nof a man like that?# You say so, and you say the rest of it too, with all the\nconviction you can put into your voice, which turns out to be a great deal more\nthan you expected to find in there.",
           "line": "You do not intend to stake a matter of life and death on a feeling.",
           "comment": "\nIt is not quite a question."
         },
@@ -933,28 +912,22 @@
     {
       "id": 31,
       "type": "Dialogue",
-      "recap": "Efeliah's probe and the vote [DECISION: replies]",
+      "recap": "Efeliah's probe and the vote",
       "dialogues": [
         {
           "actor": "Efeliah",
           "precomment": "Efeliah has not taken her eyes off you since you started talking.",
-          "line": "But there is something else. Isn't there.",
-          "replies": [
-            {
-              "line": "\"I want to see the Projector. I want to know what it is.\"",
-              "nextline": "answers"
-            },
-            {
-              "line": "\"I am curious. More than curious. And I cannot say why.\"",
-              "nextline": "answers"
-            }
-          ]
+          "line": "But there is something else. Isn't there."
+        },
+        {
+          "actor": "Kriss",
+          "precomment": "You look at her, vaguely surprised.",
+          "line": "Well...# I am dying to know more about all of this.#\nI want to see this Projector.# Maybe..."
         },
         {
           "actor": "Efeliah",
-          "linename": "answers",
-          "line": "...and you think that it may answer one or two of your questions.",
-          "comment": "\nShe finishes the sentence before you can get to the end of it yourself.##\n\nYou admit that yes, that is more or less it."
+          "line": "...it will answer some of your questions.",
+          "comment": "\nShe finishes the sentence for you.# You admit that yes, that is about it."
         },
         {
           "actor": "Efeliah",
@@ -969,13 +942,13 @@
         {
           "actor": "Math",
           "line": "Naturally, I am coming with you.",
-          "comment": "\nNo hesitation at all, which from Math is practically a shout."
+          "comment": "\nNo hesitation at all."
         },
         {
           "actor": "Smiurl",
           "precomment": "A small voice, from somewhere near the floor.",
           "line": "Smiurl is ready to fight.",
-          "comment": "\nHe says it in the third person, which he only ever does when he is terrified,#\nand he glitters faintly while he says it.# His friends stare at him.#\nNobody expected that, least of all him."
+          "comment": "\nEveryone turns toward the dwarf's small voice.# He is glittering with excitement.#\nHis friends are left speechless, seeing him so bold."
         },
         {
           "actor": "Theo",
@@ -990,7 +963,7 @@
         {
           "actor": "Riff",
           "line": "In truth, I do not believe we have any other choice.",
-          "comment": "\nHe says it with resignation, and he is smiling while he says it.##",
+          "comment": "\nResigned, and smiling.##",
           "childid": 24
         }
       ]

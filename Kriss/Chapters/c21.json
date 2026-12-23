@@ -6,7 +6,7 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header + bridge from c20's monolith down to camp at its base, then the night valley from the platform: hundreds of fires, drums, singing, the Jeorghe memory, and the small hidden campfire",
-      "text": "-------------------------------\n|          CHAPTER 21          |\n-------------------------------\n\n\n$CThe light goes gray around the platform as you start back down from\nthe outcrop, and whatever daylight the crossing cost you, the climb\ndown finishes spending.##\n\nNobody argues about where to make camp.# The base of the same rock,\nout of sight of the valley below, will do.##\n\nLater, with the dark properly down, you go up the rock one last\ntime and stand on the platform on your own, looking out.# The\nvalley has become a scatter of fires, hundreds of them, spread from\none side of it to the other, and around each of them men are eating\nand drinking, and if you hold still and listen long enough you can\ncatch a drum, and voices singing.##\n\nYou have seen this before.# You saw it your first night on this\nplanet, when a horde welcomed you in its own particular way, and\nyou find you are thinking about Jeorghe's face, and deciding that\nnothing in this world or the other one could ever make you want to\nsee it again.##\n\nYou go back down to the others.##\n\nThe fire they have built is small, and it sits in the middle of\nfoliage thick enough that no part of it can be seen from the valley\nbelow.# They caught something before sundown, animals not unlike\ncats, and you all eat them in silence and without much appetite.",
+      "text": "-------------------------------\n|          CHAPTER 21          |\n-------------------------------\n\n\n$CThe light goes gray around the platform as you start back down from\nthe outcrop.##\n\nNobody argues about where to make camp.# The base of the same rock,\nout of sight of the valley below, will do.##\n\nLater, with the dark properly down, you go up the rock one last\ntime and stand on the platform on your own, looking out.# The\nvalley has become a scatter of fires, hundreds of them, spread from\none side of it to the other, and around each of them men are eating\nand drinking, and if you hold still and listen long enough you can\ncatch a drum, and voices singing.##\n\nYou have seen this before.# You saw it your first night on this\nplanet, when the horde \"welcomed\" you, and you find you are\nthinking about Jeorghe's face, and deciding that nothing in this\nworld or the other one could ever make you want to see it again.##\n\nYou go back down to the others.##\n\nThe fire they have built is small, and it sits in the middle of\nfoliage thick enough that no part of it can be seen from the valley\nbelow.# They caught something before sundown, animals not unlike\ncats, and you all eat them in silence and without much appetite.",
       "childid": 4
     },
     {
@@ -25,7 +25,6 @@
         },
         {
           "actor": "Corolla",
-          "precomment": "Corolla lets that sit for about a second and a half.",
           "line": "And then there is the other problem.# Once we are standing at the\ngates, how do we get them opened?# Do you want to go and knock and\nsay: friends?",
           "replies": [
             {
@@ -33,7 +32,7 @@
               "nextline": "krissgates1"
             },
             {
-              "line": "Tell her the gates will not be what stops you.",
+              "line": "Tell her there will be a way.",
               "nextline": "krissgates2"
             },
             {
@@ -74,9 +73,9 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "After a while you stand up and start toward the tent.# Before you\ndisappear into it, you say:",
+          "precomment": "After a while you stand up and start toward the tent.# Before you\ndisappear into it you say, in the same absent tone you have had all\nevening:",
           "line": "Then it's decided.",
-          "comment": "You say it in the same absent tone you have used all evening.##\n\nYou lie down on your pallet, and every thought leaves your head at\nonce, and a deep sleep takes you.# A sleep without dreams.",
+          "comment": "You lie down on your pallet, and every thought leaves your head at\nonce, and a deep sleep takes you.# A sleep without dreams.",
           "childid": 5
         },
         {
@@ -88,7 +87,7 @@
         {
           "linename": "krissgates2",
           "actor": "Kriss",
-          "line": "The gates will not be what stops us.",
+          "line": "There will be a way...",
           "nextline": "cross"
         },
         {
@@ -146,7 +145,7 @@
       "id": 51,
       "type": "Story",
       "recap": "spoke: the slow aching sound from the palace, the single lit window - a song, a lament, a call",
-      "text": "$CYou look out past the trees, down the length of the valley.##\n\nThe city is a pale shape in the dark, and in the palace at the\nheart of it a single high window is still lit, and out of that\nwindow comes a sound.##\n\nIt is slow, and it aches, and it crosses two kilometres of sleeping\narmy to reach you as clearly as if it were being made an arm's\nlength from your ear.##\n\nIt could be a song.# It could be a lament.# It could be a call.",
+      "text": "$CYou look out past the trees, down the length of the valley.##\n\nThe city is a pale shape in the dark, and in the palace at the\nheart of it a single high window is still lit, and out of that\nwindow comes a sound.##\n\nIt is slow, and it aches.##\n\nIt could be a song.# It could be a lament.# It could be a call.",
       "childid": 5
     },
     {
@@ -175,14 +174,14 @@
       "id": 52,
       "type": "Story",
       "recap": "spoke: sailing like a ghost ship over ground stripped bare by the army",
-      "text": "$CYou sail over it like some spectral ship: ground stripped down to\nnothing by an army of brutes whose heads, so far as you can feel\nthem from up here, hold nothing at all but death, and violence, and\nrot.##\n\nWhat was forest yesterday is bare earth tonight, all the way to the\nwalls.",
+      "text": "$CYou sail over it like some spectral ship: ground stripped down to\nnothing by an army of brutes whose heads, so far as you can feel\nthem from up here, hold nothing at all but death, and violence, and\nrot.",
       "childid": 6
     },
     {
       "id": 53,
       "type": "Story",
       "recap": "spoke: looking back without turning, the first light, moving faster",
-      "text": "$CWithout turning, you look behind you.##\n\nThere is a faint glow along the edge of the world back there, the\nkind that runs ahead of the day-star, and it is not faint enough.##\n\nYou move faster.",
+      "text": "$CWithout turning, you look behind you.##\n\nThere is a faint glow along the edge of the world back there, the\nkind that runs ahead of the day-star.##\n\nYou move faster.",
       "childid": 6
     },
     {
@@ -230,7 +229,7 @@
       "id": 55,
       "type": "Story",
       "recap": "spoke: the light in the high window trembling as if it senses him",
-      "text": "$CThe high window is close now, and closer every moment, and the\nlight inside it is trembling.##\n\nIt trembles the way a candle does when a door opens somewhere else\nin the house.# It trembles as though it can feel you coming.",
+      "text": "$CThe high window is close now, and closer every moment, and the\nlight inside it is trembling, as though it can feel you coming.",
       "childid": 8
     },
     {
@@ -245,7 +244,7 @@
           "isnotrepeatable": true
         },
         {
-          "desc": "Go up the stair.",
+          "desc": "Go to the foot of the stair.",
           "childid": 10
         }
       ]
@@ -254,82 +253,35 @@
       "id": 56,
       "type": "Story",
       "recap": "spoke: the enchanting sleeping trees and the mysterious murmur of the fountains",
-      "text": "$CThe trees here are enchanting and still fast asleep, and between\nthem the fountains go on with their mysterious murmuring in the\ndark, to nobody at all.",
+      "text": "$CThe trees here are enchanting and still fast asleep, and between\nthem the fountains go on with their mysterious murmuring.",
       "childid": 9
     },
     {
       "id": 10,
       "type": "Story",
-      "recap": "the figure at the top of the stair whispering his name, then the first ray of sun and the light taking everything",
-      "text": "$CHalfway up, you see it.##\n\nOr you believe you see it: a figure at the top of the staircase,\narms held open, whispering, and what it is whispering is your\nname.##\n\nIn that same instant the first ray of the sun goes through the sky\nlike a burning dart and breaks across those steps, and the steps\ncatch it and run like molten lava, and the light grows, and grows,\nuntil it is blinding, until it is irresistible, until everything\nhas been swallowed by it and there is nothing left around you at\nall but heat, and light.",
+      "recap": "at the foot of the stair (he does not climb it in the dream): the figure at the top whispering his name, then the first ray of sun and the light taking everything",
+      "text": "$CYou come up to the great white stair, and you see it.##\n\nOr you believe you see it: a figure at the top of the staircase,\narms held open, whispering, and what it is whispering is your\nname.##\n\nIn that same instant the first ray of the sun goes through the sky\nlike a burning dart and breaks across those steps, and the steps\ncatch it and run like molten lava, and the light grows, and grows,\nuntil it is blinding, until it is irresistible, until everything\nhas been swallowed by it and there is nothing left around you at\nall but heat, and light.",
       "childid": 11
     },
     {
       "id": 11,
       "type": "Story",
       "recap": "waking physically in the palace gardens, the friends waking around him, and the stair from the dream in front of him",
-      "text": "$CYou open your eyes slowly.# The daylight blinds you.##\n\nYou look around, and it takes you no time at all to work out that\nyou are not in your tent.##\n\nA wonderful garden lies in front of you, full of fountains and\nflowers and trees swaying gently under a light breeze, and on the\nground around you your friends are still lying where they went to\nsleep, and they are waking now, one by one.##\n\nYou turn, and you are dumbstruck.##\n\nThe staircase you saw last night is standing right in front of\nyou.##\n\n$c<<It cannot have been only a dream.##\n\nOr am I still dreaming?>>$C",
+      "text": "$CYou open your eyes slowly.# The daylight blinds you.##\n\nYou look around, and it takes you no time at all to work out that\nyou are not in your tent.##\n\nA wonderful garden lies in front of you, full of fountains and\nflowers and trees swaying gently under a light breeze, and on the\nground your friends are still lying, and they are waking now, one\nby one.##\n\nYou turn, and you are dumbstruck.##\n\nThe staircase you saw last night is standing right in front of\nyou.##\n\n$c<<It cannot have been only a dream.##\n\nOr am I still dreaming?>>$C",
       "childid": 12
     },
     {
       "id": 12,
-      "type": "Dialogue",
-      "recap": "the companions wake in the gardens with no idea how [DECISION: how Kriss answers, or fails to] - then the climb begins",
-      "dialogues": [
-        {
-          "actor": "Corolla",
-          "precomment": "Corolla is on her feet before any of the rest of you, knife in\nhand, reading walls that are not the walls she went to sleep\ninside.",
-          "line": "We did not walk here.",
-          "comment": "It is not a question."
-        },
-        {
-          "actor": "Smiurl",
-          "precomment": "Smiurl has both hands over his face and is going through four\ncolours without settling on any of them.",
-          "line": "The walls...# the army...# how are we inside?",
-          "replies": [
-            {
-              "line": "Tell them about the staircase.",
-              "nextline": "krisswake1"
-            },
-            {
-              "line": "Say you are not sure you are awake.",
-              "nextline": "krisswake2"
-            },
-            {
-              "line": "Say nothing at all.",
-              "nextline": "krisswake3"
-            }
-          ]
-        },
-        {
-          "linename": "climb",
-          "precomment": "Efeliah has not said anything.# She is standing very still with her\neyes on the top of the staircase.##\n\nIn that half-conscious state of doubt you start up the steps, and\nyou feel your own unease and your own excitement climbing with you,\none step at a time.##\n\nYou do not even notice that the others have begun to follow.",
-          "childid": 13
-        },
-        {
-          "linename": "krisswake1",
-          "actor": "Kriss",
-          "line": "I saw that staircase last night.# I was standing right here.",
-          "nextline": "climb"
-        },
-        {
-          "linename": "krisswake2",
-          "actor": "Kriss",
-          "line": "I am not sure I am awake yet.",
-          "nextline": "climb"
-        },
-        {
-          "linename": "krisswake3",
-          "precomment": "You do not answer him.# You are not certain you could.",
-          "nextline": "climb"
-        }
-      ]
+      "type": "Story",
+      "recap": "half-conscious, Kriss starts up the stair; nobody speaks; the others follow unnoticed",
+      "text": "$CIn that half-conscious state of doubt you start up the steps, and\nyou feel your own unease and your own excitement growing with\nevery step.##\n\nYou do not even notice that the others have begun to follow.",
+      "childid": 13
     },
     {
       "id": 13,
       "type": "Story",
       "recap": "the top of the stair: the veiled atrium - end of chapter, c22 opens inside the hall",
-      "text": "$CFrom partway up you can already make out a vast atrium at the head\nof the stair, cut off from the outside by veils that fall from a\nvery high ceiling and dance in the breath of air that moves over\nthis land like something alive.##\n\nYou come to the end of the staircase.##",
+      "text": "$CFrom partway up you can already make out a vast atrium at the head\nof the stair, cut off from the outside by veils that fall from a\nvery high ceiling and dance like ethereal creatures in the breath\nof air that moves over this land.##\n\nYou come to the end of the staircase.##",
       "islast": true
     }
   ]

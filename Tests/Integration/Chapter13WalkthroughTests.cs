@@ -47,7 +47,7 @@ public class Chapter13WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 3 -> node 14
 
             idx = await ContinueAsync(idx);                                          // node 14: Riff's "Good luck." break
-            idx = await ChooseAsync(idx, "\"Wait. What does 'we cannot hold for long' mean?\""); // node 14: reply -> "maximum"
+            idx = await ChooseAsync(idx, "\"Wait.\"");                              // node 14: the one reply -> Kriss's question ("wait")
             idx = await ContinueAsync(idx);                                          // node 14: "Maximum risk." break
             idx = await ContinueAsync(idx);                                          // node 14: Kriss's childid line -> node 4
 
@@ -88,6 +88,10 @@ public class Chapter13WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("CHAPTER 13"), "Should have rendered c13's own header at node 1.");
         Assert.IsTrue(output.Contains("Service entrance, maintenance corridor"), "Node 2's reply should have produced Riff's route.");
         Assert.IsTrue(output.Contains("Maximum risk."), "Node 14's reply should have got the cost of the diversion said out loud.");
+        Assert.IsTrue(output.Contains("It is my fault...") && output.Contains("Efeliah does not let you finish."),
+            "Node 14: Kriss blames himself and Efeliah cuts him off, as in the novel.");
+        Assert.IsTrue(output.Contains("Are you ready?") && output.Contains("Whenever you like."),
+            "Node 14: Riff asks whether they are ready and Theo answers, as in the novel.");
         Assert.IsTrue(output.Contains("small ring of keys"), "'search guard' should have found the keys.");
         Assert.IsTrue(output.Contains("the locker swings open on your confiscated gear"), "'open locker' should have paid off the keys.");
         Assert.IsTrue(output.Contains("like machines unplugged"), "Should have won the floor-2 landing (node 6).");

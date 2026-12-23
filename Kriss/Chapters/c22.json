@@ -13,13 +13,18 @@
       "id": 2,
       "type": "Dialogue",
       "recap": "the armored warrior is already standing at the far focus, gives the name Saberinne, attacks; the name arrives as a telepathic Dialogue line, which prints no speaker name on screen, so sex is still not disclosed - the reveal is node 12",
-      "text": "$CA figure is standing at the hall's other focus, the far point\nof the ellipse, facing you through the slits of a great helm.#\nNot walking toward you, not arriving: already there, as though\nthe room had always held that shape and you had only now turned\naround to find it.##\n\nThe armor is old, older than anything you have seen on this planet,\nand that is not a small claim.# Full plate of a dark greenish metal,\ngreaves and gauntlets and breastplate and gorget, and that great\nhelm closing over everything above the shoulders, so that not one\ninch of what is underneath is left uncovered.##\n\nTwo swords hang from the gauntleted hands, points downward, inert\nat the hips: long, slightly curved sabers, gold handles, blades\nthe color of blue glass, an impossible material that is neither\nsteel nor crystal but something with the properties of both.#\nThey hang in a grip that is more frightening than any guard.##\n\nAnd you feel the force that comes off that armored shape, the force\nof the mind inside it as much as of the body, pressing at you\nacross the marble.##\n\nA thousand voices ring in your head at once, and you almost believe\nyou see the air between you tremble with the flow of that energy:#\n\n",
+      "text": "$CA figure is standing at the hall's other focus, the far point\nof the ellipse, facing you through the slits of a great helm.#\nNot walking toward you, not arriving: already there, as though\nthe room had always held that shape and you had only now turned\naround to find it.##\n\nThe armor is old, older than anything you have seen on this planet.#\nFull plate of a dark greenish metal, greaves and gauntlets and\nbreastplate and gorget, and that great helm closing over everything\nabove the shoulders, so that not one inch of what is underneath is\nleft uncovered.##\n\n",
       "dialogues": [
+        {
+          "precomment": "Two swords hang from the gauntleted hands, points downward, inert\nat the hips: long, slightly curved sabers, gold handles, blades\nthe color of blue glass, an impossible material that is neither\nsteel nor crystal but something with the properties of both.",
+          "break": true
+        },
         {
           "actor": "Saberinne",
           "istelepathy": true,
+          "precomment": "And you feel the force that comes off that armored shape, the force\nof the mind inside it as much as of the body, pressing at you\nacross the marble.##\n\nA thousand voices ring in your head at once, and you almost believe\nyou see the air between you tremble with the flow of that energy:#",
           "line": "I am Saberinne.",
-          "comment": "##\n\nBefore you can register a single syllable of that, the figure comes\nat you, without a sound in all that enormous hall except the sound\nof armored feet on marble.",
+          "comment": "##\n\nAt once the figure comes at you, without a sound in all that\nenormous hall except the sound of armored feet on marble.",
           "childid": 3
         }
       ]
@@ -27,19 +32,20 @@
     {
       "id": 3,
       "type": "Fight",
-      "recap": "Phase 1 - the exchange, a winnable Fight. Victory = parry, kick, drop, the warrior waits rather than strike a downed man, his feint read and countered, transition into phase 2 (unwinnable retreat). Defeat = sarcastic roast, engine returns to node 1.",
+      "recap": "Phase 1 - the exchange, a winnable Fight. Victory = parry, kick, drop, the warrior waits rather than strike a downed man, his feint read and countered, transition into phase 2 (unwinnable retreat). Defeat = sarcastic roast, engine returns to node 1. foedefeatedmessage is empty: the engine must not print 'Saberinne is defeated!' before a victory text in which the warrior parries, kicks and waits. The foe's name is a display string the engine prints every round ('You deal N damage to <name>.'): it stays 'Armored Warrior' so the Fight does not settle who is inside the armor before node 12.",
       "text": "$CBlind instinct draws your sword from its scabbard.##\n\nThere is no room in your mind, in this instant, for the fact\nthat you are a university student from Earth who has never\nproperly held a weapon in your life.# There is only your own\nmovement and the warrior's, the sabers cutting the air fast\nand silent, and the sword in your two hands that has been part\nof you for so many months now that it answers before you think.##\n\nYou feel every molecule of air you displace.# Instead of trying\nto flee, or simply parry, you hurl yourself at the warrior with\nthe same mad abandon that is coming at you.##\n\nWithout a sound you drive the blade forward at the moment\nof impact, a blow so committed it very nearly throws you off\nyour own feet.",
       "encounter": {
         "foes": [
           {
-            "name": "Saberinne",
+            "name": "Armored Warrior",
             "health": 100,
             "damage": 18,
             "attacksperround": 2
           }
         ],
-        "victorymessage": "$CBut the warrior meets your lunge with lightning speed, one saber\nturning your blade aside, then pirouettes in place and puts a boot\ninto you that sends you tumbling across the marble for several\nmetres.##\n\nYour sword clatters away from you.##\n\nYou scramble up and snatch it back.# Your opponent is waiting,\nstill, patient, unhurried.# There will be no blow struck at a man\nwho is on the ground and disarmed.##\n\nThis time you move first.# You run at that waiting figure, feint\nlow, and throw your weight into a committed slide meant to catch\nthe warrior off balance.# But a heartbeat before you commit to it,\nyour opponent has already stepped aside, unbothered, as if the feint\nhad been read before you had finished thinking it.##\n\nYou plant the sword's tip against the marble and drag yourself\nback to your feet, the blade still skidding, throwing up a trail\nof sparks that leave no mark on that impossible floor.##\n\nThere is no ground left to give away, and you both know it.",
-        "defeatmessage": "$CThe warrior reads the opening a half-second before you commit\nto it, and this time there is no scramble back to your feet,\nno second chance declined.$d##\n\n\n-- GAME OVER --#\n\n\n$DYou charged a full suit of ancient plate carrying two swords,\nwith a blade you personally have been swinging for about three\nmonths.# Whatever is inside that helm did not even change\nits breathing.# It will not remember your name either.# Try again.",
+        "foedefeatedmessage": "",
+        "victorymessage": "$CBut the warrior meets your lunge with lightning speed, one saber\nturning your blade aside, then pirouettes in place and puts a boot\ninto you that sends you tumbling across the marble for several\nmetres.##\n\nYour sword clatters away from you.##\n\nYou scramble up and snatch it back.# Your opponent is waiting,\nstill, patient, unhurried.# There will be no blow struck at a man\nwho is on the ground and disarmed.##\n\nThis time you move first.# You run at that waiting figure, feint\nlow, and throw your weight into a committed slide meant to catch\nthe warrior off balance.# But a heartbeat before you commit to it,\nyour opponent has already stepped aside, unbothered, as if the feint\nhad been read before you had finished thinking it.##\n\nYou plant the sword's tip against the marble and drag yourself\nback to your feet, the blade still skidding, throwing up a trail\nof sparks that leave no mark on that impossible floor.",
+        "defeatmessage": "$CThe sabers are past your blade before you have finished swinging\nit, and the duel is over before it has properly begun.$d##\n\n\n-- GAME OVER --#\n\n\n$DYou charged a full suit of plate carrying two swords.# Whatever\nis inside that helm did not even change its breathing.# Try again.",
         "qtecycles": 4,
         "qtelength": 42,
         "qtespeedfactor": 1.3,
@@ -126,7 +132,7 @@
         "penalty": 4,
         "startingrage": 100,
         "maxrage": 100,
-        "successmessage": "$CThe sword loses its weight in your hand, and then it is not\nin your hand at all: it tears free and flashes upward, faster\nthan sight, and strikes the helm with a force so tremendous\nthat for one instant the glare of wounded metal blinds the two\nof you alike.##\n\nThe helm spins away, ringing, down the staircase you climbed\nto get here.##\n\nThe light returns.",
+        "successmessage": "$CThe sword loses its weight, and vanishes from the wall, faster\nthan sight, to reappear under the warrior's helm, striking it\nwith a force so tremendous that for one instant the glare of\nwounded metal blinds the two of you alike.##\n\nThe helm spins away, ringing, down the staircase you climbed\nto get here.##\n\nThe light returns.",
         "failuremessage": "$CThe scream catches in your throat and the fury slips through\nyour fingers.# But the wall is still at your back, and there is\nnowhere left to fall to.##\n\nYou grit your teeth, and gather it again."
       },
       "childid": 12
@@ -135,12 +141,12 @@
       "id": 12,
       "type": "Dialogue",
       "recap": "the unmasking - Saberinne revealed; her name is now a spoken Dialogue line, and the recognition stays at the source's compass (she recognised the voice, she had found her)",
-      "text": "$CTime resumes.##\n\nThe armor seems to breathe, then to recede, drawing back into\nitself until it is gone, and what stands under it is superb beyond\nanything you have seen before or will ever see again.##\n\nIt is a woman.##\n\nShe is beautiful in a way that has no relation to age, because age\nhas not touched her.# Not young, not old, but $Woutside of time$C\nentirely, as though time long ago gave up trying to find purchase\non her and simply moved on.##\n\nBlonde curls fall around her face and down her back, spilling over\na white dress that reveals a perfect figure.# Her eyes are the color\nof the sea at a depth where the sun still reaches, green and clear,\nfull of warmth and an even greater strength.##\n\nShe looks at you with those eyes, and she smiles.##\n\n",
+      "text": "$CTime begins to flow again, without effort.# But yours stops.##\n\nThe armor seems to breathe, then to recede, drawing back into\nitself until it is gone, and what stands under it is superb beyond\nanything you have seen before or will ever see again.##\n\nIt is a woman.##\n\nShe is looking at you, now, and smiling.# Her deep eyes, the color of\nthe sea and of emeralds, are laughing as they look at you: there is\ngreat wisdom in them, and strength, and at the same time sweetness.##\n\nAround her face, which has the features of a goddess, and down her\nback fall curls of blonde gold, spilling over a white dress that\nreveals a perfect figure.##\n\n",
       "dialogues": [
         {
           "actor": "Saberinne",
           "line": "I am Saberinne.",
-          "comment": "\nShe says it with a certain satisfaction, projecting that same\nwarmth directly into your mind.##\n\nYou know that voice.##\n\nYou have found her.",
+          "comment": "\nThere is a certain satisfaction in her voice, and she smiles warmly,\nprojecting that same warmth directly into your mind.##\n\nYou know that voice.##\n\nYou have found her.",
           "childid": 13
         }
       ]
@@ -152,9 +158,8 @@
       "dialogues": [
         {
           "actor": "Saberinne",
-          "precomment": "Your companions, it turns out, had been standing behind you\nthe whole time, and had noticed nothing at all of the duel.#\nThey are only now recovering from the stupor of the arrival,\nlooking around the hall in various states of wonder.##\n\nEfeliah is the first to recover.# When she understands what kind\nof person stands before her, she drops to the floor, prostrating\nherself as though before a goddess.# Smiurl copies her at once,\nhis skin flooding a reverent blue-violet.# Theo and Corolla\nstay on their feet, staring.##\n\nSaberinne looks at Efeliah with a warmth that is also a correction.",
-          "line": "Rise.# I am not what you think.#\nI am a human being, the same as all of you.",
-          "comment": "She says it without vanity, and without false modesty."
+          "precomment": "Your companions, it turns out, had been standing behind you\nthe whole time, and had noticed nothing at all of the duel.#\nThey are only now recovering from the stupor of the arrival,\nlooking around the hall in various states of wonder.##\n\nEfeliah is the first to recover.# When she understands what kind\nof person stands before her, she drops to the floor, prostrating\nherself as though before a goddess.# Smiurl copies her at once,\nhis skin flooding a reverent blue-violet.# Theo and Corolla\nstay on their feet, staring.",
+          "line": "Rise.# I am not what you think.#\nI am a human being, the same as all of you."
         },
         {
           "actor": "Efeliah",
@@ -164,7 +169,7 @@
         {
           "actor": "Saberinne",
           "line": "Come, follow me.# Make yourselves comfortable under the portico.#\nI believe I owe you a great many explanations.",
-          "comment": "She turns toward the northern entrance, and they follow her\ndown a corridor of equal splendor.",
+          "comment": "She turns toward the northern entrance, and you all follow her\nin silence down a corridor no less marvellous than the hall.",
           "childid": 14
         }
       ]
@@ -177,8 +182,8 @@
         {
           "actor": "Saberinne",
           "precomment": "Frescoed ceilings, marble walls and tall windows pour oblique\nlight across the floor as you walk, and your companions crane\ntheir necks, dazzled by so much splendor.# You barely notice\nany of it.# You and Saberinne walk ahead of the others, looking\ninto each other's eyes, exchanging thoughts entirely impenetrable\neven to Efeliah.##\n\nThe corridor opens onto a wide, covered terrace, framed\nby climbing plants tended with obvious care, descending toward\nthe gardens by two broad staircases.# A small table is already set.#\nServants bring a cart of refreshments: a young man and a young woman,\nboth smiling easily.",
-          "line": "I do not tolerate slavery in this city.#\nWork in this palace is a privilege, given freely.",
-          "comment": "She says it briefly, because it is simply how things are.#\nThe two bow and withdraw.##\n\nYou eat under her gaze, which seems to reach past your faces\nand into your minds, and further still.# After a while she stops\nwatching the others and settles on you alone, chin resting\non one closed hand.# It is, unmistakably, the look of someone\nin love, and you are helplessly, completely enchanted by it.##\n\nWhen everyone has finished eating, Saberinne begins to speak.",
+          "line": "I do not tolerate slavery in my city.#\nWork in this palace is a privilege, given freely.",
+          "comment": "The two bow and withdraw.##\n\nYou eat under her gaze, which seems to reach past your faces\nand into your minds, and further still.# After a while she stops\nwatching the others and settles on you alone, chin resting\non one closed hand.# It is, unmistakably, the look of someone\nin love, and you are helplessly, completely enchanted by it.##\n\nWhen everyone has finished eating, Saberinne begins to speak.",
           "childid": 15
         }
       ]
@@ -191,85 +196,75 @@
         {
           "actor": "Saberinne",
           "line": "Kriss, I perceived your presence from the very day you arrived\non Noi-Hert, born from the deepest fiber of our own universe.#\nI knew of your coming.# It was prophesied.# And even if it hadn't\nbeen, all of this would have happened just the same.",
-          "comment": "She holds your eyes as she says it.",
-          "replies": [
-            {
-              "line": "How could you possibly know that?",
-              "childid": 16
-            },
-            {
-              "line": "Prophesied by whom?",
-              "childid": 16
-            }
-          ]
+          "childid": 16
         }
       ]
     },
     {
       "id": 16,
       "type": "Dialogue",
-      "recap": "revelation - parallel universes, not time travel; two factors, his mind the greater one; additional dimensions",
+      "recap": "revelation - parallel universes, not time travel; two factors, his mind the greater one; what her own mind is (nobody else could have felt him arrive, or could run this city); the lightning made his mind put the two universes in contact; additional dimensions",
       "dialogues": [
         {
           "actor": "Saberinne",
-          "line": "You come from a universe parallel to this one.# You did not\ntravel through your own space, nor your own time.# Two things\nmade the crossing possible: the lightning that struck near you,\nin a storm of unusual proportions that altered the energy\naround your home and your own mind.# And, far more important,\nyour mind itself.",
-          "comment": "She pauses, as if to let that settle."
+          "line": "You come from a universe parallel to this one.# You did not\ntravel through your own space, nor your own time.# Two things\nmade the crossing possible: the lightning that struck near you,\nin a storm of unusual proportions that altered the energy\naround your home and your own mind.# And, far more important,\nyour mind itself.# As I can see even now, it lies at least as far\noutside the ordinary as mine does.",
+          "comment": "At that, she pauses."
         },
         {
           "actor": "Saberinne",
-          "line": "As you can all see, even now, it lies as far outside the ordinary\nas mine does.# This universe, as you were already told\nat Seer's Rock, holds additional dimensions.# They allow minds\nto exchange more than words, and, in the rarest of them,\nto bend the ordinary laws of matter.",
+          "line": "As Ef has already been able to perceive, my mind has an enormous\ntelepathic and empathic potential.# Nobody but me could have felt\nKriss arrive from so far away.# And nobody but me, on this planet,\ncould govern a city as happy and flourishing as this one, in a\nworld in full decay.",
+          "break": true
+        },
+        {
+          "actor": "Saberinne",
+          "line": "To come back to what I was saying: in the instant the lightning\nbrushed you, your mind, without knowing it, put our two universes\nin contact.# That is because this universe, as you were already\ntold at Seer's Rock, holds additional dimensions.# They allow minds\nto exchange more than words, and, in the rarest of them,\nto bend the ordinary laws of matter.",
           "comment": "She fixes her eyes on you."
         },
         {
           "actor": "Saberinne",
           "line": "Yours is one of those minds.",
-          "replies": [
-            {
-              "line": "What does that even mean, bend matter?",
-              "childid": 17
-            },
-            {
-              "line": "That's not possible.",
-              "childid": 17
-            }
-          ]
+          "childid": 17
         }
       ]
     },
     {
       "id": 17,
       "type": "Dialogue",
-      "recap": "revelation - Ef's shielded aside overheard, the word telekinesis, the escalation (Oxengutter night, Ayonn's Projector, the submarine door), the mountain line",
+      "recap": "revelation - Ef's shielded aside overheard, the word telekinesis, the escalation (Oxengutter night, Ayonn's Projector, why the call came in half-sleep, the submarine door), his capacity is what brought them all into the city this night, the mountain line",
       "dialogues": [
         {
           "actor": "Efeliah",
           "istelepathy": true,
-          "precomment": "Efeliah makes a small, involuntary sound.",
-          "line": "So that's what the structures are.# The ones I always felt\nin you, but could never name."
+          "precomment": "Efeliah's voice is in your mind, and you can feel her trying to\nshield the thought from everyone else:",
+          "line": "So that's what those structures are!# The ones I told you about!"
         },
         {
           "actor": "Saberinne",
-          "line": "Exactly.# You would call it, a little imprecisely, telekinesis.#\nThose circuits were never used, in the whole course of your life,\nbecause they were simply useless in your own universe.# When you\narrived on this planet, though, the energy of your mind began\npressing against them on its own."
+          "precomment": "Saberinne confirms it aloud.",
+          "line": "Exactly.# You would call it, a little imprecisely, telekinesis.#\nThose circuits were never used, in the whole course of your life,\nbecause they were simply useless in your own universe.# When you\narrived on this planet, though, the energy of your mind began\npressing against them on its own.",
+          "break": true
         },
         {
           "actor": "Saberinne",
-          "line": "The night you saved Smiurl from the Sgozza-Buoi, the nearness\nof Efeliah's mind pushed a massive dose of raw feeling into you,\nand it threw your whole mental balance into disarray for a while.#\nIt was like flooring a cold engine: your mind overheated,\nand very nearly damaged itself."
+          "line": "The night you saved Smiurl from the Oxengutter, the nearness\nof Efeliah's mind pushed a massive dose of raw feeling into you,\nand it threw your whole mental balance into disarray for a while..."
         },
         {
           "actor": "Saberinne",
-          "line": "But that night mattered enormously.# From that evening on,\naccess to those structures was unlocked.# It is what let you reach\nme through Ayonn's Projector, among other things.# And you gave\noff another discharge entirely when you tore that door apart,\nin the mutants' colony under the sea."
+          "precomment": "You, like all the others, do not seem to follow exactly what she\nis saying.# She notices, naturally, and says:",
+          "line": "It was like flooring a cold engine: your mind overheated,\nand very nearly damaged itself."
         },
         {
           "actor": "Saberinne",
-          "line": "Since then, hour by hour, day by day, your potential has grown\nenormously.# Would you believe me if I told you that you could\nmove a mountain now, if you only wanted to?",
-          "comment": "She watches your face, and answers her own question\nbefore you fully can.",
+          "line": "But that night mattered enormously.# From that evening on,\naccess to those structures was unlocked.# It is what let you reach\nme through Ayonn's Projector, among other things.# As a rule\nyou perceived my call only when the grip of your consciousness\nloosened, or when you hung between sleep and waking.# And you gave\noff another discharge entirely when you tore that door apart,\nin the mutants' colony under the sea.",
+          "break": true
+        },
+        {
+          "actor": "Saberinne",
+          "line": "Since then, hour by hour, day by day, your potential has grown\nenormously.# And it was this capacity of yours that brought you\nall here last night, helped by the nearness of our two minds, and\nby how close our meeting was.#\nWould you believe me if I told you that you could move a mountain\nnow, if you only wanted to?",
+          "comment": "She watches your face.",
           "replies": [
             {
               "line": "No. I don't believe that.",
-              "nextline": "stops"
-            },
-            {
-              "line": "Try me.",
               "nextline": "stops"
             }
           ]
@@ -295,20 +290,21 @@
         },
         {
           "actor": "Saberinne",
-          "line": "My city, a thousand years old, is under siege.# It risks\nannihilation.# Everything you glimpsed from the hills risks\nbeing wiped away for good."
+          "line": "My city, millennia old, is under siege.# It risks\nannihilation.# Everything you glimpsed from the hills risks\nbeing wiped away for good."
         },
         {
           "actor": "Saberinne",
-          "line": "It has no army.# That is part of its constitution.# Our isolation\non this distant southern continent, and our walls, have always\nbeen enough against the sporadic hordes that dared push this far."
+          "line": "It has no army.# That is part of its constitution.# Our isolation\non this distant southern continent, and our walls, have always\nbeen enough against the sporadic hordes that dared push this far.",
+          "break": true
         },
         {
           "actor": "Saberinne",
-          "line": "It is no longer enough.# Dozens of Hordes have struck an alliance\nto seize the city and its wealth, the only wealth of any kind,\neconomic or technological, left intact anywhere on this planet."
+          "line": "It is no longer enough.# Dozens of Hordes have struck an alliance\nto seize the city and its wealth, the only wealth of any kind,\neconomic or technological, left intact anywhere on this planet\nfor tens of centuries."
         },
         {
           "actor": "Saberinne",
           "line": "Defending this city is my life.# It carries my own name,\nand for as long as it has lived, I have lived.# If it were\ndestroyed, it would mean the destruction of my own soul as well.",
-          "comment": "They stop, reflecting on those words.",
+          "comment": "You all stop, reflecting on those words.",
           "childid": 19
         }
       ]
@@ -326,23 +322,14 @@
         {
           "actor": "Saberinne",
           "line": "Does it seem strange to you, that I have kept my life and my\nbeauty after all this time?# The body is only the product\nof the mind.# A perfect knowledge and use of it spares the body\nfrom carrying the marks of decay.# And my soul draws its energy\nfrom every one of Saberinne's people, and, in small part,\nfrom the forces buried in the heart of this planet.",
-          "replies": [
-            {
-              "line": "How is that possible?",
-              "childid": 20
-            },
-            {
-              "line": "Say nothing, and let her go on.",
-              "childid": 20
-            }
-          ]
+          "childid": 20
         }
       ]
     },
     {
       "id": 20,
       "type": "Dialogue",
-      "recap": "she knew the Master; Kriss raises Elder Long's legend of the golden goddess; Saberinne is genuinely surprised - the one thing she does not know; she asks to speak privately",
+      "recap": "Saberinne anticipates EF's thought: she knew the Master, taught him, Ef's community comes of it; Kriss raises the legend Elder Long told (his question is a spoken line, the others ask which legend); Saberinne knew nothing of it and does not explain it; KRISS finds that surprising; she asks to speak privately",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -350,36 +337,34 @@
         },
         {
           "actor": "Saberinne",
-          "precomment": "She answers your own thoughts before you can voice them.",
-          "line": "I knew the Master.",
-          "comment": "A pause, for all of you to absorb it.",
-          "replies": [
-            {
-              "line": "Wait. The legend Elder Long told us.",
-              "nextline": "legend"
-            },
-            {
-              "line": "Ask her about Long's dream of the goddess.",
-              "nextline": "legend"
-            }
-          ]
+          "precomment": "Saberinne answers Ef's own thoughts before she can voice them.",
+          "line": "I knew the Master.# I passed on to him what knowledge the few\nyears we had together allowed.# Your community is the product\nof that meeting of ours.",
+          "break": true
         },
         {
-          "linename": "legend",
           "actor": "Kriss",
-          "line": "The Master dreamed of a golden goddess, who told him\nto expect our coming to the Rock.# Elder Long told us the story\nhimself."
+          "line": "Wait a moment, do you remember the legend?"
+        },
+        {
+          "actor": "Kriss",
+          "precomment": "\"Which legend?\" the others ask.",
+          "line": "The one Elder Long told us, of the Master who saw a blonde goddess\nappear to him in a dream, foretelling our arrival at the Rock."
         },
         {
           "actor": "Saberinne",
           "precomment": "She tilts her head, genuinely surprised.",
-          "line": "That's funny.# I knew nothing about that.# I passed on to him\nwhat knowledge the few years we had together allowed.# Your\ncommunity is the product of that meeting of ours.# But a dream\nforetelling your arrival?# That is something he built entirely\non his own.# Remarkable, given the circumstances, I grant you.",
-          "comment": "A silence, everyone turning that over."
+          "line": "That's funny.# I knew nothing about that!"
+        },
+        {
+          "actor": "Kriss",
+          "line": "That seems really surprising to me, given the circumstances...",
+          "comment": "You all stand a few moments in silence, turning that over."
         },
         {
           "actor": "Saberinne",
           "precomment": "She seems to hesitate, then sighs.",
           "line": "Kriss, I would like to speak with you privately.",
-          "comment": "She says it without apology, because she does not need one.##\n\n$c<<I would not refuse for anything in the world.>>$C",
+          "comment": "\n\n$c<<I would not refuse for anything in the world.>>$C",
           "childid": 21
         }
       ]
@@ -387,20 +372,18 @@
     {
       "id": 21,
       "type": "Dialogue",
-      "recap": "the hedge maze - wordless soulmate communion",
+      "recap": "the others simply move away (no line from Corolla), Ef withdraws her mind; the hedge maze - wordless soulmate communion, the hands, the burning lips, the winged creature singing their ecstasy: what makes 'nothing but exchange thoughts' in node 22 a lie",
       "dialogues": [
         {
-          "actor": "Corolla",
-          "precomment": "The others exchange glances.# Corolla opens her mouth, then\ncloses it again; something in Saberinne's expression is not\nquite an instruction, but carries the weight of one.",
-          "line": "We'll be by the fountain.",
-          "comment": "Flat.# Efeliah respectfully withdraws even her mental presence,\nwhich, in any case, would be useless here."
-        },
-        {
           "actor": "Saberinne",
-          "precomment": "She leads you through the gardens to a hedge maze, along passages\nof perfect green, until they open onto a small clearing\nat the center: a stone bench, a fountain playing quietly,\nflowers growing close to the water.##\n\nYou sit.# Your mind and your heart feel ready to crack open,\nso many thoughts and feelings crowd into you at once that no\nsingle word can form.##\n\nShe raises one finger to her lips, smiling.",
+          "precomment": "The others move away.# Efeliah respectfully withdraws even her\nmental presence, which, in any case, would be useless here.##\n\nSaberinne leads you through the gardens to a hedge maze, along\npassages of perfect green, until they open onto a small clearing\nat the center: a few benches, a fountain playing quietly,\nflowers growing close to the water.##\n\nYou sit.# Your mind and your heart feel ready to crack open,\nso many thoughts and feelings crowd into you at once that no\nsingle word can form.##\n\nSaberinne puts a finger to your lips, smiling.",
           "line": "Don't say anything.",
           "istelepathy": true,
-          "comment": "She whispers it softly, into your mind.##\n\nAnd so you don't.##\n\nYou sit facing each other, and your eyes find hers, and what\nhappens then is not conversation, in any form you have a name for.#\nYou are looking directly into each other's minds, past every\nsurface, and what is there is exact.# Perfectly complementary.#\nTwo things built to find each other.##\n\nNo words.# No images.# The language is emotion itself.# Every\nneuron you have vibrates in time with every thought she has.#\nYou can feel her breathing on your face, counting the molecules\nof air between you in a time that stretches like honey.# Her hands\nfind yours, meeting in the middle.##\n\nThe fountain stops playing with the water.# A single bird, alone\nin the sky above the hedge, sings.",
+          "comment": "She whispers it softly, into your mind.##\n\nAnd so you don't.",
+          "break": true
+        },
+        {
+          "precomment": "You sit facing each other, and your eyes find hers, and what\nhappens then is not conversation, in any form you have a name for.#\nYou are looking directly into each other's minds, past every\nsurface, and what is there is exact.# Perfectly complementary.#\nTwo things built to find each other.##\n\nNo words.# No images.# The language is emotion itself.# Every\nneuron you have vibrates in time with every thought she has.#\nYou can feel her breathing on your face, counting the molecules\nof air between you in a time that stretches like honey.# Her hands\nfind yours, meeting in the middle.##\n\nYour lips burn as if fire were being poured over them, and in that\nincredible communion you can feel that hers, too, are twisting\nin the same sudden, irrational spasm of the heart.##\n\nThe fountain stops playing with the water, and a sudden breeze\nstirs your hair and hers, while a winged creature, alone in the sky,\nsings your ecstasy.",
           "childid": 22
         }
       ]
@@ -408,21 +391,22 @@
     {
       "id": 22,
       "type": "Dialogue",
-      "recap": "return to the others - Corolla's explosion, Ef's anxiety, kindred souls explained, Ef's shielded thought overheard",
+      "recap": "return to the others, Saberinne leads them to their quarters and withdraws (the scene is indoors from here: Theo's window, Corolla's bed) - Corolla's explosion, Ef's anxiety, kindred souls explained; Kriss (not Ef) claims they only exchanged thoughts, Corolla doubts, Ef's shielded 'He's lying' to Corolla is overheard",
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "You walk back to the others, arm in arm, well into the afternoon.##\n\nSaberinne takes her leave with the same composure she carries\nin everything, though she holds your gaze a half-second longer\nthan anyone else's - a farewell only you can read.##\n\nThe moment she is gone, Corolla says, loudly, without the smallest\nconcern about being overheard:",
+          "precomment": "You walk back to the others, arm in arm, well into the afternoon.##\n\nSaberinne leads you all to your quarters, rooms fit for kings, and\nthere she withdraws, her eyes lingering on yours, imperceptibly to\nthe others: a farewell only the two of you can understand.##\n\nThe moment she is gone, Corolla explodes, without the smallest\nconcern about being overheard:",
           "line": "Will you tell us what the hell she was saying to you\nfor all that time?!"
         },
         {
           "actor": "Kriss",
-          "line": "Nothing.# We didn't exchange a single word."
+          "line": "Would you believe me if I told you we didn't exchange\na single word?",
+          "break": true
         },
         {
           "actor": "Efeliah",
-          "precomment": "An uncomfortable silence.# Then Efeliah steps closer, her face\ncarrying something between concern and wonder.",
-          "line": "Kriss... something has changed in you.# Profoundly.#\nI almost don't recognize you..."
+          "line": "Wait... What has happened, Kriss?# I sense a great change\nin you...# I almost don't recognize you...",
+          "comment": "Ef is anxious."
         },
         {
           "actor": "Smiurl",
@@ -432,11 +416,12 @@
         {
           "actor": "Theo",
           "line": "I believe so.",
-          "comment": "He says it without turning from the window where he has been\nwatching the garden.# The others look at him, not understanding."
+          "comment": "He is at the window, looking at the gardens.# The others turn\nto look at him, not understanding.",
+          "break": true
         },
         {
           "actor": "Kriss",
-          "line": "Do you know the concept of kindred souls?",
+          "line": "Do you know the concept of soulmates?",
           "comment": "Efeliah explains it to the others, and after a moment\nyou go on."
         },
         {
@@ -445,42 +430,37 @@
         },
         {
           "actor": "Efeliah",
-          "line": "In the garden, you were exchanging thoughts.# Looking into\neach other's minds."
+          "line": "In fact, it could be possible...",
+          "break": true
         },
         {
           "actor": "Kriss",
-          "line": "Yes."
+          "line": "In the garden we did nothing but exchange our thoughts,\nlooking into each other's minds."
         },
         {
           "actor": "Corolla",
-          "line": "Are you certain of that?",
-          "comment": "Sharp."
+          "line": "Are you sure of that?",
+          "comment": "Suspicious."
         },
         {
           "actor": "Kriss",
-          "line": "Yes."
+          "line": "Yes..."
         },
         {
           "actor": "Efeliah",
           "istelepathy": true,
           "line": "He's lying.",
-          "comment": "She thinks it at Corolla, shielding it out of habit, then looks\nup and finds you already watching her.",
-          "replies": [
-            {
-              "line": "\"I heard you.\"",
-              "nextline": "howdid"
-            },
-            {
-              "line": "Hold her gaze, and let her work it out.",
-              "nextline": "howdid"
-            }
-          ]
+          "comment": "The thought is for Corolla's mind alone, shielded by instinct."
         },
         {
-          "linename": "howdid",
+          "actor": "Kriss",
+          "line": "I heard you!",
+          "break": true
+        },
+        {
           "actor": "Efeliah",
           "line": "How is that even possible?# So far, only Saberinne has ever\nbeen able to see through my shields!",
-          "comment": "She stares at you, stunned.",
+          "precomment": "Ef turns sharply, wide-eyed.",
           "childid": 23
         }
       ]
@@ -493,7 +473,7 @@
         {
           "actor": "Kriss",
           "line": "We are one thing, now.# Two faces of the same coin.# My life\nis hers, her city is mine, and our hearts, our breath, have become\none and the same...",
-          "comment": "Corolla drops onto the edge of the nearest bed and stares\nat the ceiling."
+          "comment": "Corolla lets herself fall onto the bed."
         },
         {
           "actor": "Corolla",
@@ -501,11 +481,7 @@
           "comment": "She murmurs it, half to herself, staring into empty space.",
           "replies": [
             {
-              "line": "\"Nothing bad. I promise you that.\"",
-              "nextline": "bound"
-            },
-            {
-              "line": "Put a hand on her shoulder, and say nothing.",
+              "line": "Put a hand on her shoulder.",
               "nextline": "bound"
             }
           ]
@@ -514,7 +490,7 @@
           "linename": "bound",
           "actor": "Kriss",
           "precomment": "You put a hand on her shoulder.",
-          "line": "You are still my best friends.# The finest companions anyone\nhas ever had.# But my life, from now on, is bound to Saberinne's.#\nIn every place.# In every time.",
+          "line": "Nothing bad has happened to me, Corolla, I promise you.#\nYou are still my best friends, companions for life...#\nBut my life, from now on, is bound to Saberinne's.#\nIn every place.# In every time.",
           "childid": 24
         }
       ]
@@ -522,8 +498,8 @@
     {
       "id": 24,
       "type": "Story",
-      "recap": "night falls - quarters - retire to rooms - chapter end",
-      "text": "$CWith that, you each retire to your rooms.##\n\nSaberinne has arranged everything: quiet quarters, warm water,\nclean clothes, a silence that is not the silence of a besieged\ncity but of one that has decided, somewhere deep down, that it\nmeans to survive the morning.##\n\nYou wash, change, and stand a long while at the window, looking\nout over the gardens in the day's last light, over the walls,\nover the campfires of an army that has no idea what is waiting\nfor it.##\n\n$c<<Tomorrow.>>$C##\n\nSleep takes you before you finish the thought.",
+      "recap": "chapter end, as source ch. XXIII ends: each retires to their own room, late afternoon; no bath, no night, no 'tomorrow' - c23 opens on dinner the same evening and announces the plan there",
+      "text": "$CWith that, you each retire to your own rooms.##",
       "islast": true
     }
   ]

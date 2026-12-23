@@ -101,6 +101,30 @@ public class SurgeDeserializationTests
         Assert.IsFalse(unbuffered.Challenge.BufferInput, "An absent \"bufferinput\" must stay false.");
     }
 
+    /// <summary>
+    /// "prompt", "barlabel" and "color" rename and recolour one Surge (c23's mind-merge, which is
+    /// not rage). Every other Surge leaves them out, and absent they must stay null so that
+    /// SurgeNode falls back to "Let it out!", "RAGE" and red.
+    /// </summary>
+    [TestMethod]
+    public void PromptBarLabelAndColorDeserializeFromJson_AndStayNullWhenAbsent()
+    {
+        const string withOverrides = """{"id": 1, "type": "surge", "text": "test", "childid": 2, "challenge": {"prompt": "Let go!", "barlabel": "ONE", "color": "DarkCyan"}}""";
+        const string withoutOverrides = """{"id": 1, "type": "surge", "text": "test", "childid": 2, "challenge": {"sequencelength": 4}}""";
+
+        SurgeNode renamed = JsonSerializer.Deserialize<NodeBase>(withOverrides, JsonHelper.Options) as SurgeNode;
+        SurgeNode plain = JsonSerializer.Deserialize<NodeBase>(withoutOverrides, JsonHelper.Options) as SurgeNode;
+
+        Assert.IsNotNull(renamed?.Challenge);
+        Assert.IsNotNull(plain?.Challenge);
+        Assert.AreEqual("Let go!", renamed.Challenge.Prompt);
+        Assert.AreEqual("ONE", renamed.Challenge.BarLabel);
+        Assert.AreEqual("DarkCyan", renamed.Challenge.Color);
+        Assert.IsNull(plain.Challenge.Prompt, "An absent \"prompt\" must stay null.");
+        Assert.IsNull(plain.Challenge.BarLabel, "An absent \"barlabel\" must stay null.");
+        Assert.IsNull(plain.Challenge.Color, "An absent \"color\" must stay null.");
+    }
+
     [TestMethod]
     public void SurgeJson_WithoutAChallengeObject_DeserializesWithNullChallenge()
     {

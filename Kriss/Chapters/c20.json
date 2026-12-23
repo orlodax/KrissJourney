@@ -6,14 +6,14 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header + the ordeal begins: five more days south, food and water gone, motors weakening",
-      "text": "-------------------------------\n|          CHAPTER 20          |\n-------------------------------\n\n\n$CThe minisub runs south for five more days.##\n\nYou keep to a few meters below the surface, since the motors, whatever\nthey were built for, were never meant to push a hull through open air.#\nThey groan and falter the moment the hatch breaks water, and running\nsubmerged is the only way to make any real distance at all.##\n\nBy the second day the last of your food is gone.# Theo takes to diving\nwith a fishing spear scavenged from the wreck, guided by Efeliah, who\ncan feel the shape of every living thing moving through the dark water\naround you and calls it out to him before he goes under.# The catch,\nwhen there is one, is thin and strange and eaten raw.# More often there\nis no catch at all.##\n\nThe water lasts a little longer than the food, rationed out in careful\nsips, but not much longer.# Then it, too, is gone.##\n\nHour by hour the motors seem to hold less charge than they did at the\nstart, and the minisub's pace bleeds away with them.# You wonder, in\nthe quiet, whether you survived everything behind you only to starve\nto death in an ocean with no name, thousands of kilometers from\nwherever it is you are actually going.##\n\nYou lie in the cramped metal berths built into the hull, saving your\nstrength, saying little, because there is little worth saying.",
+      "text": "-------------------------------\n|          CHAPTER 20          |\n-------------------------------\n\n\n$CThe minisub runs south for five more days.##\n\nYou keep to a few meters below the surface, since the motors, whatever\nthey were built for, were never meant to push a hull through open air.#\nThey groan and falter the moment the hatch breaks water, and running\nsubmerged is the only way to make any real distance at all.##\n\nBy the second day the last of your food is gone.# You stop at set\nhours of the day, and Theo dives with a harpoon found on board, guided\nby Efeliah, who can feel the shape of every living thing moving through\nthe dark water around you and calls it out to him before he goes\nunder.# The catch, when there is one, is thin and strange.# More often\nthere is no catch at all.##\n\nThe water lasts a little longer than the food, rationed out in careful\nsips, but not much longer.# Then it, too, is gone.##\n\nHour by hour the motors seem to hold less charge than they did at the\nstart, and the minisub's pace bleeds away with them.# You wonder, in\nthe quiet, whether you survived everything behind you only to starve\nto death in an ocean with no name, thousands of kilometers from\nwherever it is you are actually going.##\n\nYou lie in the cramped metal berths built into the hull, saving your\nstrength, saying little, because there is little worth saying.",
       "childid": 2
     },
     {
       "id": 2,
       "type": "Action",
       "recap": "your turn at the helm - required verb holds course; optional flavor object gated on lostDayAtSea",
-      "text": "It's your turn at the controls again.##\n\nEfeliah's shift before yours left her folded into the pilot's seat,\nutterly absorbed in the flat, uniform blue beyond the polymer nose of\nthe minisub, as if the water itself might answer a question she hasn't\nasked aloud.# Now it's you holding the wheel steady, the compass\nneedle your only proof that you're going anywhere on purpose at all.##\n\nMore than once you're sure you hear voices, low and urgent, somewhere\nbehind you in the hull.# Every time, it turns out to be stomachs,\nyours included, complaining loudly about a meal that never comes.##\n\nNight has stopped meaning anything different from day.# Sleep, when it\ncomes, does not rest you.",
+      "text": "It's your turn at the controls again.##\n\nEfeliah had the shift before yours.# You found her utterly absorbed\nin the flat, uniform blue beyond the polymer nose of the minisub, and\nshe gave up the seat without a word.# Now it's you holding the two\njoysticks steady, the compass needle your only proof that you're going anywhere\non purpose at all.##\n\nMore than once you're sure you hear voices, low and urgent, somewhere\nbehind you in the hull.# Every time, it turns out to be stomachs,\nyours included, complaining loudly about a meal that never comes.##\n\nNight has stopped meaning anything different from day.# Sleep, when it\ncomes, does not rest you.",
       "actions": [
         {
           "verbs": [
@@ -28,12 +28,16 @@
               "objs": [
                 "compass",
                 "course",
+                "joysticks",
+                "joystick",
+                "stick",
+                "joypad",
                 "wheel",
                 "controls",
                 "needle",
                 "heading"
               ],
-              "answer": "You keep your hand steady on the wheel and your eyes on the needle,\nthe only thing in this whole dark ocean that seems to know where\nit's going.# Somewhere behind you, someone's stomach growls, long\nand mournful, and for a moment you could swear it was a voice\ncalling your name.",
+              "answer": "You keep your hands steady on the joysticks and your eyes on the\nneedle, the only thing in this whole dark ocean that seems to know\nwhere it's going.# Somewhere behind you, someone's stomach growls, long\nand mournful, and for a moment you could swear it was a voice\ncalling your name.",
               "childid": 3
             }
           ]
@@ -52,7 +56,7 @@
               ],
               "condition": {
                 "item": "lostDayAtSea",
-                "refusal": "You try to count the days and lose the thread almost immediately.#\nSix, you think.# Maybe seven.# It stopped mattering a while ago."
+                "refusal": "I try to count the days and lose the thread almost at once.#\nSix, I think.# Maybe seven.# It stopped mattering a while ago."
               },
               "answer": "You try to count the days backward and the number keeps coming out\nwrong.# You keep forgetting the one you spent chasing the wrong\nbearing, the one that cost you clean water before this ordeal had\neven properly started.# Call it six days at sea.# Really it's seven,\nif you're honest about it."
             }
@@ -63,8 +67,8 @@
     {
       "id": 3,
       "type": "Story",
-      "recap": "the call changes: sixth day, half-conscious, hears it far stronger, urging and afraid - no invented quote, source stays indirect - then Land!",
-      "text": "$CIt happens on the sixth day, in one of those long stretches where\nyou can no longer tell if you're asleep or only failing to be awake.##\n\nYou hear it again.# The voice you had half convinced yourself you\nonly imagined, long before any of this, before Ayonn, before the\ndesert, before any of it.# It is louder now than it has ever been,\nand it will not stop calling your name, insistent in a way that feels\nlike it can no longer afford not to be, urging you, somehow, not to\ngive up.##\n\nAnd for the first time, underneath the urgency, you feel something\nelse in it.# Something you would not have expected from a presence\nthat has never once sounded anything less than certain of itself.##\n\nFear.##\n\nYou don't know whose voice it is, or what it wants, or why it has\nbeen finding you since the day a thunderstorm dropped you onto this\nplanet with no shoes on.# But you understand, with a clarity that\nstartles you, that you are not permitted to stop now.# You have to\nkeep going until you learn the answer.##\n\nThat clarity is worth something.# It's just enough to drag you back\nto the surface of yourself in time to hear Smiurl, shouting with\nwhatever strength he has left:##\n\n$Y\"Land!\"$C",
+      "recap": "the call changes: after the sixth day, half-conscious, hears it far stronger, as if very little were left, urging and with a vein of fear - no invented quote, source stays indirect - then Land!",
+      "text": "$CIt happens after the sixth day, in one of those long stretches\nwhere you can no longer tell if you're asleep or only failing to be awake.##\n\nYou hear it again.# The voice you had half convinced yourself you\nonly imagined, long before any of this, before Ayonn, before the\ndesert, before any of it.# It is louder now than it has ever been,\nand it will not stop calling you, insistent, as if there were very\nlittle left to go now.# It seems to want to encourage you not to\ngive up.##\n\nBut underneath it you feel something else.# A vein of fear.# Of\napprehension.##\n\nYou don't know whose voice it is, or what it wants, or why it has\nbeen calling you ever since you arrived on this planet.# But you\nunderstand, with a clarity that startles you, that you are not\npermitted to stop now.# You have to keep going until you learn the\nanswer.##\n\nThat clarity is worth something.# It's just enough to drag you back\nto the surface of yourself in time to hear Smiurl, shouting with\nwhatever strength he has left:##\n\n$Y\"Land!\"$C",
       "childid": 4
     },
     {
@@ -77,7 +81,7 @@
     {
       "id": 5,
       "type": "Dialogue",
-      "recap": "waking on the beach to Theo and Corolla - water found, game mentioned but not yet explained (rifle payoff moves to node 6)",
+      "recap": "waking on the beach to Theo and Corolla - water, game, the rifle that is not just a decoration; the Ayonn gala comes back and the cramp with it",
       "dialogues": [
         {
           "actor": "Theo",
@@ -86,8 +90,16 @@
         },
         {
           "actor": "Corolla",
-          "line": "There's a lovely little stream a few hundred meters that way.# I\neven managed to wash.# And we've got a bit of game, too...",
-          "comment": "She trails off, one hand resting on the laser rifle at her hip.",
+          "line": "There's a lovely little stream a few hundred meters that way...# I\neven managed to wash."
+        },
+        {
+          "actor": "Corolla",
+          "line": "And we've got a bit of game, too...# This laser rifle isn't just a\ndecoration...",
+          "comment": "She nods at the showy weapon hanging at her side."
+        },
+        {
+          "actor": "Kriss",
+          "precomment": "All at once the gala evening in Ayonn comes back to you, the night\nyou were all given your prizes, and a terrible cramp takes you in\nthe stomach, with a remarkable noise to go with it.",
           "childid": 6
         }
       ]
@@ -95,40 +107,30 @@
     {
       "id": 6,
       "type": "Action",
-      "recap": "the rifle payoff for c15's award (corollaArmed) - gated optional object; a fallback verb always advances so nobody gets stuck",
-      "text": "You sit up too fast and your head spins.# Whatever they've found,\nyou want it, immediately and without conditions.",
+      "recap": "water first [required verb: drink] - the meat line follows at node 61",
+      "text": "Theo has water with him.# Your throat is burning.",
       "actions": [
         {
           "verbs": [
-            "ask",
-            "examine",
-            "look"
-          ],
-          "objects": [
-            {
-              "objs": [
-                "rifle",
-                "gun",
-                "weapon",
-                "corolla"
-              ],
-              "condition": {
-                "item": "corollaArmed",
-                "refusal": "Whatever brought down dinner, Corolla isn't explaining it right\nnow, and you're too hungry to insist."
-              },
-              "answer": "\"This laser rifle isn't just an honorific,\" she finishes, patting\nit once.##\n\nThe memory arrives before you can stop it: the stage in Ayonn, the\ncrowd, the moment they pressed that very rifle into her hands.# It\nfeels like it happened to somebody else, in another life, and your\nstomach seizes so hard and so loudly that everyone within ten feet\nof you hears it.##\n\n\"Give it to me raw, whatever it is, or I swear I'll die right here,\"\nyou say, after drinking for what feels like a full minute straight."
-            }
-          ]
-        },
-        {
-          "verbs": [
-            "eat",
             "drink",
-            "wake",
-            "rise",
-            "continue"
+            "gulp",
+            "swallow",
+            "sip"
           ],
-          "answer": "You drink long and hard, then tear into whatever they've managed\nto cook, not particular anymore about how well done it is.",
+          "answer": "You drink for a long time.",
+          "childid": 61
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "type": "Dialogue",
+      "recap": "Kriss asks for the meat raw; everyone drinks again and Corolla lights the fire with the rifle at its lowest setting",
+      "dialogues": [
+        {
+          "actor": "Kriss",
+          "line": "Give me that meat, even raw, or I'll die!",
+          "comment": "You wake the others and all of you drink again, then set about\nlighting a fire.# Corolla turns the rifle down to its lowest setting\nand sets a dry trunk alight.",
           "childid": 7
         }
       ]
@@ -137,47 +139,17 @@
       "id": 7,
       "type": "Story",
       "recap": "daytime exploration of the tropical beach, hills behind, sunset",
-      "text": "$CAfter you've eaten, you go exploring, and the place turns out to be\nsomewhere worth exploring.# Every angle of it looks like a postcard\nfrom a tropical beach back on Earth, the kind that used to make you\nroll your eyes in a travel agency window.# The air is warm and\ngentle, carried on a light sea breeze, and the water stretches blue\nto the horizon, arriving mild and unhurried at the sand, probably\nkept that way by a reef somewhere just offshore.##\n\nBehind you, low hills rise thick with vegetation, and every so\noften a call comes out of it that is unmistakably an animal and\nunmistakably not from anywhere you know, unsettling in a way you\ncan't quite name.##\n\nYou walk one direction and then the other until the sun starts to\nsink, setting the sea on fire with a thousand small orange\nreflections.# You lie down by the fire Efeliah has going, grateful,\nfor once, simply to be alive, and wait for Theo, Smiurl and Corolla\nto come back with dinner.",
-      "childid": 8
-    },
-    {
-      "id": 8,
-      "type": "Choice",
-      "recap": "flavor choice while waiting for dinner - both converge, at minimum different text",
-      "text": "There isn't much to do but wait, and watch the fire find its\nrhythm.",
-      "choices": [
-        {
-          "desc": "Watch the flames and let your mind empty out.",
-          "childid": 81
-        },
-        {
-          "desc": "Try to place the animal calls coming from the hills.",
-          "childid": 82
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "type": "Story",
-      "recap": "flavor branch A",
-      "text": "You watch the flames for a long time, until your thoughts stop\nbeing about anything in particular.",
-      "childid": 9
-    },
-    {
-      "id": 82,
-      "type": "Story",
-      "recap": "flavor branch B",
-      "text": "You spend a while trying to guess which of the sounds from the\nhills belongs to which invisible animal, and get nowhere, which is\nsomehow satisfying anyway.",
+      "text": "$CAfter you've eaten, you all go exploring.# It is a wonderful place:\nevery view of it reminds you of the postcards of tropical beaches\nback on Earth.# The air is warm and gentle, carried on a light sea\nbreeze, and the water stretches blue to the horizon, arriving mild\nand unhurried at the sand, probably kept that way by a reef somewhere\njust offshore.##\n\nBehind you, low hills rise thick with vegetation, and every so\noften a call comes out of it that is unmistakably an animal and\nunmistakably not from anywhere you know, unsettling in a way you\ncan't quite name.##\n\nYou walk one direction and then the other until the sun starts to\nsink, setting the sea on fire with a thousand small orange\nreflections.# You lie down by the fire Efeliah has going, grateful,\nfor once, simply to be alive, and wait for Theo, Smiurl and Corolla\nto come back with dinner.",
       "childid": 9
     },
     {
       "id": 9,
       "type": "Dialogue",
-      "recap": "campfire scene: Ef's telepathic check-in, Corolla's test [DECISION: reply on Kriss's stance], the tease, Kriss goes to sleep",
+      "recap": "campfire scene: Ef's telepathic check-in, Corolla's test and Kriss's one answer (single reply, as in the source), the tease, Kriss goes to sleep",
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "Night falls before you've finished making the fire disappear into\ndinner.# For the first time in what feels like weeks, nothing is\nchasing you, nothing is bleeding, nothing is about to explode, and\nyou let yourself feel something close to peace.# The firelight does\nsomething generous to Corolla's face, and to Efeliah's, and sparks\nlift into the dark, carried on the warm air, or maybe on one of\nSmiurl's increasingly impossible stories.##\n\nYou would give almost anything to stay exactly like this forever.#\nYou don't quite manage to relax anyway.# Something keeps nagging at\nthe edge of you, as if every stone underfoot and every stick in the\nfire were humming very quietly with the same restless energy.##\n\nEfeliah notices, even mid-laugh at one of Smiurl's jokes.",
+          "precomment": "It is dark by now, and around the fire in the middle of the beach\nyou have all started making dinner disappear.# At last, you think,\nyou can relax and enjoy a few moments of quiet.# You have had no\npeace for days, not since you left Ayonn.# The shifting firelight,\nand their own moment of happiness, make Corolla's face and Efeliah's\nmore beautiful still, and small sparks lift into the dark, carried\non the warm air, or maybe on Smiurl's impossible stories.##\n\nYou would give almost anything to stay exactly like this forever.#\nYou don't quite manage to relax anyway.# Something keeps nagging at\nthe edge of you, as if every stone underfoot and every stick in the\nfire were humming very quietly with the same restless energy.##\n\nEfeliah notices, even mid-laugh at one of Smiurl's jokes.",
           "line": "Something wrong?",
           "istelepathy": true
         },
@@ -230,49 +202,27 @@
         },
         {
           "actor": "Corolla",
-          "precomment": "She explains, since Theo rarely bothers to finish a thought out\nloud.",
+          "precomment": "Corolla explains.",
           "line": "What he means is: skirting the forest to the east or west is one\nthing.# Crossing it is another matter entirely.# We don't know\nwhat's in there.# It could be dangerous.",
-          "replies": [
-            {
-              "line": "After everything I've been through, a few trees won't stop me.",
-              "nextline": "confident"
-            },
-            {
-              "line": "I'm not thrilled either, but I'm not turning back now.",
-              "nextline": "reluctant"
-            }
-          ]
+          "break": true
         },
         {
-          "linename": "confident",
           "actor": "Kriss",
-          "precomment": "You feel a little guilty about it anyway, and say it regardless.",
+          "precomment": "You look at her, feeling vaguely guilty as well.",
           "line": "After everything I've already been through, a few trees aren't\ngoing to stop me.",
-          "nextline": "corollaverdict"
-        },
-        {
-          "linename": "reluctant",
-          "actor": "Kriss",
-          "precomment": "You feel a little guilty about it anyway, and say it regardless.",
-          "line": "I'm not thrilled about it, if I'm honest.# But I'm not turning\nback now.",
           "nextline": "corollaverdict"
         },
         {
           "linename": "corollaverdict",
           "actor": "Corolla",
-          "precomment": "Corolla studies you a moment, an odd, almost satisfied look\ncrossing her face, as if she'd expected exactly that answer, or\nmaybe its opposite, and either one would have told her something.",
+          "precomment": "Corolla looks at you with a strange expression.# She is almost\nsmiling, satisfied.",
           "line": "It was only ever to hear your opinion.# Tomorrow we cross that\nforest!",
-          "comment": "She gets to her feet and disappears into the tent you all put up\ntogether, once the canvas had dried in the sun.",
+          "comment": "She gets to her feet and goes into her tent, one of those you put\nup once they had dried in the sun.",
           "break": true
         },
         {
-          "actor": "Kriss",
-          "precomment": "Theo goes on staring at the fire, unmoved.# Smiurl has started\nplaying with a stick and a few dying embers.# You look at Efeliah,\nquestioningly.",
-          "line": "So?",
-          "istelepathy": true
-        },
-        {
           "actor": "Efeliah",
+          "precomment": "Theo goes on staring at the fire, unmoved.# Smiurl has started\nplaying with a stick and a few dying embers.# You look at Efeliah,\nquestioningly.# She answers at once, in your mind.",
           "line": "I think she's satisfied with you.# That she approves of your...\napproach.# At least in part, certainly.",
           "istelepathy": true
         },
@@ -301,64 +251,30 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "You swallow the curiosity, kick a stone for lack of anything\nbetter to do, and take a short, aimless walk that brings you\nstraight back to the fire anyway.",
-          "childid": 16
+          "precomment": "You have to keep your curiosity to yourself.# You kick a stone, and\nafter a short walk you decide to go to sleep.",
+          "childid": 10
         }
       ]
-    },
-    {
-      "id": 16,
-      "type": "Choice",
-      "recap": "last of the night [DECISION: choice] - the payoff for the light-sphere awarded at c15 n19: Smiurl has gone dark since the forest was named, and the sphere is the one light Kriss can command; the other option always advances",
-      "text": "$CTheo is still at the fire, with the air of a man who has decided\nthe fire is his business until morning, and the fire itself is down\nto the part of the night where it does more remembering than\nburning.##\n\nSmiurl is awake too.# He has stopped playing with the embers, and\nhe has stopped talking, and his skin has gone flat and colorless,\nwhich it does not usually do where there is company and food and\nnothing immediately trying to kill anybody.# He is looking at the\nhills, and at the calls coming out of them, and at the forest\nCorolla has just finished calling dangerous.",
-      "choices": [
-        {
-          "desc": "Wake the sphere from Ayonn and set it over the camp.",
-          "condition": {
-            "item": "lightSphere"
-          },
-          "refusal": "You go twice through everything the sea left you, looking for\nsomething that makes light, and find rope, a spear head and sand.",
-          "childid": 17
-        },
-        {
-          "desc": "Sit down beside him until the fire goes out.",
-          "childid": 18
-        }
-      ]
-    },
-    {
-      "id": 17,
-      "type": "Story",
-      "recap": "lightSphere spent: the canyon light, commanded, holds the tree line for Smiurl",
-      "text": "$CYou still have the sphere.# Of everything Ayonn put into your hands\non that stage, it was the only thing small enough to come through\nthe sea with you, and you had half forgotten it was there.# You take\nit out and do to it whatever it is you do, which turns out to be no\nmore difficult than wanting it.##\n\nIt wakes.# It lifts off your palm and hangs a little above the\nembers, and the light it throws is nothing like the fire's: cold\nand level and patient, reaching past the ring of warmth to the\nfirst trees and holding them there, ordinary, made of bark and\nleaf and nothing whatsoever else.##\n\nSmiurl watches it for a long time without saying anything.# Then\nhis own light comes back to him, slowly, a low returning amber\nthat steadies as it goes, until there are two lights sitting over\nthe embers and neither of them is the fire.##\n\nYou leave it burning above the camp, and sleep better than you\nhave any right to.",
-      "childid": 10
-    },
-    {
-      "id": 18,
-      "type": "Story",
-      "recap": "no sphere, or the player chose company instead: the same fear, answered the slow way",
-      "text": "$CYou sit down beside him and say nothing useful, which turns out to\nbe roughly what was wanted.# The calls go on coming out of the\nhills, and he goes on watching the place they come from, and after\na while the two of you are simply two people awake in the dark\ninstead of one.##\n\nBy the time the fire gives up, some of his color has come back on\nits own.# Not much.# Enough.",
-      "childid": 10
     },
     {
       "id": 10,
       "type": "Story",
       "recap": "dawn, breaking camp, heading into the forest",
-      "text": "$CYou break camp at dawn and start toward the hills to the south, and\nwithin the first hour you understand exactly what Corolla meant.##\n\nVines, low branches, fallen trunks and thick undergrowth close off\nyour view after no more than two meters in any direction, and the\nforest turns into a maze of green that gives up nothing for free.",
+      "text": "$CYou break camp at dawn and start toward the hills to the south, and\nwithin the first hour you understand exactly what Corolla meant.##\n\nVines, low branches, fallen trunks and thick undergrowth close off\nyour view after no more than two meters in any direction, and the\nforest turns into a maze of green that gives up nothing for free.##\n\nEvery so often Smiurl has to climb a tree taller than the others\nto check the direction.",
       "childid": 101
     },
     {
       "id": 101,
       "type": "Choice",
-      "recap": "FOREST CROSSING PUZZLE - junction 1 of 2: climb costs nothing but time, guessing costs the afternoon by routing you to the adrift copy of junction 2 (115)",
-      "text": "There is no way to tell if you're still heading the right way, and\nthe trees are too dense at ground level to check anything by eye.",
+      "recap": "FOREST CROSSING - junction 1 of 2: Smiurl climbs now and then as in the source; sending him up now costs nothing but time, going on a while longer lets the forest turn you (routes to 115, the adrift copy of junction 2)",
+      "text": "The last tree Smiurl climbed is some way behind you now.# From the\nground there is no way to tell if you're still heading the right\nway: the trees are too dense to check anything by eye.",
       "choices": [
         {
           "desc": "Send Smiurl scrambling up the tallest tree in reach.",
           "childid": 102
         },
         {
-          "desc": "Keep pushing forward and trust your bearings.",
+          "desc": "Keep going a while longer before he climbs again.",
           "childid": 103,
           "effect": {
             "gainitem": "forestLost"
@@ -376,8 +292,8 @@
     {
       "id": 103,
       "type": "Story",
-      "recap": "junction 1 - guessed, forestLost gained on the choice; routes to 115, the adrift copy of junction 2, so the mistake cannot be undone for free",
-      "text": "Nobody feels like stopping to climb anything yet, so you keep\nwalking on instinct, choosing whichever gap in the undergrowth\nlooks most like a path.# More than once you have the uncomfortable\nsense that a particular root or fallen log has already gone by\nonce before.",
+      "recap": "junction 1 - went on without a climb, forestLost gained on the choice; routes to 115, the adrift copy of junction 2: the forest, not anyone's error, does the turning",
+      "text": "You keep walking, through whichever gap in the undergrowth the\nforest leaves open.# It bends you left around a fallen trunk and\nright around a wall of vines, and more than once you have the\nuncomfortable sense that a particular root or fallen log has\nalready gone by once before.",
       "childid": 115
     },
     {
@@ -410,7 +326,7 @@
       "id": 107,
       "type": "Story",
       "recap": "junction 1 climbed, junction 2 guessed - one mistake: you drift off a line you started the day certain of",
-      "text": "You push on without checking, and the forest quietly takes back\neverything Smiurl bought you this morning.# Nothing announces it.#\nThe ground simply stops agreeing with the line you thought you\nwere walking, and by the time anyone says so out loud there is no\ntelling how far off it has carried you.",
+      "text": "You push on, and the forest quietly takes back\neverything Smiurl bought you this morning.# Nothing announces it.#\nThe ground simply stops agreeing with the line you thought you\nwere walking, and by the time anyone says so out loud there is no\ntelling how far off it has carried you.",
       "childid": 109
     },
     {
@@ -430,29 +346,29 @@
     {
       "id": 110,
       "type": "Story",
-      "recap": "arrival, on time (mid-afternoon) - both climbs made",
-      "text": "You cross the last stretch of forest at a pace that feels almost\neasy after the morning, and reach the base of a rocky hill in the\nmid-afternoon, with hours of good light still ahead of you.",
+      "recap": "arrival, late afternoon as in the source - both climbs made",
+      "text": "You cross the last stretch of forest at a pace that feels almost\neasy after the morning, and come out onto the rocky top of the hill\nlate in the afternoon, with the light still good.",
       "childid": 12
     },
     {
       "id": 111,
       "type": "Story",
-      "recap": "arrival, dusk - both junctions guessed",
-      "text": "The rest of the crossing costs you the afternoon along with the\nmorning, and by the time the trees finally start to thin around a\nrocky hill, the light is already turning gold and low.# There will\nbe no time to waste once you're up there.",
+      "recap": "arrival, last light with the dark already under the trees - the forest turned you at both junctions",
+      "text": "The rest of the crossing costs you the afternoon along with the\nmorning, and by the time the trees finally start to thin around a\nrocky hilltop the sun is nearly down, and under the branches behind\nyou it is already dark.# There will be no time to waste once you're\nup there.",
       "childid": 12
     },
     {
       "id": 112,
       "type": "Story",
-      "recap": "arrival, late afternoon - exactly one junction guessed, whichever one it was",
-      "text": "The rest of the crossing costs you nothing you hadn't already\nspent, but the morning is not coming back, and the trees thin out\naround a rocky hill with the light already going long and yellow.#\nThere's enough of the day left to climb it, and not a great deal\nmore than that.",
+      "recap": "arrival, dusk - the forest turned you at exactly one junction, whichever one it was",
+      "text": "The rest of the crossing costs you nothing you hadn't already\nspent, but the morning is not coming back, and the trees thin out\naround a rocky hilltop at dusk, with the light already going long\nand yellow.# There's enough of the day left to climb the rock, and\nnot a great deal more than that.",
       "childid": 12
     },
     {
       "id": 115,
       "type": "Choice",
       "recap": "FOREST CROSSING PUZZLE - junction 2, reached having already guessed at junction 1; same two options as 105, worse ground under them",
-      "text": "The canopy opens for a moment overhead, just enough to catch the\nangle of the sun before it closes again.# Nobody can say how far\nthe morning's guessing has pulled you off the line, and this is\nyour last real chance before midday to find out.",
+      "text": "The canopy opens for a moment overhead, just enough to catch the\nangle of the sun before it closes again.# Nobody can say how far\nthe forest has pulled you off the line since dawn, and this is\nyour last real chance before midday to find out.",
       "choices": [
         {
           "desc": "Send Smiurl up once more to fix the bearing.",
@@ -468,14 +384,14 @@
       "id": 116,
       "type": "Story",
       "recap": "junction 1 guessed, junction 2 climbed - one mistake, recovered late",
-      "text": "Smiurl goes up, and takes longer coming back down than he should.#\nWhen he does, he tells it to you straight: you have drifted a good\nway west of where you meant to be, and everything walked since dawn\nwas bought at a poor rate.# You turn onto the right line at last,\nknowing exactly what it has cost to find it.",
+      "text": "Smiurl goes up, and takes longer coming back down than he should.#\nWhen he does, he tells it to you straight: the forest has carried\nyou a good way west of where you meant to be, and half of what you\nhave walked since dawn went sideways.# You turn onto the right line\nat last.",
       "childid": 118
     },
     {
       "id": 117,
       "type": "Story",
       "recap": "both junctions guessed - the full circle",
-      "text": "You push on without checking, and it costs you.# Sometime later,\nworking your way around a stand of fallen trunks, you all stop\ndead: they're the same trunks you climbed over an hour before.#\nYou've walked in a slow, complete circle, and none of you noticed.",
+      "text": "You push on, and the forest turns you without a sign.# Sometime later,\nworking your way around a stand of fallen trunks, you all stop\ndead: they're the same trunks you climbed over an hour before.#\nYou've walked in a slow, complete circle, and none of you noticed.",
       "childid": 119
     },
     {
@@ -489,14 +405,14 @@
       "id": 119,
       "type": "Story",
       "recap": "midday clearing - both junctions guessed, hopelessly lost",
-      "text": "By midday, exhausted and more than a little frustrated, you\nstumble into a small natural clearing and stop to eat, all too\naware of how much of the morning you've already burned going in\ncircles.# An hour later you push on, no more certain of the way\nthan you were before you stopped.",
+      "text": "By midday, exhausted and more than a little frustrated, you\nstumble into a small natural clearing and stop to eat, all too\naware of how much of the morning has already gone in circles.# An\nhour later you push on, no more certain of the way than you were\nbefore you stopped.",
       "childid": 111
     },
     {
       "id": 12,
       "type": "Action",
-      "recap": "the monolith [DECISION: action] - the climb always advances; the optional stock-taking reads forestLost and gives the ragged variant, its refusal the sharp one",
-      "text": "$CThe trees thin out at last around a bare, rocky summit that must\nsit some two hundred meters above the sea you left behind.# A\nformation of grey rock juts up from the highest point of the hill,\nand there is nothing left between you and the top of it except\nwhatever the day has already taken out of the five of you.",
+      "recap": "the monolith [DECISION: action] - the arrival nodes 110/111/112 have already brought the party out of the trees, so this opens on the hilltop - the climb always advances; the optional stock-taking reads forestLost and gives the ragged variant, its refusal the sharp one",
+      "text": "$CBy the look of it you are some two hundred meters above the sea\nyou left behind.# The top of it is bare, and a\nformation of grey rock juts up from the highest point of the hill,\nand there is nothing left between you and the top of it except\nwhatever the day has already taken out of the five of you.",
       "actions": [
         {
           "verbs": [
@@ -507,7 +423,7 @@
             "up",
             "continue"
           ],
-          "answer": "You climb, glad for once of a climb that doesn't ask you to guess\nat anything, until you come out onto a kind of platform, wide and\nflat enough for all five of you to stand on without anyone risking\na fall.##\n\nWith your backs to the south, you look out over the sea and the\ndistance you actually covered on foot, a handful of kilometers that\ntook every hour of daylight you had, and privately agree it was no\nsmall thing to manage.# Then you turn around.",
+          "answer": "You climb, glad for once of a climb that doesn't ask you to guess\nat anything, until you come out onto a kind of platform, wide and\nflat enough for all five of you to stand on without anyone risking\na fall.##\n\nWith your backs to the south, you look out over the sea and the\ndistance you actually covered on foot, a handful of kilometers that\ntook the whole day, and privately agree it was no\nsmall thing to manage.# Then you turn around.",
           "childid": 13
         },
         {
@@ -530,9 +446,9 @@
               ],
               "condition": {
                 "item": "forestLost",
-                "refusal": "We came through that clean.# Nobody is limping, nobody is arguing\nabout the way, and there is still a good deal of daylight sitting\non that rock."
+                "refusal": "We came through that clean.# Nobody is limping, nobody is arguing\nabout the way, and there is still light on that rock."
               },
-              "answer": "You look back at the forest before you climb.# Everyone is\nscratched to the elbow, Smiurl has stopped complaining, which is\nconsiderably worse than the complaining, and Corolla keeps looking\nat the light on the rock and not saying out loud what she is\ncounting.##\n\nThe trees took more of the day than they ever needed to, and every\none of you knows precisely whose bearings did it."
+              "answer": "You look back at the forest before you climb.# Everyone is\nscratched to the elbow, Smiurl has stopped complaining, and Corolla\nkeeps looking at the light on the rock and not saying out loud what\nshe is counting.##\n\nThe trees took more of the day than they ever needed to.# Nobody\nblames anybody for it.# The forest turned you around, and that is\nall."
             }
           ]
         }
@@ -542,71 +458,56 @@
       "id": 13,
       "type": "Story",
       "recap": "the valley reveal - the white city, the siege army on cleared forest ground",
-      "text": "$CWhat greets you on the other side of the hill stops the\nconversation entirely.##\n\nA vast valley opens beneath you, running back to a wall of high\nmountains, and at the bottom of it, impossibly, a city.# You can\nmake out the shapes of the nearest buildings past its high walls,\nwhite in the last of the sun.# At its center a palace rises well\nabove everything around it, also white, ivory almost, built from\nwhat must be marble, ringed with towers and colonnades and\nporticoes and gardens.# Next to it, beautiful as the rest of the\ncity already is, every other building simply disappears.##\n\nBut something is wrong with the picture.# The forest that should\nrun right up to the northern wall has been cut down to bare ground,\nand on that cleared ground an enormous army sits encamped, cookfires\nscattered across it in every direction, movement everywhere you\nlook.# There is no mistaking what you're seeing.# That city is\nunder attack.# Perhaps under siege.",
+      "text": "$CWhat greets you on the other side of the hill stops the\nconversation entirely.##\n\nA vast valley opens beneath you, running back to a wall of high\nmountains, and at the bottom of it, impossibly, a city.# You can\nmake out the shapes of the nearest buildings past its high walls,\nwhite in the sunlight.# At its center a palace rises well\nabove everything around it, also white, ivory almost, built from\nwhat must be marble, ringed with towers and colonnades and\nporticoes and gardens.# Next to it, beautiful as the rest of the\ncity already is, every other building simply disappears.##\n\nBut something is wrong with the picture.# The forest that should\nrun right up to the northern wall has been cut down to bare ground,\nand on that cleared ground an enormous army sits encamped, cookfires\nscattered across it in every direction, movement everywhere you\nlook.# There is no mistaking what you're seeing.# That city is\nunder attack.# Perhaps under siege.",
       "childid": 14
     },
     {
       "id": 14,
       "type": "Story",
       "recap": "Kriss's vision of the sack, and the certainty he must enter the city",
-      "text": "$CIt makes a kind of sense, when you think about it.# A city that\nbeautiful, that rich, would tempt anyone standing outside its\nwalls.# But you find you cannot accept the idea of it falling to\nthat swarm of black ants crawling under its white walls.# It\nwouldn't just be a defeat.# It would be, in some way you can't\nfully explain, a profanation.##\n\nYou see it happen anyway, whether you want to or not: an army a\nthousand times the size of the horde that once held your companions\nprisoner, pouring through those gates, moving down the loveliest\nstreets, carrying off statues and jewels, killing without mercy or\ndistinction, old, young, it wouldn't matter to them.# You see the\ngreat palace emptied first, stripped of everything worth taking,\nand then burned, left standing like the carcass of something that\nused to be alive.##\n\nAnd you know, with total certainty, that you have to go in.##\n\nYou have to walk those streets yourself.# Talk to whoever still\nlives there.# Stand inside that palace.# Everything around you, the\npull that's been dragging at you for days, the dread that's\nfollowed you since the beach, seems to have been pushing you toward\nexactly this the whole time.# You understand it now.# You have to\nreach that city.",
+      "text": "$CIt makes a kind of sense, when you think about it.# A city that\nbeautiful, that rich, would tempt anyone standing outside its\nwalls.# But you find you cannot accept the idea of it falling to\nthat swarm of black ants crawling under its white walls.# It\nwouldn't just be a defeat.# It would be, in some way you can't\nfully explain, a profanation.##\n\nYou see it happen anyway, whether you want to or not: an army a\nthousand times the size of the horde where you first found your\nfriends, pouring through those gates, moving down the loveliest\nstreets, carrying off statues and jewels, killing without mercy or\ndistinction, old, young, it wouldn't matter to them.# You see the\ngreat palace emptied first, stripped of everything worth taking,\nand then burned, left standing like the carcass of something that\nused to be alive.##\n\nAnd you know, with total certainty, that you have to go in.##\n\nYou have to walk those streets yourself.# Talk to whoever still\nlives there.# Stand inside that palace.# Everything around you, the\npull that's been dragging at you for days, the dread that's\nfollowed you since the beach, seems to have been pushing you toward\nexactly this the whole time.# You understand it now.# You have to\nreach that city.",
       "childid": 15
     },
     {
       "id": 15,
       "type": "Dialogue",
-      "recap": "the offer and both refusals [DECISION: reply on how Kriss frames the offer] - chapter ends here",
+      "recap": "Ef announces it, Corolla objects, Kriss's one offer to go on alone (whole, as in the source, no reply) and both refusals - chapter ends here",
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "You say it aloud before anyone asks, because there's no point\npretending otherwise.",
+          "precomment": "Efeliah speaks, aloud.",
           "line": "Kriss wants to enter the city.",
           "comment": "Theo, beside her, shakes his head."
         },
         {
           "actor": "Corolla",
+          "line": "It's not possible!# How exactly do you plan to slip through that\ncamp unnoticed?# Look at it, it runs from one side of the valley to\nthe other."
+        },
+        {
+          "actor": "Corolla",
           "precomment": "She gestures, taking in the whole width of the valley.",
-          "line": "It's not possible!# How exactly do you plan to slip through that\ncamp unnoticed?# Look at it, it runs from one side of the valley to\nthe other.",
+          "line": "I really don't see how you can want to go in there...# I can't see\nmany defenders, and I wouldn't like to be in there with them when\nthat army gets into the city...",
           "comment": "Her logic is unassailable, and you know it."
         },
         {
           "actor": "Kriss",
-          "line": "I know it doesn't make sense, and that you don't understand why.#\nBut I know I have to go into that city.# I know now that's the\nwhole reason we came this far."
+          "line": "I know it doesn't make sense, and that you don't understand why.#\nBut I know I have to go into that city.# I know now that's the\nwhole reason we came this far.",
+          "break": true
         },
         {
           "actor": "Smiurl",
           "precomment": "As usual, he's listened to the whole exchange in silence.",
           "line": "We're going to end up playing heroes again...",
-          "comment": "There's poorly hidden apprehension in his voice.",
-          "replies": [
-            {
-              "line": "Offer to go alone, plainly.",
-              "nextline": "offerplain"
-            },
-            {
-              "line": "Offer, but frame it as repaying a debt.",
-              "nextline": "offerdebt"
-            }
-          ]
+          "comment": "There's poorly hidden apprehension in his voice."
         },
         {
-          "linename": "offerplain",
           "actor": "Kriss",
-          "precomment": "You look straight ahead, at the city, and not at any of them.",
-          "line": "You don't need to come with me.# You've already risked enough.",
-          "nextline": "corollasnaps"
+          "precomment": "You stare straight ahead.",
+          "line": "You don't need to come with me.# You've already risked enough.# As\nit is, I'll never be able to repay my debt to you..."
         },
         {
-          "linename": "offerdebt",
-          "actor": "Kriss",
-          "precomment": "You look straight ahead, at the city, and not at any of them.",
-          "line": "You don't have to come.# I can never repay what I already owe\nyou, as it is.",
-          "nextline": "corollasnaps"
-        },
-        {
-          "linename": "corollasnaps",
           "actor": "Corolla",
-          "precomment": "She looks offended, immediately and completely.",
+          "precomment": "She snaps, offended.",
           "line": "Don't talk nonsense.# We're coming with you, wherever you decide\nto go."
         },
         {
@@ -615,9 +516,8 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "You look at the city a moment longer, then lower your head.",
-          "line": "Thank you.",
-          "comment": "You say it quietly, and mean every part of it."
+          "precomment": "You look at the city a moment longer, then lower your head and\nsay, under your breath:",
+          "line": "Thank you."
         }
       ],
       "islast": true

@@ -282,8 +282,8 @@ public class StoryFlowTests
     /// <summary>
     /// Every chapter from c11 on ends in exactly one place. Game-over nodes are excluded - an
     /// isclosing Story node returns to the menu instead of starting the next chapter - but as of
-    /// issue 21 no chapter uses one: c18's drowning (node 181) became a survivable near-drowning
-    /// that routes back into node 18, so node 19 is now c18's only islast node.
+    /// issue 21 no chapter uses one: c18's drowning (nodes 18 and 181) was first made survivable and then
+    /// cut altogether, the source sinking the ship with everyone below deck, so node 19 is c18's only islast node.
     /// c1-c10 are canon and are not held to this: c1 deliberately ends on either node 7 or node 8
     /// depending on where the player was standing when the voice called.
     /// </summary>
@@ -292,7 +292,7 @@ public class StoryFlowTests
     {
         (int chapterId, int endsAt)[] endings =
         [
-            (11, 10), (12, 24), (13, 13), (14, 95), (15, 27), (16, 16), (17, 15),
+            (11, 10), (12, 24), (13, 13), (14, 95), (15, 26), (16, 16), (17, 15),
             (18, 19), (19, 23), (20, 15), (21, 13), (22, 24), (23, 16), (24, 15),
         ];
 
@@ -319,7 +319,13 @@ public class StoryFlowTests
             "daggerReplica",       // c15 award: a ceremonial replica, and the acquisition beat IS
                                    // the point. Kriss is handed a copy of a weapon he already
                                    // carries; nothing later is meant to spend it.
-            "heardRockHistory",    // c15: a knowledge flag nothing asks about later
+            "mathAmplifier",       // c15 award: the novel never hears from Math after ch. XV, so
+                                   // the c16 vote report that spent this was cut as unsourced.
+            "lightSphere",         // c15 award: the novel never uses it again after the ceremony
+                                   // (ch. XIV), and the c20 scene invented to spend it was cut.
+            "corollaArmed",        // c15 award: granted on a mandatory choice, so a gate on it is
+                                   // always open. c20's rifle exchange is the novel's and plays
+                                   // for everyone, ungated.
         ];
 
         Dictionary<string, List<int>> awarded = [];

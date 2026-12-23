@@ -6,18 +6,18 @@
       "id": 1,
       "type": "Story",
       "recap": "chapter header - waking in the dark, the mutilation of losing her, the fire, dragging clear",
-      "text": "-------------------------------\n|          CHAPTER 24          |\n-------------------------------\n\n\n$CYour head is splitting.##\n\nHundreds of lights dance behind your eyes and a strong pins-and-needles\npervades everything.# You are shaking, in the dark.#\nBefore you are even fully conscious, before the pain makes sense,\nyour first thought is of Saberinne.##\n\nYou feel mutilated.# Your mind has closed back in on itself,\nalone, without the sustaining presence of hers,\nwithout any awareness beyond your own body.#\nIt is worse than going suddenly blind and deaf at once.##\n\nYou groan at the mental pain, which is louder than the physical.#\nYou spend long minutes writhing on the ground,\nlosing consciousness more than once.##\n\nThen the smell of smoke cuts through everything and brings you back:\na tree a few meters away is on fire.# You roll over, and see it,\nand drag yourself clear, coughing.# You crawl through the mud\nunder the relentless rain, struggling to breathe,\nuntil the darkness takes you again, one more time.##\n\n$W----$C##\n\nThe ceiling is white.# A different white from Saberinne's hall,\nhospital white, fluorescent, uniform, smelling of disinfectant,\nwith a monitor beeping at measured, reassuring intervals.##\n\nYou must have been brought here.# And then you hear her voice.",
+      "text": "-------------------------------\n|          CHAPTER 24          |\n-------------------------------\n\n\n$CYour head is splitting.##\n\nHundreds of lights dance behind your eyes and a strong pins-and-needles\npervades everything.# You are shaking, in the dark.#\nBefore you are even fully conscious, before the pain makes sense,\nyour first thought is of Saberinne.##\n\nYou feel mutilated.# Your mind has closed back in on itself,\nalone, without the sustaining presence of hers,\nwithout any awareness beyond your own body.#\nIt is worse than going suddenly blind and deaf at once.##\n\nYou groan at the mental pain, which is louder than the physical.#\nYou spend long minutes writhing on the ground,\nlosing consciousness more than once.##\n\nThen the smell of smoke cuts through everything and brings you back:\na tree a few meters away is on fire.# You roll over, and see it,\nand drag yourself clear, coughing.# You crawl through the mud\nunder the relentless rain, struggling to breathe,\nuntil the darkness takes you again, one more time.",
       "childid": 2
     },
     {
       "id": 2,
       "type": "Dialogue",
-      "recap": "hospital - the lie to spare her [DECISION: reply, tell the truth or spare her, converges] - the storm interrupted - the smile that means his humour is back",
+      "recap": "the mother's voice, the hospital bed - the lie to spare her [DECISION: reply, tell the truth or spare her, converges] - the storm interrupted - the smile that means his humour is back",
       "dialogues": [
         {
           "actor": "Person",
-          "precomment": "Your mother is looking at you from beside the bed, her face open with fear.",
-          "line": "Oh my God, Kriss, how are you?",
+          "line": "Oh my God, Chris, how are you?",
+          "comment": "Your mother is looking at you, worried.##\n\nYou are in a hospital bed.# They must have brought you to the emergency room.",
           "replies": [
             {
               "line": "Tell her the truth.",
@@ -53,11 +53,11 @@
         {
           "actor": "Kriss",
           "precomment": "You look at her without expression.# After everything you have been through,\nit does not seem like a very improbable event.",
-          "line": "The storm..."
+          "line": "The storm...",
+          "comment": "you start to say, but your mother interrupts you."
         },
         {
           "actor": "Person",
-          "precomment": "you start to say, but she is already interrupting you.",
           "line": "Shh.# Silence.# Rest now.",
           "comment": "You try to smile.# She smiles back, satisfied - if your sense of humour\nis already returning, it must be a good sign.##\n\nReally, more than anything, you want to cry.",
           "break": true
@@ -140,7 +140,7 @@
       "id": 8,
       "type": "Story",
       "recap": "resist branch - tries not to, does it anyway, nothing answers, mind gone mute",
-      "text": "You tell yourself it is pointless, that reaching for her again will only\nmake tomorrow harder, that you decided this two nights ago on the drive home.##\n\nBut your thought is already moving before you have finished deciding,\nout through the glass and into the dark, the way it moved without asking\nyour permission on every one of those desert nights, toward those depths,\nknowing that somewhere out there that same planet is turning, silently,\naround its star, with no trace of intelligent life on it that could ever answer.##\n\nNothing answers.# Your mind has gone mute again.##\n\nFrustrated, with the sadness crushing your chest,\nyou go back to sleep.",
+      "text": "You tell yourself it is pointless, that reaching for her again will only\nmake tomorrow harder, that you settled this a few hours ago at the dinner table.##\n\nBut your thought is already moving before you have finished deciding,\nout through the glass and into the dark, toward those depths,\nknowing that somewhere out there that same planet is turning, silently,\naround its star, with no trace of intelligent life on it that could ever answer.##\n\nNothing answers.# Your mind has gone mute again.##\n\nFrustrated, with the sadness crushing your chest,\nyou go back to sleep.",
       "childid": 9
     },
     {
@@ -153,18 +153,19 @@
     {
       "id": 10,
       "type": "Dialogue",
-      "recap": "teacher enters - the whisper about the new girl - Sabrina introduced",
+      "recap": "the professor enters - the whisper about the new girl - meanwhile she has come in - Sabrina introduced",
       "dialogues": [
         {
           "actor": "Person",
-          "precomment": "At last the teacher comes in, and everyone sits.# Meanwhile a girl has\nslipped in as well, and gone to introduce herself, off to the side.#\nThe classmate in the row behind you leans forward and whispers:",
-          "line": "Hey, Kriss.# There's a new student today.",
-          "comment": "He nods toward the door.# You keep your eyes on your notebook."
+          "precomment": "At last the professor comes in, and everyone sits.#\nThe classmate in the row behind you leans forward and whispers:",
+          "line": "Hey, Chris!# There's a new girl today!",
+          "comment": "He points at the door.# You keep your eyes on your notebook.##\n\nMeanwhile a girl has come in, and introduced herself to the professor."
         },
         {
           "actor": "Person",
           "precomment": "Then, from the front of the room:",
-          "line": "Please, sit down, Sabrina.# Everybody give her a warm welcome!"
+          "line": "Please, sit down, Sabrina.# Everybody give her a warm welcome!",
+          "break": true
         }
       ],
       "childid": 11
@@ -173,7 +174,7 @@
       "id": 11,
       "type": "Story",
       "recap": "the eyes - recognition - time stops",
-      "text": "You look up.##\n\nHer eyes are green.##\n\nExactly that particular green, the specific green\nof deep water when the sun is at exactly the right angle,\nthe only green that exists in exactly one way on two worlds.##\n\nTime stops.# The same way it stopped in the elliptical hall.##\n\nYou recognize that gaze, and the curve of that smile, instantly,\nand for one wild heartbeat you are almost certain\nyou can feel her mind brush against yours again.##\n\nAn instant that lasts a million years.",
+      "text": "You look up.##\n\nHer eyes are green.##\n\nThe color of the sea and of emeralds.##\n\nTime stops.# The same way it stopped in the elliptical hall.##\n\nYou recognize that gaze, and the curve of that smile, instantly,\nand for one wild heartbeat you are almost certain\nyou can feel her mind brush against yours again.##\n\nAn instant that lasts a million years.",
       "childid": 12
     },
     {
@@ -196,7 +197,7 @@
       "id": 13,
       "type": "Story",
       "recap": "hold-back branch - tries to swallow it, fails",
-      "text": "You try.# You clamp down on it, tell yourself this is a rain-soaked\nclassroom of sixteen-year-olds, that the word climbing your throat\nbelongs to another world entirely.##\n\nIt comes out anyway.",
+      "text": "You try.# You clamp down on it, tell yourself it cannot be her,\nthat the name climbing your throat belongs to another world entirely.##\n\nIt comes out anyway.",
       "childid": 15
     },
     {
@@ -217,14 +218,14 @@
         },
         {
           "actor": "Saberinne",
-          "precomment": "She looks at you, startled.# You are gripping the edge of your desk,\nbreathing like you have run a mile.# She was not expecting a welcome\nquite like this one.",
+          "precomment": "She looks at you, startled.# You are shaken, leaning on your desk,\nbreathing hard.# She was not expecting a welcome\nquite like this one.",
           "line": "You must have misheard...# my name is Sabrina...",
-          "comment": "She says it smiling despite herself.# You cannot stop staring,\nand she holds your gaze, amused, steady, with those eyes."
+          "comment": "She corrects you, smiling.# You cannot stop staring,\nand she holds your gaze."
         },
         {
           "actor": "Person",
           "line": "Well, Sabrina, sit down.",
-          "comment": "- not giving much weight to the strange wordplay."
+          "comment": "the professor urges her, giving little weight to such silly wordplay."
         },
         {
           "actor": "Saberinne",
@@ -239,8 +240,8 @@
         },
         {
           "actor": "Saberinne",
-          "precomment": "She sits, and arranges her things.# After a moment she turns,\nand looks at you in that way that makes your heart tear itself in half,\nand says:",
-          "line": "You know, Kriss...# I have the impression I've seen you somewhere before."
+          "precomment": "She sits, and arranges her things.# At some point she turns,\nwhile you are still staring at her, and looks at you\nin that way that makes your heart burst, and says:",
+          "line": "You know, Kriss...# I have the impression I've seen you before, somewhere..."
         }
       ],
       "islast": true,

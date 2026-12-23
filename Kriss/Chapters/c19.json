@@ -13,20 +13,19 @@
       "id": 2,
       "type": "Story",
       "recap": "brought to the scientist's viewing room - first sight of the mutant",
-      "text": "After several minutes of walking, you are shoved into a seat.\nSomeone removes the blindfold.##\n\nAs your eyes adjust, you see that the others are all here,\non chairs like yours, and the relief of that is physical.#\nSmiurl is pale to the point of translucency, Corolla already\nstudying the room with her fighting mind, Theo rigid with readiness,\nEfeliah watchful and still.#\nAll of them. Nobody missing.##\n\nYou are in a large room whose entire front wall is one vast window.\nBeyond it, the sea floor, lit from somewhere below,\nwhere pale creatures drift through dark-blue water\nand the pressure must be crushing.# Equipment and instruments\nand screens cover every other wall, and a figure stands with its back to you\nat a desk of buttons and lights.##\n\nIt wears a white coat.# It cannot be human:\nfrom the back of its head, blue-gray cartilaginous appendages\ndescend behind its shoulders, like the memory of fins.##\n\nWhen it turns, you see the face: the same blue-dark, greenish color.\nNot a hair on it, no nose, no ears, only flat smooth skin\nwhere those features should be, with small holes in their place.\nThe eyes are disproportionately enormous, and the mouth has no lips.\nThe hands and feet are webbed.##\n\nIt studies you all, and makes an expression you cannot read.\nEfeliah's voice arrives in your minds.##\n\n$g<<It finds us disgusting.# Repellent.>>$C##\n\n$c<<Charming. And it's quite the looker.>>$C",
+      "text": "After several minutes of walking, you are shoved into a seat.\nSomeone removes the blindfold.##\n\nAs your eyes adjust, you see that the others are all here,\non chairs like yours, and the relief of that is physical.#\nSmiurl is pale to the point of translucency, Corolla already\nstudying the room with her fighting mind, Theo rigid with readiness,\nEfeliah watchful and still.#\nAll of them. Nobody missing.##\n\nYou are in a large room whose entire front wall is one vast window.\nBeyond it, the sea floor, lit from somewhere below,\nwhere pale creatures drift through dark-blue water\nand the pressure must be crushing.# Equipment and instruments\nand screens cover every other wall, and a figure stands with its back to you\nat a desk of buttons and lights.##\n\nIt wears a white coat.# It cannot be human:\nfrom the back of its head, blue-gray cartilaginous appendages\ndescend behind its shoulders.##\n\nWhen it turns, you see the face: the same blue-dark, greenish color.\nNot a hair on it, no nose, no ears, only flat smooth skin\nwhere those features should be, with small holes in their place.\nThe eyes are disproportionately enormous, and the mouth has no lips.\nThe hands and feet are webbed.##\n\nIt studies you all, and makes an expression you cannot read.\nEfeliah's voice arrives in your minds.##\n\n$g<<It finds us disgusting.# Repellent.>>$C##\n\n$c<<And it's quite the looker...>>$C",
       "childid": 3
     },
     {
       "id": 3,
       "type": "Dialogue",
-      "recap": "scientist declares intent - Efeliah taken to the psi-sonde room",
+      "recap": "scientist declares intent - Efeliah taken to the psi probe",
       "dialogues": [
         {
-          "actor": "Efeliah",
-          "precomment": "The creature speaks in a guttural, slurring voice.",
-          "line": "It says: 'I think you will prove useful to us.'",
-          "comment": "It gestures, and others like it appear, taller,\nmoving with a boneless fluidity, who simply take hold of you\nand drag you apart. It takes two of them to move Theo,\nthough they are bigger than him and enormously strong.\nOne lifts Kriss like a wooden puppet.##\n\nEfeliah's voice rings in your minds, alarmed.",
-          "istelepathy": true
+          "actor": "Person",
+          "precomment": "The creature speaks, in a guttural, slurring voice.",
+          "line": "I think you will prove useful to us...",
+          "comment": "It gestures, and others like it appear, taller,\nmoving with a boneless fluidity, who simply take hold of you\nand drag you apart. It takes two of them to move Theo,\nthough they are bigger than him and enormously strong.\nOne lifts you like a wooden puppet.##\n\nEfeliah's voice rings in your minds, alarmed."
         },
         {
           "actor": "Efeliah",
@@ -34,11 +33,10 @@
           "istelepathy": true
         },
         {
-          "actor": "Efeliah",
-          "precomment": "The scientist-creature speaks again, and you hear behind you the voice you woke to.",
-          "line": "The female. The fairer one. For the psi-sonde.",
-          "comment": "You see them take Efeliah into another room.##\n\nA moment later, the rest of you are thrown into a metal cell.\nThe door slides shut behind you.##\n\nKriss recovers his balance and immediately throws himself at the door,\nkicking and pounding it, shouting.",
-          "istelepathy": true,
+          "actor": "Person",
+          "precomment": "Behind you, you hear the voice from before.",
+          "line": "The female first, the fair one.# To the psi probe.",
+          "comment": "You see them take Efeliah into another room.##\n\nA moment later, the rest of you are thrown into a metal cell.\nThe door slides shut behind you.##\n\nYou recover your balance and immediately throw yourself at the door,\nkicking and pounding it, shouting.",
           "childid": 4
         }
       ]
@@ -46,34 +44,34 @@
     {
       "id": 4,
       "type": "Dialogue",
-      "recap": "cell - Ef's warning from the other room, Smiurl's lore (reply: walk into or avoid Corolla's slip)",
+      "recap": "cell - Ef's warning from the other room, Smiurl's lore, Corolla's slip and apology",
       "dialogues": [
         {
           "actor": "Kriss",
-          "precomment": "You hammer the door until Efeliah's voice stops you cold.",
           "line": "Ef! Efeliah! We have to get her out!"
         },
         {
           "actor": "Efeliah",
-          "precomment": "Her voice arrives in your minds with a steadiness that costs her something.",
+          "precomment": "You stop when you hear Efeliah's voice.",
           "line": "They want to probe my mind.# They have identified unusual faculties in me.\nThe instrument is crude, I think.# It could damage me.##\n\nI don't know how long I can hold out.#\nAnd when they are done with me, they will begin with you.",
           "istelepathy": true
         },
         {
           "actor": "Kriss",
           "line": "We have to get out of here.",
-          "comment": "You say it to the cell, to the door, to whoever has an answer."
+          "comment": ""
         },
         {
           "actor": "Corolla",
           "line": "We can't leave Ef in the hands of these fish-men.",
-          "comment": ""
+          "comment": "",
+          "break": true
         },
         {
           "actor": "Smiurl",
           "precomment": "Smiurl is standing very still, staring at nothing, his skin a stunned gray.",
           "line": "The sea mutants...",
-          "comment": "He says it almost to himself, distracted."
+          "comment": "He murmurs, lost in thought."
         },
         {
           "actor": "Kriss",
@@ -84,54 +82,25 @@
           "actor": "Smiurl",
           "precomment": "Smiurl does not answer immediately. After a moment he begins, slowly.",
           "line": "My grandfather used to tell me the history of our people, when I was small.#\nThere is something that has come back to me just now.\n\nHe said our race was created by the people from Earth\nthrough manipulation of the genome of normal men.#\nBut alongside ours, other races were created too.#\nOne of them was that of the mysterious sea mutants,\nwhom we believed to be a legend...",
-          "comment": "",
-          "replies": [
-            {
-              "line": "Test-tube crossbreeds, then?",
-              "nextline": "blunt"
-            },
-            {
-              "line": "That must be strange to carry.",
-              "nextline": "gentle"
-            }
-          ]
-        },
-        {
-          "linename": "blunt",
-          "actor": "Corolla",
-          "precomment": "Corolla doesn't dress it up.",
-          "line": "You mean these monsters were grown in a test tube?",
-          "comment": "Smiurl darkens, and Corolla sees it at once."
-        },
-        {
-          "actor": "Corolla",
-          "line": "I'm sorry.",
           "comment": ""
         },
         {
-          "actor": "Smiurl",
-          "precomment": "He waves it away, though it has landed.",
-          "line": "Leave it. It doesn't matter.",
-          "comment": "",
-          "nextline": "resume"
-        },
-        {
-          "linename": "gentle",
           "actor": "Corolla",
-          "line": "So he's kin to your own people, in a way?",
-          "comment": "Smiurl doesn't darken at all. If anything, he looks glad someone finally asked."
+          "precomment": "Corolla interrupts him.",
+          "line": "You mean these monsters are crossbreeds made in a test tube?",
+          "comment": "Smiurl darkens, and at once she realizes she must have offended him."
         },
         {
-          "actor": "Smiurl",
-          "line": "In a way, yes.",
+          "actor": "Corolla",
+          "line": "I'm sorry...",
           "comment": "",
-          "nextline": "resume"
+          "break": true
         },
         {
-          "linename": "resume",
           "actor": "Smiurl",
-          "line": "But yes: they are modified-DNA beings,\nand I'd wager that like my people they can reproduce naturally.##\n\nThe story said, also, that those men without morals wanted\nto create intelligent beings capable of living in hostile environments,\nlike the sea floor. To exploit the energies and resources\nhidden in the planet: that was their purpose.##\n\nThey say they built a submarine city from which one could access\nthe fire beneath the earth beneath the sea.",
-          "comment": ""
+          "line": "Leave it, it's nothing...#\nAnyway, yes: they are beings with modified DNA,\nand I bet that like my people they are able to reproduce.##\n\nThe story said, also, that those men without morals wanted\nto create intelligent beings capable of living in hostile environments,\nlike the sea floor. To exploit the energies and resources\nhidden in the planet: that was their purpose.##\n\nThey say they built a submarine city from which one could access\nthe fire beneath the earth beneath the sea.",
+          "comment": "",
+          "break": true
         },
         {
           "actor": "Kriss",
@@ -161,7 +130,7 @@
       "id": 5,
       "type": "Surge",
       "recap": "Ef's pain builds - Kriss alone, no guidance - Surge instance 3, difficulty peak - the door-punch",
-      "text": "$g<<They are about to begin attacking my mental defenses.#\nI don't think I can hold out long...>>$C##\n\nA sensation of suffering accompanies the words,\nnot described but transmitted, Efeliah's actual pain\narriving in your chest the way her voice does, directly.##\n\nThe moment that pain reaches you, you feel yourself go cold with fury,\nand you begin to pace the narrow cell, your footsteps ringing sharp on the metal.##\n\n$B\"We have no weapons.\"$C#\nTheo watches you, almost as if he can hear your thoughts.##\n\n$Y\"And they're strong,\"$C# Smiurl confirms, deflated.##\n\nYou breathe out hard. The helplessness is unbearable.\nCorolla watches you with understanding, having no better answer.##\n\n$c<<Maledizione.>>$C# You plant yourself in front of the door\nand shout it aloud too.\n\n$C\"$cMaledizione!$C\"##\n\nYou close your eyes. You clench your fists.##\n\nYou think of Efeliah on the other side of that wall, suffering,\nwho could be dying or worse from one moment to the next,\nwho has always been close to you,\nclose to each of you. You think of the sword you don't have,\nof Theo's hammer you don't have, of the door that cannot be opened.#\nThis cannot end here.##\n\nYou can feel Efeliah's suffering growing, her mind stiffening\nin the effort to resist.# You no longer feel anything around you.\nYou are alone, in nothing, with your rage and her voice in your skull.##\n\nNobody is calling the directions this time.# Nobody can.#\nIt is only you, and the door, and whatever this is.##",
+      "text": "$g<<They are about to begin attacking my mental defenses.#\nI don't think I can hold out long...>>$C##\n\nA sensation of suffering accompanies the words,\nnot described but transmitted, Efeliah's actual pain\narriving in your chest the way her voice does, directly.##\n\nThe moment that pain reaches you, you feel yourself go cold with fury,\nand you begin to pace the narrow cell, your footsteps ringing sharp on the metal.##\n\n$B\"We have no weapons.\"$C#\nTheo watches you, almost as if he can hear your thoughts.##\n\n$Y\"And they're strong,\"$C# Smiurl confirms, deflated.##\n\nYou breathe out hard. The helplessness is unbearable.\nCorolla watches you with understanding, having no better answer.##\n\n$c\"Damn it!\"$C# you shout, planting yourself in front of the door.##\n\nYou close your eyes. You clench your fists.##\n\nYou think of Efeliah on the other side of that wall, suffering,\nwho could be dying or worse from one moment to the next,\nwho has always been close to you,\nclose to each of you. You think of the sword you don't have,\nof Theo's hammer you don't have, of the door that cannot be opened.#\nThis cannot end here.##\n\nYou can feel Efeliah's suffering growing, her mind stiffening\nin the effort to resist.# You no longer feel anything around you.\nYou are alone, in nothing, with your rage and her voice in your skull.##\n\nNobody is calling the directions this time.# Nobody can.#\nIt is only you, and the door, and whatever this is.##",
       "childid": 6,
       "challenge": {
         "sequencelength": 11,
@@ -170,7 +139,7 @@
         "penalty": 10,
         "startingrage": 100,
         "maxrage": 100,
-        "successmessage": "It happens in an instant.# Without realizing what you are doing,\nyou begin to scream, and your hand snaps forward\nas if it were your sword,\nstruck the door with all the force of desperation.##\n\nA detonation fills the room.###\n\nYou open your eyes.# The door is against the opposite wall,\nand two guards are pinned beneath it, motionless.\nThe metal is twisted at the exact point where your fist connected.##\n\nYour head swims. Colored lights streak past your vision.\nYour hand is bleeding, but after a moment you can move it.##\n\nYou stand perfectly still, trying to understand what just happened,\nand cannot, and then the others push past you\nand take the guards' weapons from the floor.##",
+        "successmessage": "It happens in an instant.# Without realizing what you are doing,\nyou begin to scream, and your hand snaps forward\nas if it were your sword,\nand strikes the door with all the force of desperation.##\n\nA detonation fills the room.###\n\nYou open your eyes.# The door is against the opposite wall,\nand two guards are pinned beneath it, motionless.\nThe metal is twisted at the exact point where your fist connected.##\n\nYour head swims. Colored lights streak past your vision.\nYour hand is bleeding, but after a moment you can move it.##\n\nYou stand perfectly still, trying to understand what just happened,\nand cannot, and then the others push past you\nand take the guards' weapons from the floor.##",
         "failuremessage": "The rage slips through your fingers before it becomes anything.#\nThe door does not move.##\n\nEfeliah's pain flares again behind your eyes, and you grit your teeth,\nand try once more."
       }
     },
@@ -187,15 +156,16 @@
       "recap": "Kriss uses the scientist as hostage to free Ef",
       "dialogues": [
         {
-          "actor": "Kriss",
-          "precomment": "An alarm begins to wail somewhere in the walls.##\n\nThe scientist turns and sees you behind it, the prod leveled.",
-          "line": "They'll be here soon and you'll all be dead.",
-          "comment": "The scientist mutant speaks, guttural, slurring."
+          "actor": "Person",
+          "precomment": "The scientist turns and sees you behind it, the prod leveled.",
+          "line": "They will be here soon, and you will die...",
+          "comment": "An alarm begins to wail somewhere in the walls."
         },
         {
           "actor": "Kriss",
           "line": "I don't care!# Free her immediately, or I plant this thing in your gills!",
-          "comment": "A pause, in which the mutant calculates\nthat in any case compliance is the sensible option.##\n\nIt nods.##\n\nYou watch the sensors attached to Efeliah's skull and body,\nwhere she lies stretched on something resembling an operating table,\nretract instantly into their housings.# She sighs.# After a moment\nshe opens her eyes, and slowly sits up."
+          "comment": "A pause, in which the mutant calculates\nthat in any case compliance is the sensible option.##\n\nIt nods.##\n\nYou watch the sensors attached to Efeliah's skull and body,\nwhere she lies stretched on something resembling an operating table,\nretract instantly into their housings.# She sighs.# After a moment\nshe opens her eyes, and slowly sits up.",
+          "break": true
         },
         {
           "actor": "Efeliah",
@@ -211,7 +181,7 @@
         {
           "actor": "Corolla",
           "line": "We need a way out.",
-          "comment": "Kriss drives the prod into the scientist's back."
+          "comment": "You drive the prod into the scientist's back."
         },
         {
           "actor": "Kriss",
@@ -219,22 +189,24 @@
           "comment": ""
         },
         {
+          "actor": "Person",
+          "line": "I don't know..."
+        },
+        {
           "actor": "Kriss",
-          "precomment": "The mutant says it does not know. Kriss shoves the electrodes into its flesh.",
+          "precomment": "You shove the electrodes into its flesh.",
           "line": "Tell us!",
-          "comment": "The mutant gasps, then says, breathless:"
+          "comment": "The mutant groans with pain, then says, breathless:"
         },
         {
-          "actor": "Efeliah",
-          "precomment": "Ef translates, without inflection.",
-          "line": "Perhaps. In the minisub area.",
-          "istelepathy": true
+          "actor": "Person",
+          "line": "Perhaps...# in the minisub area..."
         },
         {
           "actor": "Kriss",
-          "precomment": "Kriss turns to Efeliah.",
+          "precomment": "You turn to Efeliah.",
           "line": "Can you get us there, Ef?",
-          "comment": "She holds still for a moment, searching something in the scientist's mind.##\n\n$g<<Yes.>>$C",
+          "comment": "She holds still for a moment, searching something in the scientist's mind.##\n\n$g\"Yes.\"$C",
           "childid": 8
         }
       ]
@@ -243,28 +215,35 @@
       "id": 8,
       "type": "Story",
       "recap": "running through corridors with hostage - toward the diaphragm door",
-      "text": "$B\"Walk.\"$C# Theo, to the scientist, flat and absolute.##\n\n$c<<You had better walk.>>$C# You press the prod to its back.\n$c\"You'll want to move quickly.\"$C\n\nFrom the staircase to their right,\na heavy trampling of feet, growing louder.##\n\nYou run left.##\n\nEfeliah runs point with Corolla at her shoulder,\nwounded but barely showing it, ready to strike.\nTheo and you drag the scientist between you.\nThe alarm has not stopped; the whole base is ringing with it,\nand ahead and behind the sound of running feet echoes\nthrough the metal corridors.##\n\nAt a junction, Efeliah stops before a massive circular metal door.##\n\nShe stands before it for some seconds, saying nothing,\nthen takes the scientist's hand and presses it flat against\na plate at the center of the door.# The plate brightens at the touch,\nand the door slides open silently, irising apart,\nrevealing a long glass tunnel ahead.##\n\n$c<<Fingerprints.# Or something like them.>>$C##\n\nYou push through. Efeliah closes the door behind you.##\n\n$g<<It can only be opened by those with sufficient standing in their hierarchy.#\nThey should not be able to follow.>>$C##\n\nYou do not ask what that means, because there is already shouting\non the other side of the door, and no time to weigh it.##",
+      "text": "$c\"You had better walk,\"$C# you tell your hostage, threatening,\nand point it to the door.##\n\n$B\"We will have to run: they are coming.\"$C# Theo points to your right.#\nFrom the small stair that leads to the floor above comes a heavy trampling of feet.##\n\nYou rush to the left.##\n\nEfeliah runs point with Corolla at her shoulder,\nwounded but barely showing it, ready to strike.\nTheo helps you drag the scientist along the metal corridors\nof the undersea base.##\n\n$g\"That way!\"$C# Efeliah says, when you come to a massive circular metal door.##\n\nShe stands before it for some seconds, saying nothing,\nthen takes the scientist's hand and presses it flat against\na plate at the center of the door.# The plate brightens at the touch,\nand the door slides open silently, irising apart,\nrevealing a long glass tunnel ahead.##\n\n$c\"Fingerprints?\"$C# you say, meaning the way it opens.##\n\nBut you cannot stop to examine it: more voices are already reaching you,\nnot far behind.##\n\nYou enter the tunnel at a run, and Efeliah closes the great door behind you.##\n\n$g<<It can be opened only with the print of their most... authoritative people.>>$C##\n\nYou do not really understand what that means, but you decide to trust her:\nthere is not much to choose from, anyway.##",
       "childid": 9
     },
     {
       "id": 9,
       "type": "Story",
-      "recap": "the glass tunnel - city glimpsed on the run - the daylight clue",
-      "text": "The walls of the tunnel are glass.##\n\nYou are already running when you understand this,\nand you do not stop, cannot stop,\nbut you see it as you run: a long crystal tube\nconnecting two structures, and beneath it, dozens of meters down,\nthe sea floor, lit as bright as noon, sprawling out\nfor the area of a small city in every direction.##\n\nTo the left: mutants at work, emerging from minisubs without any protection,\nat ease in the water as you are in air, digging or preparing\nsome new structure, deliberate and purposeful.#\nTo the right, you see something more extraordinary.##\n\nA city.##\n\nA real city, streets and gardens of algae and coral,\nand around what might be a market\na great number of mutants move with the unhurried purpose\nof people who have somewhere to be.# Colorful structures\ncling to the rock face like shells.# Small luminous submersibles\nshuttle between points, ferrying passengers.##\n\nAnd then, from a building, a crowd of small mutants pours out,\nproportioned differently, their enormous eyes not yet fully developed.##\n\n$g<<Children coming out of school...>>$C##\n\nEfeliah says it with a particular hesitation.# Nobody says anything else.\nYou keep running, but you are all looking, and something about the light\nover all of it needles at you: it isn't torchlight, and it isn't the harsh\nglare of the scientist's room above.# It's warm, angled, alive,\nthe way daylight is alive.##\n\n$c<<Whatever they've built to fake a sky down here, it's keeping actual\ntime with a sun.# Wherever the surface is right now, above all this water...\nit has to still be day up there.>>$C##\n\nThe scientist-mutant you are dragging along has taken on\nthe expression of something like pride,\nthough it says nothing, not a syllable.##\n\n$g<<They're entering the tunnel! We must keep moving!>>$C##",
+      "recap": "the glass tunnel - the mining side, the city on the right (lit as by day), the children coming out of school",
+      "text": "All at once your attention goes to the walls of the tunnel:\nthey have turned transparent.##\n\nYou are running in a long glass tube that must connect two similar structures.#\nThe sea floor, several meters below, is lit bright as day all around,\nfor the area of a small city.##\n\nOn the left you can see mutants at work, coming out of the minisubs\nwithout any protection, perfectly at ease in the water.#\nThey seem to be digging, or preparing some new construction.##\n\n$g\"Mining,\"$C# Efeliah explains.##\n\nOn the right, a surprising sight: a real underwater city,\nwith streets and gardens of algae and coral.#\nJudging by the lighting, it must be day.##\n\nIn the street you can make out a kind of market,\nwith a great number of mutants crowding around it.#\nWhat strikes you most is a large group of small mutants\ncoming out of a building.##\n\n$g\"Children coming out of school...\"$C# Efeliah says,\nnot without a certain hesitation.##",
+      "childid": 91
+    },
+    {
+      "id": 91,
+      "type": "Story",
+      "recap": "they have to stop and watch the city - the hostage's pride - Efeliah tears them away",
+      "text": "You cannot go on.# You have to stop and watch.##\n\nIt is incredible to see: like watching the dream of a child\nwho has been told a fable about the peoples of the sea.##\n\nThe city teems with life and color.# In the gardens of algae\nfish-children play, swimming free; the streets are full of people;\nshops and stalls open onto the main streets, and small luminous submersibles\nshuttle from one place to another, carrying the inhabitants.#\nPublic transport.##\n\nThe mutant you hold hostage now has an expression on its face\nthat resembles pride.# But it does not say a syllable.##\n\n$g\"We have to move, they are about to enter this tunnel!\"$C# Efeliah cries,\ntearing you away from the sight.##\n\nYou start running again.##",
       "childid": 10
     },
     {
       "id": 10,
       "type": "Story",
-      "recap": "scientist released - the flood trap begins",
-      "text": "The tunnel continues ahead in a straight line,\nnarrowing with distance into a point of darkness.##\n\nAfter another minute of running, Efeliah says:\n$g<<There is a slight downgrade ahead.>>$C# And then:\n$g<<They are coming.>>$C##\n\nYou shove the scientist toward the tunnel wall\nand release it.# It stands very still where you leave it,\nwatching you run, the pride-expression fading into something\nyou cannot name and do not have the time to study.##\n\nYou run.##\n\nA few minutes in, you feel it: water under your feet.\nRising, not from above but creeping along the tunnel floor,\ncold and inexorable.# You look back.\nThe scientist has closed its mouth into something like\na sharp-toothed smile.##\n\n$Y\"They want to drown us,\"$C# Smiurl says,\nin a tone of simple, defeated fact.\n\nYou all look at Efeliah, who gives one short nod.##\n\n$c<<Of course.# Of course they do.>>$C##\n\n$c\"Then there's no time to waste,\"$C# you say.\n\nYou run harder.##",
+      "recap": "the tunnel slopes toward a drowned height - water underfoot, the hostage grins, then Kriss lets it go",
+      "text": "The glass tube seems to go on forever without ever curving,\nfading into the dark ahead.##\n\nAfter some minutes you make out, against the faint glow from the surface,\na drowned height standing in front of you.# The tunnel now seems to slope\nslowly down, toward one flank of the height.# Looking closely, you can see\na vague light rising from that side.##\n\nYou stop at once when you hear it: a sound of water, under your feet.#\nIt comes up toward you like a veil, slowly but inexorably.##\n\nYou look at each other, alarmed.# Then you see that the mutant in your grip\nhas parted its mouth in a kind of grin, all sharp teeth.##\n\n$Y\"They want to drown us...\"$C# Smiurl says, in a stricken voice.##\n\nYou all look at Efeliah, who nods.##\n\n$c\"Then there's no time to lose!\"$C# You let the mutant go.##\n\nYou run as fast as you can.##",
       "childid": 11
     },
     {
       "id": 11,
       "type": "Story",
       "recap": "water rises - the apnea choice",
-      "text": "The water rises faster the farther you go,\nand the tunnel shows no sign of climbing.##\n\nYou wade through it at hip height.\nSmiurl is already swimming.# The others follow.\nYou stop when there is only the thickness of a head between the water\nand the tunnel ceiling, all of you treading,\nand Theo says nothing because there is nothing useful to say.##\n\n$R\"What do we do?\"$C# Corolla asks.##\n\n$g\"Look, the tunnel rises there,\"$C# Efeliah says,\npointing ahead through the water: some meters forward,\nthe tunnel curves sharply upward into the rock,\nclimbing not quite as fast as it descended.\nBeyond that point the water would be shallower again, or at least\nthe ceiling higher.# Then air.##\n\n$B\"You want us to swim it.\"$C# Theo, flat.#\nEfeliah doesn't answer.##\n\n$c\"I don't think we have any other choice,\"$C# you say.##\n\nThey all look at you, each of them deciding the same thing.##\n\n$B\"Smiurl goes first. Then Corolla. Then Ef. Then Kriss.# I am last.\"$C##\n\nSmiurl draws up to the water's edge,\ntakes three, four, five deep breaths with an anguished expression,\nand dives.# Corolla follows instantly, gone clean beneath the surface.##",
+      "text": "The water rises faster the farther you go,\nand the tunnel shows no sign of climbing.##\n\nYou wade through it at hip height.\nSmiurl is already swimming.# The others follow.\nYou stop when there is only the thickness of a head between the water\nand the tunnel ceiling.##\n\n$R\"What do we do?\"$C# Corolla asks.##\n\n$g\"Look, the tunnel rises there,\"$C# Efeliah says,\npointing ahead through the water: some meters forward,\nthe tunnel curves sharply upward into the rock,\nclimbing not quite as fast as it descended.\nBeyond that point the water would be shallower again, or at least\nthe ceiling higher.# Then air.##\n\n$B\"You want us to swim it.\"$C# Theo, flat.#\nEfeliah doesn't answer.##\n\n$c\"I don't think we have any other choice,\"$C# you say.##\n\nYou look at each other grimly.# The distance to cover without air is considerable.##\n\n$B\"Smiurl goes first. Then Corolla. Then Ef. Then Kriss.# I am last.\"$C##\n\nSmiurl draws up to the water's edge,\ntakes three, four, five deep breaths with an anguished expression,\nand dives.# Corolla follows instantly, gone clean beneath the surface.##",
       "childid": 12
     },
     {
@@ -287,7 +266,7 @@
       "id": 1201,
       "type": "Choice",
       "recap": "steady first stroke - air holds - second stroke decision",
-      "text": "You measure it out, stroke by stroke, and the burning in your chest\nstays a promise instead of becoming a fact.# The curve is closer now,\na dozen shapes of shadow and green light ahead of you in the water.##\n\nWhat now?",
+      "text": "You measure it out, stroke by stroke, and the burning in your chest\nstays bearable.# The curve is closer now,\na dozen shapes of shadow and green light ahead of you in the water.##\n\nWhat now?",
       "choices": [
         {
           "desc": "Keep the same steady rhythm.",
@@ -319,22 +298,22 @@
       "id": 1211,
       "type": "Story",
       "recap": "steady + steady - reaches the curve with air to spare",
-      "text": "You hold the rhythm, and it holds you back.# The curve arrives,\nthen passes beneath you, and the ceiling lifts away by degrees,\nthe green light overhead spreading wider with every pull.##\n\nYour lungs ache, but they are not empty, not yet, and the shapes\nof the others are climbing ahead of you toward a paler kind of dark.##",
+      "text": "You hold the rhythm.# The curve arrives,\nthen passes beneath you, and the ceiling lifts away by degrees,\nthe green light overhead spreading wider with every pull.##\n\nYour lungs ache, but they are not empty, not yet, and the shapes\nof the others are climbing ahead of you toward a paler kind of dark.##",
       "childid": 1220
     },
     {
       "id": 1212,
       "type": "Story",
-      "recap": "steady + hard - reaches the curve, tighter but intact",
-      "text": "You break the rhythm and drive for it, and the reserve you banked\nearlier spends fast but spends clean.# The curve passes beneath you\nwith your lungs already screaming, but screaming is not the same as empty.##\n\nThe ceiling lifts.# The green light overhead spreads wider.# You are still moving.##",
-      "childid": 1220
+      "recap": "steady + hard - past the curve, one last stroke within sight of the air, drowns (the source's swim)",
+      "text": "You break the rhythm and drive for it.# The curve passes beneath you\nand the ceiling lifts, but the pressure in your lungs is unbearable now,\nworse with every instant.##\n\nYou give one last stroke.# It cannot be far now.##",
+      "childid": 13
     },
     {
       "id": 1213,
       "type": "Story",
-      "recap": "hard + ease off - too late to recover, drowns",
-      "text": "You try to rein it in, but the air is already spent,\nspent before you knew you were spending it, and easing off now\nonly means dying slower.# The curve is still ahead of you\nwhen your body stops asking and starts deciding.##",
-      "childid": 13
+      "recap": "hard + ease off - reaches the curve with nothing to spare, survives",
+      "text": "You force your arms to slow, one long stroke and then another,\nand the fist around your chest closes no tighter.# The curve comes at last\nand passes beneath you, and the ceiling lifts away.##\n\nYou have no air left to spare, but you are still moving.##",
+      "childid": 1220
     },
     {
       "id": 1214,
@@ -347,7 +326,7 @@
       "id": 1220,
       "type": "Story",
       "recap": "clean exit - barely surfaced, no drowning",
-      "text": "You haul yourself past the last of the rising rock,\nand the ceiling opens all at once into a wider, shallower stretch\nwhere the water barely reaches your chest.##\n\nYou break through gasping, dragging air in ragged pulls,\nand find the others already standing in it, drenched and pale\nand entirely, gloriously alive.# Theo surfaces a moment after you,\nunbothered, as if the whole thing had been a formality.##",
+      "text": "You haul yourself past the last of the rising rock,\nand the ceiling opens all at once into a wider, shallower stretch\nwhere the water barely reaches your chest.##\n\nYou break through gasping, dragging air in ragged pulls,\nand find the others already standing in it, drenched and pale\nand alive.# Theo surfaces a moment after you.##",
       "childid": 1221
     },
     {
@@ -357,9 +336,8 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah is still catching her own breath, but she does not let the moment settle.",
-          "line": "We cannot stop even now.#\nFor them the water is no obstacle.",
-          "istelepathy": true,
+          "precomment": "Efeliah, still catching her breath.",
+          "line": "Unfortunately...# we cannot stop even now...#\nfor them the water is no obstacle...",
           "childid": 15
         }
       ]
@@ -367,8 +345,8 @@
     {
       "id": 13,
       "type": "Story",
-      "recap": "the apnea swim - drowning - Theo resuscitates",
-      "text": "Long strokes, don't fight it.##\n\nEvery nerve in your body wants speed, but you know,\nyou know the way your lungs know, that burning the air early\ngets you nowhere. You measure it out,\nstroke by stroke, the burning growing and being set aside,\nthe curve arriving, then past it, the ceiling higher now,\nthe green light of the air above closer with every pull.##\n\nTen meters. Five.##\n\nYour lungs give out on you.##\n\nYou don't decide to let the air go.# It leaves,\nand the salt water takes its place,\nand you swallow it and your body\nmakes its own decision about what this means,\nand the decision is that it is finished,\nhere on the bottom of an unknown ocean on this absurd planet,\nand after everything, all the danger and the things witnessed,\nthis is the epilogue.# On Earth they must have given you up\nas lost from the first day you disappeared.##\n\nThe darkness comes in from the edges.# In your chest, a strange heaviness.\nWith the last thread of consciousness you register\nthat this is your final moment.##\n\nThen a great pressure on your chest.# Once.# Twice.# Three times.##\n\nYou open your eyes, gasping, coughing salt water from your lungs,\nand Theo is there, squeezing you like a lemon\nwith his enormous hands, and when you have spat out the last drop\nyou drag yourself upright and look around.##\n\nThey are all here, all of them,\nand their faces carry a fear you have rarely seen on any of them,\nand Efeliah's breath is still short.##\n\nYou reach a hand to Theo.##",
+      "recap": "drowning (steady-then-hard lands here past the curve, hard-then-hard short of it) - Theo resuscitates",
+      "text": "You don't decide to let the air go.# It leaves,\nand the salt water takes its place,\nand you swallow it.# You feel there is nothing more to be done:\nit has to end here, on the bottom of an unknown ocean on this absurd planet.\nAfter everything, all the dangers and the things seen,\nthis has to be the epilogue.# On Earth they must have given you up\nas lost from the first day you disappeared.##\n\nThe darkness comes in from the edges.# In your chest, a strange heaviness.\nWith the last thread of consciousness you register\nthat this is your final moment.##\n\nThen a great pressure on your chest.# Once.# Twice.# Three times.##\n\nYou open your eyes, gasping, coughing salt water from your lungs,\nand Theo is there, squeezing you like a lemon\nwith his enormous hands, and when you have spat out the last drop\nyou drag yourself upright and look around.##\n\nThey are all here, all of them,\nand their faces carry a fear you have rarely seen on any of them,\nand Efeliah's breath is still short.##\n\nYou reach a hand to Theo.##",
       "childid": 14
     },
     {
@@ -384,8 +362,7 @@
         {
           "actor": "Efeliah",
           "precomment": "Efeliah, still catching her breath.",
-          "line": "We cannot stop even now.#\nFor them the water is no obstacle.",
-          "istelepathy": true,
+          "line": "Unfortunately...# we cannot stop even now...#\nfor them the water is no obstacle...",
           "childid": 15
         }
       ]
@@ -404,7 +381,6 @@
       "dialogues": [
         {
           "actor": "Theo",
-          "precomment": "Theo has already read the space.",
           "line": "We should split up.# Smiurl, come with me.",
           "comment": "He moves toward the right staircase."
         },
@@ -417,92 +393,30 @@
           "actor": "Efeliah",
           "precomment": "Efeliah nods.",
           "line": "I'll be the link between both groups.",
-          "comment": "She turns and runs left, with Corolla and Kriss behind her.",
-          "istelepathy": true,
+          "comment": "She dashes into the left corridor, together with Corolla and you.",
           "childid": 17
         }
       ]
     },
     {
       "id": 17,
-      "type": "Action",
-      "recap": "the grotto with their ship being dismantled - optional search pays off c18's storm-prep pairs",
-      "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\ntheir ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says,\nreading it the same moment you do.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# The technician\nthat calls reinforcements also shoots at you with something like a harpoon gun.##\n\nThere is no time for a proper search, but a few things are worth\na glance before you move.",
-      "actions": [
-        {
-          "verbs": [
-            "examine",
-            "search",
-            "check",
-            "look"
-          ],
-          "answer": "There's no time for that here.# Whatever you needed, you already know\nwhere to look for it.",
-          "objects": [
-            {
-              "objs": [
-                "galley",
-                "food",
-                "stores",
-                "provisions",
-                "water"
-              ],
-              "condition": {
-                "item": "securedGalley",
-                "refusal": "You dig for the galley locker anyway.# Whatever was in it went into\nthe sea somewhere off the coast, along with most of what you lashed\ndown that day.# There's nothing here."
-              },
-              "answer": "The galley locker is still wedged where you left it, dented but sealed.#\nWhatever's inside survived the wreck as well as you did."
-            },
-            {
-              "objs": [
-                "medbay",
-                "medicine",
-                "medicines",
-                "cabinet",
-                "bandages"
-              ],
-              "condition": {
-                "item": "securedMedbay",
-                "refusal": "You look for the medical stores, but the mechanical arms have already\nreduced that whole section to pieces on the floor.# Whatever survived\nthe storm did not survive this."
-              },
-              "answer": "The medical case you lashed down is still intact among the wreckage,\nand Efeliah's face does something complicated with relief when she sees it."
-            },
-            {
-              "objs": [
-                "corolla"
-              ],
-              "condition": {
-                "item": "corollaSecuredBelow",
-                "refusal": "Corolla moves like someone running on nothing, which is more or less\nwhat she is.# She never did get her rest, and it shows in the set\nof her jaw."
-              },
-              "answer": "Corolla moves easily, rested and sharp, the burn-scar under her shirt\nthe only sign anything happened to her at all."
-            }
-          ]
-        },
-        {
-          "verbs": [
-            "run",
-            "go",
-            "flee",
-            "move",
-            "continue"
-          ],
-          "answer": "There's no time for more of this.# You run.",
-          "childid": 18
-        }
-      ]
+      "type": "Story",
+      "recap": "the grotto with their ship being dismantled - the technician calls reinforcements and shoots",
+      "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\nyour ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# You look up again:\nwhat must be a technician also knows how to shoot at you,\nwith something like a harpoon gun.##",
+      "childid": 18
     },
     {
       "id": 18,
       "type": "Story",
       "recap": "minisub dock found - Corolla clears it",
-      "text": "A side corridor, low and curved, takes you away from the harpoon darts.\nAt its end, an open door: and inside, a dock.##\n\nSeveral minisubs rest in their berths,\nlow and sleek and entirely alien in design,\nbut real, and floating, and connected to the surface\nby water that glints faintly far above.##\n\n$c<<Our ticket to the surface.>>$C##\n\nTwo mutants emerge from behind a row of storage racks,\nreaching for their own prods.#\nThey do not get the chance.# Corolla is already on them,\nand within moments both are on the floor, and their weapons in her hands.\nShe assesses the two new prods with the air of someone\ncalculating how to operate four of a thing simultaneously.\nShe appears to conclude she can.##\n\n$R\"We need Theo and Smiurl.\"$C##\n\nYou double back toward the ship-grotto,\ncautious around the mouth of the dock entrance.\nThe technician in his booth has vanished.##\n\n$g<<They're coming!>>$C##\n\nA mass of mutants pours into the grotto from the same corridor\nyou used. And from the upper walkways, more.##",
+      "text": "A side corridor, low and curved, takes you away from the harpoon darts.\nAt its end, an open door: and inside, a dock.##\n\nSeveral minisubs rest in their berths,\nlow and sleek and entirely alien in design,\nbut real, and floating.##\n\n$c<<Our ticket to the surface.>>$C##\n\nTwo mutants emerge from behind a row of storage racks,\nreaching for their own prods.#\nThey do not get the chance.# Corolla is already on them,\nand within moments both are on the floor, and their weapons in her hands:\nshe seems able to handle four of those things at once.##\n\n$R\"We need Theo and Smiurl.\"$C##\n\nYou double back toward the ship-grotto,\ncautious around the mouth of the dock entrance.\nThe technician in its booth has vanished.##\n\n$g\"They're coming!\"$C##\n\nA mass of mutants pours into the grotto from the same corridor\nyou used. And from the upper walkways, more.##",
       "childid": 19
     },
     {
       "id": 19,
       "type": "Fight",
-      "recap": "battle in the ship grotto - Theo and Smiurl arrive",
-      "text": "Corolla goes to ground behind a segment of the ship's hull,\nalready toppled with the rest of the prow.\n$R\"Get to the control booth! I'll draw them off!\"$C##\n\nYou take cover behind whatever the dismantling arms have left.\nEfeliah moves for the booth, low and fast.\nHer voice arrives in your minds:\n$g<<I will try to confuse their minds.# Hold as long as you can.\nTheo and Smiurl should arrive any moment.>>$C##\n\nThe first attackers to reach you find that the ship wreck and the\nmoving machinery between you and the main group cost them time\nthey do not have.# But the rest begin to fan out,\ntrying to flank.# Three reach Corolla; others come for you.##\n\nYou have no sword. Your borrowed prod is not the weapon you know.\nBut the cavern has a floor,\nand it has cables, and it has machinery that moves,\nand you use all of them.##",
+      "recap": "battle in the ship grotto - Kriss refuses the booth and stays with Corolla - Theo and Smiurl arrive",
+      "text": "$R\"To the booth!\"$C# Corolla shouts, pointing you to the technician's post.#\n$R\"Take cover there while I distract them!\"$C##\n\nShe goes to post herself behind a piece of the ship's bulwark,\nlying with the other segments of the hull.##\n\n$g\"Come on,\"$C# Efeliah says, seeing you hesitate.##\n\n$c\"Not a chance!\"$C# You go and take cover too, behind a makeshift shelter.##\n\nEfeliah sighs, and starts trying to reach the booth.#\nHer voice arrives in your minds:\n$g<<I will try to confuse their minds.# Hold out as long as you can,\nTheo and Smiurl should arrive any moment.>>$C##\n\nThe first attackers, who reach Corolla and you at once behind your shelters,\ncome to a bad end.# Your only advantage is having the wreck\nand the dismantling machines between you and the assailants.##\n\nThe others split up at once to try and surround you.# They take no notice\nof those among them who, incomprehensibly, walk into one another,\nor throw themselves straight under the moving machines.##\n\nA good number get round to your side all the same.# Three reach Corolla,\nwho at once begins to show what she is worth, and two more run at you.#\nYou try to drive them back, but they are tough: they dodge your blows,\nwhich are not very dangerous anyway, without your sword.##",
       "encounter": {
         "foes": [
           {
@@ -512,7 +426,7 @@
             "attacksperround": 2
           }
         ],
-        "victorymessage": "$CTheo drops from the upper platform at full height\nand takes three of them down before they have seen him,\nand Smiurl comes behind him scattering blinding light\nfrom every inch of skin.# The result is brief and conclusive.##\n\nYour weapons are in Theo's hands.# And then in yours.#\nYou draw the sword and look at your reflection in the blade,\nsteady and certain, and step forward.##\n\nA few minutes later it is finished.\nEfeliah descends from the booth.\n\n$g<<We should go before more arrive.>>$C",
+        "victorymessage": "$CYou roll on the ground, pull a steel cable between the feet of one,\nand as you get up you drive the prod into the other's side.#\nThen you turn and loose the shock on the one still getting back up.##\n\nYou spin round at an impact just behind your ears, just in time to avoid\nthe body of a third mutant falling from the top of a crate.#\nIt had climbed up there to surprise you from behind, and one of Corolla's\nformidable throws has run it through.##\n\nYou look for her: she is surrounded by five enemies.# She cannot hold for long.##\n\nYou pick up the other electric prod and, heedless of the danger, throw yourself\nbetween metal parts and cables, brandishing the two weapons\nand yelling to draw the mutants' attention.# By the time they turn to face you\nit is too late.# Three fall at your feet, and Corolla takes the other two from behind.##\n\nBut more are already coming.# Too many.##\n\n$B\"I am getting tired of this!\"$C# Theo thunders at that moment,\nfrom the top of the metal platform.# He rushes down the stairs with Smiurl\nto engage part of the attackers.##\n\nSoon after, your weapons and Corolla's are flying into your hands.#\nWith one hand freed of the weight, Theo can take up his other hammer too.#\nThe result is devastating.##\n\nYou draw the blade and watch its reassuring gleam between your hands,\nthen throw yourself into the assault.##\n\nA few minutes later it is all over.# Efeliah joins you.\n\n$g\"We should go before more of them arrive.\"$C",
         "defeatmessage": "$CThey are too many, and they do not stop,\nand eventually Corolla's prods run dry\nand your prod finds no target that stays down.##\n\nThe scientist will get its experiments after all.##",
         "qtecycles": 4,
         "qtelength": 38,
@@ -533,20 +447,19 @@
         },
         {
           "actor": "Efeliah",
-          "istelepathy": true,
+          "precomment": "Efeliah shakes her head.",
           "line": "I have never seen anything like it.#\nAnd I don't have a pilot nearby to borrow from.",
-          "comment": "You lean in over the controls.#\nAmidst a field of blinking indicator lights, two things stand out:\na device that looks precisely like the joystick from your computer at home,\nand a flight-style control stick beside it.\nAll the labels are in characters you cannot begin to decipher.##\n\nYou sit in the pilot seat.# You ease the control stick\nlightly upward, and a low vibration runs through the hull."
+          "comment": "You lean in over the controls.#\nAmidst a field of blinking indicator lights, two things stand out:\na kind of joypad that reminds you of the one on your computer at home,\nand a control stick like an aircraft's.\nAll the labels are in characters you cannot begin to decipher.##\n\nYou sit in the pilot seat.# You ease the control stick\nlightly upward, and a low vibration runs through the hull."
         },
         {
           "actor": "Kriss",
           "line": "Can't be that complicated.",
-          "comment": "You say it partly for their sake.##\n\nYou study the central lever: it can slide vertically.\nYou lower it a few millimeters.##\n\nThe minisub tilts, then begins to descend slowly toward the dock water.",
+          "comment": "You murmur, almost to yourself, more to reassure yourself than the others.##\n\nYou study the joypad: it has a lever in the middle that can slide vertically,\nand two joysticks, one on the right and one on the left.\nYou lower the central lever a few millimeters.##\n\nThe minisub begins, slowly, to submerge.",
           "break": true
         },
         {
           "actor": "Smiurl",
-          "line": "How do you do that?!",
-          "comment": "Delighted despite everything."
+          "line": "How do you do that?!"
         },
         {
           "actor": "Kriss",
@@ -555,27 +468,31 @@
         {
           "actor": "Smiurl",
           "line": "What about those?",
-          "comment": "He points at the twin joysticks."
+          "comment": "He points at the two small joysticks."
         },
         {
           "actor": "Kriss",
-          "line": "Still working on that."
+          "line": "Er...# I still have to try those..."
+        },
+        {
+          "actor": "Smiurl",
+          "line": "I bet they're for steering!"
         },
         {
           "actor": "Theo",
           "precomment": "From over your shoulder:",
-          "line": "Two swiveling propellers.#\nShould have about ninety degrees of rotation.",
+          "line": "Smiurl must be right: the minisub has two swiveling propeller motors.#\nThey should have about ninety degrees of travel...",
           "comment": "You test it.# The minisub yaws, first right, then left."
         },
         {
           "actor": "Smiurl",
           "line": "What did I tell you?!",
-          "comment": "He shrieks it with what passes for joy in a near-death situation.##\n\nGuide channels of pale light mark the path to the cavern mouth.\nYou push the throttle forward."
+          "comment": "He shrieks, all excited.##\n\nGuide channels of pale light mark the path to the cavern mouth.\nYou push the throttle forward."
         },
         {
           "actor": "Kriss",
           "line": "Only one thing we still don't know...#\nis how this thing brakes.",
-          "comment": "You say it as the rock walls accelerate past either side.",
+          "comment": "The rock walls accelerate past on either side.",
           "childid": 21
         }
       ]
@@ -587,19 +504,21 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "You burst from the cavern into open water at full speed.\nThe minisub wobbles, finds itself, and angles sharply upward.##\n\nWhen you break the surface, actual sunlight comes through the viewport,\nand everyone goes quiet for a moment at the fact of it.#\nYou think about embolism for a second, then Smiurl opens the hatch\nand takes a breath and is perfectly fine,\nand you close that particular worry in a drawer at the back of your mind\nwhere it will stay until you have time to look at it properly.##\n\nA collective silence, then a general eruption of relief that is partly noise\nand partly just the absence of dread.##\n\nWhatever they managed to grab from the wreck in the grotto, or didn't,\nis not going to carry them far: there is little enough food between them,\nand even less water.##\n\nCorolla is at the compass.",
+          "precomment": "You burst from the cavern into open water at full speed.\nThe minisub wobbles, finds itself, and angles sharply upward.##\n\nOnly when you break the surface do you think about embolism,\nbut you are all fine.# Then Smiurl opens the hatch for a breath of clean air,\nand you start violently, and wait.# No symptom comes.#\nYou have never really understood the subject, and your mind shuts every doubt\nin a drawer, at the back.##\n\nYou allow yourselves a few moments of general euphoria,\nto celebrate your escape.##\n\nThe only problem is that there seems to be nothing to eat or drink aboard.#\nThe water you have left is very little.##\n\nCorolla is at the compass.",
           "line": "Which way do we go?#\nThe cardinal points don't match anything I know.",
           "break": true
         },
         {
           "actor": "Efeliah",
-          "istelepathy": true,
           "line": "I have no idea where we are."
         },
         {
           "actor": "Kriss",
-          "precomment": "You look for the sun instead.# It sits low and heavy near the waterline,\noff to one side, and something about it needles at a memory:\nthat warm, daylight-colored glow in the tunnel far below,\ntuned to nothing you understood at the time.",
-          "line": "Give me a second to think.",
+          "line": "We have to go south..."
+        },
+        {
+          "actor": "Corolla",
+          "line": "And how do we know where it is?",
           "childid": 210
         }
       ]
@@ -607,61 +526,71 @@
     {
       "id": 210,
       "type": "Choice",
-      "recap": "the bearing puzzle - daylight clue plus sun position fixes west",
-      "text": "The light in that tunnel comes back to you: steady, warm, tuned like\nnothing else down there to match a sky none of you could see.#\nIf the mutants really do keep solar time, that fixes it to this sun,\nright now, low and heavy near the waterline off to your right.##\n\nWhich way does that make it?",
+      "recap": "the bearing puzzle - the school letting out is the clue; west and waiting for the stars both hand the deduction to Smiurl, east loses a day",
+      "text": "You wish you knew the sky of Noi-Hert, to wait for night\nand steer by the stars.##\n\nThe sun sits rather low over the water.# And the children come back to you,\npouring out of that building in the city below.# School was letting out.##\n\nWhich way is that sun?",
       "choices": [
         {
-          "desc": "West. The sun's low enough to be setting.",
+          "desc": "West. It is setting.",
+          "childid": 2101
+        },
+        {
+          "desc": "East. It has just risen.",
+          "childid": 212,
+          "effect": {
+            "gainitem": "lostDayAtSea"
+          }
+        },
+        {
+          "desc": "I can't tell. Wait for night: the others know the stars.",
+          "childid": 2102
+        }
+      ]
+    },
+    {
+      "id": 2101,
+      "type": "Dialogue",
+      "recap": "west - Kriss gets as far as the school, Smiurl lights up",
+      "dialogues": [
+        {
+          "actor": "Kriss",
+          "line": "The children...# School was letting out, down there.",
+          "comment": "At those words Smiurl lights up.# He disappears out of the hatch\nand is back after a moment.",
           "childid": 211
-        },
+        }
+      ]
+    },
+    {
+      "id": 2102,
+      "type": "Dialogue",
+      "recap": "wait for the stars - Kriss's proposal in the source, at which Smiurl lights up",
+      "dialogues": [
         {
-          "desc": "East. The sun only rises, never sets.",
-          "childid": 212,
-          "effect": {
-            "gainitem": "lostDayAtSea"
-          }
-        },
-        {
-          "desc": "South. That's the direction we need anyway.",
-          "childid": 212,
-          "effect": {
-            "gainitem": "lostDayAtSea"
-          }
-        },
-        {
-          "desc": "North. The light must be playing tricks.",
-          "childid": 212,
-          "effect": {
-            "gainitem": "lostDayAtSea"
-          }
+          "actor": "Kriss",
+          "line": "Why don't we wait until the sun goes down?#\nYou know the constellations: you will surely recognize south...",
+          "comment": "At those words Smiurl lights up.# He disappears out of the hatch\nand is back after a moment.",
+          "childid": 211
         }
       ]
     },
     {
       "id": 211,
       "type": "Dialogue",
-      "recap": "correct bearing - Smiurl confirms simultaneously - stars verify that night",
+      "recap": "Smiurl works out west from the low sun - nobody expected it from him - the stars confirm it that night",
       "dialogues": [
         {
-          "actor": "Kriss",
-          "precomment": "You turn it over, checking the logic against the sky.",
-          "line": "West.# The sun's low enough to be setting, not rising.",
-          "comment": "The word is barely out of your mouth when another voice lands on it\nat the exact same moment, and it isn't Corolla's, and it isn't Efeliah's."
-        },
-        {
           "actor": "Smiurl",
-          "line": "West!# It has to be west!",
-          "comment": "Every head turns.# Even Theo's."
+          "line": "South is there!",
+          "comment": "He points a little to your right."
         },
         {
           "actor": "Corolla",
-          "line": "And how exactly would you know that?",
-          "comment": "Genuinely astonished."
+          "precomment": "Corolla stares at him, incredulous.",
+          "line": "And how would you know that?"
         },
         {
           "actor": "Smiurl",
-          "line": "Simple.# The sun is low on the horizon.\nIf the city at the bottom of the sea keeps solar time, that's west.",
-          "comment": "$c<<Right.# Of course.# The dwarf.>>$C##\n\nYou turn the minisub to Smiurl's south.#\nThat night, when the stars come out, you check,\nand he is exactly right.",
+          "line": "Simple.# The sun is rather low on the horizon.\nIf the city at the bottom of the sea keeps solar time, that is west!",
+          "comment": "You all stare at him open-mouthed.# You did not expect it, from him.##\n\n$c\"Well...\"$C##\n\nYou steer for Smiurl's south.##\n\nWhich proves to be the right one, when the sun dies\nand the sky dresses itself in diamonds.",
           "childid": 22
         }
       ]
@@ -669,8 +598,8 @@
     {
       "id": 212,
       "type": "Story",
-      "recap": "wrong bearing - a day and water burned before Smiurl corrects it",
-      "text": "You settle on it, confident enough, and turn the minisub to your\nchosen heading.# The others take your word for it; there is nothing\nelse to take.##\n\nYou run that bearing through the day, the water opening flat and empty\nin every direction, until the light fails and the stars come out.##\n\nCorolla is the one who notices first, tracing a pattern of stars overhead\nagainst nothing in particular, and swearing under her breath.#\nWhatever you're heading toward, it isn't south.##\n\nA full day gone, and the water between you all is lower\nthan it was that morning.##\n\nIt is Smiurl, in the end, who works it out, sticking his head through\nthe hatch the way he did that first morning and coming back in\nalmost sheepish.##\n\n$Y\"South is that way,\"$C# he says, pointing.#\n$Y\"The sun's low on the horizon.# If the city at the bottom of the sea\nkeeps solar time, that's west.\"$C##\n\nNobody says anything for a moment, and then Corolla laughs,\nshort and disbelieving, and turns the minisub onto his heading.##\n\n$c<<We could have used that yesterday.>>$C",
+      "recap": "wrong bearing - a whole day and night on it, Smiurl corrects it the next evening, the stars confirm",
+      "text": "You settle on it, confident enough, and turn the minisub to your\nchosen heading.# The others take your word for it.##\n\nThe sun goes down within the hour, on the wrong side of the bow,\nand nobody remarks on it.# The stars come out and you are too tired\nto look at them.# You sleep in turns.##\n\nIt is the next evening, with the sun low again, that Smiurl puts his head\nout of the hatch and comes back in almost sheepish.##\n\n$Y\"South is that way,\"$C# he says, pointing well off your bow.#\n$Y\"The sun is low on the horizon.# If the city at the bottom of the sea\nkeeps solar time, that is west.\"$C##\n\nNobody says anything.# You turn the minisub onto his heading.##\n\nWhen the sun dies and the sky fills with stars, Corolla checks them\nand swears under her breath: he is right.##\n\nA full day gone, and the water between you all is lower than it was.##\n\n$c<<We could have used that yesterday.>>$C",
       "childid": 22
     },
     {
@@ -680,26 +609,17 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "The night passes in shifts at the controls.\nBy morning, when you are all awake,\nEfeliah speaks.# She has been quiet since the tunnel,\nquieter than usual, and there is something in the way she chooses\nher words now that tells you she has been sitting with this for hours.",
-          "line": "There is something I need to tell you.",
-          "istelepathy": true,
-          "replies": [
-            {
-              "line": "Go on.",
-              "nextline": "goon"
-            },
-            {
-              "line": "That doesn't sound good.",
-              "nextline": "goon"
-            }
-          ]
+          "precomment": "The night passes while you sleep in turns at the controls.#\nThe motors still seem to hold their first charge.##\n\nWhen you are all awake, Efeliah speaks.",
+          "line": "There is something I need to tell you."
         },
         {
-          "linename": "goon",
+          "actor": "Kriss",
+          "line": "Which is?"
+        },
+        {
           "actor": "Efeliah",
           "line": "The storm that sank us.# It was not a natural phenomenon.",
-          "comment": "She lets that sit a moment.## ",
-          "istelepathy": true
+          "comment": "She lets that sit a moment.## "
         },
         {
           "actor": "Smiurl",
@@ -709,7 +629,7 @@
         {
           "actor": "Efeliah",
           "line": "The mutants.# The complex of machines we saw inside the structure\nwhere we found our ship: that was only part of an enormous machine\ncapable of controlling the weather.# I read it in their minds.##\n\nThey detected us somehow, at a distance.\nThey sank us deliberately.#\nGetting possession of that ship was one purpose,\nbut capturing living human specimens, especially ones with unusual mental faculties,\nwas the real prize.# They would have run every kind of experiment\non our minds and bodies.",
-          "istelepathy": true
+          "break": true
         },
         {
           "actor": "Corolla",
@@ -720,16 +640,23 @@
         {
           "actor": "Smiurl",
           "line": "All that seawater must have gone to their brains!",
-          "comment": "He says it with a righteous indignation\nthat is so precisely correct that everyone laughs,\nhalf from the joke and half from the pure physical relief\nof having escaped people who would have done exactly that.##\n\nAnd then you stop laughing, because you find yourself looking back,\nin your mind, at the city in the glass tunnel.\nThe children coming out of school.\nThe market, the coral gardens, the little luminous submersibles\nplying their routes. The scientist in his white coat,\nholding his arm after what Efeliah told you, looking\nat something you still cannot name.##\n\nThe scientist who found you disgusting.# Who you found disgusting.##",
-          "childid": 23
+          "comment": "He is rightly indignant.##\n\nYou all burst out laughing,\nhalf from the joke and half from the pure physical relief\nof having escaped people who would have done exactly that.",
+          "childid": 221
         }
       ]
+    },
+    {
+      "id": 221,
+      "type": "Story",
+      "recap": "the laughter stops - the city in the glass tunnel, the disgust on both sides",
+      "text": "And then you stop laughing, because you find yourself looking back,\nin your mind, at the city in the glass tunnel.\nThe children coming out of school.\nThe market, the coral gardens, the little luminous submersibles\nplying their routes. And the scientist in its white coat,\nlooking at you with disgust.##\n\nAnd you, looking at it with disgust.##",
+      "childid": 23
     },
     {
       "id": 23,
       "type": "Story",
       "recap": "closing reflection - 'those mutants are no less human than us'",
-      "text": "$c\"Those mutants...# they are no less human than we are.\"$C##\n\nYou say it aloud before you have decided to.##\n\nNobody answers.# Nobody has the courage to add anything.##\n\nThe minisub runs south, its motors quieter now,\nand ahead of you, the sea.##",
+      "text": "$c\"Those mutants...# they are no less human than we are,\"$C# you say at last, grimly.##\n\nNobody answers.# Nobody has the courage to add anything.##\n\nThe minisub runs south, and ahead of you, the sea.##",
       "islast": true
     }
   ]

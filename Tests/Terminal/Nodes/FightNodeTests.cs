@@ -183,6 +183,73 @@ public class FightNodeTests : NodeTestBase
         TerminalCleanup();
     }
 
+    /// <summary>
+    /// Encounter.FoeDefeatedMessage: null keeps "&lt;name&gt; is defeated!" (covered above), an empty
+    /// string prints nothing, any other text replaces the line. c22's duel needs the empty form:
+    /// its victory text opens with the foe parrying, so "is defeated!" would contradict it.
+    /// </summary>
+    [TestMethod]
+    [DataRow("", DisplayName = "empty suppresses the line")]
+    [DataRow("The guard breaks.", DisplayName = "text replaces the line")]
+    public void FoeDefeatedMessage_SuppressesOrReplacesTheDefeatedLine(string foeDefeatedMessage)
+    {
+        _fightNode = CreateNode<FightNode>(configure: node =>
+        {
+            node.Encounter = new Encounter
+            {
+                Foes = [new Foe { Name = "Goblin", Health = 1, Damage = 5 }],
+                VictoryMessage = "You are victorious!",
+                DefeatMessage = "You have been defeated.",
+                FoeDefeatedMessage = foeDefeatedMessage,
+                QteSpeedFactor = 2.0f,
+                QteCycles = 1,
+                QteLength = 5,
+                QteWidth = 0
+            };
+            node.ChildId = 2;
+        });
+
+        bool foeFell = false;
+
+        Task script = Task.Run(async () =>
+        {
+            int idx = 0;
+            idx = await WaitForOutputIndexAsync("Press a key to continue...", idx); // pre-fight prompt
+            SimulateUserInput(ConsoleKey.Enter);
+
+            // Rounds repeat until a strike lands (a strike can miss when the cursor is off target).
+            while (!foeFell)
+            {
+                (idx, _, _) = await WaitForDirectionBeforeQteAsync(idx, isDodge: true);
+                idx = await WaitForOutputIndexAsync("Press a key to continue...", idx);
+                SimulateUserInput(ConsoleKey.Enter);
+
+                (idx, ConsoleKey playerKey, _) = await WaitForDirectionBeforeQteAsync(idx, isDodge: false);
+                int strikeIdx = idx;
+                await Task.Delay(50);
+                SimulateUserInput(playerKey);
+
+                idx = await WaitForOutputIndexAsync("Press a key to continue...", idx);
+                foeFell = TerminalMock.GetOutput().IndexOf("You missed!", strikeIdx, StringComparison.Ordinal) < 0;
+                SimulateUserInput(ConsoleKey.Enter);
+            }
+
+            idx = await WaitForOutputIndexAsync("You are victorious!", idx);
+        });
+
+        LoadNode(_fightNode);
+        Assert.IsTrue(script.Wait(TimeSpan.FromSeconds(6)), "Input script timed out.");
+
+        string output = TerminalMock.GetOutput();
+        Assert.IsTrue(output.Contains("damage to Goblin"), $"The strike should have landed.\nOUTPUT:\n{output}");
+        Assert.IsFalse(output.Contains("is defeated!"), $"The default line must not be printed.\nOUTPUT:\n{output}");
+        Assert.AreEqual(foeDefeatedMessage.Length > 0, output.Contains("The guard breaks."),
+            $"A non-empty message is printed in the default line's place; an empty one prints nothing.\nOUTPUT:\n{output}");
+        Assert.IsTrue(WaitForOutputContains("You are victorious!"), "The victory message still follows.");
+
+        TerminalCleanup();
+    }
+
     // Wait for the QTE frame '<', then deduce the preceding direction prompt between startIdx and that point
     private async Task<(int nextIdx, ConsoleKey key, string direction)> WaitForDirectionBeforeQteAsync(int startIdx, bool isDodge)
     {

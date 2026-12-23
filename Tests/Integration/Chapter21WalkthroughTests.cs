@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Linq;
 using System.Threading.Tasks;
 using KrissJourney.Kriss.Models;
@@ -68,13 +68,12 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             // Hub 5.
             idx = await ChooseAsync(idx, "Stay a moment among the trees and the fountains.");  // -> node 56
             idx = await ContinueAsync(idx);                                                   // node 56 -> node 9
-            idx = await ChooseAsync(idx, "Go up the stair.", ConsoleKey.DownArrow);            // -> node 10
+            idx = await ChooseAsync(idx, "Go to the foot of the stair.", ConsoleKey.DownArrow);            // -> node 10
 
             idx = await ContinueAsync(idx);                                                   // node 10 -> node 11
             idx = await ContinueAsync(idx);                                                   // node 11 -> node 12
 
-            idx = await ChooseAsync(idx, "Tell them about the staircase.");                    // node 12 -> "krisswake1"
-            idx = await ContinueAsync(idx);                                                   // node 12: "climb" childid line -> node 13
+            idx = await ContinueAsync(idx);                                                   // node 12 (the wordless climb) -> node 13
 
             idx = await ContinueAsync(idx);                                                   // node 13 (islast) -> StartNextChapter(22)
         });
@@ -93,13 +92,15 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             (52, "You sail over it like some spectral ship"),
             (53, "kind that runs ahead of the day-star"),
             (54, "mighty bulwarks, immense and old"),
-            (55, "It trembles as though it can feel you coming."),
+            (55, "trembling, as though it can feel you coming."),
             (56, "The trees here are enchanting and still fast asleep"),
         })
             Assert.IsTrue(output.Contains(marker), $"Spoke {spoke} should have been visited on the full flight.");
 
         Assert.IsTrue(output.Contains("a figure at the top of the staircase"), "Should reach node 10, the figure on the stair.");
-        Assert.IsTrue(output.Contains("I saw that staircase last night."), "Should take node 12's first reply.");
+        Assert.IsTrue(output.Contains("you start up the steps"), "Should play node 12, the half-conscious climb.");
+        Assert.IsFalse(output.Contains("how are we inside?"),
+            "Nobody speaks between the waking and the hall: how they got in is Saberinne's to explain, in c22.");
         Assert.IsTrue(output.Contains("a vast atrium at the head"), "Should reach node 13, the veiled atrium that ends the chapter.");
 
         // The gate: the advance out of hub 1 must not be listed before node 51 has been seen.
@@ -122,7 +123,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                                   // node 1 -> node 4
 
-            idx = await ChooseAsync(idx, "Tell her the gates will not be what stops you.", ConsoleKey.DownArrow); // node 4: 1st block, index 1
+            idx = await ChooseAsync(idx, "Tell her there will be a way.", ConsoleKey.DownArrow); // node 4: 1st block, index 1
             idx = await ChooseAsync(idx, "Say nothing, and let it stand.");                    // node 4: 2nd block, index 1 (selectedRow carried over)
             idx = await ContinueAsync(idx);                                                   // node 4 -> node 5
 
@@ -134,13 +135,12 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ChooseAsync(idx, "Sail on toward the walls.", ConsoleKey.DownArrow, ConsoleKey.DownArrow); // node 6 -> node 7
             idx = await ChooseAsync(idx, "Go up.", ConsoleKey.DownArrow);                      // node 7 -> node 8
             idx = await ChooseAsync(idx, "Go down into the gardens.", ConsoleKey.DownArrow);   // node 8 -> node 9
-            idx = await ChooseAsync(idx, "Go up the stair.", ConsoleKey.DownArrow);            // node 9 -> node 10
+            idx = await ChooseAsync(idx, "Go to the foot of the stair.", ConsoleKey.DownArrow);            // node 9 -> node 10
 
             idx = await ContinueAsync(idx);                                                   // node 10 -> node 11
             idx = await ContinueAsync(idx);                                                   // node 11 -> node 12
 
-            idx = await ChooseAsync(idx, "Say nothing at all.", ConsoleKey.DownArrow, ConsoleKey.DownArrow); // node 12 -> "krisswake3"
-            idx = await ContinueAsync(idx);                                                   // node 12 -> node 13
+            idx = await ContinueAsync(idx);                                                   // node 12 (the wordless climb) -> node 13
 
             idx = await ContinueAsync(idx);                                                   // node 13 (islast) -> StartNextChapter(22)
         });
@@ -148,10 +148,12 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
         RunWalkToChapterEnd(engine, script, startNodeId: 1, expectedNextChapterId: 22);
 
         string output = Terminal.GetOutput();
-        Assert.IsTrue(output.Contains("The gates will not be what stops us."), "Should speak the first block's second option.");
+        Assert.IsTrue(output.Contains("There will be a way..."), "Should speak the first block's second option.");
+        Assert.IsFalse(output.Contains("The gates will not be what stops us."),
+            "Kriss is absent all evening: none of his answers may be a ringing one.");
         Assert.IsTrue(output.Contains("You nod, once, and leave it there."), "Should take the second block's silent option.");
         Assert.IsTrue(output.Contains("The city is a pale shape in the dark"), "The unlocking spoke is not skippable.");
-        Assert.IsTrue(output.Contains("You do not answer him."), "Should take node 12's silent reply.");
+        Assert.IsTrue(output.Contains("You do not even notice that the others have begun to follow."), "Should play node 12, the half-conscious climb.");
         Assert.IsTrue(output.Contains("a vast atrium at the head"), "The short flight must still reach node 13.");
 
         foreach ((int spoke, string marker) in new[]
@@ -160,7 +162,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             (52, "You sail over it like some spectral ship"),
             (53, "kind that runs ahead of the day-star"),
             (54, "mighty bulwarks, immense and old"),
-            (55, "It trembles as though it can feel you coming."),
+            (55, "trembling, as though it can feel you coming."),
             (56, "The trees here are enchanting and still fast asleep"),
         })
             Assert.IsFalse(output.Contains(marker), $"Spoke {spoke} is optional and must not play on the short flight.");
@@ -223,6 +225,10 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
         Assert.AreEqual(21, chapter.Id, "The Id field inside c21.json must match its filename.");
         ChapterStructureAssertions.AssertReferencesResolve(chapter);
         ChapterStructureAssertions.AssertChapterEndsAt(chapter, endsAtNodeId: 13);
+
+        // The waking is wordless in the source: node 12 is narration only, with no reply block.
+        Assert.IsInstanceOfType(chapter.Nodes.Single(n => n.Id == 12), typeof(StoryNode),
+            "Node 12 is the silent climb; a Dialogue here would put words where the novel has none.");
 
         foreach ((int hub, int[] spokes) in new[]
         {

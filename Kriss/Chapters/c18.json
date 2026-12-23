@@ -5,14 +5,14 @@
     {
       "id": 1,
       "type": "Dialogue",
-      "recap": "Corolla wakes - anxious bedside, Theo on the tech, console left unsolved as a hook",
+      "recap": "Corolla wakes - anxious bedside, Theo on the tech, the route already entered in the computer",
       "text": "-------------------------------\n|          CHAPTER 18          |\n-------------------------------\n\n\n",
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "She comes around half an hour after the lighthouse.##\n\nThe first thing she sees is all of them leaning over her bunk,\nfaces anxious in varying degrees of composure.# Smiurl has apparently\nbeen self-appointed as chief nurse and is the closest.#\nEfeliah has already cleaned and bandaged the wound across the old burn-scar.\nOutside, through the porthole, open water.##\n\nCorolla blinks.# Takes in the ceiling, composite material, pale, no\nship-timber or salvaged wood, and the clean white light of the recessed fixtures.#\nThen she looks at the faces above her and does what she does.",
+          "precomment": "Corolla comes around half an hour after the lighthouse.##\n\nThe first thing she sees is all of you, leaning over her bunk\nwith anxious faces.# Smiurl has apparently\nbeen self-appointed as chief nurse and is the closest.#\nEfeliah has already cleaned and bandaged the wound across the old burn-scar.\nOutside, through the porthole, open water.##\n\nCorolla blinks.# Takes in the ceiling, composite material, pale, no\nship-timber or salvaged wood, and the clean white light of the recessed fixtures.#\nThen she looks at you all.",
           "line": "I'm fine.",
-          "comment": "She says it the way you'd say it if you were trying to convince yourself\nas much as the room."
+          "comment": "She tries to smile."
         },
         {
           "actor": "Kriss",
@@ -21,14 +21,12 @@
         },
         {
           "actor": "Smiurl",
-          "line": "She's also bandaged your wound!# The medicines on board are extraordinary!#\nShe says they'll work wonders even after all this time!",
-          "comment": "He is practically glowing with the satisfaction of having useful information to deliver."
+          "line": "She's also bandaged your wound!# You'll be better soon!"
         },
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah's voice is calm.",
-          "line": "The ship's medical stores are very well preserved.# You'll be on your feet\nwithin the day if you rest.",
-          "istelepathy": true
+          "line": "Oh, much of the credit goes to the medicines I found on board...#\nThey are in excellent condition, and I am sure they will work wonders,\neven though they have lain unused for years.",
+          "break": true
         },
         {
           "actor": "Corolla",
@@ -38,31 +36,50 @@
         },
         {
           "actor": "Theo",
-          "precomment": "Theo, standing in the doorway, which he barely fits in,\nhas the look of a man who has just been given an enormous gift and is not\nentirely sure what to do with the feeling.",
+          "precomment": "Theo is standing in the doorway, which he barely fits in.",
           "line": "Solar energy.# The sails collect sunlight, feed electric motors below the waterline.#\nElectric motors.# We had examples of this technology at Øder,\nbut very few.# Very limited examples.#\nNothing like this.",
-          "comment": "He looks over his shoulder, back at the ship around him,\nwith an expression you rarely see on Theo's face: something close to wonder."
+          "comment": "He looks over his shoulder, back at the ship around him,\nwith an expression you rarely see on Theo's face: something close to wonder.",
+          "break": true
         },
         {
           "actor": "Corolla",
-          "precomment": "She asks it with her eyes still on the ceiling, half a smile in it.",
+          "precomment": "Her eyes are still on the ceiling, and she is half smiling.",
           "line": "...and who's at the helm?",
           "comment": ""
         },
         {
           "actor": "Theo",
-          "precomment": "Theo's satisfaction dims, just a little.",
-          "line": "I found the console at the stern.# There's a script on it I don't recognize.#\nNot yours, not ours.# There seemed to be enough there to work something out,\nso I tried.# I can't tell you if it's right.",
-          "comment": "He says it plainly, the way he says most things.# But you catch,\nunderneath it, something that in anyone else you would call embarrassment."
+          "line": "Oh, it was enough to enter the route in the on-board computer..."
+        },
+        {
+          "actor": "Smiurl",
+          "line": "Don't tire yourself, Corolla, you must rest.# That way you will be better in no time!",
+          "comment": "He is all solicitude.",
+          "childid": 3
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "Story",
+      "recap": "open sea - the coast gone, the solar sails turning like sunflowers",
+      "text": "You are on the open sea by now, and the coast to the north\ndisappeared a while ago.##\n\nThe solar sails have nothing to do with ordinary sails: their task is not\nto gather the wind.# They turn toward the sun by themselves, like sunflowers,\nand they shine now greenish blue, now yellow, when the wind pushes them\nbetween the sun and your eyes.#\nThe motors push the hull through calm water with a low, clean vibration\nthat you feel more than hear, and the bow leaves a long white line.##",
+      "childid": 4
+    },
+    {
+      "id": 4,
+      "type": "Dialogue",
+      "recap": "one Edzzen ship still following - Kriss asks Theo whether it can catch them",
+      "dialogues": [
+        {
+          "actor": "Kriss",
+          "precomment": "The Edzzen have not given up.##\n\nTheir ship goes on following you, insistently: an old vessel, sails filled,\nmaking what speed it can.# It stays far behind all the same, no match for\nelectric motors fed by hundreds of square metres of solar sails.##\n\nTheo is studying the pursuers' vessel through a spyglass.",
+          "line": "Do you think they can catch us?"
         },
         {
           "actor": "Theo",
-          "precomment": "He looks at you, which from Theo counts as a direct request.",
-          "line": "We are sailing somewhere.# I would rather it were south."
-        },
-        {
-          "actor": "Kriss",
-          "line": "I'll go take a look.",
-          "comment": "Corolla's eyes are already closing.##\n\n$R\"Don't let me sleep too long.\"$C##\n\nSmiurl immediately sets about arranging himself in the chair beside her bunk\nwith the air of someone who has been waiting for a job.",
+          "line": "No...# They'll never make it at this speed.#\nWe are slowly drawing away from them, and I don't think they can do anything to us...",
+          "comment": "You let out a sigh of relief.# You do not like at all the thought of finding yourself\nface to face with those horrid creatures again.",
           "childid": 2
         }
       ]
@@ -70,154 +87,123 @@
     {
       "id": 2,
       "type": "Action",
-      "recap": "the console puzzle - examine sails/helm/observation screens for clues, then enter the heading",
-      "text": "You leave Corolla to Smiurl's enthusiastic nursing and go looking for Theo's console.##\n\nThe main cabin runs most of the hull's length below deck: pale walls,\nsmooth and unscratched, narrow bunks folded into alcoves, light coming\nfrom fixtures with no visible source.# At the stern end, a panel of\nswitches waits, dark until you get close, and then the whole board lights\nat once, amber characters in a script that means nothing to you.##\n\nThere is a lot of ship to get lost in before you trust yourself with that panel.",
+      "recap": "Kriss explores the ship - deck, stern cabin, cabins, dining room, the movement at the porthole - exits through the gilded door",
+      "text": "You venture inside the ship.##\n\nThe deck is there mostly for the view, the ship being almost entirely automated:\nthere are benches and seats everywhere, fixed to the floor or to the railings.#\nOnly at the stern is there a cabin.##\n\nBelow deck a corridor runs past the cabins.# At its end a ladder, fixed to a hatch\nin the floor, takes you down into a kind of dining room, with tall portholes\nalong its sides and, toward the prow, where the room ends, a handsome door.",
       "actions": [
         {
           "verbs": [
-            "examine",
             "look",
-            "study",
+            "examine",
             "inspect",
             "observe",
             "watch",
-            "read"
+            "study",
+            "see",
+            "check"
           ],
-          "answer": "There's plenty else on this ship worth a look before you trust that panel.",
           "objects": [
             {
               "objs": [
-                "sail",
-                "sails",
-                "mast",
-                "masts"
+                "deck",
+                "benches",
+                "bench",
+                "seats",
+                "railings",
+                "view"
               ],
-              "answer": "You climb back on deck for a proper look.# Broad, layered panels of some\ndark material, catching what little afternoon light there is, and as you\nwatch, one shifts a few degrees on its mount, unhurried, tracking the sun\nthe way a flower does.##\n\nDown at the base of the mast, a small plate glows the same amber as the\nconsole below, one symbol only, worn smooth by a thousand hands that were\nnever yours.# Whatever it means, it means the sun.",
-              "effect": {
-                "gainitem": "learnedSolarGlyph"
-              }
+              "answer": "Benches and seats, a great many of them, all placed to admire the view."
             },
             {
               "objs": [
+                "stern",
+                "cabin",
                 "helm",
                 "wheel",
-                "tiller",
-                "rudder"
+                "computers",
+                "computer"
               ],
-              "answer": "At the stern, behind the console, sits an old-style helm: an actual wheel,\nspoked and worn, usable by hand if you ever wanted to steer this thing\nyourself.# Set into the deck below it, a compass rose, tarnished but\nlegible, an old script you can almost place.# North, south, and the\nordinal points between them, exactly where you would expect to find them\non a wheel that looks like nothing else on this ship.",
-              "effect": {
-                "gainitem": "learnedHelmBearing"
-              }
+              "answer": "In the cabin at the stern there is an old-style helm, which could be used\nto steer the ship by hand, if one wanted to.#\nThe rest of the cabin is taken up by computers and screens."
             },
             {
               "objs": [
-                "screen",
-                "screens",
-                "monitor",
-                "monitors",
-                "observation",
-                "prow",
-                "window",
-                "video",
-                "seabed",
-                "fauna"
-              ],
-              "answer": "Forward, the compartment with the glass floor holds a bank of screens\nalong one wall: seabed readings, a slow procession of marine life\ndrifting past unseen cameras, and one display given over entirely to a\nsmall blinking mark trailing a thin line behind it, back the way you\ncame.# North, if the mark means what you think it means, and the line\nruns off the edge of the screen in the one direction you already know.",
-              "effect": {
-                "gainitem": "learnedSeabedFix"
-              }
-            },
-            {
-              "objs": [
-                "console",
-                "panel",
-                "computer",
-                "controls",
-                "board"
-              ],
-              "answer": "Up close, the amber script resolves into clusters of symbols arranged in\na ring around a single dial, with a lever beneath it that clearly wants\npulling once the dial is set.# Somewhere in that ring, one cluster means\nsouth.# You just have to work out which."
-            },
-            {
-              "objs": [
-                "cabin",
                 "cabins",
-                "bunk",
-                "bunks"
+                "corridor",
+                "doors",
+                "corolla",
+                "smiurl"
               ],
-              "answer": "Three more cabins line the corridor, each with its own narrow bunk and\nits own set of ship's amenities.# It resembles nothing so much as a rich\nman's pleasure yacht, borrowed from a much richer century."
+              "answer": "You pass the cabin where Corolla lies.# She seems to have dozed off now,\nand Smiurl does not take his eyes off her.##\n\nYou go on, and peek through the doors along the corridor: three more cabins,\neach with its own bathroom.# It looks like a luxury cruise ship, a yacht for the very rich."
             },
             {
               "objs": [
-                "galley",
+                "room",
+                "dining",
                 "kitchen",
-                "porthole",
-                "portholes",
-                "glass"
+                "tables",
+                "chairs",
+                "ladder",
+                "hatch"
               ],
-              "answer": "Down a ladder through a hatch in the floor, a dining area opens up: a\ngalley at the stern end, a scatter of tables and chairs, and\nfloor-to-ceiling portholes on either side through which the sea outside\nis somehow more visible than the sea usually is.# You try to find the\nbottom with your eyes, and fail."
+              "answer": "The kitchen is at the stern end, and near the middle there are some tables\nwith their chairs.# The portholes are vertical, as tall as the room, from floor\nto ceiling, to admire the view above the water and below it."
+            },
+            {
+              "objs": [
+                "portholes",
+                "porthole",
+                "water",
+                "sea",
+                "abyss",
+                "bottom"
+              ],
+              "answer": "The water of the sea is extraordinarily clear.# You lean against a porthole\nand try to see down into the abyss, but the bottom must be very far away:\nyou can make out nothing.##\n\nJust as you are turning away, you see, or think you see, something move\nat the corner of your eye.# You turn back.# There is nothing there."
+            },
+            {
+              "objs": [
+                "door",
+                "leaf",
+                "friezes",
+                "prow"
+              ],
+              "answer": "It is a double door, decorated with gilded friezes.# One leaf is ajar."
             }
           ]
         },
         {
           "verbs": [
+            "open",
             "enter",
-            "set",
-            "input",
-            "turn",
-            "pull",
+            "push",
+            "go",
+            "walk",
             "use"
           ],
-          "answer": "Enter what, exactly?# You will want to know what you are setting before\nyou touch that dial.",
           "objects": [
             {
               "objs": [
-                "route",
-                "heading",
-                "course",
-                "dial",
-                "lever",
-                "console",
-                "panel",
-                "computer",
-                "controls"
+                "door",
+                "leaf",
+                "prow"
               ],
-              "condition": {
-                "all": [
-                  { "item": "learnedSolarGlyph" },
-                  { "item": "learnedHelmBearing" },
-                  { "item": "learnedSeabedFix" }
-                ],
-                "refusal": "You turn the dial to a cluster of symbols that looks close enough.#\nOn deck, the sails give an uncertain shudder and start folding in on\nthemselves; the ship yaws a few degrees and settles, entirely\nunconvinced.# Whatever you just told it, the ship doesn't like it."
-              },
-              "answer": "$c<<Sun, north, and a line pointing the way you came.# That should be\nenough to find south.>>$C##\n\nYou turn the dial until it settles on the cluster of symbols opposite the\none glowing at the base of the mast, and pull the lever beneath it.##\n\nSomewhere below, something changes pitch.# On deck, the sails swing\ntogether, smooth and certain this time, and hold.##\n\nTheo appears at the top of the ladder, looks at the board, then at you,\nand something in his face that you have not seen before settles into\nplace.##\n\n$B\"You had it.\"$C# he says, and for Theo that is practically a cheer.",
-              "childid": 3
+              "childid": 5
             }
           ]
         }
       ]
     },
     {
-      "id": 3,
-      "type": "Story",
-      "recap": "setting sail - Corolla at the stern as land disappears",
-      "text": "By the time Corolla has rested and is back on her feet, ignoring everyone\nwho suggests she rest longer, the coastal town is far behind\nand the open sea is in every direction.##\n\nThe sails track the sun with a slow, almost imperceptible patience,\nrotating a few degrees as the afternoon moves,\nthe way a flower tilts its face without appearing to move at all.#\nThe motors push the hull through calm water with a low, clean vibration\nthat you feel more than hear, and the ship eases through the sea\nwithout drama, the bow leaving a long white line.##\n\nCorolla stands at the stern for a while, watching the last suggestion of land\nsink below the horizon.# She says nothing, but after a moment\nher shoulders drop a fraction, and she breathes slowly out through her nose,\nand you realize this is the closest she will come to relief.##",
-      "childid": 4
-    },
-    {
-      "id": 4,
-      "type": "Story",
-      "recap": "the Edzzen following on their own ships - then they fall behind",
-      "text": "The Edzzen have not given up.##\n\nLooking back through a glass of Theo's finding, you can see them:\ntwo or three old vessels, sails filled, making what speed they can\nin the direction the solar ship has taken.# They are not slow, exactly,\nbut they are no match for electric motors and a hull built\nfor open ocean, and Theo watches them for a while through the glass\nand then sets it down.##\n\n$B\"They won't catch us.# We're pulling away.\"$C##\n\nYou say nothing.# You watch the smudge of their sails on the horizon\nuntil they vanish, and feel a relief so specific that it almost has a name.##",
-      "childid": 5
-    },
-    {
       "id": 5,
       "type": "Dialogue",
-      "recap": "Efeliah's ocean meditation, pt.1 - the chorus beneath the sea, reply picks how Kriss responds",
+      "recap": "the glass room at the prow - Efeliah's ocean meditation, pt.1 - the chorus beneath the sea, reply picks how Kriss responds",
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "On the second evening at sea, the sun goes down ahead of you,\npainting the water in wide bands of copper and rose.# The others are below,\nand Efeliah is sitting cross-legged at the very front of the prow deck,\ndirectly above the glass floor of the observation room, her eyes closed.#\nYou come to sit beside her.##\n\nShe does not open her eyes, but she smiles.",
+          "precomment": "You push the leaf aside and go in.##\n\nYou stagger back, seized by vertigo: the ship seems to have no bottom,\nand under your feet there is nothing but the deep blue of the sea.#\nThe side walls and the prow are transparent too.# But all there is to see now\nis the sunlight that filters down through the surface, veils of colour\nthat tremble for a moment and are gone, swallowed by the churning of the water.##\n\nAgainst the wall you came in by there are several screens: they show data,\npictures of the seabed, films of the creatures of the sea.##\n\nIn the farthest corner of the prow Efeliah is sitting on the floor, her back to you.#\nYou go closer, and see that her eyes are closed.##\n\n$c<<Who knows what she is doing.>>$C##\n\nYou turn to leave, but suddenly she speaks.",
+          "line": "Stay.",
+          "comment": "You stop.# You look at her for a moment, then you sit down beside her.",
+          "break": true
+        },
+        {
+          "actor": "Efeliah",
           "line": "I am listening.",
           "istelepathy": true
         },
@@ -228,13 +214,13 @@
         },
         {
           "actor": "Efeliah",
-          "line": "The sea.# Its depths.#\nOn Noi-Hert, the sea is far more populous than the land.#\nFish of every kind, invertebrates, micro-organisms, great mammoths of the deep...#\nListening to their minds is like hearing a chorus of vibrations\non every frequency from the highest to the lowest,\nevery creature participating, building into one vast field of mental energy\nbelow the level of the sea.#\nIf you could see it...",
-          "comment": "She pauses, and the pause has a kind of reverence in it.",
+          "line": "The sea, its depths...",
+          "comment": "Her thought trails off, like a murmur among the waves in the light of sunset.#\nThen she resumes.",
           "istelepathy": true
         },
         {
           "actor": "Efeliah",
-          "line": "It would be a superb sight.",
+          "line": "On Noi-Hert, the sea is far more populous than the land.#\nFish of every kind, invertebrates, micro-organisms, and colossal mammals...#\nListening to their minds is like hearing a boundless chorus of vibrations\non every note of the scale:# from the smallest to the largest each one takes part,\nand together they make one great field of mental energy, just like the humans' own,\nbut spread below the level of the sea...#\nIf you could see it, it would be a superb sight.",
           "istelepathy": true,
           "replies": [
             {
@@ -250,7 +236,7 @@
         {
           "linename": "share",
           "actor": "Kriss",
-          "precomment": "You look at the water spreading around you in every direction.\nYou cannot hear what she describes, or not exactly, but there is something:\na faint, sourceless sense of presence, vast and unhurried,\nmoving underneath the surface like a tide that has nothing to do with the moon.",
+          "precomment": "You look at the water spreading around you in every direction.#\nYou cannot hear what she describes.",
           "line": "Can you try to share it with me?# What you're hearing?",
           "istelepathy": true,
           "childid": 6
@@ -272,37 +258,35 @@
     {
       "id": 6,
       "type": "Dialogue",
-      "recap": "why she can't transmit it - Kriss's homesickness, reply picks how he lets it out",
+      "recap": "why she can't transmit it - Kriss's homesickness - Smiurl and Theo, overhead, see the storm line",
       "dialogues": [
         {
           "actor": "Efeliah",
-          "line": "Your mind, though exceptional, is not naturally receptive in the way\nthat nearly all minds I have encountered on Noi-Hert are.#\nSometimes you have spikes of energy and catch external images,\nbut you are not made for this.#\nThe only hope you have of understanding what lives in your mind\nis to follow this pull that has guided you so far.",
+          "line": "Your mind, though exceptional, is not naturally receptive in the way\nthat nearly all minds I have encountered on Noi-Hert are.#\nSometimes you have spikes of energy and catch external images,\nbut you are not made for this.#\nIn your brain the energy fluctuates in a way I cannot comprehend:#\nthe only hope you have of understanding what is hidden there\nis to follow this pull that has guided you so far...",
           "comment": "She opens her eyes and looks at you.# The light on the water.",
-          "istelepathy": true,
-          "replies": [
-            {
-              "line": "Admit you would rather just go home.",
-              "nextline": "voice"
-            },
-            {
-              "line": "Try to make a joke of it instead.",
-              "nextline": "voice"
-            }
-          ]
+          "istelepathy": true
         },
         {
-          "linename": "voice",
           "actor": "Kriss",
-          "precomment": "You look at the water, and the light on it, and the deepening sky.#\nNo joke quite manages to cover it, and something comes up that you have\nbeen pushing down for some time.",
           "line": "Honestly?# I don't much care what's in my head.#\nI just want to go home.",
-          "comment": "You say it quietly, and then you are surprised to find that your eyes\nhave filled without your permission, which is not the effect you were looking for.##"
+          "comment": "At the thought a wave of melancholy runs through you, and your eyes grow bright.##"
         },
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah puts an arm around your shoulders.# She does not speak aloud;\nher voice is very low in your mind, and she projects with it\na sense of peace, something warm, placed gently, like a hand on a fever.",
+          "precomment": "Efeliah puts an arm around your shoulders.# She whispers, low, at your ear,\nand with the words she projects into your mind a sense of peace.",
           "line": "Perhaps you will find an answer to that too.#\nWe don't know what awaits us.# You'll see.# It will all work out.",
-          "comment": "But even as she says it, she is thinking something she does not transmit:\nthat she cannot begin to comprehend how she can say those words\nto someone who is light-years from his planet and millennia from his time.##\n\nShe closes her eyes.# She keeps her arm around your shoulders.#\nYou look out into the ocean depths of this strange planet while the last\nof the sun goes below the horizon and the stars come out, one by one.##",
-          "istelepathy": true,
+          "comment": "But there is something unsure under the peace she sends,# as if she herself\ndid not understand how she can say such things to someone who is light-years\nfrom his planet and millennia from his time.##\n\nShe closes her eyes.# She keeps her arm around your shoulders.#\nYou go on staring straight ahead, into the ocean depths of this mysterious planet.##",
+          "break": true
+        },
+        {
+          "actor": "Smiurl",
+          "line": "It looks like a storm is coming.",
+          "comment": "It is Smiurl's voice, a few metres above your heads."
+        },
+        {
+          "actor": "Theo",
+          "line": "Yes...# Let's hope for the best.",
+          "comment": "From the deck, looking to starboard, they can make out on the horizon\na thin, threatening grey-brown line, dividing the blue of the sea from the blue of the sky.",
           "childid": 7
         }
       ]
@@ -310,36 +294,33 @@
     {
       "id": 7,
       "type": "Dialogue",
-      "recap": "evening in the cabin - companionship at sea",
+      "recap": "the one night aboard - evening in Corolla's cabin (not in the source)",
       "dialogues": [
         {
           "actor": "Smiurl",
-          "precomment": "That night, with the ship running steadily south under a sky thick with stars,\nall five of you are in the main cabin.# The navigation computer tends the course.\nThere is food from the ship's stores, preserved, more varied and less grim\nthan anything you have eaten in weeks.# Efeliah has found a sealed container\nof something that might be wine and is examining it with quiet curiosity.",
+          "precomment": "That night, with the ship running steadily south under a sky thick with stars,\nall five of you are in Corolla's cabin.# The navigation computer tends the course.\nThere is food from the ship's stores, preserved, more varied and less grim\nthan anything you have eaten in weeks.# Efeliah has found a sealed container\nof something that might be wine and is examining it with quiet curiosity.",
           "line": "Do you think there are things in the water?# Big things?",
-          "comment": "He is staring at the glass floor of the forward compartment.\nHis skin is a mild, curious amber."
+          "comment": "His skin is a mild, curious amber."
         },
         {
           "actor": "Efeliah",
           "line": "Statistically, yes.# The southern sea is deep and cold,\nand everything I have heard in it suggests fauna of considerable size.",
-          "comment": "She finally opens the container and sniffs it, and her eyebrows rise.",
-          "istelepathy": true
+          "comment": "She finally opens the container and sniffs it, and her eyebrows rise."
         },
         {
           "actor": "Smiurl",
-          "line": "I was hoping you would say no.",
-          "comment": "He shifts slightly away from the glass floor."
+          "line": "I was hoping you would say no."
         },
         {
           "actor": "Corolla",
-          "precomment": "Corolla is lying on one of the bunks, one arm behind her head.",
+          "precomment": "Corolla is lying on her bunk, one arm behind her head.",
           "line": "Ef, stop torturing the dwarf and open the bottle.",
           "break": true
         },
         {
           "actor": "Efeliah",
-          "line": "It may be two hundred years old.",
-          "comment": "She pours some into a cup and passes it to Corolla,\nwho drinks without ceremony and hands it back.",
-          "istelepathy": true
+          "line": "It may have lain here for years.",
+          "comment": "She pours some into a cup and passes it to Corolla,\nwho drinks without ceremony and hands it back."
         },
         {
           "actor": "Corolla",
@@ -349,161 +330,121 @@
         {
           "actor": "Corolla",
           "line": "I did not expect us to make it this far.",
-          "comment": "Nobody speaks for a moment.# It is not a complaint,\nbut simply the truth, offered plainly,\nthe way Corolla sometimes offers things when her guard slips.",
-          "replies": [
-            {
-              "line": "Say nothing, and let it sit.",
-              "nextline": "keepgoing"
-            },
-            {
-              "line": "Tell her you didn't expect it either.",
-              "nextline": "keepgoing"
-            }
-          ]
+          "comment": "Nobody speaks for a moment."
         },
         {
-          "linename": "keepgoing",
           "actor": "Theo",
           "precomment": "Theo, sitting with his back against the hull and his eyes half-closed, says:",
-          "line": "We keep going.",
-          "comment": "It is not a reassurance, but a statement of fact, the way gravity is a fact."
+          "line": "We keep going."
         },
         {
           "actor": "Corolla",
           "precomment": "Corolla turns her head and looks at him.",
           "line": "Yeah.",
-          "comment": "She says it softly, and looks back at the ceiling.##\n\nSmiurl has fallen asleep sitting up,\nleaning against Efeliah's shoulder, his face entirely unguarded,\nand Efeliah looks at him with quiet fondness and does not move.",
-          "childid": 8
+          "comment": "She looks back at the ceiling.##\n\nSmiurl has fallen asleep sitting up,\nleaning against Efeliah's shoulder, his face entirely unguarded,\nand Efeliah looks at him with quiet fondness and does not move.",
+          "childid": 9
         }
       ]
-    },
-    {
-      "id": 8,
-      "type": "Story",
-      "recap": "three days of peace at sea",
-      "text": "Three days pass like something out of a dream you did not know you were allowed to have.##\n\nThe sea is calm, the sails track the sun with their slow mechanical patience,\nand the navigation computer adjusts course twice a day with soft chirps that bother no one.#\nYou sleep in an actual bunk, between actual walls,\nwithout one ear listening for the sound of footsteps in the dark.##\n\nYou talk, all of you, in various combinations, about nothing in particular.#\nEfeliah tells you about Seer's Rock, about the library of stone-tablet Memories,\nabout the Master's belief that the mind was not separate from the universe\nbut simply a finer arrangement of it.#\nCorolla teaches you a card game using a deck improvised from torn scraps\nof the ship's technical manual, and she cheats badly and dares you to call her on it.#\nSmiurl gets seasick on the second day, recovers on the third,\nand spends the fourth leaning over the prow, watching the water,\nhis skin a meditative pale blue.##\n\nEfeliah listens to the chorus, and you watch her listen,\nand the peace on her face is something you want to remember.##",
-      "childid": 9
     },
     {
       "id": 9,
-      "type": "Story",
-      "recap": "storm approaches - sky darkens - Theo's order to secure the ship",
-      "text": "On the morning of the fifth day, the horizon ahead turns the color of a bruise.##\n\nIt happens gradually at first.#\nThe blue-white sky thickens to a hazier white,\nthen to a flat gray that strips the water of its glitter and leaves it leaden and cold,\nand the swells grow, not dramatically but steadily,\nthe ship beginning to lift and dip on rollers that are still comfortable but no longer gentle.#\nThe sails retract automatically, folding themselves inward with a mechanical whisper\nthat sounds, in the new silence, like a held breath.##\n\nThe navigation console emits a series of chirps\nand then a sustained tone that Efeliah identifies,\nafter some study of the screen's amber characters,\nas a storm alert.##\n\n$c<<Of course.# Of course there is a storm.\nWe were having a nice time,\nwhich historically has been the universe's preferred trigger.>>#\n\n$CTheo looks at the sky, then at the console, and does the math out loud.##\n\n$B\"There's little the computer can do about this.# Without sun the motors'\ncharge won't hold, and if the wind picks up we could lose the sails\noutright.\"$C##\n\nHe is already moving, hauling the rope locker shut, checking the deck for\nanything that isn't fixed down.##\n\n$B\"Get below.# Bring anything loose that could be lost, and bring it now.#\nWe won't have time later.\"$C##\n\nYou have maybe a few minutes before the weather takes the choice away from you.##",
-      "childid": 10
-    },
-    {
-      "id": 10,
-      "type": "Choice",
-      "recap": "storm prep A - medbay vs galley, real cost, gates c19 supplies",
-      "text": "There isn't time for everything.# You have to choose.",
-      "choices": [
+      "type": "Dialogue",
+      "recap": "the next dawn - woken by the swell, the sky closed over, at the mercy of the waves",
+      "dialogues": [
         {
-          "desc": "Get to the medical bay, and lash down the medicines before they shatter.",
-          "childid": 11,
-          "effect": {
-            "gainitem": "securedMedbay"
-          }
+          "actor": "Theo",
+          "precomment": "At dawn you are all woken by the swell,\nlifting the ship and tossing it about without rest.##\n\nYou hear Theo's voice as you climb the ladder to the deck.",
+          "line": "I can't understand how we could have been caught by...",
+          "comment": "Once on deck, you can see for yourself what he means:\nthe sky is completely darkened by a massive blanket of cloud, unbroken,\nfrom one horizon to the other, all around you.#\nIt is like being buried under a titanic blanket of grey wool.##\n\nLittle light manages to get through it.# Only the lightning, more and more often,\ntears the darkness open, throwing ghostly waves of light over the ship\nand over the surface of the water.",
+          "break": true
         },
         {
-          "desc": "Get to the galley, and save what food and water you can reach.",
-          "childid": 12,
-          "effect": {
-            "gainitem": "securedGalley"
-          }
+          "actor": "Kriss",
+          "line": "Have you tried the computer?...",
+          "comment": "You ask, hopeful."
+        },
+        {
+          "actor": "Theo",
+          "line": "There's little the computer can do about this.# Without sun the motors'\ncharge won't hold, and if the wind picks up we could lose the sails\noutright...",
+          "comment": "His face darkens even more as he speaks."
+        },
+        {
+          "actor": "Smiurl",
+          "line": "So...# we are at the mercy of the waves!",
+          "comment": "He shrieks, hopping from one side to the other, more and more agitated.",
+          "childid": 13
         }
       ]
-    },
-    {
-      "id": 11,
-      "type": "Story",
-      "recap": "medbay secured - galley lost",
-      "text": "You throw yourself down the ladder into the medical bay and start\nstrapping down cabinets, jars, the sealed cases of instruments,\nworking fast while the deck tilts under you more with every passing minute.##\n\nYou hear, from further down the hull, the unmistakable sound of things\nbreaking loose in the galley: glass, tins, whatever Efeliah didn't\nhave time to reach.# There is nothing to be done about it now.##\n\nYou finish, breathless, everything in the medical bay lashed as tight\nas you can manage, and haul yourself back toward the ladder.##",
-      "childid": 13
-    },
-    {
-      "id": 12,
-      "type": "Story",
-      "recap": "galley secured - medbay lost",
-      "text": "You throw yourself down the ladder toward the galley and grab\nwhat you can reach: the water canisters, sealed tins, a net bag\nof something dense and durable-looking, jamming it all into a locker\nand wedging the locker shut with your own boots.##\n\nSomewhere behind you, in the medical bay, you hear the specific,\nunmistakable sound of glass breaking against a wall, more than once.#\nEfeliah's medicines, unattended.# There is nothing to be done about it now.##\n\nYou finish, breathless, and haul yourself back toward the ladder.##",
-      "childid": 13
     },
     {
       "id": 13,
-      "type": "Choice",
-      "recap": "storm prep B - Corolla vs rigging, real cost",
-      "text": "On deck, the wind has already found a new register, higher and meaner.#\nTheo is fighting the last of the rigging alone, and Corolla, half-dressed\nand furious about it, has appeared at the top of the ladder insisting\nshe's fine to help.##",
-      "choices": [
+      "type": "Dialogue",
+      "recap": "Corolla at the hatch wrapped in a blanket, sent back below (reply: Kriss tells her off as in the source, or says nothing and leaves her to Efeliah; she ends up in her bunk either way, so no flag)",
+      "dialogues": [
         {
-          "desc": "Go make Corolla lie back down. She won't listen to anyone else.",
-          "childid": 14,
-          "effect": {
-            "gainitem": "corollaSecuredBelow"
-          }
+          "actor": "Corolla",
+          "line": "What's happening?...",
+          "comment": "It is Corolla's voice: she is looking out onto the deck at that moment.#\nShe holds a blanket wrapped around her body, and with her other hand\nshe holds on to the jamb so as not to fall."
         },
         {
-          "desc": "Stay topside, and help Theo finish the rigging instead.",
-          "childid": 15
+          "actor": "Efeliah",
+          "line": "You shouldn't be on your feet!# You must rest!",
+          "comment": "Efeliah scolds her."
+        },
+        {
+          "actor": "Corolla",
+          "line": "And how am I supposed to rest, with the bed like a camel with diarrhoea...#\nI feel perfectly fine, and I'm fed up with being shut away doing nothing!",
+          "replies": [
+            {
+              "line": "Tell her it hasn't even been a day.",
+              "nextline": "day"
+            },
+            {
+              "line": "Say nothing, and leave her to Efeliah.",
+              "childid": 15
+            }
+          ]
+        },
+        {
+          "linename": "day",
+          "actor": "Kriss",
+          "line": "But it hasn't even been twenty-four hours since our escape!"
+        },
+        {
+          "actor": "Corolla",
+          "precomment": "Corolla makes to answer, but she cannot find the words.# In the end she bursts out:",
+          "line": "Ah!# To hell with it!",
+          "comment": "And she disappears below deck again.",
+          "childid": 16
         }
       ]
-    },
-    {
-      "id": 14,
-      "type": "Story",
-      "recap": "Corolla secured - rigging left half-done",
-      "text": "You go to her, and it costs you most of what patience you have left,\nbut you get an arm under hers and walk her bodily back to her bunk,\nover every objection she has, which are numerous and creative.##\n\nBehind you, above, you hear Theo working alone, and later,\nwhen you finally climb back up, you find a length of loose cable\nstill snapping in the wind that he never had the extra hands to secure.##\n\n$R\"I could have helped,\"$C# she says, from the bunk, not quite meeting your eyes.##\n\n$c\"I know,\"$C# you say.# $c\"That's why I did it.\"$C##",
-      "childid": 16
     },
     {
       "id": 15,
       "type": "Story",
-      "recap": "rigging secured - Efeliah handles Corolla instead",
-      "text": "You stay, and between you and Theo the last of the exposed gear\ngets lashed down or hauled below in something close to good order.##\n\nCorolla is still arguing from the top of the ladder when Efeliah\nfinally appears behind her, says something too quiet for you to hear,\nand walks her back down by the elbow without further protest.##\n\n$B\"Good,\"$C# Theo says, of the rigging, which from him is a commendation.##",
+      "recap": "Kriss says nothing - Efeliah takes Corolla back below",
+      "text": "You say nothing.##\n\nCorolla is still arguing at the hatch when Efeliah says something to her,\ntoo quiet for you to hear, and walks her back down by the elbow\nwithout further protest.##",
       "childid": 16
     },
     {
       "id": 16,
       "type": "Story",
-      "recap": "storm worsens - real danger",
-      "text": "By midday, there is no question about it anymore.##\n\nThe swells are three meters, then four,\nand the ship climbs each one in a long, lunging motion\nand comes down the far side with a crash that sends water sheeting across the deck.#\nThe sky has closed completely, a low ceiling of boiling gray-black\nthat flickers with interior light, and the wind has gone from a whisper to a roar,\nand when it hits you in the face it carries water, not spray but solid,\npelting rain that strikes with unexpected force.##\n\nSmiurl is below, and everyone not needed on deck is below,\nwhile Corolla and Theo are lashed to the stern rail,\nfighting the wheel in turns as the computer struggles\nwith a sea that no longer follows any of its models.#\nThe masts creak, and something deep in the hull makes a sound\nthat you do not want to interpret.##\n\n$c<<We are going to lose this ship.#\nI know it with the bone-cold certainty of someone who has already lost\nseveral things on this planet and developed an instinct for it.>>$C##",
+      "recap": "Theo's order to clear the deck - the sails stowed - everyone below, in their cabins - the ship abandoned to the elements",
+      "text": "$B\"Bring below everything that could fly away in the storm,\"$C# Theo says,\nand he makes for the cabin at the stern.##\n\nThere is very little on deck that is not firmly fixed.# A few minutes later\nthere is nothing left to do up here.##\n\nFrom the stern cabin Theo has the computer fold the solar sails away\ninside the masts.# Then he comes below too, and you all withdraw to your cabins.##\n\nThe ship is abandoned to the elements.##",
       "childid": 17
     },
     {
       "id": 17,
       "type": "Story",
-      "recap": "the decisive wave - ship goes down",
-      "text": "The wave that decides it comes out of the dark.##\n\nYou see it for perhaps two seconds before it hits,\na black wall of water, twice the height of the mast,\ncarrying the low groaning sound of something vast being moved against its will.#\nThere is no time to shout.#\nTheo lets go of the wheel and throws himself flat,\nand Corolla grabs the rail with both hands and locks her elbows.##\n\nThe wave takes the ship broadside.###\n\nThe world becomes white and cold and violent and there is no up.#\nThe deck tilts past ninety degrees and you are not on it anymore,\nyou are in the water, and the water is black and enormous and full of noise.#\nSomething hits you, a piece of the ship, the mast, you do not know,\nand the noise cuts out.##",
-      "childid": 18
-    },
-    {
-      "id": 18,
-      "type": "Choice",
-      "recap": "underwater - which way is up - the cue is his own weight",
-      "text": "You are underwater.##\n\nYou know this because of the cold and the silence and the burning in your lungs,\nwhich have apparently made the executive decision to remind you they exist.#\nThe water is dark, no light in any direction, no surface visible,\nand you do not know which way is up.##\n\nThere is nothing down here to steer by, no glimmer, no sound with a direction\nin it, nothing at all except your own weight, which is the only thing left\nin this whole black ocean that still knows something you don't.##\n\nYour body wants to panic.# You are familiar with this impulse,\nand you do not have the time for it.##",
-      "alttext": "You are still underwater, and there is a good deal less of you\nthan there was a moment ago.##\n\nNo light.# No surface.# No air worth the name.#\nAnd your own weight, patient as ever, still trying to tell you something.##",
-      "choices": [
-        {
-          "desc": "Go still, and let your body find its own buoyancy.",
-          "childid": 19
-        },
-        {
-          "desc": "Kick hard, any direction. Up is probably one of them.",
-          "childid": 181,
-          "isnotrepeatable": true
-        }
-      ]
-    },
-    {
-      "id": 181,
-      "type": "Story",
-      "recap": "wrong choice - kicked downward, costs the last of his air, routes back into 18",
-      "text": "You kick, hard, because doing something is always easier than doing nothing.##\n\nThe water gives you nothing back.# No resistance you can read, no direction,\nnothing but its own black weight in every direction at once, and after five\nor six strokes the pressure in your ears has gone from an ache to a hard,\ninsistent squeeze, which tells you exactly one thing, somewhat too late:\nyou have been swimming down.##\n\nThe last of your air leaves you in a rush you cannot stop, one fat mouthful\nof it going somewhere you cannot see, and the cold closes over the panic\nand puts it out like a candle.# You stop.# You have nothing left to spend,\nand no way at all left to spend it.##\n\nAnd your body, which has been trying to tell you something for rather longer\nthan you have been listening, is still trying.##",
-      "childid": 18
+      "recap": "hours of storm, seen from the cabin",
+      "text": "For hours the ship climbs the crests of enormous waves and comes down from them,\nslowly at first, then more and more steeply.##\n\nFrom your cabin you can see nothing but the porthole: black,\nthen white when the lightning leaps from one cloud to another, then black again.##\n\nThe fury of the sea is tremendous.# It seems it will never calm down again.##",
+      "childid": 19
     },
     {
       "id": 19,
       "type": "Story",
-      "recap": "find surface, then lose consciousness in water",
-      "text": "You stop fighting.# You go limp in the cold water\nand let the darkness be still around you for one terrible second,\nand then you feel it, the faint, slow pull of your body\ntoward one direction rather than another,\nthe physics of buoyancy asserting itself even here.##\n\nYou kick hard, toward where up should be.##\n\nYou break the surface with a gasp that tears at your throat, coughing water,\narms thrashing, and the rain hammers down\nand the sea heaves around you in enormous dark swells,\nand lightning flashes somewhere behind the clouds, illuminating for one white second\na field of wreckage, splintered wood, a torn sail panel, debris scattered\nacross the face of the water.##\n\nYou can see nothing.# You call out,\nbut the wind takes your voice and tears it to nothing.#\nThe cold is extraordinary, and your limbs are already growing heavy.##\n\nAnother wave, and you take a breath,\nand then the sea takes you down again,\nand the darkness comes back, and this time you do not fight it.##\n\nYou float.##\n\nDown.##",
+      "recap": "the ship capsizes - the water pours in - darkness",
+      "text": "Then the floor of the cabin tilts, and goes on tilting.##\n\nThe ship is almost upside down when the water pours in.###\n\nAn instant of panic.###\n\nAnd then darkness.##",
       "islast": true
     }
   ]
