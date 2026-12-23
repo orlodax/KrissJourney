@@ -322,6 +322,8 @@ public class StoryFlowTests
             "heardRockHistory",    // c15: a knowledge flag nothing asks about later
             "mathAmplifier",       // c15 award: the novel never hears from Math after ch. XV, so
                                    // the c16 vote report that spent this was cut as unsourced.
+            "lightSphere",         // c15 award: the novel never uses it again after the ceremony
+                                   // (ch. XIV), and the c20 scene invented to spend it was cut.
         ];
 
         Dictionary<string, List<int>> awarded = [];

@@ -16,10 +16,12 @@ namespace KrissJourney.Tests.Integration;
 ///
 /// The first two walks take both options of every one of the chapter's decision points, and
 /// differ in one more thing: the first is played by a Kriss who watched Corolla take the rifle
-/// and took the light sphere at c15's ceremony and burned a day on the wrong bearing in c19, the
-/// second by one who did none of it. All three flags are inventory conditions rather than
-/// isNodeVisited ones, so the gated scenes are still offered either way and answer with their
-/// refusals instead - which is exactly what those two walks check.
+/// at c15's ceremony and burned a day on the wrong bearing in c19, the second by one who did
+/// neither. Both flags are inventory conditions rather than isNodeVisited ones, so the gated
+/// scenes are still offered either way and answer with their refusals instead - which is
+/// exactly what those two walks check. (c15's lightSphere is not read here any more: the
+/// forest-eve scene that spent it was not in the novel and was cut; Kriss kicks a stone and
+/// goes to bed, and node 9 hands straight on to the dawn at node 10.)
 ///
 /// They cannot between them cover the chapter, because the forest crossing is a 2x2 grid rather
 /// than a fork: junction 1 routes to a different copy of junction 2 (105 clean, 115 adrift), and
@@ -39,7 +41,6 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
 
         // What c15's award ceremony and c19's bearing puzzle would have left in the bag by now.
         engine.AddItemToInventory(new Effect { GainItem = "corollaArmed" });
-        engine.AddItemToInventory(new Effect { GainItem = "lightSphere" });
         engine.AddItemToInventory(new Effect { GainItem = "lostDayAtSea" });
 
         Task script = Task.Run(async () =>
@@ -66,10 +67,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 9: Corolla's "By the way," break
             idx = await ChooseAsync(idx, "After everything I've been through, a few trees won't stop me."); // -> "confident"
             idx = await ContinueAsync(idx);                                          // node 9: Corolla's verdict break
-            idx = await ContinueAsync(idx);                                          // node 9: Kriss's childid line -> node 16 (Choice)
-
-            idx = await ChooseAsync(idx, "Wake the sphere from Ayonn and set it over the camp."); // node 16 -> node 17
-            idx = await ContinueAsync(idx);                                          // node 17 -> node 10
+            idx = await ContinueAsync(idx);                                          // node 9: Kriss's childid line -> node 10
 
             idx = await ContinueAsync(idx);                                          // node 10 -> node 101
 
@@ -105,8 +103,9 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             "Two climbs should reach node 106, the on-track branch.");
         Assert.IsTrue(output.Contains("with hours of good light still ahead of you"),
             "The clean crossing should arrive mid-afternoon (node 110).");
-        Assert.IsTrue(output.Contains("It wakes."),
-            "With lightSphere in the bag, node 16 should pay off c15's first prize at node 17.");
+        Assert.IsTrue(output.Contains("after a short walk you decide to go to sleep"),
+            "Node 9 should end the night the way the novel does: a kicked stone, a short walk, bed.");
+        Assert.IsTrue(output.Contains("You break camp at dawn"), "Node 9 should hand straight on to node 10.");
         Assert.IsTrue(output.Contains("We came through that clean."),
             "A crossing with no wrong turns should get node 12's stock-taking refusal, not its ragged answer.");
         Assert.IsTrue(output.Contains("glad for once of a climb that doesn't ask you to guess"),
@@ -116,8 +115,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
 
         Assert.IsFalse(output.Contains("It stopped mattering a while ago"), "The day-counting refusal must not play with the flag set.");
         Assert.IsFalse(output.Contains("you're too hungry to insist"), "The rifle refusal must not play with the flag set.");
-        Assert.IsFalse(output.Contains("You go twice through everything the sea left you"),
-            "Node 16's refusal must not play with lightSphere set.");
+        Assert.IsFalse(output.Contains("Smiurl is awake too."),
+            "The invented forest-eve scene (old nodes 16-18) is gone.");
         Assert.IsFalse(output.Contains("The trees took more of the day than they ever needed to"),
             "Node 12's ragged stock-taking belongs to a crossing that went wrong.");
         Assert.IsFalse(output.Contains("You've walked in a slow, complete circle"), "Never the full circle on this walk (node 117).");
@@ -158,15 +157,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 9: "By the way," break
             idx = await ChooseAsync(idx, "I'm not thrilled either, but I'm not turning back now.", ConsoleKey.DownArrow); // -> "reluctant"
             idx = await ContinueAsync(idx);                                          // node 9: Corolla's verdict break
-            idx = await ContinueAsync(idx);                                          // node 9 -> node 16 (Choice)
-
-            idx = await ChooseAsync(idx, "Wake the sphere from Ayonn and set it over the camp."); // node 16: no sphere -> refusal
-            idx = await ContinueAsync(idx);                                          // node 16: the refusal's own "press a key"
-
-            // The refusal leaves selectedRow on row 0, so the second option still needs a DownArrow.
-            idx = await ChooseAsync(idx, "Sit down beside him until the fire goes out.", ConsoleKey.DownArrow);
-                                                                                     // node 16 -> node 18
-            idx = await ContinueAsync(idx);                                          // node 18 -> node 10
+            idx = await ContinueAsync(idx);                                          // node 9 -> node 10
 
             idx = await ContinueAsync(idx);                                          // node 10 -> node 101
 
@@ -199,16 +190,13 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("You've walked in a slow, complete circle"), "Guessing twice should reach node 117.");
         Assert.IsTrue(output.Contains("the light is already turning gold and low"),
             "Only the doubly-lost crossing arrives at dusk, and it gets there through node 119 (node 111).");
-        Assert.IsTrue(output.Contains("You go twice through everything the sea left you"),
-            "Without lightSphere the sphere option must still be offered and must refuse.");
-        Assert.IsTrue(output.Contains("some of his color has come back on"),
-            "The ungated option must still get the player through node 18 to node 10.");
+        Assert.IsTrue(output.Contains("after a short walk you decide to go to sleep"),
+            "The reluctant arm ends the night the same way and reaches node 10.");
         Assert.IsTrue(output.Contains("The trees took more of the day than they ever needed to"),
             "Two wrong turns bank forestLost, so node 12's stock-taking should play its ragged answer.");
         Assert.IsTrue(output.Contains("I can never repay what I already owe"), "Should frame the offer as a debt at node 15.");
 
         Assert.IsFalse(output.Contains("This laser rifle isn't just an honorific"), "The rifle payoff must stay behind its flag.");
-        Assert.IsFalse(output.Contains("It wakes."), "The sphere payoff must stay behind its flag.");
         Assert.IsFalse(output.Contains("We came through that clean."),
             "Node 12's clean refusal belongs to a crossing that went right.");
         Assert.IsFalse(output.Contains("You keep forgetting the one you spent chasing the wrong"), "The day-count payoff must stay behind its flag.");
@@ -322,6 +310,10 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.AreEqual(20, chapter.Id, "The Id field inside c20.json must match its filename.");
         ChapterStructureAssertions.AssertReferencesResolve(chapter);
         ChapterStructureAssertions.AssertChapterEndsAt(chapter, endsAtNodeId: 15);
+
+        // The forest-eve scene (16-18) was invention laid over "he went to bed": it must stay cut.
+        foreach (int cutId in new[] { 16, 17, 18 })
+            Assert.IsFalse(chapter.Nodes.Any(n => n.Id == cutId), $"Node {cutId} was cut with the invented night scene.");
 
         // Three junction nodes, not two: 105 and 115 are the same decision reached from a clean
         // morning and from a lost one. All three must be real climb-or-guess forks, not corridors.
