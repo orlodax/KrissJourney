@@ -76,7 +76,11 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
             idx = await ContinueAsync(idx);                                          // node 15 -> node 16
 
+            // Node 16 is four screens now, one per reveal, instead of one unbroken scroll.
+            idx = await ContinueAsync(idx);                                          // node 16: break after "her pain is your pain"
+            idx = await ContinueAsync(idx);                                          // node 16: break after the friends' minds
             idx = await ChooseAsync(idx, "Go looking in her mind for the reason.");   // node 16 -> "whyreach" -> "risksrun"
+            idx = await ContinueAsync(idx);                                          // node 16: break after "across any universe"
             idx = await ContinueAsync(idx);                                          // node 16: islast final line -> StartNextChapter(24)
         });
 
@@ -260,6 +264,10 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(separation.Dialogues.Any(d => d.Comment != null && d.Comment.StartsWith("$c<<Why?>>$C")),
             "\"Why?\" is Kriss's own thought, in his colour.");
 
+        // One key press between the four reveals of the last scene (he must go back; the friends'
+        // minds; she runs the same risk; the vow), so none of them scrolls away unread.
+        Assert.AreEqual(3, separation.Dialogues.Count(d => d.Break), "Node 16 breaks three times.");
+
         foreach (int narrated in new[] { 11, 12, 14, 15 })
             Assert.IsInstanceOfType<StoryNode>(chapter.Nodes.Single(n => n.Id == narrated),
                 $"Node {narrated} was a Choice with nothing to decide; this batch made it narration and it must stay that way.");
@@ -281,7 +289,10 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         {
             int idx = 0;
 
+            idx = await ContinueAsync(idx);                                          // node 16: break after "her pain is your pain"
+            idx = await ContinueAsync(idx);                                          // node 16: break after the friends' minds
             idx = await ChooseAsync(idx, "Ask nothing more, and let it come or not.", ConsoleKey.DownArrow); // -> "whywait" -> "risksrun"
+            idx = await ContinueAsync(idx);                                          // node 16: break after "across any universe"
             idx = await ContinueAsync(idx);                                          // node 16: islast final line -> StartNextChapter(24)
         });
 

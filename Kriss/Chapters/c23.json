@@ -383,7 +383,7 @@
     {
       "id": 16,
       "type": "Dialogue",
-      "recap": "the merge ends - separation - friends' vision restored - the irreversible truth",
+      "recap": "the merge ends - separation - the irreversible truth [break] the friends' minds [break] Efeliah's future, 'Why?', reply - the risks [break] the vow, both vanish",
       "islast": true,
       "dialogues": [
         {
@@ -430,10 +430,15 @@
           "actor": "Saberinne",
           "istelepathy": true,
           "line": "Kriss, you must go back.# It is your own world you belong to...#\nOh, don't think it is easy for me.# You know exactly how I feel.",
-          "comment": "And you do.# Her mind is open to you,\nand her pain is your pain, exact and equal."
+          "comment": "And you do.# Her mind is open to you,\nand her pain is your pain, exact and equal.",
+          "break": true
         },
         {
-          "precomment": "You think of your companions, and see them,\nall of them, in that one room, worrying over what has become of you.##\n\nThey had been right.# You will surely never see them again.##\n\nSaberinne lets you see it: what is in their minds, right now,\nas if it were your own.##\n\nThey think of you as a brother.##\n\nYou understand the conflicting feelings that have run through Corolla\nthese last days: how she approved the course you set\nand at the same time felt the need to protect you.##\n\nYou see Theo, loyal and immovable as a rock.# In his great heart\nyour image is stamped forever, as it is in Smiurl's tiny one.##\n\nEfeliah, dear friend, is saying goodbye to you even now,\nand you answer the touch in her mind, which flares at once,\nbright as a struck match.##\n\nAnd inside that same mind, Saberinne plants something else:\na thought, the shape of a thing to come.# You see Efeliah,\nyears from now, leading the city, raising with Math\na projector greater than anything Ayonn ever built.",
+          "precomment": "You think of your companions, and see them,\nall of them, in that one room, worrying over what has become of you.##\n\nThey had been right.# You will surely never see them again.##\n\nSaberinne lets you see it: what is in their minds, right now,\nas if it were your own.##\n\nThey think of you as a brother.##\n\nYou understand the conflicting feelings that have run through Corolla\nthese last days: how she approved the course you set\nand at the same time felt the need to protect you.##\n\nYou see Theo, loyal and immovable as a rock.# In his great heart\nyour image is stamped forever, as it is in Smiurl's tiny one.##\n\nEfeliah, dear friend, is saying goodbye to you even now,\nand you answer the touch in her mind, which flares at once,\nbright as a struck match.",
+          "break": true
+        },
+        {
+          "precomment": "And inside that same mind, Saberinne plants something else:\na thought, the shape of a thing to come.# You see Efeliah,\nyears from now, leading the city, raising with Math\na projector greater than anything Ayonn ever built.",
           "comment": "$c<<Why?>>$C# you ask yourself.##\n\nSaberinne does not answer.",
           "replies": [
             {
@@ -477,7 +482,8 @@
         {
           "actor": "Saberinne",
           "istelepathy": true,
-          "line": "But this sacrifice is necessary.#\nDo you remember what you said to me last night?#\nNothing can separate us.# Keep this with you always:#\nwe will be united, wherever in space and time\nwe find ourselves, across any distance, across any universe."
+          "line": "But this sacrifice is necessary.#\nDo you remember what you said to me last night?#\nNothing can separate us.# Keep this with you always:#\nwe will be united, wherever in space and time\nwe find ourselves, across any distance, across any universe.",
+          "break": true
         },
         {
           "precomment": "$W<<And now, with this knowledge in our hearts,\nwe can throw ourselves toward this unknown,\nand hope that all goes well.>>$C##\n\nYou say it together, both of you, not without fear.##\n\n$W<<I will not forget you.# I will not leave you.# Never.>>$C##\n\nYou say it in a single voice, moved to the depths of your souls.##\n\nWeeping without tears, the two of you vanish in a blinding flash of light.##\n\nThe translucent drapes of the elliptical hall\nare blasted to dust.# A strong wind\nruns through the city of Saberinne.##\n\nThe echo of that explosion of grief\ncircles the planet multiple times,\nand drowns, in its intensity and passion,\nevery other emotion in the entire solar system of Noi-Hert."
