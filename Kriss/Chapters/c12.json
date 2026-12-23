@@ -84,8 +84,7 @@
         },
         {
           "actor": "Corolla",
-          "line": "And then somebody scraped us up off the ground and carried us in here.",
-          "comment": "\nShe says it flatly, the way you would read out a list."
+          "line": "And then somebody scraped us up off the ground and carried us in here."
         },
         {
           "actor": "Smiurl",
@@ -868,7 +867,7 @@
         {
           "actor": "Kriss",
           "line": "It is surprisingly simple.# Your people pull the municipal guard to the front\nof that building,# we go in from the side,# Math and Efeliah open that door,#\nwe shut the machine off.# Everything after that takes care of itself.",
-          "comment": "\nYou say it to all of them, one at a time, and it sounds better out loud\nthan it has any right to.",
+          "comment": "\nYou are answering all of them, not only her.",
           "break": true
         },
         {
@@ -963,7 +962,7 @@
         {
           "actor": "Riff",
           "line": "In truth, I do not believe we have any other choice.",
-          "comment": "\nHe says it with resignation, and he is smiling while he says it.##",
+          "comment": "\nResigned, and smiling.##",
           "childid": 24
         }
       ]
