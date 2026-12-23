@@ -12,7 +12,7 @@
     {
       "id": 2,
       "type": "Dialogue",
-      "recap": "Math and Efeliah prepare to open the door - the resonance will not settle, a third key is needed, Kriss steps up",
+      "recap": "Math and Efeliah prepare to open the door - the door does not answer, a third key is needed, Kriss steps up; no tone yet, node 3 introduces it",
       "dialogues": [
         {
           "actor": "Math",
@@ -35,7 +35,7 @@
         },
         {
           "actor": "Efeliah",
-          "precomment": "The tone should resolve.# It doesn't.##\n\nIt circles instead, straining toward some pitch neither of them can\nquite supply, the way a chord strains for a missing note.",
+          "precomment": "They hold it.# The door does not answer.##\n\nWhatever they are reaching for stays just beyond the two of them.",
           "line": "There is a third key in this lock.# Not ours.",
           "istelepathy": true,
           "comment": "Her eyes stay closed, but the words arrive edged with effort."
@@ -69,7 +69,7 @@
         "penalty": 5,
         "startingrage": 100,
         "maxrage": 100,
-        "successmessage": "The pattern locks into place all at once,# and something deep\nwithin the door answers: a note, finally, fully resolved.",
+        "successmessage": "The pattern locks into place all at once,# and you hold it there,# with them.",
         "failuremessage": "The pattern slips through your grip at the last glyph,#\nand the ward snaps back like a plucked wire,# humming furiously behind your eyes.",
         "failurechildid": 21
       }
@@ -95,7 +95,7 @@
         "penalty": 8,
         "startingrage": 100,
         "maxrage": 100,
-        "successmessage": "This time the pattern holds.# The tone behind your eyes resolves\ninto something whole,# and the ward finally,# fully,# lets go.",
+        "successmessage": "This time the pattern holds.# You keep it there,# with them.",
         "failuremessage": "The pattern comes apart again,# but the ward holds this time, straining, not snapping.#\nThe boots are close enough now that you can hear the words in them."
       }
     },
