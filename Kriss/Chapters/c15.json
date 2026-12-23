@@ -5,8 +5,8 @@
     {
       "id": 1,
       "type": "Story",
-      "recap": "chapter header - the infirmary, where Corolla is being looked after; Kriss is describing the Projector's call to the others",
-      "text": "-------------------------------\n|          CHAPTER 15          |\n-------------------------------\n\n\nYou are in the Municipal infirmary, where Corolla is being looked after.##\n\n$c\"It was like a kind of call...\"$C# you are explaining to the others,\ndescribing your experience with the Projector.",
+      "recap": "chapter header - the infirmary, where Corolla is being looked after (Math: out of danger, a superficial burn); Kriss is describing the Projector's call to the others",
+      "text": "-------------------------------\n|          CHAPTER 15          |\n-------------------------------\n\n\nYou are in the Municipal infirmary, where Corolla is being looked after.#\nShe is out of danger, Math has told you: a superficial burn,\nand the pain already isolated.##\n\n$c\"It was like a kind of call...\"$C# you are explaining to the others,\ndescribing your experience with the Projector.",
       "childid": 3
     },
     {
