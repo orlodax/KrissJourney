@@ -94,6 +94,10 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("You would call it, a little imprecisely, telekinesis"),
             "c22 is where the word telekinesis is finally allowed to be said.");
         Assert.IsTrue(output.Contains("is what keeps you from actually managing it"), "Node 17's \"stops\" line closes the mountain beat.");
+        Assert.IsTrue(output.Contains("That's funny. I knew nothing about that!"),
+            "Node 20: the dream is the one thing Saberinne did not know.");
+        Assert.IsTrue(output.Contains("That seems really surprising to me, given the circumstances..."),
+            "Node 20: Kriss's remark is printed as his own line.");
         Assert.IsTrue(output.Contains("In the garden we did nothing but exchange our thoughts"),
             "Node 22: Kriss volunteers the garden line himself.");
         Assert.IsTrue(output.Contains("I heard you!"),
@@ -168,6 +172,17 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         // "Nel giardino non abbiamo fatto altro che scambiarci i nostri pensieri" is Kriss's claim,
         // and "Mente" is Efeliah's verdict on it. Given to Efeliah, she would be calling her own
         // sentence a lie.
+        // Node 20: "La cosa mi sembra davvero sorprendente, date le circostanze..." is Kriss's
+        // remark. Saberinne says only that she knew nothing of the dream; she does not explain it.
+        DialogueNode garden = (DialogueNode)chapter.Nodes.Single(n => n.Id == 20);
+        DialogueLine surprising = garden.Dialogues.Single(l => l.Line.Contains("given the circumstances"));
+        Assert.AreEqual(EnCharacter.Kriss, surprising.Actor, "The remark on the dream is Kriss's, per source ch. XXIII.");
+        Assert.IsFalse(garden.Dialogues.Any(l => l.Actor == EnCharacter.Saberinne && l.Line.Contains("on his own")),
+            "The source gives no ruling on where the Master's dream came from.");
+        DialogueLine master = garden.Dialogues.Single(l => l.Line.StartsWith("I knew the Master."));
+        Assert.IsTrue(master.Line.Contains("Your community is the product"),
+            "She tells Efeliah what came of that meeting before Kriss brings up the legend.");
+
         DialogueLine alibi = back.Dialogues.Single(l => l.Line.StartsWith("In the garden we did nothing but"));
         Assert.AreEqual(EnCharacter.Kriss, alibi.Actor, "The garden claim is Kriss's, per source ch. XXIII.");
         DialogueLine verdict = back.Dialogues.Single(l => l.Line == "He's lying.");

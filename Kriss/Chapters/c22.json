@@ -326,7 +326,7 @@
     {
       "id": 20,
       "type": "Dialogue",
-      "recap": "she knew the Master; Kriss raises Elder Long's legend of the golden goddess; Saberinne is genuinely surprised - the one thing she does not know; she asks to speak privately",
+      "recap": "Saberinne anticipates EF's thought: she knew the Master, taught him, Ef's community comes of it; Kriss raises the legend Elder Long told; Saberinne knew nothing of it and does not explain it; KRISS finds that surprising; she asks to speak privately",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -334,9 +334,8 @@
         },
         {
           "actor": "Saberinne",
-          "precomment": "She answers your own thoughts before you can voice them.",
-          "line": "I knew the Master.",
-          "comment": "A pause, for all of you to absorb it.",
+          "precomment": "Saberinne answers Ef's own thoughts before she can voice them.",
+          "line": "I knew the Master.# I passed on to him what knowledge the few\nyears we had together allowed.# Your community is the product\nof that meeting of ours.",
           "replies": [
             {
               "line": "\"Wait. Do you remember the legend?\"",
@@ -352,8 +351,12 @@
         {
           "actor": "Saberinne",
           "precomment": "She tilts her head, genuinely surprised.",
-          "line": "That's funny.# I knew nothing about that.# I passed on to him\nwhat knowledge the few years we had together allowed.# Your\ncommunity is the product of that meeting of ours.# But a dream\nforetelling your arrival?# That is something he built entirely\non his own.# Remarkable, given the circumstances, I grant you.",
-          "comment": "A silence, everyone turning that over."
+          "line": "That's funny.# I knew nothing about that!"
+        },
+        {
+          "actor": "Kriss",
+          "line": "That seems really surprising to me, given the circumstances...",
+          "comment": "You all stand a few moments in silence, turning that over."
         },
         {
           "actor": "Saberinne",
