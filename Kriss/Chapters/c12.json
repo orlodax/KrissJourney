@@ -67,8 +67,7 @@
         {
           "actor": "Math",
           "linename": "shield",
-          "line": "You went through it.# I was holding on to you and I still cannot tell you how.##\nThen the light went out of the world, and so did we.",
-          "comment": "\nHe reports it the way a man reports something he watched happen\nand does not believe he watched."
+          "line": "You went through it.# I was holding on to you and I still cannot tell you how.##\nThen the light went out of the world, and so did we."
         },
         {
           "actor": "Efeliah",
@@ -89,7 +88,7 @@
         {
           "actor": "Smiurl",
           "line": "I said we should not come!# I said it!# A cursed city, I said!##\nAnd now we are going to die down here and nobody will ever know it.",
-          "comment": "\nNobody argues with him. That is the worst part.",
+          "comment": "\nNobody argues with him.",
           "break": true
         },
         {
@@ -101,7 +100,7 @@
         {
           "actor": "Math",
           "line": "It is an electric field.# Whoever touches it takes a shock.#\nI can promise you that much.",
-          "comment": "\nYou cradle your wrist, which is still not entirely on speaking terms with you,\nand say nothing.##\n\nIt occurs to you, slowly, that Math knows what an electric field is.#\nNobody at Seer's Rock ever mentioned a wire.# The decay of this planet\nis beginning to show you its seams."
+          "comment": "\nYou cradle your wrist and say nothing.##\n\nIt occurs to you, slowly, that Math knows what an electric field is.#\nNobody at Seer's Rock ever mentioned a wire.# The decay of this planet\nis beginning to show you its seams."
         },
         {
           "actor": "Efeliah",
@@ -153,7 +152,7 @@
         {
           "actor": "Narrator",
           "linename": "callout",
-          "comment": "You call to her through the shimmer.# You ask her name.##\n\nHer stride does not change by so much as a fraction.# Not a flinch,#\nnot a glance, not the smallest hitch anywhere in her.# Whatever the word\nfor what she is doing is, it is not ignoring you.##",
+          "comment": "You call to her through the shimmer.# You ask her name.##\n\nHer stride does not change by so much as a fraction.# Not a flinch,#\nnot a glance, not the smallest hitch anywhere in her.##",
           "nextline": "silence"
         },
         {
@@ -220,7 +219,7 @@
           "linename": "corolla",
           "precomment": "You catch Corolla's eye across the corridor\nand tip your head toward Theo's cell.",
           "line": "Don't look at me.# I have no idea what he intends to do.",
-          "comment": "\nShe does not look worried, though, and somehow that is worse.#\nWhatever it is, she has already decided to let him do it."
+          "comment": "\nThe look that goes with it says the rest:# wait and see,# he knows what he is doing."
         },
         {
           "actor": "Narrator",
@@ -860,7 +859,7 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "The room goes quiet in the particular way a room goes quiet when everybody\nin it has decided to pretend they were not listening.",
+          "precomment": "Corolla stares at you, incredulous.",
           "line": "Let me be sure I have understood.# That is your plan?##\nPerhaps you had better say it to me again."
         },
         {
@@ -943,7 +942,7 @@
         {
           "actor": "Math",
           "line": "Naturally, I am coming with you.",
-          "comment": "\nNo hesitation at all, which from Math is practically a shout."
+          "comment": "\nNo hesitation at all."
         },
         {
           "actor": "Smiurl",
