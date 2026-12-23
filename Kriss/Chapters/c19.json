@@ -556,9 +556,13 @@
           "line": "Still working on that."
         },
         {
+          "actor": "Smiurl",
+          "line": "I bet they're for steering!"
+        },
+        {
           "actor": "Theo",
           "precomment": "From over your shoulder:",
-          "line": "Two swiveling propellers.#\nShould have about ninety degrees of rotation.",
+          "line": "Smiurl must be right: the minisub has two swiveling propeller motors.#\nThey should have about ninety degrees of travel...",
           "comment": "You test it.# The minisub yaws, first right, then left."
         },
         {
