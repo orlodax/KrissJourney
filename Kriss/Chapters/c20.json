@@ -135,7 +135,7 @@
       "id": 7,
       "type": "Story",
       "recap": "daytime exploration of the tropical beach, hills behind, sunset",
-      "text": "$CAfter you've eaten, you go exploring, and the place turns out to be\nsomewhere worth exploring.# Every angle of it looks like a postcard\nfrom a tropical beach back on Earth, the kind that used to make you\nroll your eyes in a travel agency window.# The air is warm and\ngentle, carried on a light sea breeze, and the water stretches blue\nto the horizon, arriving mild and unhurried at the sand, probably\nkept that way by a reef somewhere just offshore.##\n\nBehind you, low hills rise thick with vegetation, and every so\noften a call comes out of it that is unmistakably an animal and\nunmistakably not from anywhere you know, unsettling in a way you\ncan't quite name.##\n\nYou walk one direction and then the other until the sun starts to\nsink, setting the sea on fire with a thousand small orange\nreflections.# You lie down by the fire Efeliah has going, grateful,\nfor once, simply to be alive, and wait for Theo, Smiurl and Corolla\nto come back with dinner.",
+      "text": "$CAfter you've eaten, you all go exploring.# It is a wonderful place:\nevery view of it reminds you of the postcards of tropical beaches\nback on Earth.# The air is warm and gentle, carried on a light sea\nbreeze, and the water stretches blue to the horizon, arriving mild\nand unhurried at the sand, probably kept that way by a reef somewhere\njust offshore.##\n\nBehind you, low hills rise thick with vegetation, and every so\noften a call comes out of it that is unmistakably an animal and\nunmistakably not from anywhere you know, unsettling in a way you\ncan't quite name.##\n\nYou walk one direction and then the other until the sun starts to\nsink, setting the sea on fire with a thousand small orange\nreflections.# You lie down by the fire Efeliah has going, grateful,\nfor once, simply to be alive, and wait for Theo, Smiurl and Corolla\nto come back with dinner.",
       "childid": 9
     },
     {
@@ -145,7 +145,7 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "Night falls before you've finished making the fire disappear into\ndinner.# For the first time in what feels like weeks, nothing is\nchasing you, nothing is bleeding, nothing is about to explode, and\nyou let yourself feel something close to peace.# The firelight does\nsomething generous to Corolla's face, and to Efeliah's, and sparks\nlift into the dark, carried on the warm air, or maybe on one of\nSmiurl's increasingly impossible stories.##\n\nYou would give almost anything to stay exactly like this forever.#\nYou don't quite manage to relax anyway.# Something keeps nagging at\nthe edge of you, as if every stone underfoot and every stick in the\nfire were humming very quietly with the same restless energy.##\n\nEfeliah notices, even mid-laugh at one of Smiurl's jokes.",
+          "precomment": "It is dark by now, and around the fire in the middle of the beach\nyou have all started making dinner disappear.# At last, you think,\nyou can relax and enjoy a few moments of quiet.# You have had no\npeace for days, not since you left Ayonn.# The shifting firelight,\nand their own moment of happiness, make Corolla's face and Efeliah's\nmore beautiful still, and small sparks lift into the dark, carried\non the warm air, or maybe on Smiurl's impossible stories.##\n\nYou would give almost anything to stay exactly like this forever.#\nYou don't quite manage to relax anyway.# Something keeps nagging at\nthe edge of you, as if every stone underfoot and every stick in the\nfire were humming very quietly with the same restless energy.##\n\nEfeliah notices, even mid-laugh at one of Smiurl's jokes.",
           "line": "Something wrong?",
           "istelepathy": true
         },
@@ -198,7 +198,7 @@
         },
         {
           "actor": "Corolla",
-          "precomment": "She explains, since Theo rarely bothers to finish a thought out\nloud.",
+          "precomment": "Corolla explains.",
           "line": "What he means is: skirting the forest to the east or west is one\nthing.# Crossing it is another matter entirely.# We don't know\nwhat's in there.# It could be dangerous.",
           "replies": [
             {
@@ -450,7 +450,7 @@
                 "item": "forestLost",
                 "refusal": "We came through that clean.# Nobody is limping, nobody is arguing\nabout the way, and there is still light on that rock."
               },
-              "answer": "You look back at the forest before you climb.# Everyone is\nscratched to the elbow, Smiurl has stopped complaining, which is\nconsiderably worse than the complaining, and Corolla keeps looking\nat the light on the rock and not saying out loud what she is\ncounting.##\n\nThe trees took more of the day than they ever needed to.# Nobody\nblames anybody for it.# The forest turned you around, and that is\nall."
+              "answer": "You look back at the forest before you climb.# Everyone is\nscratched to the elbow, Smiurl has stopped complaining, and Corolla\nkeeps looking at the light on the rock and not saying out loud what\nshe is counting.##\n\nThe trees took more of the day than they ever needed to.# Nobody\nblames anybody for it.# The forest turned you around, and that is\nall."
             }
           ]
         }
@@ -508,7 +508,7 @@
         },
         {
           "actor": "Corolla",
-          "precomment": "She looks offended, immediately and completely.",
+          "precomment": "She snaps, offended.",
           "line": "Don't talk nonsense.# We're coming with you, wherever you decide\nto go."
         },
         {
