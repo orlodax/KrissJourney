@@ -259,28 +259,16 @@
     {
       "id": 6,
       "type": "Dialogue",
-      "recap": "why she can't transmit it - Kriss's homesickness, reply picks how he lets it out - Smiurl and Theo, overhead, see the storm line",
+      "recap": "why she can't transmit it - Kriss's homesickness - Smiurl and Theo, overhead, see the storm line",
       "dialogues": [
         {
           "actor": "Efeliah",
           "line": "Your mind, though exceptional, is not naturally receptive in the way\nthat nearly all minds I have encountered on Noi-Hert are.#\nSometimes you have spikes of energy and catch external images,\nbut you are not made for this.#\nIn your brain the energy fluctuates in a way I cannot comprehend:#\nthe only hope you have of understanding what is hidden there\nis to follow this pull that has guided you so far...",
           "comment": "She opens her eyes and looks at you.# The light on the water.",
-          "istelepathy": true,
-          "replies": [
-            {
-              "line": "Admit you would rather just go home.",
-              "nextline": "voice"
-            },
-            {
-              "line": "Try to make a joke of it instead.",
-              "nextline": "voice"
-            }
-          ]
+          "istelepathy": true
         },
         {
-          "linename": "voice",
           "actor": "Kriss",
-          "precomment": "You look at the water, and the light in it.#\nNo joke quite manages to cover it, and something comes up that you have\nbeen pushing down for some time.",
           "line": "Honestly?# I don't much care what's in my head.#\nI just want to go home.",
           "comment": "You are surprised to find that your eyes have filled without your permission,\nwhich is not the effect you were looking for.##"
         },
@@ -343,20 +331,9 @@
         {
           "actor": "Corolla",
           "line": "I did not expect us to make it this far.",
-          "comment": "Nobody speaks for a moment.# It is not a complaint,\nbut simply the truth, offered plainly,\nthe way Corolla sometimes offers things when her guard slips.",
-          "replies": [
-            {
-              "line": "Say nothing, and let it sit.",
-              "nextline": "keepgoing"
-            },
-            {
-              "line": "Tell her you didn't expect it either.",
-              "nextline": "keepgoing"
-            }
-          ]
+          "comment": "Nobody speaks for a moment.# It is not a complaint,\nbut simply the truth, offered plainly,\nthe way Corolla sometimes offers things when her guard slips."
         },
         {
-          "linename": "keepgoing",
           "actor": "Theo",
           "precomment": "Theo, sitting with his back against the hull and his eyes half-closed, says:",
           "line": "We keep going.",

@@ -111,8 +111,8 @@ public class Chapter18WalkthroughTests
     /// Walks the whole chapter in the source's order: the bedside (node 1, where Theo has already
     /// entered the route in the on-board computer), the open sea and the pursuers (nodes 3-4),
     /// Kriss's look around the ship (node 2, left through the gilded door), the ocean-meditation and
-    /// homesickness dialogues in the glass room (nodes 5-6, taking the "share"/"voice" reply branch), the evening
-    /// cabin scene's own reply (node 7, the one night aboard), the dawn of the storm (node 9), Corolla at the hatch (node 13, taking the
+    /// homesickness dialogues in the glass room (nodes 5-6, taking node 5's "share" reply; node 6 asks nothing), the evening
+    /// cabin scene (node 7, the one night aboard, which asks nothing either), the dawn of the storm (node 9), Corolla at the hatch (node 13, taking the
     /// reply that leaves her to Efeliah), Theo's order to clear the deck and the sinking, below deck (nodes 16, 17 and 19).
     /// </summary>
     [TestMethod]
@@ -146,12 +146,10 @@ public class Chapter18WalkthroughTests
             idx = await ChooseAsync(idx, "Ask her to share it with you.");               // node 5: reply -> linename "share"
             idx = await ContinueAsync(idx);                                              // node 5: "share" line's childid -> node 6
 
-            idx = await ChooseAsync(idx, "Admit you would rather just go home.");        // node 6: reply -> linename "voice"
             idx = await ContinueAsync(idx);                                              // node 6: Efeliah's comfort, break
             idx = await ContinueAsync(idx);                                              // node 6: Smiurl and Theo overhead, childid line -> node 7
 
             idx = await ContinueAsync(idx);                                              // node 7: Corolla's "stop torturing the dwarf" break
-            idx = await ChooseAsync(idx, "Tell her you didn't expect it either.");        // node 7: reply -> linename "keepgoing"
             idx = await ContinueAsync(idx);                                              // node 7: Corolla's childid line -> node 9 (the next dawn; there is no node 8)
 
             idx = await ContinueAsync(idx);                                              // node 9: Theo's cut-off line and the sky, break
@@ -196,7 +194,7 @@ public class Chapter18WalkthroughTests
         Assert.IsTrue(output.Contains("I just want to go home"), "Should have reached Kriss's homesickness reveal (node 6).");
         Assert.IsTrue(output.Contains("It looks like a storm is coming."),
             "The scene in the glass room ends on Smiurl and Theo, overhead, sighting the storm (node 6).");
-        Assert.IsTrue(output.Contains("We keep going."), "Should have reached node 7's evening scene via the new reply.");
+        Assert.IsTrue(output.Contains("We keep going."), "Should have reached node 7's evening scene.");
         Assert.IsTrue(output.Contains("At dawn you are all woken by the swell"),
             "The storm comes the dawn after the escape, as in the source (node 9).");
         Assert.IsFalse(output.Contains("Three days pass") || output.Contains("fifth day"),
@@ -212,6 +210,8 @@ public class Chapter18WalkthroughTests
 
         Assert.IsTrue(output.Contains("Bring below everything that could fly away in the storm"),
             "Theo's order comes after Corolla has gone below, as in the source (node 16).");
+        Assert.IsFalse(output.Contains("make a joke of it") || output.Contains("let it sit"),
+            "Nodes 6 and 7 no longer offer two replies that led to the same line.");
         Assert.IsFalse(output.Contains("medical bay"), "The source's ship has no medical bay: the medbay-or-galley choice is gone.");
 
         Assert.IsFalse(statusManager.IsItemInInventory("securedMedbay") || statusManager.IsItemInInventory("securedGalley"),
