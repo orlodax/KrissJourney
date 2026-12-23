@@ -324,6 +324,8 @@ public class StoryFlowTests
                                    // the c16 vote report that spent this was cut as unsourced.
             "lightSphere",         // c15 award: the novel never uses it again after the ceremony
                                    // (ch. XIV), and the c20 scene invented to spend it was cut.
+            "securedMedbay",       // c18 storm prep: the c19 wreck search that read these two gave
+            "securedGalley",       // nothing and contradicted the novel (ch. XX), so it was cut.
         ];
 
         Dictionary<string, List<int>> awarded = [];

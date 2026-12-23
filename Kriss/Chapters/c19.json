@@ -398,61 +398,10 @@
     },
     {
       "id": 17,
-      "type": "Action",
-      "recap": "the grotto with their ship being dismantled - optional search pays off c18's storm-prep choice (medbay or galley)",
-      "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\nyour ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says,\nreading it the same moment you do.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# The technician\nthat calls reinforcements also shoots at you with something like a harpoon gun.##\n\nThere is no time for a proper search, but a few things are worth\na glance before you move.",
-      "actions": [
-        {
-          "verbs": [
-            "examine",
-            "search",
-            "check",
-            "look"
-          ],
-          "answer": "There's no time for that here.# Whatever you needed, you already know\nwhere to look for it.",
-          "objects": [
-            {
-              "objs": [
-                "galley",
-                "food",
-                "stores",
-                "provisions",
-                "water"
-              ],
-              "condition": {
-                "item": "securedGalley",
-                "refusal": "You dig for the galley locker anyway.# Whatever was in it went into\nthe sea somewhere off the coast, along with most of what you lashed\ndown that day.# There's nothing here."
-              },
-              "answer": "The galley locker is still wedged where you left it, dented but sealed.#\nWhatever's inside survived the wreck as well as you did."
-            },
-            {
-              "objs": [
-                "medbay",
-                "medicine",
-                "medicines",
-                "cabinet",
-                "bandages"
-              ],
-              "condition": {
-                "item": "securedMedbay",
-                "refusal": "You look for the medical stores, but the mechanical arms have already\nreduced that whole section to pieces on the floor.# Whatever survived\nthe storm did not survive this."
-              },
-              "answer": "The medical case you lashed down is still intact among the wreckage,\nand Efeliah's face does something complicated with relief when she sees it."
-            }
-          ]
-        },
-        {
-          "verbs": [
-            "run",
-            "go",
-            "flee",
-            "move",
-            "continue"
-          ],
-          "answer": "There's no time for more of this.# You run.",
-          "childid": 18
-        }
-      ]
+      "type": "Story",
+      "recap": "the grotto with their ship being dismantled - the technician calls reinforcements and shoots",
+      "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\nyour ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says,\nreading it the same moment you do.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# The technician\nthat calls reinforcements also shoots at you with something like a harpoon gun.##",
+      "childid": 18
     },
     {
       "id": 18,
@@ -554,7 +503,7 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "You burst from the cavern into open water at full speed.\nThe minisub wobbles, finds itself, and angles sharply upward.##\n\nWhen you break the surface, actual sunlight comes through the viewport,\nand everyone goes quiet for a moment at the fact of it.#\nYou think about embolism for a second, then Smiurl opens the hatch\nand takes a breath and is perfectly fine,\nand you close that particular worry in a drawer at the back of your mind\nwhere it will stay until you have time to look at it properly.##\n\nA collective silence, then a general eruption of relief that is partly noise\nand partly just the absence of dread.##\n\nWhatever you managed to grab from the wreck in the grotto, or didn't,\nis not going to carry you far: there is little enough food between you,\nand even less water.##\n\nCorolla is at the compass.",
+          "precomment": "You burst from the cavern into open water at full speed.\nThe minisub wobbles, finds itself, and angles sharply upward.##\n\nWhen you break the surface, actual sunlight comes through the viewport,\nand everyone goes quiet for a moment at the fact of it.#\nYou think about embolism for a second, then Smiurl opens the hatch\nand takes a breath and is perfectly fine,\nand you close that particular worry in a drawer at the back of your mind\nwhere it will stay until you have time to look at it properly.##\n\nA collective silence, then a general eruption of relief that is partly noise\nand partly just the absence of dread.##\n\nThe only problem is that there seems to be nothing to eat or drink aboard.#\nThe water you have left is very little.##\n\nCorolla is at the compass.",
           "line": "Which way do we go?#\nThe cardinal points don't match anything I know.",
           "break": true
         },

@@ -14,9 +14,8 @@ namespace KrissJourney.Tests.Integration;
 /// Drives c19 ("THE SEA MUTANTS"), substantially rewritten by this batch, through a real
 /// <see cref="GameEngine"/>/TerminalMock pair on the <see cref="ChapterWalkthroughTestBase"/>
 /// harness. It is the heaviest chapter in the back half to walk: it carries a Surge (the
-/// door-punch at node 5, a random 11-glyph row), a Fight (the grotto at node 19), a text-parser
-/// search that reads back c18's storm-prep choices, the apnea swim, and the bearing puzzle that
-/// hands c20 its lostDayAtSea flag.
+/// door-punch at node 5, a random 11-glyph row), a Fight (the grotto at node 19), the apnea
+/// swim, and the bearing puzzle that hands c20 its lostDayAtSea flag.
 ///
 /// The full walk plays all of them; two shorter walks start mid-chapter to cover the apnea
 /// branches the full one does not take, without paying for a second Fight.
@@ -30,9 +29,6 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
     {
         GameEngine engine = BuildScopedEngine(19);
         SetCurrentChapter(engine, 19);
-
-        // What c18's storm prep would have left behind on the "medbay" line.
-        engine.AddItemToInventory(new Effect { GainItem = "securedMedbay" });
 
         Task script = Task.Run(async () =>
         {
@@ -65,11 +61,7 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 15 -> node 16
             idx = await ContinueAsync(idx);                                          // node 16: Efeliah's childid line -> node 17
-
-            idx = await ActAsync(idx, "search medbay");                              // node 17: c18 payoff, no childid
-            idx = await ActAsync(idx, "search galley");                              // node 17: the partner flag was never taken - refusal
-            idx = await DoActionAsync(idx, "run");                                   // node 17 -> node 18
-
+            idx = await ContinueAsync(idx);                                          // node 17 (a Story node now) -> node 18
             idx = await ContinueAsync(idx);                                          // node 18 -> node 19
 
             idx = await ContinueAsync(idx);                                          // node 19: "Prepare to fight!"
@@ -102,10 +94,14 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         int leaveIt = output.IndexOf("Leave it, it's nothing...", StringComparison.Ordinal);
         Assert.IsTrue(slip >= 0 && slip < sorry && sorry < leaveIt, "Corolla slips, apologises, and Smiurl waves it off.");
         Assert.IsTrue(output.Contains("you begin to scream, and your hand snaps forward"), "The Surge at node 5 should have been won.");
-        Assert.IsTrue(output.Contains("The medical case you lashed down is still intact"),
-            "With securedMedbay in the bag, node 17's search should pay off c18's storm prep.");
-        Assert.IsTrue(output.Contains("You dig for the galley locker anyway"),
-            "Without securedGalley the same search must refuse - a storm-prep pair is exclusive by design.");
+        // Node 17: under harpoon fire, beside a hull the source says they cannot get near, nobody
+        // searches the wreck; and the source is explicit that the minisub holds nothing to eat or drink.
+        int harpoon = output.IndexOf("something like a harpoon gun", StringComparison.Ordinal);
+        int corridor = output.IndexOf("A side corridor, low and curved", StringComparison.Ordinal);
+        Assert.IsTrue(harpoon >= 0 && harpoon < corridor, "The harpoon shot leads straight into the side corridor.");
+        Assert.IsFalse(output.Contains("a few things are worth") || output.Contains("galley locker"),
+            "The optional wreck search is gone.");
+        Assert.IsTrue(output.Contains("nothing to eat or drink aboard"), "Node 21 states the source's fact without hedging.");
         Assert.IsTrue(output.Contains("You roll on the ground, pull a steel cable"), "The grotto fight should have been won.");
         Assert.IsTrue(output.Contains("\"Not a chance!\""), "Kriss refuses the booth and stays with Corolla, as in the source.");
         Assert.IsTrue(output.Contains("\"I am getting tired of this!\""), "Theo announces himself from the platform before coming down the stairs.");
@@ -295,6 +291,8 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.AreEqual(13, chapter.Nodes.Single(n => n.Id == 1214).ChildId);
         Assert.IsFalse(chapter.Nodes.Single(n => n.Id == 13).IsClosing, "Drowning here is a branch, not a Game Over.");
 
+        Assert.IsFalse(chapter.Nodes.Any(n => n is ActionNode),
+            "Node 17's search of the wreck (which gave nothing and read c18's storm-prep flags) was cut as unsourced.");
         Assert.IsTrue(chapter.Nodes.Any(n => n is FightNode), "c19 still holds the grotto fight.");
         Assert.IsTrue(ProwessHelper.IsDefined(19),
             "A chapter with a Fight node needs its own Prowess entry, not the nearest-chapter fallback.");
