@@ -16,7 +16,7 @@ namespace KrissJourney.Tests.Integration;
 /// The duel is deliberately three-phased and only the first phase is winnable: node 3 is a real
 /// Fight, nodes 4-9 are two forks whose branches all converge because losing ground is the point,
 /// and node 11 is the Surge that ends it. Everything after node 12 is the long revelation, which
-/// holds no decision at all: its reply blocks are single prompts (the player pulls the next line),
+/// holds no decision at all: where Kriss only listens the player presses a key for the next line,
 /// because in the source Saberinne's exposition is uninterrupted. The full walk plays the whole
 /// chapter; a shorter walk takes the other tactic at both of phase two's forks.
 /// </summary>
@@ -60,9 +60,9 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
 
-            idx = await ChooseAsync(idx, "Hold her gaze, and listen.");               // node 15 -> node 16 (reply carries a childid)
+            idx = await ContinueAsync(idx);                                          // node 15 -> node 16
             idx = await ContinueAsync(idx);                                          // node 16: break after her account of her own mind
-            idx = await ChooseAsync(idx, "Wait for her to explain.");                 // node 16 -> node 17
+            idx = await ContinueAsync(idx);                                          // node 16 -> node 17
             idx = await ContinueAsync(idx);                                          // node 17: break after "telekinesis"
             idx = await ContinueAsync(idx);                                          // node 17: break after the Oxengutter night and the door
             idx = await ChooseAsync(idx, "No. I don't believe that.");                // node 17 -> "stops"
@@ -70,7 +70,7 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                          // node 18: break before "It is no longer enough."
             idx = await ContinueAsync(idx);                                          // node 18 -> node 19
-            idx = await ChooseAsync(idx, "Say nothing, and let her go on.");          // node 19 -> node 20
+            idx = await ContinueAsync(idx);                                          // node 19 -> node 20
             idx = await ContinueAsync(idx);                                          // node 20: break after "I knew the Master"
             idx = await ContinueAsync(idx);                                          // node 20: childid line -> node 21
 

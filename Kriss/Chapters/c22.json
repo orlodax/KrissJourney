@@ -197,12 +197,7 @@
           "actor": "Saberinne",
           "line": "Kriss, I perceived your presence from the very day you arrived\non Noi-Hert, born from the deepest fiber of our own universe.#\nI knew of your coming.# It was prophesied.# And even if it hadn't\nbeen, all of this would have happened just the same.",
           "comment": "She holds your eyes as she says it.",
-          "replies": [
-            {
-              "line": "Hold her gaze, and listen.",
-              "childid": 16
-            }
-          ]
+          "childid": 16
         }
       ]
     },
@@ -229,12 +224,7 @@
         {
           "actor": "Saberinne",
           "line": "Yours is one of those minds.",
-          "replies": [
-            {
-              "line": "Wait for her to explain.",
-              "childid": 17
-            }
-          ]
+          "childid": 17
         }
       ]
     },
@@ -333,12 +323,7 @@
         {
           "actor": "Saberinne",
           "line": "Does it seem strange to you, that I have kept my life and my\nbeauty after all this time?# The body is only the product\nof the mind.# A perfect knowledge and use of it spares the body\nfrom carrying the marks of decay.# And my soul draws its energy\nfrom every one of Saberinne's people, and, in small part,\nfrom the forces buried in the heart of this planet.",
-          "replies": [
-            {
-              "line": "Say nothing, and let her go on.",
-              "childid": 20
-            }
-          ]
+          "childid": 20
         }
       ]
     },
