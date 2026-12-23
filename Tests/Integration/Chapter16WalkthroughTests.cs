@@ -137,6 +137,10 @@ public class Chapter16WalkthroughTests
         Assert.IsFalse(output.Contains("And he won't."),
             "Taking node 10's \"why did you accept\" arm must skip the \"theoSilent\" line entirely, "
             + "including across the arrow-key redraw, which the break on that line is what prevents.");
+        Assert.IsTrue(output.Contains("when you appeared out of nowhere."),
+            "Corolla's account must end on Kriss turning up (source ch. XVI): it is what \"Is that why you helped me?\" asks about.");
+        Assert.IsFalse(output.Contains("nothing to do with us"),
+            "Corolla must not say the Horde's end had nothing to do with them before Kriss asks: that is her answer, two lines later.");
         Assert.IsTrue(output.Contains("We helped you because it was right."), "Should have reached Theo's line in node 10's Øder exchange.");
         Assert.IsTrue(output.Contains("part of the planet"), "Should have reached node 14's hilltop beat.");
         Assert.IsTrue(output.Contains("There must be."), "Should have reached node 15's closing line.");
