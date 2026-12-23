@@ -38,7 +38,7 @@
         {
           "actor": "Kriss",
           "line": "Tomorrow, at dawn, we go into the elliptical hall\nand join our minds.# All you need do is wait,# and trust us.",
-          "comment": "You say it simply, the way you have learned to say\ndifficult things, and they listen.##\n\nA silence.",
+          "comment": "A silence.",
           "break": true
         },
         {
@@ -64,7 +64,7 @@
         {
           "actor": "Smiurl",
           "line": "You're right.",
-          "comment": "He says it, and bows his head.##\n\nAnd then Theo stands and crosses to you in two steps\nand closes his arms around you,\nand briefly reorganizes your spine.",
+          "comment": "He bows his head.##\n\nAnd then Theo stands and crosses to you in two steps\nand closes his arms around you,\nand briefly reorganizes your spine.",
           "childid": 3
         }
       ]
@@ -78,7 +78,6 @@
           "actor": "Theo",
           "precomment": "He holds on for one second, two, then releases you\nand takes one step back and looks at you\nwith the expression you know now as Theo's everything:",
           "line": "This is my farewell.#\nI have a strange presentiment, boy.#\nIn case we should not meet again.",
-          "comment": "He says it flatly, in his way, and means every word.",
           "replies": [
             {
               "line": "Answer at once, before the presentiment can land.",
@@ -182,7 +181,6 @@
           "actor": "Smiurl",
           "precomment": "They have all spoken now,# moved without quite understanding why,\nand that only makes it worse.##\n\nSmiurl says nothing.# He launches himself at you\nwith enough force to nearly knock you over,\nhis arms around your neck, his skin\nflooding a quiet and complicated pattern of light:\nevery color, none of them quite settling.##\n\nWhen he comes back down to earth:",
           "line": "We will never forget you.",
-          "comment": "He says it simply.",
           "replies": [
             {
               "line": "Hug him back before he lets go.",
@@ -393,7 +391,7 @@
           "actor": "Kriss",
           "istelepathy": true,
           "line": "What is happening?!",
-          "comment": "You cry it without making any sound."
+          "comment": "You cry out without making any sound."
         },
         {
           "actor": "Saberinne",
@@ -477,7 +475,7 @@
           "actor": "Saberinne",
           "istelepathy": true,
           "line": "Nor I you.",
-          "comment": "She says it with the same note in her voice."
+          "comment": "She answers in the same tone."
         },
         {
           "actor": "Saberinne",
