@@ -71,10 +71,10 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 4 -> node 40
             idx = await ContinueAsync(idx);                                              // node 40 -> node 5
 
-            idx = await ChooseAsync(idx, "\"What happened to it?\"");                     // node 5: Efeliah's reply prompt
-            // "joeExplains" (the reply target) has no break of its own in c14.json - it chains
+            idx = await ContinueAsync(idx);                                              // node 5: Efeliah's break line
+            // Math's "Joe took it" line has no break of its own in c14.json - it chains
             // straight through Efeliah's "terminals" line into Math's childid line, whose own
-            // transition is the only "press a key" prompt between the reply and node 6.
+            // transition is the only "press a key" prompt between the break and node 6.
             idx = await ContinueAsync(idx);                                              // node 5: Math's childid line -> node 6
 
             idx = await ContinueAsync(idx);                                              // node 6 -> node 7
@@ -220,10 +220,10 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 4 -> node 40
             idx = await ContinueAsync(idx);                                              // node 40 -> node 5
 
-            idx = await ChooseAsync(idx, "\"What happened to it?\"");
-            // "joeExplains" (the reply target) has no break of its own in c14.json - it chains
+            idx = await ContinueAsync(idx);                                              // node 5: Efeliah's break line
+            // Math's "Joe took it" line has no break of its own in c14.json - it chains
             // straight through Efeliah's "terminals" line into Math's childid line, whose own
-            // transition is the only "press a key" prompt between the reply and node 6.
+            // transition is the only "press a key" prompt between the break and node 6.
             idx = await ContinueAsync(idx);                                              // node 5: Math's childid line -> node 6
 
             idx = await ContinueAsync(idx);                                              // node 6 -> node 7

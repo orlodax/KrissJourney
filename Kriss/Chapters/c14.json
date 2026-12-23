@@ -123,7 +123,7 @@
     {
       "id": 5,
       "type": "Dialogue",
-      "recap": "Math recognizes the Master's work - Kriss pulls the explanation via replies",
+      "recap": "Math recognizes the Master's work",
       "dialogues": [
         {
           "actor": "Math",
@@ -139,19 +139,9 @@
           "actor": "Efeliah",
           "line": "Because this Projector is the Master's work.",
           "comment": "She says it like a name spoken inside a temple.##\n\nNobody answers.# What stands in front of you is the work of a long gone science.\nAll it left, in all this time, this machine and another singular monument:\na rock in the middle of a desert, full of people like these two.##\n\n$c<<What kind of Earth would build something like this?>>$C#\nYou find yourself wondering.",
-          "replies": [
-            {
-              "line": "\"What happened to it?\"",
-              "nextline": "joeExplains"
-            },
-            {
-              "line": "\"How did Joe get his hands on something like this?\"",
-              "nextline": "joeExplains"
-            }
-          ]
+          "break": true
         },
         {
-          "linename": "joeExplains",
           "actor": "Math",
           "line": "Joe took it and turned it against the very people it was built for.#\nThere is so much that was left out of the Seer's Rock Memories...\nSo many things we don't know!",
           "comment": "#\n\nHe rests a hand on the frame beside him for a moment, then takes it away."

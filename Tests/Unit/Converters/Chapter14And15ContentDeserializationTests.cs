@@ -74,23 +74,19 @@ public class Chapter14And15ContentDeserializationTests
     }
 
     [TestMethod]
-    public void Chapter14_Node5_EfeliahReplies_BothJumpToJoeExplains()
+    public void Chapter14_Node5_HasNoReplies_EfeliahsLineBreaksIntoMathsExplanation()
     {
         DialogueNode node5 = (DialogueNode)c14.Nodes.Single(n => n.Id == 5);
 
-        DialogueLine withReplies = node5.Dialogues.Single(d => d.Replies is { Count: > 0 });
-        Assert.AreEqual(2, withReplies.Replies.Count);
-        Assert.AreEqual("\"What happened to it?\"", withReplies.Replies[0].Line);
-        Assert.AreEqual("\"How did Joe get his hands on something like this?\"", withReplies.Replies[1].Line);
+        // Two questions used to lead to the one Math line, which answered only the first of
+        // them; neither question is in the source. The line is a plain break again.
+        Assert.IsFalse(node5.Dialogues.Any(d => d.Replies is { Count: > 0 }),
+            "Node 5 must not offer replies: both used to print the same line.");
 
-        foreach (Reply reply in withReplies.Replies)
-        {
-            Assert.AreEqual("joeExplains", reply.NextLine, "Both replies on node 5 should jump to the same explanation.");
-            Assert.IsNull(reply.ChildId, "These replies jump within the node (nextline), not to another node (childid).");
-        }
-
-        Assert.IsTrue(node5.Dialogues.Any(d => d.LineName == "joeExplains"),
-            "Node 5 must contain a line named 'joeExplains' for the replies to resolve to.");
+        int masterIndex = node5.Dialogues.FindIndex(d => d.Line == "Because this Projector is the Master's work.");
+        Assert.IsTrue(masterIndex >= 0, "Efeliah's 'the Master's work' line should still be in node 5.");
+        Assert.IsTrue(node5.Dialogues[masterIndex].Break, "Efeliah's line should wait for a key and clear, as before the replies were added.");
+        Assert.AreEqual(EnCharacter.Math, node5.Dialogues[masterIndex + 1].Actor, "Math's explanation should follow directly.");
     }
 
     [TestMethod]
