@@ -6,6 +6,33 @@ test file is changed by this branch.
 Files: [`defect-classes.md`](defect-classes.md) (what the writer agent got wrong, with before/after examples from the
 history) and one findings file per chapter, `c12.md` to `c24.md`.
 
+## Built afterwards, at the author's request (one commit per recommendation)
+
+After reading this report the author asked for the recommendations to be built so he can play them and change what he
+dislikes. The chapter files `c12.md`-`c24.md` are left as written, as the record of the state at `272e724`: findings
+resolved by a commit below are still listed there. Full suite on the combined branch: **211 passed, 0 failed**. Nothing
+was played on a real terminal.
+
+| Question | Commit | What it does | Calls the author may want to reverse |
+|---|---|---|---|
+| 8 (c12) | `1b22367` | Corolla's objection and Kriss's plan in node 30 agree with what Riff already said | The source's "you have no idea where the Municipio is" is dropped. The hub still forces "Something has just been decided." (the author's own sentence) before the plan: not fixed |
+| 7 (c13) | `a310541` | Efeliah's restored line fits the siege; the vehicles are gone; the risk question is one prompt plus a spoken Kriss line | Kept the source's question about risk rather than the review's proposed wording |
+| 9 (c16) | `bd9b10c` | Nodes 17-19 cut; node 2 links to node 3; `mathAmplifier` on the unspent list | c15 still promises contact through the amplifier and nothing follows it up (as in the novel) |
+| 4 (c17) | `98d64d4` | Slow track: node 140 fights the first Edzzen through the hatch, ends on the look and the leap, rejoins node 13; node 150 deleted | The hatch fight stays a game invention. Efeliah's "Below you, on the sea" is heard twice on slow routes. Long victory text. Fight tuning unchanged |
+| 1 (c18) | `a414edf` | Theo's source line restored; order is now 1, 3, 4, 2, 5; node 2 is an ungated walk through the ship; three clue flags removed | Node 2 sums the ship up in one paragraph, so the door can be opened at once |
+| 2 (c18) | `e9f1fc1` | Node 8 deleted; node 9 is the source's dawn as a Dialogue; node 7 kept as the single evening | Node 7 is still not in the source (marked so in its recap) |
+| 3 (c18) | `562414d` | Nodes 18/181 deleted; everyone below deck, water, darkness; `corollaSecuredBelow` removed with its c19 reader | The node 13 choice survives with no flag: the arms differ only in what Kriss does |
+| 5 (c18, c19) | `62853ae` | Efeliah spoken where the source has speech; the scientist's five lines are actor `Person`; "Ef translates" removed | Alarm moved after the threat in c19 node 7, as in the source |
+| 10 (c20) | `a59e307` | Nodes 16-18 cut; node 9 ends on the kicked stone and bed; `lightSphere` on the unspent list | |
+| 11 (c20) | `4a2f174` | The forest does the turning; Smiurl climbs now and then; arrival is late afternoon, dusk, or last light | Slowest tier is not full dark, because node 13 and c21 node 1 are shared by all paths. "Nobody blames anybody" is new wording |
+| 12 (c22) | `a0d0bac` | Seven reply sets collapsed to one prompt each; "I heard you!" and the reassurance to Corolla are now spoken lines | Nodes 15, 16, 19 keep a silent one-row prompt rather than a plain break |
+| cross-chapter 1 | `045174c` | Every redraw shows the text first shown (`NodeBase.DisplayText`); also fixes Action nodes (c15 node 17 had the same defect) | |
+| 13 (c23) | `2dfa6e7` | Optional `prompt`, `barlabel`, `color` on a Surge challenge, defaults unchanged; c23 uses "Let go!", "ONE", DarkCyan | The three words are one-line JSON edits |
+
+Not built, as recommended: question 6 (c14's door), 14 ("THE END"), 15 (Smiurl's skin), 16 (accepting the honest
+decision counts needs no change). Still open and worth the author's eye first: c22 F1/F2 (Efeliah still speaks Kriss's
+alibi), c19 F3/F4 (the two broken branches), c15 F1-F6, c23 F1, c18 F4 is resolved by the c17 commit.
+
 ## How this was produced, and how far to trust it
 
 - The defect classes come from reading every commit after the bulk draft `ced2e90`, with its diff.
