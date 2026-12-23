@@ -158,21 +158,21 @@
       "id": 20,
       "type": "Story",
       "recap": "Theo's odd line, watched all afternoon",
-      "text": "You look at Efeliah.# She looks back at you, stricken in her quiet way.#\nYou look at Theo.##\n\n$B\"Come.# It'll be dark in a few hours.\"$C##\n\n$c\"But...?\"$C# you start.##\n\n$B\"Don't worry about her\"$C# he answers, in a tone that is somehow not quite his own.##\n\nYou walk.# For the rest of the day you do not see Corolla except as\na distant shape ahead of you, never within speaking distance, and more than\nonce you catch what looks like movement on the canyon walls to either side,\na shape, a shift of shadow, and turn to find only bare rock.#\nSmiurl does not make a single sound.",
+      "text": "You look at Efeliah.# She looks back at you, stricken in her quiet way.#\nYou look at Theo.##\n\n$B\"Come.# It'll be dark in a few hours.\"$C##\n\n$c\"But...?\"$C# you start.##\n\n$B\"Don't worry about her\"$C# he answers, in a tone that is somehow not quite his own.##\n\nYou walk.# For the rest of the day you do not see Corolla again, and more than\nonce you catch what looks like movement on the canyon walls to either side,\na shape, a shift of shadow, and turn to find only bare rock.#\nSmiurl does not make a single sound.##\n\nBy sunset there is still no sign of her,\nand her absence weighs on all of you.",
       "childid": 8
     },
     {
       "id": 7,
       "type": "Story",
       "recap": "back-off branch (sparse) - Kriss lets it go, Corolla stays closed off but present",
-      "text": "You let the words die before they reach your mouth.# Whatever it is, it can wait.##\n\nYou keep walking.# Corolla stays a half-step ahead of the rest of you\nfor the remainder of the day, her jaw set, her eyes on the path,\nand nobody tries to close the distance.#\nEven Smiurl, for once, finds nothing to say.##\n\nBy the time the light starts to fail, she still hasn't spoken again.",
+      "text": "You let the words die before they reach your mouth.# Whatever it is, it can wait.##\n\nYou keep walking.# Corolla stays a half-step ahead of the rest of you\nfor the remainder of the day, her jaw set, her eyes on the path,\nand nobody tries to close the distance.#\nEven Smiurl, for once, finds nothing to say.##\n\nBy the time the light starts to fail, she still hasn't spoken again.#\nWhen Theo calls the halt she sits down apart from the rest of you,\nher back half turned, and nobody speaks to her.",
       "childid": 8
     },
     {
       "id": 8,
       "type": "Story",
       "recap": "evening camp in the canyon - Corolla's absence/withdrawal",
-      "text": "You find a natural clearing where the canyon widens\naround a junction of three gullies, old stones arranged in a circle\nfor a fire: the remnant of someone else's camp, long ago.##\n\nTheo makes the fire without ceremony.# Corolla is already there\nwhen you arrive, sitting at the far edge of the firelight with her back\npartly to the group, tending to her pack.# She does not speak,\nand nobody speaks to her.##\n\nYou cook the meat from the Ayonn stores in silence.#\nEfeliah sits with her eyes half-closed, and you are not sure if she is\nlistening to anyone's thoughts or simply doing them the courtesy\nof not listening.# Smiurl eats very quietly, which is not a thing\nhe does naturally, and the effort of it is visible.##\n\nThe fire settles.# Night comes in from the canyon walls above.##\n\nNobody seems to want to sleep.# Nobody seems to want to speak.##\n\nAnd then Theo speaks.##",
+      "text": "You make camp in a natural clearing where the canyon widens\naround a junction of three gullies, old stones arranged in a circle\nfor a fire: the remnant of someone else's camp, long ago.##\n\nTheo makes the fire without ceremony.##\n\nYou cook the meat from the Ayonn stores in silence.#\nEfeliah sits with her eyes half-closed, and you are not sure if she is\nlistening to anyone's thoughts or simply doing them the courtesy\nof not listening.# Smiurl eats very quietly, which is not a thing\nhe does naturally, and the effort of it is visible.##\n\nThe fire settles.# Night comes in from the canyon walls above.##\n\nNobody seems to want to sleep.# Nobody seems to want to speak.##\n\nAnd then Theo speaks.##",
       "childid": 9
     },
     {
@@ -184,7 +184,7 @@
           "actor": "Theo",
           "precomment": "He does not look up from the fire.# His voice is low, and even,\nand carries the weight of something that has not been said for a long time.",
           "line": "It's time we told you our story.",
-          "comment": "You look at him.#\nThen at Corolla, who has gone very still at the edge of the firelight."
+          "comment": "You look at him.#\nThen at the edge of the firelight."
         },
         {
           "actor": "Theo",
@@ -230,8 +230,13 @@
         {
           "linename": "silence",
           "actor": "Corolla",
-          "precomment": "He does not answer.# He only looks at the fire, and says nothing more.##\n\nShe has moved without sound.# You did not hear her cross the camp.\nShe is sitting now within the warmth of the fire, not quite beside anyone,\nbut present, her arms around her knees, her eyes on the ground.\nWhen she speaks her voice is flat, and absolutely level,\nand it costs her something you cannot fully see.",
-          "line": "We barricaded ourselves in the royal palace, me and the servants,\npractically the only survivors.# A hundred and forty people:\ncooks, attendants, guards, people who had lived there their whole lives.##\n\nThe palace held most of Øder's treasures.# That was what the Horde wanted.\nReduced to less than half their number, they couldn't besiege us.#\nSo I proposed an exchange.# The freedom of the servants and the prisoners\nfor the royal treasury.# They accepted.",
+          "precomment": "He does not answer.# He only looks at the fire, and says nothing more.",
+          "line": "We barricaded ourselves in the royal palace, me and the servants,\npractically the only survivors.# A hundred and forty people:\ncooks, attendants, guards, people who had lived there their whole lives.",
+          "comment": "It is Corolla's voice.##\n\nShe has come up without a sound while Theo was speaking.# You did not hear her cross the camp.\nShe is sitting now within the warmth of the fire, not quite beside anyone,\nbut present, her arms around her knees, her eyes on the ground.\nHer voice is flat, and absolutely level,\nand it costs her something you cannot fully see."
+        },
+        {
+          "actor": "Corolla",
+          "line": "The palace held most of Øder's treasures.# That was what the Horde wanted.\nReduced to less than half their number, they couldn't besiege us.#\nSo I proposed an exchange.# The freedom of the servants and the prisoners\nfor the royal treasury.# They accepted.",
           "comment": "She stops.# Her throat moves."
         },
         {

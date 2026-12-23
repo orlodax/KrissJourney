@@ -132,6 +132,14 @@ public class Chapter16WalkthroughTests
         Assert.IsFalse(output.Contains("what she was listening to"),
             "No camp choice may stand between node 2 and the source's opening line at node 3.");
         Assert.IsTrue(output.Contains("LEAVE ME ALONE!"), "Push branch should reach Corolla's outburst (node 6).");
+        Assert.IsTrue(output.Contains("her absence weighs on all of you"),
+            "After the outburst Corolla is gone until her voice cuts into Theo's story (source ch. XVI).");
+        Assert.IsFalse(output.Contains("sits down apart from the rest of you"),
+            "On the push branch nothing may seat Corolla at the camp before she speaks.");
+        Assert.IsFalse(output.Contains("Corolla is already there"),
+            "The shared camp node must not place Corolla: each branch says where she is.");
+        Assert.IsTrue(output.Contains("It is Corolla's voice."),
+            "Her voice comes first, and only then is she placed at the fire.");
         Assert.IsTrue(output.Contains("hands that knew the rock"),
             "Asking about the royal line should pull node 9's \"bloodline\" strand.");
         Assert.IsFalse(output.Contains("And he won't."),
@@ -206,6 +214,10 @@ public class Chapter16WalkthroughTests
         Assert.IsTrue(output.Contains("Where is it we must go, exactly?"),
             "Node 2 must lead straight into the source's opening line at node 3.");
         Assert.IsTrue(output.Contains("You let the words die before they reach your mouth."), "Should have taken node 7 (the back-off branch).");
+        Assert.IsTrue(output.Contains("sits down apart from the rest of you"),
+            "Having let it go, Kriss has Corolla still with the group at the camp, apart (node 7).");
+        Assert.IsFalse(output.Contains("her absence weighs on all of you"),
+            "Corolla's absence belongs to the push branch only.");
         Assert.IsTrue(output.Contains("It's time we told you our story."), "Should still converge on node 9 (Theo opens the story) via node 8.");
         Assert.IsFalse(output.Contains("LEAVE ME ALONE!"), "The back-off branch should never reach node 6's outburst.");
     }
