@@ -22,7 +22,7 @@ namespace KrissJourney.Tests.Integration;
 ///    default selection) and then drawing steel on the second prompt (index 1, via DownArrow).
 ///
 /// 2. Two real <see cref="KrissJourney.Kriss.Nodes.FightNode"/> encounters (the bar brawl at node 6,
-///    shared by both paths, and the roof duel at node 140, slow-path only) have to be won through the
+///    shared by both paths, and the roof fight at node 140, slow-path only) have to be won through the
 ///    QTE's actual random timing, not just a scripted key press. <see cref="DriveFightAsync"/> and
 ///    <see cref="ResolveQteAsync"/> solve this deterministically rather than gambling on luck: the mock
 ///    terminal's Write appends literally with no real cursor overwrite, so every oscillating-cursor
@@ -132,20 +132,23 @@ public class Chapter17WalkthroughTests
         Assert.IsTrue(output.Contains("Has he even seen himself?"), "Push-heckle branch should have reached the second reply's own line.");
         Assert.IsTrue(output.Contains("You go off the edge of the lighthouse"), "Fast path should reach the clean jump (node 12).");
         Assert.IsTrue(output.Contains("pulled itself up onto the roof"), "Should reach the fast-path duel setup (node 131).");
-        Assert.IsFalse(output.Contains("burn scar from Ayonn."), "Fast path must not touch the slow-path Fight variant's own victory text.");
+        Assert.IsFalse(output.Contains("It comes straight at you."), "Fast path must not pass through the slow-path hatch fight (nodes 130/140).");
+        Assert.IsTrue(output.Contains("where she was burned in Ayonn."), "The wound lands on the Ayonn scar in Corolla's relayed duel (node 14).");
         Assert.IsTrue(output.Contains("Corolla is always fine."), "Should reach the shared ending (node 15).");
     }
 
     /// <summary>
     /// The fumbling run: hesitating at the very first lighthouse stage (node 8's "wait" trap) routes
-    /// the rest of the escape down the slow track, where the bigger Edzzen reaches the roof before
-    /// anyone can jump and Kriss has to fight it directly - a real, tougher-tuned Fight node (140)
-    /// rather than Corolla's narrated duel, exactly as the issue asks: failure escalates the encounter,
-    /// it does not end the game.
+    /// the rest of the escape down the slow track, where the hatch gives before anyone can jump and
+    /// Kriss has to fight the first Edzzen through it - a real, tighter-tuned Fight node (140): failure
+    /// escalates the encounter, it does not end the game. The fight's victory text then carries
+    /// Efeliah's call, the look over the railing and Kriss's leap, and the track rejoins the fast path
+    /// at node 13, so Smiurl's throw, the bigger Edzzen and Corolla's duel (with the wound on the
+    /// Ayonn scar) are told once, by Efeliah's relay, on both tracks - which is what c18 node 1 assumes.
     /// </summary>
     [TestMethod]
     [Timeout(180000)]
-    public void SlowPath_FumbleAtGroundFloor_RoutesToTheHarderRoofFightInsteadOfGameOver()
+    public void SlowPath_FumbleAtGroundFloor_FightsAtTheHatchThenRejoinsTheFastPathEnding()
     {
         GameEngine engine = BuildScopedEngine(17);
         SetCurrentChapter(engine, 17);
@@ -179,10 +182,14 @@ public class Chapter17WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 130 (Story, auto) -> node 140
 
             idx = await ContinueAsync(idx);                                              // Fight: "Prepare to fight!" -> rounds begin
-            idx = await DriveFightAsync(idx, "does not get up.", qteLength: 6);
-            idx = await ContinueAsync(idx);                                              // victory message's own continue -> node 150
+            idx = await DriveFightAsync(idx, "does not get up,", qteLength: 6);
+            idx = await ContinueAsync(idx);                                              // victory message's own continue -> node 13 (rejoins the fast path)
 
-            idx = await ContinueAsync(idx);                                              // node 150 -> node 15
+            idx = await ContinueAsync(idx);                                              // node 13 -> node 131
+            idx = await ContinueAsync(idx);                                              // node 131 -> node 14
+            idx = await ContinueAsync(idx);                                              // node 14 (duel narrated) -> node 141
+            idx = await ContinueAsync(idx);                                              // node 141 -> node 142
+            idx = await ContinueAsync(idx);                                              // node 142 -> node 15
 
             idx = await ContinueAsync(idx);                                              // node 15 -> StartNextChapter(18), out of scope
         });
@@ -205,10 +212,16 @@ public class Chapter17WalkthroughTests
 
         string output = terminal.GetOutput();
         Assert.IsTrue(output.Contains("shove Smiurl toward the stair instead."), "The fumble at node 8 should have fired.");
-        Assert.IsTrue(output.Contains("There is no jumping past this one."), "Should reach the slow-path confrontation (node 130).");
-        Assert.IsTrue(output.Contains("does not get up."), "Should win the harder roof Fight (node 140), not a Game Over.");
+        Assert.IsTrue(output.Contains("It comes straight at you."), "Should reach the slow-path confrontation (node 130).");
+        Assert.IsTrue(output.Contains("It goes down hard and does not get up,"), "Should win the roof Fight (node 140), not a Game Over.");
         Assert.IsFalse(output.Contains("GAME OVER"), "Failure at the lighthouse stage must not itself produce a Game Over.");
-        Assert.IsTrue(output.Contains("burn scar from Ayonn."), "The wound should still land on the Ayonn scar in the slow variant.");
+        Assert.IsTrue(output.Contains("tilted up toward the sun like a ramp."), "Kriss must see the ship before he jumps on the slow track too (node 140's victory text).");
+        Assert.IsTrue(output.Contains("You go off the edge of the lighthouse"), "The slow track ends on Kriss's own leap (node 140's victory text).");
+        Assert.IsTrue(output.Contains("You hit the sail flat"), "The slow track rejoins the fast path at node 13.");
+        Assert.IsTrue(output.Contains("pulled itself up onto the roof"), "The bigger Edzzen arrives in Efeliah's relay (node 131), not as Kriss's own fight.");
+        Assert.IsTrue(output.Contains("she has used its back to push off"), "Corolla's duel is relayed on the slow track as well (node 141), as c18 node 1 assumes.");
+        Assert.IsTrue(output.Contains("where she was burned in Ayonn."), "The wound comes from the relayed duel (node 14), on the Ayonn scar.");
+        Assert.IsFalse(output.Contains("stray blade"), "The slow-path fight no longer wounds Corolla.");
         Assert.IsTrue(output.Contains("Corolla is always fine."), "Should converge on the shared ending (node 15).");
     }
 

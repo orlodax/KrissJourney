@@ -455,39 +455,32 @@
     {
       "id": 130,
       "type": "Story",
-      "recap": "slow path - the bigger Edzzen reaches the roof before anyone can jump",
-      "text": "$CYou have not even reached the seaward railing when you hear it:#\nmetal on metal, somewhere below the roof's edge, climbing the same steel bracing\nthat holds the lighthouse to the cliff.##\n\nA hand finds the railing.# Then another.# And then it hauls itself up and over,\nbigger than the others by enough to matter up here, broader in the shoulder,\nmoving with a deliberation the small ones lacked.# It draws two daggers\nfrom its belt with a grin that is possibly the worst expression you have ever seen.##\n\n$R\"Kriss!\"$C# Corolla shoves Smiurl behind her and reaches for her own blade,\nbut the thing is already between you and the railing, and between the railing\nand the sea, and between the sea and anywhere you would rather be.##\n\nThere is no jumping past this one.",
+      "recap": "slow path - the hatch gives and one Edzzen gets onto the roof",
+      "text": "$CA crash, right under your feet:# the hatch.##\n\nThe lid jumps on its hinges, once, twice, and at the third blow it comes up.#\nCorolla and Smiurl throw themselves on it and force it back down,\nbut not before one of the Edzzen has squeezed through the gap\nand rolled out onto the roof.##\n\nIt gets to its feet between you and them, a serrated knife in its fist.##\n\n$R\"Kriss!\"$C# Corolla cannot let go of the lid,# and neither can Smiurl.##\n\nIt comes straight at you.",
       "childid": 140
     },
     {
       "id": 140,
       "type": "Fight",
-      "recap": "slow path - Kriss fights the bigger Edzzen directly, tougher tuning",
-      "text": "$CYou draw the sword, and for once you are grateful for its unreasonable weight.##\n\nThe creature comes in low and fast, both daggers working, and you understand\nin the first exchange that this is not the bar counter's swarm of angry old men.#\nThis one has done this before.",
+      "recap": "slow path - Kriss fights the first Edzzen through the hatch, then sees the ship and jumps; rejoins the fast path at 13",
+      "text": "$CYou draw the sword.##\n\nThe creature comes in low and fast, the knife working, and up here there is nowhere\nto give ground:# the railing is two steps behind you,\nand behind the railing there is only the drop.",
       "encounter": {
         "foes": [
           {
-            "name": "The Bigger Edzzen",
+            "name": "Edzzen",
             "health": 40,
             "damage": 14,
             "attacksperround": 2
           }
         ],
-        "victorymessage": "$CIt goes down hard, daggers skittering across the stone, and does not get up.##\n\nCorolla is already at the railing, pulling Smiurl to his feet, blood running\nfrom a stray blade she caught shielding him:# a shallow line across her back,\nsitting exactly on the old burn scar from Ayonn.# She does not seem to have\nnoticed yet.##\n\n$R\"Later,\"$C# she says, before you can ask.# $R\"Jump.\"$C",
+        "victorymessage": "$CIt goes down hard and does not get up,#\nand behind it the hatch is already lifting again.#\nCorolla and Smiurl are still at the opening,\ndriving back whatever tries to come through.##\n\n$g<<Below you,# on the sea.>>$C# Efeliah's voice again, in all your minds.##\n\nYou lean out over the seaward railing, above the drop.# Right beneath you,\npartly hidden by the rock, lies the ship you glimpsed on the way up, still now,\nits sails immense and faintly luminous,\nthe largest of them tilted up toward the sun like a ramp.##\n\nWithout quite knowing why, you begin to back away, slowly, across the roof,\nuntil you are standing at Corolla's side.# Then two strides.# Your foot on the railing.#\nYou go off the edge of the lighthouse into the void,# without a sound.",
         "defeatmessage": "$CYour arm gives a half-second before the rest of you does, and the last thing\nyou properly register is Corolla's voice, and then nothing at all.$d##\n\n\n-- GAME OVER --#\n\n\n$DThe universe just watched you lose a knife fight to a thousand-year-old dwarf.\nIt is not impressed.# Try again.",
         "qtecycles": 3,
         "qtelength": 6,
         "qtespeedfactor": 1.3,
         "qtewidth": 1
       },
-      "childid": 150
-    },
-    {
-      "id": 150,
-      "type": "Story",
-      "recap": "slow path - post-fight escape, Corolla wounded, all three reach the ship",
-      "text": "$CCorolla does not wait for you to catch your breath.# She takes her run-up,\nhooks Smiurl under one arm bodily, ignoring his indignant squawk, and goes over\nthe railing with him before you have entirely processed that the fight is over.##\n\nYou follow, because there is nothing else on this roof worth staying for.##\n\nYou hit the sail flat and $Wslide$C, the great panel angled just right,\nand come off the bottom of it onto a mass of coiled rope and furled canvas\nthat only barely qualifies as a mattress, a few feet from Corolla,\nwho landed a moment before you and considerably less gracefully,\nSmiurl still clamped under one arm and shrieking about it.##\n\nOnly then, sitting up, does she notice the blood soaking through the back of her shirt,\nand her face goes the color of the deck a half-second before the rest of her does.##\n\nEfeliah is at her side before you can call out.##\n\nAbove you, the lighthouse and its remaining tenants shrink fast\nas the ship pulls away from the promontory, into open water.",
-      "childid": 15
+      "childid": 13
     },
     {
       "id": 15,
