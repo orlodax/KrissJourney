@@ -74,7 +74,7 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 18 -> node 19
 
             idx = await ContinueAsync(idx);                                          // node 19: "Prepare to fight!"
-            idx = await DriveFightAsync(idx, "Theo drops from the upper platform at full height", qteLength: 38);
+            idx = await DriveFightAsync(idx, "You roll on the ground, pull a steel cable", qteLength: 38);
             idx = await ContinueAsync(idx);                                          // node 19: victory message -> node 20
 
             idx = await ContinueAsync(idx);                                          // node 20: Kriss's "Can't be that complicated." break
@@ -103,7 +103,9 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             "With securedMedbay in the bag, node 17's search should pay off c18's storm prep.");
         Assert.IsTrue(output.Contains("You dig for the galley locker anyway"),
             "Without securedGalley the same search must refuse - a storm-prep pair is exclusive by design.");
-        Assert.IsTrue(output.Contains("Theo drops from the upper platform at full height"), "The grotto fight should have been won.");
+        Assert.IsTrue(output.Contains("You roll on the ground, pull a steel cable"), "The grotto fight should have been won.");
+        Assert.IsTrue(output.Contains("\"Not a chance!\""), "Kriss refuses the booth and stays with Corolla, as in the source.");
+        Assert.IsTrue(output.Contains("\"I am getting tired of this!\""), "Theo announces himself from the platform before coming down the stairs.");
         Assert.IsTrue(output.Contains("It has to be west!"), "Smiurl should confirm the correct bearing at node 211.");
         Assert.IsTrue(output.Contains("It was not a natural phenomenon"), "Should reach Efeliah's storm revelation at node 22.");
         Assert.IsTrue(output.Contains("no less human than we are"), "Should reach the closing line at node 23.");
