@@ -169,7 +169,7 @@
         {
           "actor": "Saberinne",
           "line": "Come, follow me.# Make yourselves comfortable under the portico.#\nI believe I owe you a great many explanations.",
-          "comment": "She turns toward the northern entrance, and they follow her\ndown a corridor of equal splendor.",
+          "comment": "She turns toward the northern entrance, and you all follow her\nin silence down a corridor no less marvellous than the hall.",
           "childid": 14
         }
       ]
@@ -310,7 +310,7 @@
         {
           "actor": "Saberinne",
           "line": "Defending this city is my life.# It carries my own name,\nand for as long as it has lived, I have lived.# If it were\ndestroyed, it would mean the destruction of my own soul as well.",
-          "comment": "They stop, reflecting on those words.",
+          "comment": "You all stop, reflecting on those words.",
           "childid": 19
         }
       ]
