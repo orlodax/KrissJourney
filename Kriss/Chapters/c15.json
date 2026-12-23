@@ -588,7 +588,7 @@
       "id": 19,
       "type": "Choice",
       "recap": "awards ceremony [DECISION: choice hub] - progressive unlock: the first prize is the only choice on offer, it opens the second (lightSphere, daggerReplica), which opens the four companion branches in any order, and only all four together open the exit",
-      "text": "The prizes are handed out in the order you appeared on stage.##\n\nRiff receives a small gold sceptre, a single stone set into its head.#\nYou blink when you realize the stone is a diamond, and a large one.##\n\nThen it is your turn.",
+      "text": "They really do give you prizes.##\n\nRiff receives a small gold sceptre, a single stone set into its head.#\nYou blink when you realize the stone is a diamond, and a large one.##\n\nThen it is your turn.",
       "alttext": "The stage is still crowded, the councillor still at your elbow,\nand the prizes are still catching the light.",
       "choices": [
         {
@@ -733,7 +733,7 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "For Efeliah, a diadem of diamonds and sapphires set in gold, and a necklace\nto match Corolla's.# Math is handed a smaller necklace, and beside it,\na strange device neither of them seems to recognize right away.",
+          "precomment": "For Efeliah, a diadem of diamonds and sapphires set in gold, and a finely wrought\ngold necklace.# Math is handed a smaller necklace, and beside it,\na strange device neither of them seems to recognize right away.",
           "line": "What is it?",
           "comment": "She asks, while Math is already turning it over in his hands."
         },
