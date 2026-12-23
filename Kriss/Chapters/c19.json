@@ -60,7 +60,7 @@
         {
           "actor": "Kriss",
           "line": "We have to get out of here.",
-          "comment": "You say it to the cell, to the door, to whoever has an answer."
+          "comment": ""
         },
         {
           "actor": "Corolla",
@@ -71,7 +71,7 @@
           "actor": "Smiurl",
           "precomment": "Smiurl is standing very still, staring at nothing, his skin a stunned gray.",
           "line": "The sea mutants...",
-          "comment": "He says it almost to himself, distracted."
+          "comment": "He murmurs, lost in thought."
         },
         {
           "actor": "Kriss",
@@ -452,7 +452,7 @@
         {
           "actor": "Kriss",
           "line": "Can't be that complicated.",
-          "comment": "You say it partly for their sake.##\n\nYou study the central lever: it can slide vertically.\nYou lower it a few millimeters.##\n\nThe minisub tilts, then begins to descend slowly toward the dock water.",
+          "comment": "You murmur, almost to yourself, more to reassure yourself than the others.##\n\nYou study the central lever: it can slide vertically.\nYou lower it a few millimeters.##\n\nThe minisub tilts, then begins to descend slowly toward the dock water.",
           "break": true
         },
         {
@@ -486,12 +486,12 @@
         {
           "actor": "Smiurl",
           "line": "What did I tell you?!",
-          "comment": "He shrieks it with what passes for joy in a near-death situation.##\n\nGuide channels of pale light mark the path to the cavern mouth.\nYou push the throttle forward."
+          "comment": "He shrieks, all excited.##\n\nGuide channels of pale light mark the path to the cavern mouth.\nYou push the throttle forward."
         },
         {
           "actor": "Kriss",
           "line": "Only one thing we still don't know...#\nis how this thing brakes.",
-          "comment": "You say it as the rock walls accelerate past either side.",
+          "comment": "The rock walls accelerate past on either side.",
           "childid": 21
         }
       ]
@@ -645,7 +645,7 @@
         {
           "actor": "Smiurl",
           "line": "All that seawater must have gone to their brains!",
-          "comment": "He says it with a righteous indignation\nthat is so precisely correct that everyone laughs,\nhalf from the joke and half from the pure physical relief\nof having escaped people who would have done exactly that.##\n\nAnd then you stop laughing, because you find yourself looking back,\nin your mind, at the city in the glass tunnel.\nThe children coming out of school.\nThe market, the coral gardens, the little luminous submersibles\nplying their routes. And the scientist in its white coat,\nlooking at you with disgust.##\n\nAnd you, looking at it with disgust.##",
+          "comment": "He is rightly indignant.##\n\nYou all burst out laughing,\nhalf from the joke and half from the pure physical relief\nof having escaped people who would have done exactly that.##\n\nAnd then you stop laughing, because you find yourself looking back,\nin your mind, at the city in the glass tunnel.\nThe children coming out of school.\nThe market, the coral gardens, the little luminous submersibles\nplying their routes. And the scientist in its white coat,\nlooking at you with disgust.##\n\nAnd you, looking at it with disgust.##",
           "childid": 23
         }
       ]
@@ -654,7 +654,7 @@
       "id": 23,
       "type": "Story",
       "recap": "closing reflection - 'those mutants are no less human than us'",
-      "text": "$c\"Those mutants...# they are no less human than we are.\"$C##\n\nYou say it aloud before you have decided to.##\n\nNobody answers.# Nobody has the courage to add anything.##\n\nThe minisub runs south, its motors quieter now,\nand ahead of you, the sea.##",
+      "text": "$c\"Those mutants...# they are no less human than we are,\"$C# you say at last, grimly.##\n\nNobody answers.# Nobody has the courage to add anything.##\n\nThe minisub runs south, its motors quieter now,\nand ahead of you, the sea.##",
       "islast": true
     }
   ]
