@@ -126,7 +126,7 @@ public class Chapter24WalkthroughTests
         Assert.IsTrue(output.Contains("The alarm rings earlier"), "Should render the restored morning-routine beat.");
         Assert.IsTrue(output.Contains("carry the scar of this"), "Should render the scarred tree.");
         Assert.IsTrue(output.Contains("come in and greet you warmly"), "Should render the restored classmates-greeting beat.");
-        Assert.IsTrue(output.Contains("There's a new student today"), "Should render the classmate's whisper.");
+        Assert.IsTrue(output.Contains("There's a new girl today"), "Should render the classmate's whisper.");
         Assert.IsTrue(output.Contains("Her eyes are green"), "The final scene's green eyes must survive intact.");
         Assert.IsTrue(output.Contains("Saberinne!"), "The final scene's exclamation must survive intact.");
         Assert.IsTrue(output.Contains("my name is Sabrina"), "The final scene's correction must survive intact.");

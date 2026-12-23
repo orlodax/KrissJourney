@@ -153,13 +153,13 @@
     {
       "id": 10,
       "type": "Dialogue",
-      "recap": "teacher enters - the whisper about the new girl - Sabrina introduced",
+      "recap": "the professor enters - the whisper about the new girl - meanwhile she has come in - Sabrina introduced",
       "dialogues": [
         {
           "actor": "Person",
-          "precomment": "At last the teacher comes in, and everyone sits.# Meanwhile a girl has\nslipped in as well, and gone to introduce herself, off to the side.#\nThe classmate in the row behind you leans forward and whispers:",
-          "line": "Hey, Kriss.# There's a new student today.",
-          "comment": "He nods toward the door.# You keep your eyes on your notebook."
+          "precomment": "At last the professor comes in, and everyone sits.#\nThe classmate in the row behind you leans forward and whispers:",
+          "line": "Hey, Kriss!# There's a new girl today!",
+          "comment": "He points at the door.# You keep your eyes on your notebook.##\n\nMeanwhile a girl has come in, and introduced herself to the professor."
         },
         {
           "actor": "Person",
