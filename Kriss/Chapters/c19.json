@@ -591,8 +591,11 @@
         },
         {
           "actor": "Kriss",
-          "precomment": "You look for the sun instead.# It sits low and heavy near the waterline,\noff to one side, and something about it needles at a memory:\nthat warm, daylight-colored glow in the tunnel far below,\ntuned to nothing you understood at the time.",
-          "line": "Give me a second to think.",
+          "line": "We have to go south..."
+        },
+        {
+          "actor": "Corolla",
+          "line": "And how do we know where it is?",
           "childid": 210
         }
       ]
@@ -600,61 +603,71 @@
     {
       "id": 210,
       "type": "Choice",
-      "recap": "the bearing puzzle - daylight clue plus sun position fixes west",
-      "text": "The light in that tunnel comes back to you: steady, warm, tuned like\nnothing else down there to match a sky none of you could see.#\nIf the mutants really do keep solar time, that fixes it to this sun,\nright now, low and heavy near the waterline off to your right.##\n\nWhich way does that make it?",
+      "recap": "the bearing puzzle - the school letting out is the clue; west and waiting for the stars both hand the deduction to Smiurl, east loses a day",
+      "text": "You wish you knew the sky of Noi-Hert, to wait for night\nand steer by the stars.##\n\nThe sun sits rather low over the water.# And the children come back to you,\npouring out of that building in the city below.# School was letting out.##\n\nWhich way is that sun?",
       "choices": [
         {
-          "desc": "West. The sun's low enough to be setting.",
+          "desc": "West. It is setting.",
+          "childid": 2101
+        },
+        {
+          "desc": "East. It has just risen.",
+          "childid": 212,
+          "effect": {
+            "gainitem": "lostDayAtSea"
+          }
+        },
+        {
+          "desc": "I can't tell. Wait for night: the others know the stars.",
+          "childid": 2102
+        }
+      ]
+    },
+    {
+      "id": 2101,
+      "type": "Dialogue",
+      "recap": "west - Kriss gets as far as the school, Smiurl lights up",
+      "dialogues": [
+        {
+          "actor": "Kriss",
+          "line": "The children...# School was letting out, down there.",
+          "comment": "At those words Smiurl lights up.# He disappears out of the hatch\nand is back after a moment.",
           "childid": 211
-        },
+        }
+      ]
+    },
+    {
+      "id": 2102,
+      "type": "Dialogue",
+      "recap": "wait for the stars - Kriss's proposal in the source, at which Smiurl lights up",
+      "dialogues": [
         {
-          "desc": "East. The sun only rises, never sets.",
-          "childid": 212,
-          "effect": {
-            "gainitem": "lostDayAtSea"
-          }
-        },
-        {
-          "desc": "South. That's the direction we need anyway.",
-          "childid": 212,
-          "effect": {
-            "gainitem": "lostDayAtSea"
-          }
-        },
-        {
-          "desc": "North. The light must be playing tricks.",
-          "childid": 212,
-          "effect": {
-            "gainitem": "lostDayAtSea"
-          }
+          "actor": "Kriss",
+          "line": "Why don't we wait until the sun goes down?#\nYou know the constellations: you will surely recognize south...",
+          "comment": "At those words Smiurl lights up.# He disappears out of the hatch\nand is back after a moment.",
+          "childid": 211
         }
       ]
     },
     {
       "id": 211,
       "type": "Dialogue",
-      "recap": "correct bearing - Smiurl confirms simultaneously - stars verify that night",
+      "recap": "Smiurl works out west from the low sun - nobody expected it from him - the stars confirm it that night",
       "dialogues": [
         {
-          "actor": "Kriss",
-          "precomment": "You turn it over, checking the logic against the sky.",
-          "line": "West.# The sun's low enough to be setting, not rising.",
-          "comment": "The word is barely out of your mouth when another voice lands on it\nat the exact same moment, and it isn't Corolla's, and it isn't Efeliah's."
-        },
-        {
           "actor": "Smiurl",
-          "line": "West!# It has to be west!",
-          "comment": "Every head turns.# Even Theo's."
+          "line": "South is there!",
+          "comment": "He points a little to your right."
         },
         {
           "actor": "Corolla",
-          "line": "And how exactly would you know that?",
-          "comment": "Genuinely astonished."
+          "precomment": "Corolla stares at him, incredulous.",
+          "line": "And how would you know that?"
         },
         {
           "actor": "Smiurl",
-          "line": "Simple.# The sun is low on the horizon.\nIf the city at the bottom of the sea keeps solar time, that's west.",
-          "comment": "$c<<Right.# Of course.# The dwarf.>>$C##\n\nYou turn the minisub to Smiurl's south.#\nThat night, when the stars come out, you check,\nand he is exactly right.",
+          "line": "Simple.# The sun is rather low on the horizon.\nIf the city at the bottom of the sea keeps solar time, that is west!",
+          "comment": "You all stare at him open-mouthed.# You did not expect it, from him.##\n\n$c\"Well...\"$C##\n\nYou steer for Smiurl's south.##\n\nWhich proves to be the right one, when the sun dies\nand the sky dresses itself in diamonds.",
           "childid": 22
         }
       ]

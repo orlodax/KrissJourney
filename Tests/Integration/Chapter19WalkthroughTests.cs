@@ -83,7 +83,8 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 21: Corolla's break
             idx = await ContinueAsync(idx);                                          // node 21: childid line -> node 210
 
-            idx = await ChooseAsync(idx, "West. The sun's low enough to be setting."); // node 210 -> node 211
+            idx = await ChooseAsync(idx, "West. It is setting.");                     // node 210 -> node 2101
+            idx = await ContinueAsync(idx);                                          // node 2101: Kriss's childid line -> node 211
             idx = await ContinueAsync(idx);                                          // node 211: Smiurl's childid line -> node 22
 
             idx = await ChooseAsync(idx, "That doesn't sound good.");                 // node 22: reply index 0, "Go on."
@@ -106,7 +107,8 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("You roll on the ground, pull a steel cable"), "The grotto fight should have been won.");
         Assert.IsTrue(output.Contains("\"Not a chance!\""), "Kriss refuses the booth and stays with Corolla, as in the source.");
         Assert.IsTrue(output.Contains("\"I am getting tired of this!\""), "Theo announces himself from the platform before coming down the stairs.");
-        Assert.IsTrue(output.Contains("It has to be west!"), "Smiurl should confirm the correct bearing at node 211.");
+        Assert.IsTrue(output.Contains("School was letting out, down there."), "On the west route Kriss gets as far as the school (node 2101).");
+        Assert.IsTrue(output.Contains("South is there!"), "Smiurl finishes the deduction at node 211, as in the source.");
         Assert.IsTrue(output.Contains("It was not a natural phenomenon"), "Should reach Efeliah's storm revelation at node 22.");
         Assert.IsTrue(output.Contains("no less human than we are"), "Should reach the closing line at node 23.");
 
@@ -218,7 +220,7 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         {
             int idx = 0;
 
-            idx = await ChooseAsync(idx, "East. The sun only rises, never sets.", ConsoleKey.DownArrow); // node 210 -> node 212
+            idx = await ChooseAsync(idx, "East. It has just risen.", ConsoleKey.DownArrow); // node 210 -> node 212
             idx = await ContinueAsync(idx);                                          // node 212 -> node 22
 
             await WaitForOutputIndexAsync("There is something I need to tell you.", idx);
@@ -234,7 +236,40 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(sunset >= 0 && sunset < nextEvening && nextEvening < smiurl && smiurl < stars,
             "The wrong-bearing clock must run: first sunset, the next evening, Smiurl's low sun, then the stars.");
         Assert.IsTrue(output.Contains("A full day gone"), "The lost day is stated once it has really passed.");
-        Assert.IsFalse(output.Contains("It has to be west!"), "A wrong heading must skip the correct-bearing node (211).");
+        Assert.IsFalse(output.Contains("South is there!"), "A wrong heading must skip the correct-bearing node (211).");
+    }
+
+    /// <summary>
+    /// The third answer is Kriss's own proposal in the source ("Perche' non aspettiamo fino al
+    /// calar del sole?"): he cannot tell, and suggests waiting for the stars. It is at those words
+    /// that Smiurl lights up, so this route costs nothing and reaches the same node 211.
+    /// </summary>
+    [TestMethod]
+    [Timeout(120000)]
+    public void WaitingForTheStars_IsKrissSourceProposal_AndSmiurlAnswersIt()
+    {
+        GameEngine engine = BuildScopedEngine(19);
+        SetCurrentChapter(engine, 19);
+
+        Task script = Task.Run(async () =>
+        {
+            int idx = 0;
+
+            idx = await ChooseAsync(idx, "I can't tell. Wait for night: the others know the stars.",
+                ConsoleKey.DownArrow, ConsoleKey.DownArrow);                         // node 210 -> node 2102
+            idx = await ContinueAsync(idx);                                          // node 2102 -> node 211
+            idx = await ContinueAsync(idx);                                          // node 211 -> node 22
+
+            await WaitForOutputIndexAsync("There is something I need to tell you.", idx);
+        });
+
+        RunWalkToUnansweredPrompt(engine, script, startNodeId: 210);
+
+        string output = Terminal.GetOutput();
+        int proposal = output.IndexOf("Why don't we wait until the sun goes down?", StringComparison.Ordinal);
+        int south = output.IndexOf("South is there!", StringComparison.Ordinal);
+        Assert.IsTrue(proposal >= 0 && proposal < south, "Kriss proposes the stars, then Smiurl points south.");
+        Assert.IsFalse(output.Contains("A full day gone"), "Deferring to the stars must not lose the day.");
     }
 
     /// <summary>
@@ -262,13 +297,19 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(ProwessHelper.IsDefined(19),
             "A chapter with a Fight node needs its own Prowess entry, not the nearest-chapter fallback.");
 
-        // The bearing puzzle: exactly one right answer, and every wrong one costs the same day.
+        // The bearing puzzle: one wrong answer (east), which costs the day c20 reads back. West and
+        // "wait for the stars" each open with a different line of Kriss's (2101, 2102) and both hand
+        // the deduction to Smiurl at node 211, without the flag.
         ChoiceNode bearing = (ChoiceNode)chapter.Nodes.Single(n => n.Id == 210);
-        Assert.AreEqual(1, bearing.Choices.Count(c => c.ChildId == 211), "Exactly one heading is correct.");
+        Assert.AreEqual(1, bearing.Choices.Count(c => c.ChildId == 212), "Exactly one heading is wrong.");
         Assert.IsTrue(bearing.Choices.Where(c => c.ChildId == 212).All(c => c.Effect?.GainItem == "lostDayAtSea"),
-            "Every wrong heading must set the flag c20 reads back.");
-        Assert.IsTrue(bearing.Choices.Where(c => c.ChildId == 211).All(c => c.Effect == null),
-            "The correct heading must not set it.");
+            "The wrong heading must set the flag c20 reads back.");
+        List<Choice> sound = [.. bearing.Choices.Where(c => c.ChildId != 212)];
+        CollectionAssert.AreEquivalent(new[] { 2101, 2102 }, sound.Select(c => c.ChildId).ToArray());
+        Assert.IsTrue(sound.All(c => c.Effect == null), "Neither sound answer sets the flag.");
+        foreach (Choice c in sound)
+            Assert.AreEqual(211, ((DialogueNode)chapter.Nodes.Single(n => n.Id == c.ChildId)).Dialogues.Last().ChildId,
+                "Both sound answers reach Smiurl's deduction.");
     }
 
     /// <summary>
