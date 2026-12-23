@@ -128,9 +128,11 @@ public class Chapter18WalkthroughTests
         {
             int idx = 0;
 
-            // Node 1 is a single Dialogue node with no breaks or replies until Smiurl's childid
-            // line at the very end, so the engine renders every line back to back with no
-            // intermediate "press a key" prompt - only one continue for the whole node.
+            // Node 1 is one Dialogue node of ten lines: it pauses twice on the way (after Efeliah's
+            // line about the medicines, and after Theo's about the ship), so the header and the
+            // waking are not scrolled away, and once more on Smiurl's childid line at the end.
+            idx = await ContinueAsync(idx);                                              // node 1: Efeliah's medicines, break
+            idx = await ContinueAsync(idx);                                              // node 1: Theo's solar ship, break
             idx = await ContinueAsync(idx);                                              // node 1: Smiurl's childid line -> node 3
 
             idx = await ContinueAsync(idx);                                              // node 3 -> node 4

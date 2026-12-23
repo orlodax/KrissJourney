@@ -26,7 +26,8 @@
         },
         {
           "actor": "Efeliah",
-          "line": "Oh, much of the credit goes to the medicines I found on board...#\nThey are in excellent condition, and I am sure they will work wonders,\neven though they have lain unused for years."
+          "line": "Oh, much of the credit goes to the medicines I found on board...#\nThey are in excellent condition, and I am sure they will work wonders,\neven though they have lain unused for years.",
+          "break": true
         },
         {
           "actor": "Corolla",
@@ -38,7 +39,8 @@
           "actor": "Theo",
           "precomment": "Theo, standing in the doorway, which he barely fits in,\nhas the look of a man who has just been given an enormous gift and is not\nentirely sure what to do with the feeling.",
           "line": "Solar energy.# The sails collect sunlight, feed electric motors below the waterline.#\nElectric motors.# We had examples of this technology at Øder,\nbut very few.# Very limited examples.#\nNothing like this.",
-          "comment": "He looks over his shoulder, back at the ship around him,\nwith an expression you rarely see on Theo's face: something close to wonder."
+          "comment": "He looks over his shoulder, back at the ship around him,\nwith an expression you rarely see on Theo's face: something close to wonder.",
+          "break": true
         },
         {
           "actor": "Corolla",
