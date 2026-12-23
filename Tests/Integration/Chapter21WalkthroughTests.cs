@@ -92,7 +92,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             (52, "You sail over it like some spectral ship"),
             (53, "kind that runs ahead of the day-star"),
             (54, "mighty bulwarks, immense and old"),
-            (55, "It trembles as though it can feel you coming."),
+            (55, "trembling, as though it can feel you coming."),
             (56, "The trees here are enchanting and still fast asleep"),
         })
             Assert.IsTrue(output.Contains(marker), $"Spoke {spoke} should have been visited on the full flight.");
@@ -162,7 +162,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             (52, "You sail over it like some spectral ship"),
             (53, "kind that runs ahead of the day-star"),
             (54, "mighty bulwarks, immense and old"),
-            (55, "It trembles as though it can feel you coming."),
+            (55, "trembling, as though it can feel you coming."),
             (56, "The trees here are enchanting and still fast asleep"),
         })
             Assert.IsFalse(output.Contains(marker), $"Spoke {spoke} is optional and must not play on the short flight.");

@@ -146,7 +146,7 @@
       "id": 51,
       "type": "Story",
       "recap": "spoke: the slow aching sound from the palace, the single lit window - a song, a lament, a call",
-      "text": "$CYou look out past the trees, down the length of the valley.##\n\nThe city is a pale shape in the dark, and in the palace at the\nheart of it a single high window is still lit, and out of that\nwindow comes a sound.##\n\nIt is slow, and it aches, and it crosses two kilometres of sleeping\narmy to reach you as clearly as if it were being made an arm's\nlength from your ear.##\n\nIt could be a song.# It could be a lament.# It could be a call.",
+      "text": "$CYou look out past the trees, down the length of the valley.##\n\nThe city is a pale shape in the dark, and in the palace at the\nheart of it a single high window is still lit, and out of that\nwindow comes a sound.##\n\nIt is slow, and it aches.##\n\nIt could be a song.# It could be a lament.# It could be a call.",
       "childid": 5
     },
     {
@@ -230,7 +230,7 @@
       "id": 55,
       "type": "Story",
       "recap": "spoke: the light in the high window trembling as if it senses him",
-      "text": "$CThe high window is close now, and closer every moment, and the\nlight inside it is trembling.##\n\nIt trembles the way a candle does when a door opens somewhere else\nin the house.# It trembles as though it can feel you coming.",
+      "text": "$CThe high window is close now, and closer every moment, and the\nlight inside it is trembling, as though it can feel you coming.",
       "childid": 8
     },
     {
@@ -254,7 +254,7 @@
       "id": 56,
       "type": "Story",
       "recap": "spoke: the enchanting sleeping trees and the mysterious murmur of the fountains",
-      "text": "$CThe trees here are enchanting and still fast asleep, and between\nthem the fountains go on with their mysterious murmuring in the\ndark, to nobody at all.",
+      "text": "$CThe trees here are enchanting and still fast asleep, and between\nthem the fountains go on with their mysterious murmuring.",
       "childid": 9
     },
     {
