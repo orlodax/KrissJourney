@@ -231,7 +231,7 @@
     {
       "id": 17,
       "type": "Dialogue",
-      "recap": "revelation - Ef's shielded aside overheard, the word telekinesis, the escalation (Oxengutter night, Ayonn's Projector, the submarine door), the mountain line",
+      "recap": "revelation - Ef's shielded aside overheard, the word telekinesis, the escalation (Oxengutter night, Ayonn's Projector, why the call came in half-sleep, the submarine door), his capacity is what brought them all into the city this night, the mountain line",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -249,11 +249,11 @@
         },
         {
           "actor": "Saberinne",
-          "line": "But that night mattered enormously.# From that evening on,\naccess to those structures was unlocked.# It is what let you reach\nme through Ayonn's Projector, among other things.# And you gave\noff another discharge entirely when you tore that door apart,\nin the mutants' colony under the sea."
+          "line": "But that night mattered enormously.# From that evening on,\naccess to those structures was unlocked.# It is what let you reach\nme through Ayonn's Projector, among other things.# As a rule\nyou perceived my call only when the grip of your consciousness\nloosened, or when you hung between sleep and waking.# And you gave\noff another discharge entirely when you tore that door apart,\nin the mutants' colony under the sea."
         },
         {
           "actor": "Saberinne",
-          "line": "Since then, hour by hour, day by day, your potential has grown\nenormously.# Would you believe me if I told you that you could\nmove a mountain now, if you only wanted to?",
+          "line": "Since then, hour by hour, day by day, your potential has grown\nenormously.# And it is this capacity of yours that made it\npossible for you all to arrive here, this night, thanks also\nto the nearness of our two minds, to the imminence of our meeting.#\nWould you believe me if I told you that you could move a mountain\nnow, if you only wanted to?",
           "comment": "She watches your face.",
           "replies": [
             {

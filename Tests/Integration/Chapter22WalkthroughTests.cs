@@ -93,6 +93,10 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("It is a woman."), "Node 12 is the unmasking.");
         Assert.IsTrue(output.Contains("You would call it, a little imprecisely, telekinesis"),
             "c22 is where the word telekinesis is finally allowed to be said.");
+        Assert.IsTrue(output.Contains("or when you hung between sleep and waking"),
+            "Node 17: why the call only ever reached Kriss half-asleep (pays off c20).");
+        Assert.IsTrue(output.Contains("possible for you all to arrive here, this night"),
+            "Node 17: the story's only explanation of how the party entered the besieged city (pays off c21).");
         Assert.IsTrue(output.Contains("is what keeps you from actually managing it"), "Node 17's \"stops\" line closes the mountain beat.");
         Assert.IsTrue(output.Contains("That's funny. I knew nothing about that!"),
             "Node 20: the dream is the one thing Saberinne did not know.");
