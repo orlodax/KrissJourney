@@ -48,12 +48,11 @@
       "dialogues": [
         {
           "actor": "Kriss",
-          "precomment": "You hammer the door until Efeliah's voice stops you cold.",
           "line": "Ef! Efeliah! We have to get her out!"
         },
         {
           "actor": "Efeliah",
-          "precomment": "Her voice arrives in your minds with a steadiness that costs her something.",
+          "precomment": "You stop when you hear Efeliah's voice.",
           "line": "They want to probe my mind.# They have identified unusual faculties in me.\nThe instrument is crude, I think.# It could damage me.##\n\nI don't know how long I can hold out.#\nAnd when they are done with me, they will begin with you.",
           "istelepathy": true
         },
