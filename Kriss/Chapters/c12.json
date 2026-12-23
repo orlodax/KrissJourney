@@ -836,39 +836,19 @@
     {
       "id": 28,
       "type": "Dialogue",
-      "recap": "the map table, and what Riff has lost [DECISION: replies]",
+      "recap": "the map table, and what Riff has lost",
       "text": "Corolla and Riff are bent over the map table, heads close together.#\nShe is pointing at something, and he is shaking his head. She insists.#\nHe pauses, looks at her with narrowed eyes, then nods, slowly.#\nSomething has just been decided.##",
       "dialogues": [
         {
           "actor": "Riff",
-          "precomment": "Corolla straightens, taps the map once more with two fingers,\nand goes off to see what the rebels can spare in the way of a blade.##\n\nRiff stays where he is, both hands flat on the table, looking down at a city\nhe has drawn from memory more times than he can possibly remember.",
-          "line": "We had wives.# Children.# Houses with doors that locked from the inside.##\nJoe took all of it, one piece at a time.",
-          "comment": "\nHe does not look up while he says it."
+          "precomment": "Riff keeps both hands flat on the table, looking down at a city\nhe has drawn from memory more times than he can possibly remember.##\n\nHis eyes wander, as if they were following something far off,#\nsomething lost in time.",
+          "line": "Before he found out how to control minds, there was still a hope.#\nA glimmer that all of us could make out through the dark around us.# But now...",
+          "comment": "\nHe lets the sentence fall, and holds back a sob."
         },
         {
           "actor": "Riff",
-          "line": "And the taking is not the worst of it.# Before he found the signal\nthere was still a light out there somewhere, small, but there.##\nNow there is not even that."
-        },
-        {
-          "actor": "Riff",
-          "line": "We have lost everything.# Even the hope of it.",
-          "comment": "\nHe stops.# His throat works, once.",
-          "replies": [
-            {
-              "line": "\"You are still fighting. That is not nothing.\"",
-              "nextline": "answer"
-            },
-            {
-              "line": "\"Then we will bring you back something better.\"",
-              "nextline": "answer"
-            }
-          ]
-        },
-        {
-          "actor": "Riff",
-          "linename": "answer",
-          "line": "Hope.# I had forgotten I was allowed to want it.",
-          "comment": "\nMath has come to stand at his shoulder without anybody noticing him do it,\nand Efeliah is already there on the other side.# Neither of them says a word.##\n\nRiff lets out a breath that has clearly been inside him a long time.##",
+          "line": "We have lost everything.# Wives, children, homes.##\nWe do not even have hope any more.",
+          "comment": "\nMath and Efeliah have come over to him, and they try to comfort him.##",
           "childid": 26
         }
       ]

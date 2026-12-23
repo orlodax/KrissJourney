@@ -100,7 +100,6 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 33 -> back to node 26
 
             idx = await ChooseAsync(idx, "Go over to the map table, where Corolla and Riff are.", ConsoleKey.DownArrow);
-            idx = await ChooseAsync(idx, "\"You are still fighting. That is not nothing.\""); // node 28: reply -> "answer"
             idx = await ContinueAsync(idx);                                          // node 28: Riff's childid line -> back to node 26
 
             idx = await ChooseAsync(idx, "Look for Math.", ConsoleKey.DownArrow);    // node 26 -> node 29
@@ -137,8 +136,12 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("A psi-lock."), "Node 10 should have set up the psychic door c13 opens.");
         Assert.IsTrue(output.Contains("you do not interrupt"), "The hub should have played Efeliah's vignette (node 27).");
         Assert.IsTrue(output.Contains("cluster of rebel children"), "The hub should have played Smiurl's vignette (node 33).");
-        Assert.IsTrue(output.Contains("Hope.") && output.Contains("I had forgotten I was allowed to want it."),
-            "The hub should have played the map-table dialogue and its reply (node 28).");
+        // Node 28 has no reply block and no invented closing line: Riff's speech is the novel's
+        // (ch. XII, p. 50) and ends on the telepaths comforting him.
+        Assert.IsTrue(output.Contains("We have lost everything.") && output.Contains("they try to comfort him"),
+            "The hub should have played the map-table dialogue to its end (node 28).");
+        Assert.IsFalse(output.Contains("I had forgotten I was allowed to want it."),
+            "Node 28 must not replay the 'Hope.' beat that node 10 already closes on.");
         Assert.IsTrue(output.Contains("I want to see this Projector.") && output.Contains("...it will answer some of your questions."),
             "Node 31: Kriss's unfinished sentence must be printed for Efeliah to finish it.");
         Assert.IsTrue(output.Contains("Master's Memories"), "The hub should have played Math's vignette (node 29).");
