@@ -33,11 +33,16 @@ public abstract class NodeBase
         Clear();
         ForegroundColor = ConsoleColor.DarkCyan; // narrator, default color
 
-        if (IsVisited && AltText != null)
-            Typist.RenderText(!IsVisited, AltText);
-        else
-            Typist.RenderText(!IsVisited, Text);
+        Typist.RenderText(!IsVisited, DisplayText);
     }
+
+    /// <summary>
+    /// The text this visit shows: the alttext once the node has been visited and has one, the
+    /// text otherwise. Init flows it and every redraw must repeat it. The redraws used to print
+    /// Text whatever Init had shown, so a revisited hub with an alttext (c12 node 26, c15 node 19,
+    /// c18 node 18) flipped back to its long first-visit text on the first arrow key. 2026-12-23
+    /// </summary>
+    protected string DisplayText => IsVisited && AltText != null ? AltText : Text;
 
     protected void AdvanceToNext(int childId)
     {
@@ -64,7 +69,7 @@ public abstract class NodeBase
     {
         Clear();
 
-        Typist.InstantText(Text);
+        Typist.InstantText(DisplayText);
 
         WriteLine();
         WriteLine();

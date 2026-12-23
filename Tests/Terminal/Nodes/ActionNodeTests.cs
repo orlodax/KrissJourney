@@ -324,5 +324,28 @@ namespace KrissJourney.Tests.Terminal.Nodes
 
             // Node 42 is loaded when the player types "stop" and presses Enter
         }
+
+        /// <summary>
+        /// An Action node re-entered with an alttext (c15 node 17, the banquet table) opens on it,
+        /// and the redraws that follow Tab, a refusal or Backspace must not swap the first-visit
+        /// text back in.
+        /// </summary>
+        [TestMethod]
+        public void RevisitedNode_KeepsItsAltTextThroughRedraws()
+        {
+            actionNode.Text = "The long text of the first visit.";
+            actionNode.AltText = "The table talk continues.";
+            actionNode.IsVisited = true;
+
+            SimulateUserInput(ConsoleKey.Tab);
+            SimulateTextInput("dance");
+            SimulateUserInput(ConsoleKey.Backspace, ConsoleKey.Enter);
+
+            LoadNode(actionNode);
+
+            string output = TerminalMock.GetOutput();
+            Assert.IsFalse(output.Contains("The long text of the first visit."), "No redraw may fall back to the first-visit text.");
+            Assert.IsTrue(output.Split("The table talk continues.").Length - 1 >= 4, "Init and each redraw show the alttext.");
+        }
     }
 }

@@ -113,7 +113,7 @@ public class ChoiceNode : NodeBase
 
             Clear();
 
-            Typist.InstantText(Text);
+            Typist.InstantText(DisplayText); // what Init showed, not always Text: see NodeBase.DisplayText
 
             WriteLine();
             WriteLine();
