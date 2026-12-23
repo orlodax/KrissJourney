@@ -112,7 +112,7 @@
       "id": 6,
       "type": "Fight",
       "recap": "the bar fight - one of them dives off the counter with a knife",
-      "text": "And then one of them leaps.##\n\nIt flings itself from the counter on a rope, a serrated knife catching\nthe candlelight as it swings toward you.# And you have the sword out\nbefore you have consciously decided to draw it, pivoting on your heel,\nusing the flat of the blade like a bat.#\nThe creature cartwheels away with a shriek and hits the floor hard.##\n\nYou stand there with the sword in your hand, and in the bone-lit dimness\nit is catching the light the way metal should not,\nbrightening and shifting impossibly, and you are looking at the thing\non the bar counter with eyes that are possibly on fire.#\nTheo has reached behind his back for his hammers.#\nCorolla has a blade in each hand.# Smiurl is somewhere above you.##\n\n$c\"Ef!# The door!\"$C##\n\nThat is enough.# The whole room surges.##",
+      "text": "And then one of them leaps.##\n\nIt flings itself from the counter on a rope, a serrated knife catching\nthe candlelight as it swings toward you.# And you have the sword out\nbefore you have consciously decided to draw it, pivoting on your heel,\nusing the flat of the blade like a bat.#\nThe creature cartwheels away with a shriek and hits the floor hard.##\n\nYou stand there with the sword in your hand, and in the bone-lit dimness\nit is catching the light the way metal should not,\nbrightening and shifting impossibly, and you are looking at the thing\non the bar counter with eyes that are possibly on fire.#\nTheo has taken his two hammers from behind his back and set them whirling\nin front of him,# and Corolla and Smiurl do the same with their blades.##\n\n$c\"Ef!# The door!\"$C##\n\nThat is enough.# The whole room surges.##",
       "encounter": {
         "foes": [
           {
@@ -122,7 +122,7 @@
             "attacksperround": 3
           }
         ],
-        "victorymessage": "$CYou push through.#\n\nNot cleanly, there is nothing clean about this, but the wave of them\nbreaks against the four of you long enough for Efeliah to wrench the door\nopen from its frame, and you pour through it into the street, running.#\nEvery blow is a body in your way; every body that falls is ground gained.#\nTheir howls fill the building and spill out into the alley beyond.##\n\nYou run.##",
+        "victorymessage": "$CYou push through.#\n\nCorolla and Smiurl go with Efeliah to cover her, while you and Theo stay behind\nto close the retreat.# Attacks rain down from every side, even from above.#\nEvery thud is one enemy fewer, and the howling drowns every groan.##\n\nAfter one very long minute the door gives, and you pour through it\ninto the deserted street.##\n\nYou run.##",
         "defeatmessage": "$CThe room swarms.# There are too many of them\nand they are fast, faster than things their size should be,\nand eventually the weight of numbers drags you down.##\n\nThe candlelight flickers above you.# Somewhere on the bar counter,\na dreadful old voice is pronouncing something terrible\nand feeling very satisfied about it.##",
         "qtecycles": 3,
         "qtelength": 28,
