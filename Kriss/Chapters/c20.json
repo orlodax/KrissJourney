@@ -52,7 +52,7 @@
               ],
               "condition": {
                 "item": "lostDayAtSea",
-                "refusal": "You try to count the days and lose the thread almost immediately.#\nSix, you think.# Maybe seven.# It stopped mattering a while ago."
+                "refusal": "I try to count the days and lose the thread almost at once.#\nSix, I think.# Maybe seven.# It stopped mattering a while ago."
               },
               "answer": "You try to count the days backward and the number keeps coming out\nwrong.# You keep forgetting the one you spent chasing the wrong\nbearing, the one that cost you clean water before this ordeal had\neven properly started.# Call it six days at sea.# Really it's seven,\nif you're honest about it."
             }
