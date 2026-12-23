@@ -93,6 +93,10 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("It is a woman."), "Node 12 is the unmasking.");
         Assert.IsTrue(output.Contains("You would call it, a little imprecisely, telekinesis"),
             "c22 is where the word telekinesis is finally allowed to be said.");
+        Assert.IsTrue(output.Contains("As I can see even now") && output.Contains("Nobody but me could have felt\nKriss arrive from so far away."),
+            "Node 16: she is the one reading his mind, and she says what her own mind is before comparing his to it.");
+        Assert.IsTrue(output.Contains("put our two universes\nin contact"),
+            "Node 16: the mechanism of the crossing, which is why the additional dimensions come up at all.");
         Assert.IsTrue(output.Contains("trying to\nshield the thought from everyone else") && output.Contains("Saberinne confirms it aloud."),
             "Node 17: Ef shields her aside and Saberinne answers it aloud, which is what node 22's shield line pays off.");
         Assert.IsTrue(output.Contains("or when you hung between sleep and waking"),

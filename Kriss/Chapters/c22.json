@@ -204,16 +204,20 @@
     {
       "id": 16,
       "type": "Dialogue",
-      "recap": "revelation - parallel universes, not time travel; two factors, his mind the greater one; additional dimensions",
+      "recap": "revelation - parallel universes, not time travel; two factors, his mind the greater one; what her own mind is (nobody else could have felt him arrive, or could run this city); the lightning made his mind put the two universes in contact; additional dimensions",
       "dialogues": [
         {
           "actor": "Saberinne",
-          "line": "You come from a universe parallel to this one.# You did not\ntravel through your own space, nor your own time.# Two things\nmade the crossing possible: the lightning that struck near you,\nin a storm of unusual proportions that altered the energy\naround your home and your own mind.# And, far more important,\nyour mind itself.",
+          "line": "You come from a universe parallel to this one.# You did not\ntravel through your own space, nor your own time.# Two things\nmade the crossing possible: the lightning that struck near you,\nin a storm of unusual proportions that altered the energy\naround your home and your own mind.# And, far more important,\nyour mind itself.# As I can see even now, it lies at least as far\noutside the ordinary as mine does.",
           "comment": "She pauses, as if to let that settle."
         },
         {
           "actor": "Saberinne",
-          "line": "As you can all see, even now, it lies as far outside the ordinary\nas mine does.# This universe, as you were already told\nat Seer's Rock, holds additional dimensions.# They allow minds\nto exchange more than words, and, in the rarest of them,\nto bend the ordinary laws of matter.",
+          "line": "As Ef has already been able to perceive, my mind has an enormous\ntelepathic and empathic potential.# Nobody but me could have felt\nKriss arrive from so far away.# And nobody but me, on this planet,\ncould govern a city as happy and flourishing as this one, in a\nworld in full decay."
+        },
+        {
+          "actor": "Saberinne",
+          "line": "To come back to what I was saying: in the instant the lightning\nbrushed you, your mind, without knowing it, put our two universes\nin contact.# That is because this universe, as you were already\ntold at Seer's Rock, holds additional dimensions.# They allow minds\nto exchange more than words, and, in the rarest of them,\nto bend the ordinary laws of matter.",
           "comment": "She fixes her eyes on you."
         },
         {
