@@ -92,7 +92,7 @@ public class Chapter24WalkthroughTests
 
             idx = await ContinueAsync(idx);                                                  // node 13 -> node 15 (dialogue runs straight through to the closing line)
 
-            await WaitForOutputIndexAsync("I have the impression I've seen you somewhere before.", idx);
+            await WaitForOutputIndexAsync("I have the impression I've seen you before, somewhere...", idx);
         });
 
         try
@@ -131,7 +131,7 @@ public class Chapter24WalkthroughTests
         Assert.IsTrue(output.Contains("Saberinne!"), "The final scene's exclamation must survive intact.");
         Assert.IsTrue(output.Contains("my name is Sabrina"), "The final scene's correction must survive intact.");
         Assert.IsTrue(output.Contains("Do you mind if I sit here?"), "Should render the restored empty-seat beat.");
-        Assert.IsTrue(output.Contains("I have the impression I've seen you somewhere before"), "The final scene's closing line must survive intact.");
+        Assert.IsTrue(output.Contains("I have the impression I've seen you before, somewhere..."), "The final scene's closing line must survive intact.");
         Assert.IsFalse(output.Contains("You tell yourself it is pointless"), "Should never take the untaken window-choice branch (node 8).");
         Assert.IsFalse(output.Contains("You do not even try to stop it"), "Should never take the untaken ending-choice branch (node 14).");
         Assert.AreEqual(0, terminal.KeyQueueCount, "Every queued key should have been consumed exactly once.");
@@ -176,7 +176,7 @@ public class Chapter24WalkthroughTests
 
             idx = await ContinueAsync(idx);                                                  // node 14 -> node 15
 
-            await WaitForOutputIndexAsync("I have the impression I've seen you somewhere before.", idx);
+            await WaitForOutputIndexAsync("I have the impression I've seen you before, somewhere...", idx);
         });
 
         try
@@ -202,7 +202,7 @@ public class Chapter24WalkthroughTests
         Assert.IsTrue(output.Contains("Your mind has gone mute again"), "Should still fail either way.");
         Assert.IsTrue(output.Contains("You do not even try to stop it"), "Should take the let-it-out branch this time (node 14).");
         Assert.IsTrue(output.Contains("Saberinne!"), "Should still say the name either way.");
-        Assert.IsTrue(output.Contains("I have the impression I've seen you somewhere before"), "The closing line must still survive.");
+        Assert.IsTrue(output.Contains("I have the impression I've seen you before, somewhere..."), "The closing line must still survive.");
         Assert.IsFalse(output.Contains("You throw your thought outward, with an immense"), "Should never take the untaken window-choice branch (node 7).");
         Assert.IsFalse(output.Contains("You try.# You clamp down on it") || output.Contains("You try. You clamp down on it"), "Should never take the untaken ending-choice branch (node 13).");
         Assert.AreEqual(0, terminal.KeyQueueCount, "Every queued key should have been consumed exactly once.");
