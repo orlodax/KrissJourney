@@ -146,7 +146,7 @@
         {
           "actor": "Saberinne",
           "line": "I am Saberinne.",
-          "comment": "\nShe says it with a certain satisfaction, projecting that same\nwarmth directly into your mind.##\n\nYou know that voice.##\n\nYou have found her.",
+          "comment": "\nThere is a certain satisfaction in her voice, and she smiles warmly,\nprojecting that same warmth directly into your mind.##\n\nYou know that voice.##\n\nYou have found her.",
           "childid": 13
         }
       ]
@@ -159,8 +159,7 @@
         {
           "actor": "Saberinne",
           "precomment": "Your companions, it turns out, had been standing behind you\nthe whole time, and had noticed nothing at all of the duel.#\nThey are only now recovering from the stupor of the arrival,\nlooking around the hall in various states of wonder.##\n\nEfeliah is the first to recover.# When she understands what kind\nof person stands before her, she drops to the floor, prostrating\nherself as though before a goddess.# Smiurl copies her at once,\nhis skin flooding a reverent blue-violet.# Theo and Corolla\nstay on their feet, staring.##\n\nSaberinne looks at Efeliah with a warmth that is also a correction.",
-          "line": "Rise.# I am not what you think.#\nI am a human being, the same as all of you.",
-          "comment": "She says it without vanity, and without false modesty."
+          "line": "Rise.# I am not what you think.#\nI am a human being, the same as all of you."
         },
         {
           "actor": "Efeliah",
@@ -184,7 +183,7 @@
           "actor": "Saberinne",
           "precomment": "Frescoed ceilings, marble walls and tall windows pour oblique\nlight across the floor as you walk, and your companions crane\ntheir necks, dazzled by so much splendor.# You barely notice\nany of it.# You and Saberinne walk ahead of the others, looking\ninto each other's eyes, exchanging thoughts entirely impenetrable\neven to Efeliah.##\n\nThe corridor opens onto a wide, covered terrace, framed\nby climbing plants tended with obvious care, descending toward\nthe gardens by two broad staircases.# A small table is already set.#\nServants bring a cart of refreshments: a young man and a young woman,\nboth smiling easily.",
           "line": "I do not tolerate slavery in this city.#\nWork in this palace is a privilege, given freely.",
-          "comment": "She says it briefly, because it is simply how things are.#\nThe two bow and withdraw.##\n\nYou eat under her gaze, which seems to reach past your faces\nand into your minds, and further still.# After a while she stops\nwatching the others and settles on you alone, chin resting\non one closed hand.# It is, unmistakably, the look of someone\nin love, and you are helplessly, completely enchanted by it.##\n\nWhen everyone has finished eating, Saberinne begins to speak.",
+          "comment": "The two bow and withdraw.##\n\nYou eat under her gaze, which seems to reach past your faces\nand into your minds, and further still.# After a while she stops\nwatching the others and settles on you alone, chin resting\non one closed hand.# It is, unmistakably, the look of someone\nin love, and you are helplessly, completely enchanted by it.##\n\nWhen everyone has finished eating, Saberinne begins to speak.",
           "childid": 15
         }
       ]
@@ -377,7 +376,7 @@
           "actor": "Saberinne",
           "precomment": "She seems to hesitate, then sighs.",
           "line": "Kriss, I would like to speak with you privately.",
-          "comment": "She says it without apology, because she does not need one.##\n\n$c<<I would not refuse for anything in the world.>>$C",
+          "comment": "\n\n$c<<I would not refuse for anything in the world.>>$C",
           "childid": 21
         }
       ]
@@ -429,7 +428,7 @@
         {
           "actor": "Theo",
           "line": "I believe so.",
-          "comment": "He says it without turning from the window where he has been\nwatching the garden.# The others look at him, not understanding.",
+          "comment": "He is at the window, looking at the gardens.# The others turn\nto look at him, not understanding.",
           "break": true
         },
         {
@@ -463,7 +462,7 @@
           "actor": "Efeliah",
           "istelepathy": true,
           "line": "He's lying.",
-          "comment": "She says it in Corolla's mind, shielding it by instinct."
+          "comment": "The thought is for Corolla's mind alone, shielded by instinct."
         },
         {
           "actor": "Kriss",
