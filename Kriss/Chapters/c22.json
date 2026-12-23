@@ -376,20 +376,14 @@
     {
       "id": 21,
       "type": "Dialogue",
-      "recap": "the hedge maze - wordless soulmate communion",
+      "recap": "the others simply move away (no line from Corolla), Ef withdraws her mind; the hedge maze - wordless soulmate communion, the hands, the burning lips, the winged creature singing their ecstasy: what makes 'nothing but exchange thoughts' in node 22 a lie",
       "dialogues": [
         {
-          "actor": "Corolla",
-          "precomment": "The others exchange glances.# Corolla opens her mouth, then\ncloses it again; something in Saberinne's expression is not\nquite an instruction, but carries the weight of one.",
-          "line": "We'll be by the fountain.",
-          "comment": "Flat.# Efeliah respectfully withdraws even her mental presence,\nwhich, in any case, would be useless here."
-        },
-        {
           "actor": "Saberinne",
-          "precomment": "She leads you through the gardens to a hedge maze, along passages\nof perfect green, until they open onto a small clearing\nat the center: a stone bench, a fountain playing quietly,\nflowers growing close to the water.##\n\nYou sit.# Your mind and your heart feel ready to crack open,\nso many thoughts and feelings crowd into you at once that no\nsingle word can form.##\n\nShe raises one finger to her lips, smiling.",
+          "precomment": "The others move away.# Efeliah respectfully withdraws even her\nmental presence, which, in any case, would be useless here.##\n\nSaberinne leads you through the gardens to a hedge maze, along\npassages of perfect green, until they open onto a small clearing\nat the center: a few benches, a fountain playing quietly,\nflowers growing close to the water.##\n\nYou sit.# Your mind and your heart feel ready to crack open,\nso many thoughts and feelings crowd into you at once that no\nsingle word can form.##\n\nShe raises one finger to her lips, smiling.",
           "line": "Don't say anything.",
           "istelepathy": true,
-          "comment": "She whispers it softly, into your mind.##\n\nAnd so you don't.##\n\nYou sit facing each other, and your eyes find hers, and what\nhappens then is not conversation, in any form you have a name for.#\nYou are looking directly into each other's minds, past every\nsurface, and what is there is exact.# Perfectly complementary.#\nTwo things built to find each other.##\n\nNo words.# No images.# The language is emotion itself.# Every\nneuron you have vibrates in time with every thought she has.#\nYou can feel her breathing on your face, counting the molecules\nof air between you in a time that stretches like honey.# Her hands\nfind yours, meeting in the middle.##\n\nThe fountain stops playing with the water.# A single bird, alone\nin the sky above the hedge, sings.",
+          "comment": "She whispers it softly, into your mind.##\n\nAnd so you don't.##\n\nYou sit facing each other, and your eyes find hers, and what\nhappens then is not conversation, in any form you have a name for.#\nYou are looking directly into each other's minds, past every\nsurface, and what is there is exact.# Perfectly complementary.#\nTwo things built to find each other.##\n\nNo words.# No images.# The language is emotion itself.# Every\nneuron you have vibrates in time with every thought she has.#\nYou can feel her breathing on your face, counting the molecules\nof air between you in a time that stretches like honey.# Her hands\nfind yours, meeting in the middle.##\n\nYour lips burn as if fire were being poured over them, and in that\nincredible communion you can feel that hers, too, are twisting\nin the same sudden, irrational spasm of the heart.##\n\nThe fountain stops playing with the water, and a sudden breeze\nstirs your hair and hers, while a winged creature, alone in the sky,\nsings your ecstasy.",
           "childid": 22
         }
       ]

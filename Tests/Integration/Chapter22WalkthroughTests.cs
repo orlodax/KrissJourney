@@ -112,6 +112,9 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
             "Node 20: the dream is the one thing Saberinne did not know.");
         Assert.IsTrue(output.Contains("That seems really surprising to me, given the circumstances..."),
             "Node 20: Kriss's remark is printed as his own line.");
+        Assert.IsTrue(output.Contains("Your lips burn as if fire were being poured over them"),
+            "Node 21: the beat that makes \"we did nothing but exchange our thoughts\" something Efeliah can call a lie.");
+        Assert.IsFalse(output.Contains("We'll be by the fountain."), "Node 21: the others simply move away; Corolla has no line there.");
         Assert.IsTrue(output.Contains("Saberinne leads you all to your quarters"),
             "Node 22: she takes them indoors before she withdraws, so the window and the bed have a room to be in.");
         Assert.IsTrue(output.Contains("In the garden we did nothing but exchange our thoughts"),
