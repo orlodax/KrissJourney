@@ -423,32 +423,53 @@
     },
     {
       "id": 13,
-      "type": "Choice",
-      "recap": "storm prep B - walk Corolla below or help Theo (she ends up in her bunk either way, so no flag)",
-      "text": "On deck, the wind has already found a new register, higher and meaner.#\nTheo is fighting the last of the rigging alone, and Corolla, half-dressed\nand furious about it, has appeared at the top of the ladder insisting\nshe's fine to help.##",
-      "choices": [
+      "type": "Dialogue",
+      "recap": "storm prep B - Corolla at the hatch wrapped in a blanket, sent back below (reply: Kriss tells her off as in the source, or leaves her to Efeliah and helps Theo; she ends up in her bunk either way, so no flag)",
+      "dialogues": [
         {
-          "desc": "Go make Corolla lie back down.",
-          "childid": 14
+          "actor": "Corolla",
+          "precomment": "On deck, the wind has already found a new register, higher and meaner.#\nTheo is fighting the last of the rigging alone.",
+          "line": "What's happening?...",
+          "comment": "It is Corolla's voice: she is looking out onto the deck at that moment.#\nShe holds a blanket wrapped around her body, and with her other hand\nshe holds on to the jamb so as not to fall."
         },
         {
-          "desc": "Stay topside, and help Theo finish the rigging instead.",
-          "childid": 15
+          "actor": "Efeliah",
+          "line": "You shouldn't be on your feet!# You must rest!",
+          "comment": "Efeliah scolds her."
+        },
+        {
+          "actor": "Corolla",
+          "line": "And how am I supposed to rest, with the bed like a camel with diarrhoea...#\nI feel perfectly fine, and I'm fed up with being shut away doing nothing!",
+          "replies": [
+            {
+              "line": "Tell her it hasn't even been a day.",
+              "nextline": "day"
+            },
+            {
+              "line": "Leave her to Efeliah, and help Theo with the rigging.",
+              "childid": 15
+            }
+          ]
+        },
+        {
+          "linename": "day",
+          "actor": "Kriss",
+          "line": "But it hasn't even been twenty-four hours since our escape!"
+        },
+        {
+          "actor": "Corolla",
+          "precomment": "Corolla makes to answer, but she cannot find the words.# In the end she bursts out:",
+          "line": "Ah!# To hell with it!",
+          "comment": "And she disappears below deck again.",
+          "childid": 16
         }
       ]
-    },
-    {
-      "id": 14,
-      "type": "Story",
-      "recap": "Kriss walks Corolla to her bunk - rigging left half-done",
-      "text": "You go to her, and it costs you most of what patience you have left,\nbut you get an arm under hers and walk her bodily back to her bunk,\nover every objection she has, which are numerous and creative.##\n\nBehind you, above, you hear Theo working alone, and later,\nwhen you finally climb back up, you find a length of loose cable\nstill snapping in the wind that he never had the extra hands to secure.##\n\n$R\"I could have helped,\"$C# she says, from the bunk, not quite meeting your eyes.##\n\n$c\"I know,\"$C# you say.# $c\"That's why I did it.\"$C##",
-      "childid": 16
     },
     {
       "id": 15,
       "type": "Story",
       "recap": "rigging secured - Efeliah handles Corolla instead",
-      "text": "You stay, and between you and Theo the last of the exposed gear\ngets lashed down or hauled below in something close to good order.##\n\nCorolla is still arguing from the top of the ladder when Efeliah\nfinally appears behind her, says something too quiet for you to hear,\nand walks her back down by the elbow without further protest.##\n\n$B\"Good,\"$C# Theo says, of the rigging, which from him is a commendation.##",
+      "text": "You stay, and between you and Theo the last of the exposed gear\ngets lashed down or hauled below in something close to good order.##\n\nCorolla is still arguing at the hatch when Efeliah says something to her,\ntoo quiet for you to hear, and walks her back down by the elbow\nwithout further protest.##\n\n$B\"Good,\"$C# Theo says, of the rigging, which from him is a commendation.##",
       "childid": 16
     },
     {

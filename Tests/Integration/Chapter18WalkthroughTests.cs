@@ -158,10 +158,10 @@ public class Chapter18WalkthroughTests
 
             idx = await ChooseAsync(idx, "Get to the medical bay, and lash down the medicines before they shatter.");
                                                                                            // node 10 -> node 11, grants securedMedbay
-            idx = await ContinueAsync(idx);                                              // node 11 -> node 13 (Choice)
+            idx = await ContinueAsync(idx);                                              // node 11 -> node 13 (Dialogue: Corolla at the hatch)
 
-            idx = await ChooseAsync(idx, "Stay topside, and help Theo finish the rigging instead.", ConsoleKey.DownArrow);
-                                                                                           // node 13 -> node 15; neither arm grants a flag
+            idx = await ChooseAsync(idx, "Leave her to Efeliah, and help Theo with the rigging.", ConsoleKey.DownArrow);
+                                                                                           // node 13: reply -> node 15; neither reply grants a flag
             idx = await ContinueAsync(idx);                                              // node 15 -> node 16
 
             idx = await ContinueAsync(idx);                                              // node 16 (everyone below) -> node 17
@@ -199,7 +199,9 @@ public class Chapter18WalkthroughTests
             "The storm comes the dawn after the escape, as in the source (node 9).");
         Assert.IsFalse(output.Contains("Three days pass") || output.Contains("fifth day"),
             "The voyage lasts one night: nothing may count days at sea.");
+        Assert.IsTrue(output.Contains("a camel with diarrhoea"), "Corolla's own line from the source at the hatch (node 13).");
         Assert.IsTrue(output.Contains("Good"), "Should have taken the rigging branch at node 13 (node 15's Theo line).");
+        Assert.IsFalse(output.Contains("To hell with it!"), "The other reply's exchange was not taken.");
         Assert.IsTrue(output.Contains("you all withdraw to your cabins"), "Everyone goes below before the ship is lost (node 16).");
         Assert.IsTrue(output.Contains("The ship is almost upside down when the water pours in."),
             "The ship goes down with Kriss inside it, as c19 node 1 remembers (node 19).");
@@ -266,7 +268,10 @@ public class Chapter18WalkthroughTests
     /// pouring into the capsizing hull, darkness. The swim that used to follow (nodes 18 and 181:
     /// Kriss washed overboard, a which-way-is-up choice, a field of wreckage) is gone, and must not
     /// come back in another shape: from the second storm choice on, nothing is left to choose.
-    /// corollaSecuredBelow went with it, because both arms of node 13 put Corolla in her bunk.
+    /// corollaSecuredBelow went with it, because both replies of node 13 put Corolla in her bunk.
+    /// Node 13 itself is the source's scene (Corolla at the hatch in her blanket, the camel, "not
+    /// even twenty-four hours", "To hell with it!"); node 14, the invented exchange at her bunk
+    /// that stood in for it, is gone.
     /// </summary>
     [TestMethod]
     public void Chapter18_SinksBelowDeck_WithNoSwimAndNoChoiceAfterNode13()
@@ -274,12 +279,12 @@ public class Chapter18WalkthroughTests
         Chapter chapter = GetChapter(BuildScopedEngine(18), 18);
 
         Assert.IsFalse(chapter.Nodes.Any(n => n.Id is 18 or 181), "Nodes 18 and 181 (the invented swim) are deleted.");
+        Assert.IsFalse(chapter.Nodes.Any(n => n.Id == 14), "Node 14 (the invented exchange at Corolla's bunk) is deleted.");
 
-        foreach (int id in new[] { 14, 15, 16, 17, 19 })
+        foreach (int id in new[] { 15, 16, 17, 19 })
             Assert.IsInstanceOfType<KrissJourney.Kriss.Nodes.StoryNode>(chapter.Nodes.Single(n => n.Id == id),
                 $"Node {id} is a plain Story beat: there is no decision after node 13.");
 
-        Assert.AreEqual(16, chapter.Nodes.Single(n => n.Id == 14).ChildId);
         Assert.AreEqual(16, chapter.Nodes.Single(n => n.Id == 15).ChildId);
         Assert.AreEqual(17, chapter.Nodes.Single(n => n.Id == 16).ChildId);
         Assert.AreEqual(19, chapter.Nodes.Single(n => n.Id == 17).ChildId);
@@ -288,14 +293,19 @@ public class Chapter18WalkthroughTests
         Assert.IsTrue(node19.IsLast, "Node 19 hands over to c19.");
         Assert.IsFalse(node19.IsClosing, "Node 19 is not a game over.");
 
-        KrissJourney.Kriss.Nodes.ChoiceNode node13 = (KrissJourney.Kriss.Nodes.ChoiceNode)chapter.Nodes.Single(n => n.Id == 13);
-        Assert.IsTrue(node13.Choices.All(c => c.Effect == null),
-            "Neither arm of node 13 awards a flag: Corolla is below on both, so there is nothing for c19 to read.");
+        KrissJourney.Kriss.Nodes.DialogueNode node13 = (KrissJourney.Kriss.Nodes.DialogueNode)chapter.Nodes.Single(n => n.Id == 13);
+        List<Reply> replies = [.. node13.Dialogues.Where(d => d.Replies != null).SelectMany(d => d.Replies)];
+        Assert.AreEqual(2, replies.Count, "Node 13 asks once: talk Corolla down, or leave her to Efeliah.");
+        Assert.AreEqual("day", replies[0].NextLine, "The first reply plays the source's exchange inside node 13.");
+        Assert.AreEqual(15, replies[1].ChildId, "The second reply goes to the rigging with Theo (node 15).");
+        Assert.AreEqual(16, node13.Dialogues[^1].ChildId, "Corolla's exit rejoins the common line at node 16.");
+        // Dialogue replies cannot carry an effect, so no flag is awarded here: Corolla is below
+        // either way, and there is nothing for c19 to read.
     }
 
     /// <summary>
     /// Efeliah speaks aloud where the source has her speak aloud (the bedside, "Stay.", the
-    /// comfort she whispers in Kriss's ear, and node 7's evening), and in the mind only where
+    /// comfort she whispers in Kriss's ear, node 7's evening, and her scolding of Corolla on deck), and in the mind only where
     /// the source says "nella sua mente": the chorus of the sea and why she cannot share it.
     /// </summary>
     [TestMethod]
@@ -316,7 +326,7 @@ public class Chapter18WalkthroughTests
             .SelectMany(n => n.Dialogues)
             .Where(d => d.Actor == EnCharacter.Efeliah)];
 
-        Assert.AreEqual(10, hers.Count, "Efeliah has ten lines in c18: five aloud, five in the mind.");
+        Assert.AreEqual(11, hers.Count, "Efeliah has eleven lines in c18: six aloud, five in the mind.");
 
         foreach (DialogueLine line in hers)
             Assert.AreEqual(telepathic.Any(t => line.Line.StartsWith(t, StringComparison.Ordinal)), line.IsTelepathy,
