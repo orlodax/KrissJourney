@@ -53,11 +53,11 @@
         {
           "actor": "Kriss",
           "precomment": "You look at her without expression.# After everything you have been through,\nit does not seem like a very improbable event.",
-          "line": "The storm..."
+          "line": "The storm...",
+          "comment": "you start to say, but your mother interrupts you."
         },
         {
           "actor": "Person",
-          "precomment": "you start to say, but she is already interrupting you.",
           "line": "Shh.# Silence.# Rest now.",
           "comment": "You try to smile.# She smiles back, satisfied - if your sense of humour\nis already returning, it must be a good sign.##\n\nReally, more than anything, you want to cry.",
           "break": true
@@ -225,7 +225,7 @@
         {
           "actor": "Person",
           "line": "Well, Sabrina, sit down.",
-          "comment": "- not giving much weight to the strange wordplay."
+          "comment": "the professor urges her, giving little weight to such silly wordplay."
         },
         {
           "actor": "Saberinne",
