@@ -64,7 +64,8 @@
         {
           "actor": "Corolla",
           "line": "We can't leave Ef in the hands of these fish-men.",
-          "comment": ""
+          "comment": "",
+          "break": true
         },
         {
           "actor": "Smiurl",
@@ -92,12 +93,14 @@
         {
           "actor": "Corolla",
           "line": "I'm sorry...",
-          "comment": ""
+          "comment": "",
+          "break": true
         },
         {
           "actor": "Smiurl",
           "line": "Leave it, it's nothing...#\nAnyway, yes: they are beings with modified DNA,\nand I bet that like my people they are able to reproduce.##\n\nThe story said, also, that those men without morals wanted\nto create intelligent beings capable of living in hostile environments,\nlike the sea floor. To exploit the energies and resources\nhidden in the planet: that was their purpose.##\n\nThey say they built a submarine city from which one could access\nthe fire beneath the earth beneath the sea.",
-          "comment": ""
+          "comment": "",
+          "break": true
         },
         {
           "actor": "Kriss",

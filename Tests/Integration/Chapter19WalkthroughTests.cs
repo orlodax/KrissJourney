@@ -38,6 +38,9 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 2 -> node 3
             idx = await ContinueAsync(idx);                                          // node 3: childid line -> node 4
 
+            idx = await ContinueAsync(idx);                                          // node 4: break after Corolla's "fish-men" line
+            idx = await ContinueAsync(idx);                                          // node 4: break after Corolla's "I'm sorry..."
+            idx = await ContinueAsync(idx);                                          // node 4: break after Smiurl's lore
             idx = await ContinueAsync(idx);                                          // node 4: no reply now; Smiurl's childid line -> node 5
 
             idx = await ContinueAsync(idx);                                          // node 5: "Let it out!"
