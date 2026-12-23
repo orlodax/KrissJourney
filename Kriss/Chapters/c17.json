@@ -336,7 +336,7 @@
           ],
           "condition": {
             "item": "sawship",
-            "refusal": "You don't even know what's down there yet. Look first."
+            "refusal": "I don't even know what's down there yet. I should look first."
           },
           "answer": "Corolla looks at you as if you might have the answer,# and you are not looking at her.#\nYou are staring down at the rigging, lost in it, while another crash,\nthe hatch this time, sends her and Smiurl running to hold the opening.##\n\nWithout quite knowing why, you begin to back away, slowly, across the roof,\nuntil you are standing at Corolla's side.# Then two strides.# Your foot on the railing.#\nYou go off the edge of the lighthouse into the void,# without a sound.",
           "childid": 13
