@@ -282,11 +282,11 @@
           "actor": "Smiurl",
           "precomment": "You all look at her, uncomprehending.",
           "line": "Is she crazy?",
-          "comment": "He asks Corolla, pointing at Efeliah's exalted expression as she processes\nthe apparently shocking discovery that your hearing works perfectly well.#\nCorolla silences him with an elbow."
+          "comment": "He asks Corolla, pointing at Efeliah's over-excited expression as she processes\nthe apparently shocking discovery that your hearing works perfectly well.#\nCorolla silences him with an elbow."
         },
         {
           "actor": "Efeliah",
-          "line": "I wasn't speaking!# It was a telepathic exchange!"
+          "line": "We weren't speaking!# It was a telepathic exchange!"
         },
         {
           "actor": "Corolla",
@@ -308,7 +308,7 @@
     {
       "id": 15,
       "type": "Dialogue",
-      "recap": "Efeliah's revelation part 2 - two structures per hemisphere, the Oxengutter night explained, the 'vague impression' of change",
+      "recap": "Efeliah's revelation part 2 - two structures per hemisphere, the Oxengutters' night explained, the 'vague impression' of change",
       "dialogues": [
         {
           "actor": "Efeliah",
@@ -320,7 +320,7 @@
         },
         {
           "actor": "Efeliah",
-          "line": "Do you remember that night, when we were attacked by the Oxengutter?"
+          "line": "Do you remember that night, when we were attacked by the Oxengutters?"
         },
         {
           "actor": "Kriss",
@@ -338,7 +338,7 @@
         },
         {
           "actor": "Efeliah",
-          "line": "I fainted...# under the shock of an empathic overload.#\nSomehow you partook in my sensations.# That alone would be remarkable,\nbut the point is that from that moment, until you collapsed at Smiurl's side,\nthose areas I mentioned went,\nso to speak, wild.# They received energy tens, perhaps hundreds times above normal.#\nWhat happened after that, we don't know.# We found you beside the Oxengutter's smashed skull.#\nYour mental activity had ceased, but those areas were, in a way, 'burning',\nfrom the sudden discharge of energy they'd received.#\n\nThat's why you had the fever, and the delirium, all that night.# It's understandable."
+          "line": "I fainted...# under the shock of an empathic overload.#\nSomehow you partook in my sensations.# That alone would be remarkable,\nbut the point is that from that moment, until you collapsed at Smiurl's side,\nthose areas I mentioned went,\nso to speak, wild.# They received energy tens, perhaps a hundred times above normal.#\nWhat happened after that, we don't know.# We found you beside the Oxengutter's smashed skull.#\nYour mental activity had ceased, but those areas were, in a way, 'burning',\nfrom the sudden discharge of energy they'd received.#\n\nThat's why you had the fever, and the delirium, all that night.# It's understandable."
         },
         {
           "actor": "Corolla",
@@ -366,7 +366,7 @@
         {
           "actor": "Efeliah",
           "line": "I don't know.",
-          "comment": "She lets her head drop.",
+          "comment": "She shakes her head.",
           "childid": 16
         }
       ]
@@ -499,7 +499,7 @@
                 "founder",
                 "master"
               ],
-              "answer": "Another councillor asks whether your community, on that spire in the desert,\nwas founded by the same scholar who built the Projector.# Efeliah confirms it,#\nnodding, loose strands of hair moving around her eyes as she talks.#\nYou find her adorable.#\n$g\"He left us a code,\"$y she says,# $g\"a set of rules that are our principles\nand our laws.# There is almost never a need to apply any penal sanction.\"$y##\n\nA heavyset councillor nearby, who has so far preferred listening while working\nthrough a second and then a third generous course of meat cooked, as you would\nput it, $Wgod knows how$y, cackles into his cup:# \"What a fine place!\"$y",
+              "answer": "Another councillor asks whether your community, up on that Rock,\nwas founded by the same scholar who built the Projector.# Efeliah confirms it,#\nnodding, loose strands of hair moving around her eyes as she talks.#\nYou find her adorable.#\n$g\"He left us a code,\"$y she says,# $g\"a set of rules that are our principles\nand our laws.# There is almost never a need to apply any penal sanction.\"$y##\n\nA heavyset councillor nearby, who has so far preferred listening while working\nthrough a second and then a third generous course of meat cooked, as you would\nput it, $Wgod knows how$y, cackles into his cup:# \"What a fine place!\"$y",
               "effect": {
                 "gainitem": "heardTableTalk"
               }
