@@ -194,7 +194,12 @@ public class FightNode : NodeBase
         WriteLine();
 
         if (foe.Health <= 0)
-            WriteLine($"{foe.Name} is defeated!", ConsoleColor.Green);
+        {
+            string foeDefeated = Encounter.FoeDefeatedMessage ?? $"{foe.Name} is defeated!";
+
+            if (foeDefeated.Length > 0)
+                WriteLine(foeDefeated, ConsoleColor.Green);
+        }
 
         Typist.WaitForKey(2);
         RedrawNode();

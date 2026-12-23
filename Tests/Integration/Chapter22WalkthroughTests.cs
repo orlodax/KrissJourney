@@ -86,6 +86,8 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("CHAPTER 22"), "Should have rendered c22's own header at node 1.");
         Assert.IsTrue(output.Contains("I am Saberinne."), "She names herself before the duel, and again after the helm comes off.");
         Assert.IsTrue(output.Contains(FightVictoryMarker), "Phase one is winnable and should have been won.");
+        Assert.IsFalse(output.Contains("is defeated!"),
+            "Winning the Fight is not defeating the warrior: the victory text opens with the lunge being parried.");
         Assert.IsTrue(output.Contains("It buys you nothing."), "Should take node 5, the brute-force tactic.");
         Assert.IsTrue(output.Contains("the wall is closer now than"), "Should take node 8, the feint-reversal tactic.");
         Assert.IsTrue(output.Contains("could claim they had, and were still alive"), "The faceless-helm beat at node 10 must survive.");
@@ -247,6 +249,14 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.AreEqual(12, release.ChildId);
 
         Assert.IsTrue(chapter.Nodes.Any(n => n is FightNode), "Phase one is a real Fight node.");
+        Encounter exchange = chapter.Nodes.OfType<FightNode>().Single().Encounter;
+        Assert.AreEqual(string.Empty, exchange.FoeDefeatedMessage,
+            "The engine's \"<foe> is defeated!\" line stays off: the warrior is not defeated in phase one.");
+        // The loser has seen neither the kick nor the wait, and this opponent does not kill.
+        Assert.IsFalse(exchange.DefeatMessage.Contains("scramble") || exchange.DefeatMessage.Contains("second chance"),
+            "The defeat text must not refer to beats that exist only in the victory text.");
+        Assert.IsFalse(exchange.VictoryMessage.Contains("no ground left to give away"),
+            "Phase two is about giving ground until the wall; phase one cannot end by saying there is none left.");
         Assert.IsTrue(ProwessHelper.IsDefined(22),
             "A chapter with a Fight node needs its own Prowess entry, not the nearest-chapter fallback.");
     }
