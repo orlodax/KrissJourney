@@ -426,7 +426,7 @@
     {
       "id": 17,
       "type": "Action",
-      "recap": "the grotto with their ship being dismantled - optional search pays off c18's storm-prep pairs",
+      "recap": "the grotto with their ship being dismantled - optional search pays off c18's storm-prep choice (medbay or galley)",
       "text": "The left corridor is the same reddish rock,\nelectric cables strung between bulbs at regular intervals.\nYou follow it for a minute or two without meeting anything,\nthen it ends, opening onto a metal landing above a vast cavern.##\n\nWhat you see stops the breath in your lungs.##\n\nThe ship.##\n\nIn the center of the cavern, an enormous grotto cut into the rock,\ntheir ship lies at rest,\nthe one you sailed south on, the one that took you all down with it.#\nMechanical arms hiss and clank around the hull, the mast, the solar sails,\ndismantling it piece by piece with methodical indifference.#\nAlready the forward half is in sections on the floor;\nonly the stern remains intact.##\n\nYou descend to explore, keeping your distance from the mechanical arms\nthat would crush you without noticing.##\n\nThen a mutant stares down at you from a control booth\nhigh on the cavern wall, frozen in surprise for a moment,\nthen recovers and reaches for something like a telephone.##\n\n$R\"It's calling reinforcements,\"$C# Corolla says,\nreading it the same moment you do.##\n\n$c<<As if we didn't have enough problems.>>$C##\n\nA hiss cuts the air between you, and something metal\nstrikes the floor just behind you.# The technician\nthat calls reinforcements also shoots at you with something like a harpoon gun.##\n\nThere is no time for a proper search, but a few things are worth\na glance before you move.",
       "actions": [
         {
@@ -465,16 +465,6 @@
                 "refusal": "You look for the medical stores, but the mechanical arms have already\nreduced that whole section to pieces on the floor.# Whatever survived\nthe storm did not survive this."
               },
               "answer": "The medical case you lashed down is still intact among the wreckage,\nand Efeliah's face does something complicated with relief when she sees it."
-            },
-            {
-              "objs": [
-                "corolla"
-              ],
-              "condition": {
-                "item": "corollaSecuredBelow",
-                "refusal": "Corolla moves like someone running on nothing, which is more or less\nwhat she is.# She never did get her rest, and it shows in the set\nof her jaw."
-              },
-              "answer": "Corolla moves easily, rested and sharp, the burn-scar under her shirt\nthe only sign anything happened to her at all."
             }
           ]
         },

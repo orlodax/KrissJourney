@@ -30,9 +30,8 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
         GameEngine engine = BuildScopedEngine(19);
         SetCurrentChapter(engine, 19);
 
-        // What c18's storm prep would have left behind on the "medbay + Corolla" line.
+        // What c18's storm prep would have left behind on the "medbay" line.
         engine.AddItemToInventory(new Effect { GainItem = "securedMedbay" });
-        engine.AddItemToInventory(new Effect { GainItem = "corollaSecuredBelow" });
 
         Task script = Task.Run(async () =>
         {

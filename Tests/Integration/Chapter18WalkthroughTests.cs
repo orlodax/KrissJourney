@@ -18,7 +18,7 @@ namespace KrissJourney.Tests.Integration;
 /// looks around the ship, driven the same way node 17's table-talk Action is there:
 /// <c>ActAsync</c> waits on the "\>" prompt and types a command).
 ///
-/// Node 19 is islast with no childid, so <see cref="KrissJourney.Kriss.Nodes.NodeBase.AdvanceToNext"/>
+/// Node 19 (the ship capsizing, with everyone below) is islast with no childid, so <see cref="KrissJourney.Kriss.Nodes.NodeBase.AdvanceToNext"/>
 /// calls <see cref="GameEngine.StartNextChapter"/> unconditionally once its own "press a key" prompt
 /// is answered. Since this engine's chapter list has been reflectively narrowed to just chapter 18,
 /// that surfaces as a clean, deterministic ArgumentNullException from StartChapter ("Chapter with ID
@@ -113,9 +113,7 @@ public class Chapter18WalkthroughTests
     /// Kriss's look around the ship (node 2, left through the gilded door), the ocean-meditation and
     /// homesickness dialogues in the glass room (nodes 5-6, taking the "share"/"voice" reply branch), the evening
     /// cabin scene's own reply (node 7, the one night aboard), the dawn of the storm (node 9), the storm preparation choices (nodes 10 and 13, taking the
-    /// medbay and rigging branches), and the underwater choice (node 18, the correct "go still"
-    /// branch taken first time), ending at node 19's closing beat. The wrong branch is walked by
-    /// <see cref="Chapter18Node18_KickingHard_CostsTheAirAndHandsTheChoiceBack"/>.
+    /// medbay and rigging branches), and the sinking, below deck (nodes 16, 17 and 19).
     /// </summary>
     [TestMethod]
     public void Chapter18_WalksFromNode1ThroughNode19_ExploresTheShipAndMeetsTheStorm()
@@ -161,15 +159,11 @@ public class Chapter18WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 11 -> node 13 (Choice)
 
             idx = await ChooseAsync(idx, "Stay topside, and help Theo finish the rigging instead.", ConsoleKey.DownArrow);
-                                                                                           // node 13 -> node 15; grants nothing, and the
-                                                                                           // absence of corollaSecuredBelow IS the record
+                                                                                           // node 13 -> node 15; neither arm grants a flag
             idx = await ContinueAsync(idx);                                              // node 15 -> node 16
 
-            idx = await ContinueAsync(idx);                                              // node 16 -> node 17
-            idx = await ContinueAsync(idx);                                              // node 17 -> node 18 (Choice)
-
-            idx = await ChooseAsync(idx, "Go still, and let your body find its own buoyancy.");
-                                                                                           // node 18 -> node 19
+            idx = await ContinueAsync(idx);                                              // node 16 (everyone below) -> node 17
+            idx = await ContinueAsync(idx);                                              // node 17 (hours of storm) -> node 19
 
             idx = await ContinueAsync(idx);                                              // node 19 -> StartNextChapter(19), out of scope
         });
@@ -204,13 +198,14 @@ public class Chapter18WalkthroughTests
         Assert.IsFalse(output.Contains("Three days pass") || output.Contains("fifth day"),
             "The voyage lasts one night: nothing may count days at sea.");
         Assert.IsTrue(output.Contains("Good"), "Should have taken the rigging branch at node 13 (node 15's Theo line).");
-        Assert.IsTrue(output.Contains("Down."), "Should have flowed all the way to node 19's closing beat.");
+        Assert.IsTrue(output.Contains("you all withdraw to your cabins"), "Everyone goes below before the ship is lost (node 16).");
+        Assert.IsTrue(output.Contains("The ship is almost upside down when the water pours in."),
+            "The ship goes down with Kriss inside it, as c19 node 1 remembers (node 19).");
+        Assert.IsTrue(output.Contains("And then darkness."), "Should have flowed all the way to node 19's closing beat.");
+        Assert.IsFalse(output.Contains("You are underwater"), "Nobody is washed overboard: the swim is gone.");
 
         Assert.IsTrue(statusManager.IsItemInInventory("securedMedbay"), "Node 10's medbay branch should have granted securedMedbay.");
         Assert.IsFalse(statusManager.IsItemInInventory("securedGalley"), "The galley branch was not taken, so securedGalley should not be granted.");
-        Assert.IsFalse(statusManager.IsItemInInventory("corollaSecuredBelow"),
-            "The rigging branch was taken instead, and it grants nothing: c19 node 17 reads this pair by "
-            + "checking corollaSecuredBelow alone, so the rigging half is recorded by that flag's absence.");
     }
 
     /// <summary>
@@ -265,86 +260,35 @@ public class Chapter18WalkthroughTests
     }
 
     /// <summary>
-    /// Node 18's wrong branch. Issue 21 turned node 181 from a game over that ejected to the menu
-    /// into a survivable near-drowning that routes back into node 18, so kicking hard costs the
-    /// last of Kriss's air and hands the same choice back rather than ending the run. The second
-    /// pass sees node 18's alttext, and "Kick hard" - now isnotrepeatable - is greyed out but
-    /// still listed, which is why the recovery needs an UpArrow: ChoiceNode.selectedRow is an
-    /// instance field and is still sitting on the row the first pass spent.
+    /// The chapter ends as the source and c19 node 1 have it: everyone in their cabins, the water
+    /// pouring into the capsizing hull, darkness. The swim that used to follow (nodes 18 and 181:
+    /// Kriss washed overboard, a which-way-is-up choice, a field of wreckage) is gone, and must not
+    /// come back in another shape: from the second storm choice on, nothing is left to choose.
+    /// corollaSecuredBelow went with it, because both arms of node 13 put Corolla in her bunk.
     /// </summary>
     [TestMethod]
-    public void Chapter18Node18_KickingHard_CostsTheAirAndHandsTheChoiceBack()
-    {
-        GameEngine engine = BuildScopedEngine(18);
-        SetCurrentChapter(engine, 18);
-
-        ArgumentNullException stoppedAt = null;
-
-        Task script = Task.Run(async () =>
-        {
-            int idx = 0;
-
-            idx = await ChooseAsync(idx, "Kick hard, any direction. Up is probably one of them.", ConsoleKey.DownArrow);
-                                                                                           // node 18 -> node 181
-            idx = await ContinueAsync(idx);                                              // node 181 -> back to node 18
-
-            idx = await ChooseAsync(idx, "Go still, and let your body find its own buoyancy.", ConsoleKey.UpArrow);
-                                                                                           // node 18 (second pass) -> node 19
-
-            idx = await ContinueAsync(idx);                                              // node 19 -> StartNextChapter(19), out of scope
-        });
-
-        try
-        {
-            engine.LoadNode(18);
-            Assert.Fail("Expected the walk to end trying to start chapter 19, which this scoped engine does not have loaded.");
-        }
-        catch (ArgumentNullException ex)
-        {
-            stoppedAt = ex;
-        }
-
-        Assert.IsTrue(script.Wait(TimeSpan.FromSeconds(30)), "Input script timed out.");
-        Assert.IsNotNull(stoppedAt);
-        Assert.AreEqual("Chapter with ID 19 not found.", stoppedAt.ParamName,
-            "The wrong branch must still reach node 19: it costs air, not the run.");
-        Assert.AreEqual(0, terminal.KeyQueueCount, "Every queued key should have been consumed exactly once.");
-
-        string output = terminal.GetOutput();
-        Assert.IsTrue(output.Contains("you have been swimming down."), "Kicking hard should play node 181's mistake.");
-        Assert.IsTrue(output.Contains("there is a good deal less of you"),
-            "Coming back to node 18 a second time should render its alttext, not the first-visit text.");
-        Assert.IsTrue(output.Contains("Down."), "The recovery should still flow all the way to node 19's closing beat.");
-    }
-
-    /// <summary>
-    /// The structural half of the test above, and the guard against the ejection coming back:
-    /// node 181 must carry a childid home and neither islast nor isclosing. With either flag set,
-    /// NodeBase.AdvanceToNext takes that branch before LoadNode and the player is thrown out to
-    /// the menu (isclosing) or into c19 (islast) for making one wrong guess in the dark.
-    /// </summary>
-    [TestMethod]
-    public void Chapter18Node181_RoutesBackIntoTheChoiceAndIsNotAnEnding()
+    public void Chapter18_SinksBelowDeck_WithNoSwimAndNoChoiceAfterNode13()
     {
         Chapter chapter = GetChapter(BuildScopedEngine(18), 18);
 
-        KrissJourney.Kriss.Nodes.NodeBase node181 = chapter.Nodes.Single(n => n.Id == 181);
+        Assert.IsFalse(chapter.Nodes.Any(n => n.Id is 18 or 181), "Nodes 18 and 181 (the invented swim) are deleted.");
 
-        Assert.AreEqual(18, node181.ChildId, "The near-drowning must hand the player back to the choice it came from.");
-        Assert.IsFalse(node181.IsLast, "Node 181 is not an ending: islast here would skip the player into c19.");
-        Assert.IsFalse(node181.IsClosing, "Node 181 is not a game over: isclosing here would eject the player to the menu.");
+        foreach (int id in new[] { 14, 15, 16, 17, 19 })
+            Assert.IsInstanceOfType<KrissJourney.Kriss.Nodes.StoryNode>(chapter.Nodes.Single(n => n.Id == id),
+                $"Node {id} is a plain Story beat: there is no decision after node 13.");
 
-        KrissJourney.Kriss.Nodes.ChoiceNode node18 = (KrissJourney.Kriss.Nodes.ChoiceNode)chapter.Nodes.Single(n => n.Id == 18);
+        Assert.AreEqual(16, chapter.Nodes.Single(n => n.Id == 14).ChildId);
+        Assert.AreEqual(16, chapter.Nodes.Single(n => n.Id == 15).ChildId);
+        Assert.AreEqual(17, chapter.Nodes.Single(n => n.Id == 16).ChildId);
+        Assert.AreEqual(19, chapter.Nodes.Single(n => n.Id == 17).ChildId);
 
-        Assert.IsFalse(string.IsNullOrWhiteSpace(node18.AltText),
-            "Node 18 is now re-entered, so it needs alttext: without it the second pass replays the first-visit prose.");
+        KrissJourney.Kriss.Nodes.NodeBase node19 = chapter.Nodes.Single(n => n.Id == 19);
+        Assert.IsTrue(node19.IsLast, "Node 19 hands over to c19.");
+        Assert.IsFalse(node19.IsClosing, "Node 19 is not a game over.");
 
-        Choice kick = node18.Choices.Single(c => c.ChildId == 181);
-        Assert.IsTrue(kick.IsNotRepeatable,
-            "The wrong branch must be spendable only once, or the player can loop through the same mistake forever.");
-
-        Choice goStill = node18.Choices.Single(c => c.ChildId == 19);
-        Assert.IsNull(goStill.Condition, "The way out must never be gated: it is the only route to the chapter's ending.");
+        KrissJourney.Kriss.Nodes.ChoiceNode node13 = (KrissJourney.Kriss.Nodes.ChoiceNode)chapter.Nodes.Single(n => n.Id == 13);
+        Assert.IsTrue(node13.Choices.All(c => c.Effect == null),
+            "Neither arm of node 13 awards a flag: Corolla is below on both, so there is nothing for c19 to read.");
     }
 
     // ---- helpers -------------------------------------------------------------------
