@@ -518,8 +518,12 @@
         },
         {
           "actor": "Corolla",
+          "line": "It's not possible!# How exactly do you plan to slip through that\ncamp unnoticed?# Look at it, it runs from one side of the valley to\nthe other."
+        },
+        {
+          "actor": "Corolla",
           "precomment": "She gestures, taking in the whole width of the valley.",
-          "line": "It's not possible!# How exactly do you plan to slip through that\ncamp unnoticed?# Look at it, it runs from one side of the valley to\nthe other.",
+          "line": "I really don't see how you can want to go in there...# I can't see\nmany defenders, and I wouldn't like to be in there with them when\nthat army gets into the city...",
           "comment": "Her logic is unassailable, and you know it."
         },
         {

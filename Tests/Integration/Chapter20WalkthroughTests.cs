@@ -123,6 +123,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             "A crossing with no wrong turns should get node 12's stock-taking refusal, not its ragged answer.");
         Assert.IsTrue(output.Contains("glad for once of a climb that doesn't ask you to guess"),
             "The climb verb must carry the player off node 12 regardless.");
+        Assert.IsTrue(output.Contains("I can't see\nmany defenders"),
+            "Node 15: Corolla's objection keeps its second half, the one Kriss's 'you don't understand why' answers.");
         Assert.IsTrue(output.Contains("You don't need to come with me"), "Should offer to go alone at node 15.");
         Assert.IsTrue(output.Contains("Efeliah says it aloud."), "Node 15: it is Efeliah who announces what Kriss wants, not Kriss.");
         Assert.IsFalse(output.Contains("You say it aloud"), "Node 15: the narration must not give Efeliah's line to Kriss.");
