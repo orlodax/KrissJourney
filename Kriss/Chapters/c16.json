@@ -128,12 +128,12 @@
         },
         {
           "actor": "Kriss",
-          "line": "I said something wrong?"
+          "line": "Is something wrong?"
         },
         {
           "actor": "Corolla",
-          "line": "No, we're good.",
-          "comment": "She says it without turning around, her voice flat.##\n\nTheo, walking ahead at the front, turns his head a few degrees, just enough\nto look sideways with the corner of his eye.# Then he turns back to the path.##\n\nYou feel the words already climbing your throat...",
+          "line": "No.# Nothing.",
+          "comment": "She does not look at you.##\n\nTheo, walking ahead at the front, turns his head a few degrees, just enough\nto look sideways with the corner of his eye.# Then he turns back to the path.##\n\nYou feel the words already climbing your throat...",
           "replies": [
             {
               "line": "\"Come on. It's obvious you're hiding something.\"",

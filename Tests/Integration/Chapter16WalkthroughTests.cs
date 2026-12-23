@@ -73,7 +73,7 @@ public class Chapter16WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 3: Efeliah's "I can hardly argue with that" break
             idx = await ContinueAsync(idx);                                              // node 3: Kriss's childid line -> node 4
 
-            idx = await ChooseAsync(idx, "It's obvious you're hiding something.");        // node 4: reply on Corolla's "No, we're good." -> node 6 (push branch)
+            idx = await ChooseAsync(idx, "It's obvious you're hiding something.");        // node 4: reply on Corolla's "No. Nothing." -> node 6 (push branch)
 
             idx = await ContinueAsync(idx);                                              // node 6 -> node 20
             idx = await ContinueAsync(idx);                                              // node 20 -> node 8
@@ -133,6 +133,10 @@ public class Chapter16WalkthroughTests
             "No camp choice may stand between node 2 and the source's opening line at node 3.");
         Assert.IsTrue(output.Contains("the equivalent of a shrug"),
             "Kriss is sure Efeliah is reading Corolla, and all she gives him back is a shrug (source ch. XVI).");
+        Assert.IsTrue(output.Contains("Is something wrong?"),
+            "Kriss asks whether something is wrong, not whether he said something wrong: he does not yet know he caused it.");
+        Assert.IsFalse(output.Contains("we're good"),
+            "Corolla's answer is the source's flat \"No, niente\", not a modern idiom.");
         Assert.IsTrue(output.Contains("LEAVE ME ALONE!"), "Push branch should reach Corolla's outburst (node 6).");
         Assert.IsTrue(output.Contains("her absence weighs on all of you"),
             "After the outburst Corolla is gone until her voice cuts into Theo's story (source ch. XVI).");
