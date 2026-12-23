@@ -273,57 +273,10 @@
     },
     {
       "id": 12,
-      "type": "Dialogue",
-      "recap": "the companions wake in the gardens with no idea how [DECISION: how Kriss answers, or fails to] - then the climb begins",
-      "dialogues": [
-        {
-          "actor": "Corolla",
-          "precomment": "Corolla is on her feet before any of the rest of you, knife in\nhand, reading walls that are not the walls she went to sleep\ninside.",
-          "line": "We did not walk here.",
-          "comment": "It is not a question."
-        },
-        {
-          "actor": "Smiurl",
-          "precomment": "Smiurl has both hands over his face and is going through four\ncolours without settling on any of them.",
-          "line": "The walls...# the army...# how are we inside?",
-          "replies": [
-            {
-              "line": "Tell them about the staircase.",
-              "nextline": "krisswake1"
-            },
-            {
-              "line": "Say you are not sure you are awake.",
-              "nextline": "krisswake2"
-            },
-            {
-              "line": "Say nothing at all.",
-              "nextline": "krisswake3"
-            }
-          ]
-        },
-        {
-          "linename": "climb",
-          "precomment": "Efeliah has not said anything.# She is standing very still with her\neyes on the top of the staircase.##\n\nIn that half-conscious state of doubt you start up the steps, and\nyou feel your own unease and your own excitement climbing with you,\none step at a time.##\n\nYou do not even notice that the others have begun to follow.",
-          "childid": 13
-        },
-        {
-          "linename": "krisswake1",
-          "actor": "Kriss",
-          "line": "I saw that staircase last night.# I was standing right here.",
-          "nextline": "climb"
-        },
-        {
-          "linename": "krisswake2",
-          "actor": "Kriss",
-          "line": "I am not sure I am awake yet.",
-          "nextline": "climb"
-        },
-        {
-          "linename": "krisswake3",
-          "precomment": "You do not answer him.# You are not certain you could.",
-          "nextline": "climb"
-        }
-      ]
+      "type": "Story",
+      "recap": "half-conscious, Kriss starts up the stair; nobody speaks; the others follow unnoticed",
+      "text": "$CIn that half-conscious state of doubt you start up the steps, and\nyou feel your own unease and your own excitement growing with\nevery step.##\n\nYou do not even notice that the others have begun to follow.",
+      "childid": 13
     },
     {
       "id": 13,

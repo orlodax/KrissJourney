@@ -73,8 +73,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                                   // node 10 -> node 11
             idx = await ContinueAsync(idx);                                                   // node 11 -> node 12
 
-            idx = await ChooseAsync(idx, "Tell them about the staircase.");                    // node 12 -> "krisswake1"
-            idx = await ContinueAsync(idx);                                                   // node 12: "climb" childid line -> node 13
+            idx = await ContinueAsync(idx);                                                   // node 12 (the wordless climb) -> node 13
 
             idx = await ContinueAsync(idx);                                                   // node 13 (islast) -> StartNextChapter(22)
         });
@@ -99,7 +98,9 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             Assert.IsTrue(output.Contains(marker), $"Spoke {spoke} should have been visited on the full flight.");
 
         Assert.IsTrue(output.Contains("a figure at the top of the staircase"), "Should reach node 10, the figure on the stair.");
-        Assert.IsTrue(output.Contains("I saw that staircase last night."), "Should take node 12's first reply.");
+        Assert.IsTrue(output.Contains("you start up the steps"), "Should play node 12, the half-conscious climb.");
+        Assert.IsFalse(output.Contains("how are we inside?"),
+            "Nobody speaks between the waking and the hall: how they got in is Saberinne's to explain, in c22.");
         Assert.IsTrue(output.Contains("a vast atrium at the head"), "Should reach node 13, the veiled atrium that ends the chapter.");
 
         // The gate: the advance out of hub 1 must not be listed before node 51 has been seen.
@@ -139,8 +140,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                                   // node 10 -> node 11
             idx = await ContinueAsync(idx);                                                   // node 11 -> node 12
 
-            idx = await ChooseAsync(idx, "Say nothing at all.", ConsoleKey.DownArrow, ConsoleKey.DownArrow); // node 12 -> "krisswake3"
-            idx = await ContinueAsync(idx);                                                   // node 12 -> node 13
+            idx = await ContinueAsync(idx);                                                   // node 12 (the wordless climb) -> node 13
 
             idx = await ContinueAsync(idx);                                                   // node 13 (islast) -> StartNextChapter(22)
         });
@@ -151,7 +151,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("The gates will not be what stops us."), "Should speak the first block's second option.");
         Assert.IsTrue(output.Contains("You nod, once, and leave it there."), "Should take the second block's silent option.");
         Assert.IsTrue(output.Contains("The city is a pale shape in the dark"), "The unlocking spoke is not skippable.");
-        Assert.IsTrue(output.Contains("You do not answer him."), "Should take node 12's silent reply.");
+        Assert.IsTrue(output.Contains("You do not even notice that the others have begun to follow."), "Should play node 12, the half-conscious climb.");
         Assert.IsTrue(output.Contains("a vast atrium at the head"), "The short flight must still reach node 13.");
 
         foreach ((int spoke, string marker) in new[]
@@ -223,6 +223,10 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
         Assert.AreEqual(21, chapter.Id, "The Id field inside c21.json must match its filename.");
         ChapterStructureAssertions.AssertReferencesResolve(chapter);
         ChapterStructureAssertions.AssertChapterEndsAt(chapter, endsAtNodeId: 13);
+
+        // The waking is wordless in the source: node 12 is narration only, with no reply block.
+        Assert.IsInstanceOfType(chapter.Nodes.Single(n => n.Id == 12), typeof(StoryNode),
+            "Node 12 is the silent climb; a Dialogue here would put words where the novel has none.");
 
         foreach ((int hub, int[] spokes) in new[]
         {
