@@ -49,6 +49,7 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 5: success message -> node 6
 
             idx = await ContinueAsync(idx);                                          // node 6 -> node 7
+            idx = await ContinueAsync(idx);                                          // node 7: break once Efeliah is free and sits up
             idx = await ContinueAsync(idx);                                          // node 7: Kriss's childid line -> node 8
             idx = await ContinueAsync(idx);                                          // node 8 -> node 9
             idx = await ContinueAsync(idx);                                          // node 9 -> node 91
@@ -81,7 +82,9 @@ public class Chapter19WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 2101: Kriss's childid line -> node 211
             idx = await ContinueAsync(idx);                                          // node 211: Smiurl's childid line -> node 22
 
-            idx = await ContinueAsync(idx);                                          // node 22: no reply now; Smiurl's childid line -> node 23
+            idx = await ContinueAsync(idx);                                          // node 22: break after Efeliah's account of the machine
+            idx = await ContinueAsync(idx);                                          // node 22: no reply now; Smiurl's childid line -> node 221
+            idx = await ContinueAsync(idx);                                          // node 221 (the laughter stops) -> node 23
 
             idx = await ContinueAsync(idx);                                          // node 23 (islast) -> StartNextChapter(20)
         });

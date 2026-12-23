@@ -164,7 +164,8 @@
         {
           "actor": "Kriss",
           "line": "I don't care!# Free her immediately, or I plant this thing in your gills!",
-          "comment": "A pause, in which the mutant calculates\nthat in any case compliance is the sensible option.##\n\nIt nods.##\n\nYou watch the sensors attached to Efeliah's skull and body,\nwhere she lies stretched on something resembling an operating table,\nretract instantly into their housings.# She sighs.# After a moment\nshe opens her eyes, and slowly sits up."
+          "comment": "A pause, in which the mutant calculates\nthat in any case compliance is the sensible option.##\n\nIt nods.##\n\nYou watch the sensors attached to Efeliah's skull and body,\nwhere she lies stretched on something resembling an operating table,\nretract instantly into their housings.# She sighs.# After a moment\nshe opens her eyes, and slowly sits up.",
+          "break": true
         },
         {
           "actor": "Efeliah",
@@ -627,7 +628,8 @@
         },
         {
           "actor": "Efeliah",
-          "line": "The mutants.# The complex of machines we saw inside the structure\nwhere we found our ship: that was only part of an enormous machine\ncapable of controlling the weather.# I read it in their minds.##\n\nThey detected us somehow, at a distance.\nThey sank us deliberately.#\nGetting possession of that ship was one purpose,\nbut capturing living human specimens, especially ones with unusual mental faculties,\nwas the real prize.# They would have run every kind of experiment\non our minds and bodies."
+          "line": "The mutants.# The complex of machines we saw inside the structure\nwhere we found our ship: that was only part of an enormous machine\ncapable of controlling the weather.# I read it in their minds.##\n\nThey detected us somehow, at a distance.\nThey sank us deliberately.#\nGetting possession of that ship was one purpose,\nbut capturing living human specimens, especially ones with unusual mental faculties,\nwas the real prize.# They would have run every kind of experiment\non our minds and bodies.",
+          "break": true
         },
         {
           "actor": "Corolla",
@@ -638,10 +640,17 @@
         {
           "actor": "Smiurl",
           "line": "All that seawater must have gone to their brains!",
-          "comment": "He is rightly indignant.##\n\nYou all burst out laughing,\nhalf from the joke and half from the pure physical relief\nof having escaped people who would have done exactly that.##\n\nAnd then you stop laughing, because you find yourself looking back,\nin your mind, at the city in the glass tunnel.\nThe children coming out of school.\nThe market, the coral gardens, the little luminous submersibles\nplying their routes. And the scientist in its white coat,\nlooking at you with disgust.##\n\nAnd you, looking at it with disgust.##",
-          "childid": 23
+          "comment": "He is rightly indignant.##\n\nYou all burst out laughing,\nhalf from the joke and half from the pure physical relief\nof having escaped people who would have done exactly that.",
+          "childid": 221
         }
       ]
+    },
+    {
+      "id": 221,
+      "type": "Story",
+      "recap": "the laughter stops - the city in the glass tunnel, the disgust on both sides",
+      "text": "And then you stop laughing, because you find yourself looking back,\nin your mind, at the city in the glass tunnel.\nThe children coming out of school.\nThe market, the coral gardens, the little luminous submersibles\nplying their routes. And the scientist in its white coat,\nlooking at you with disgust.##\n\nAnd you, looking at it with disgust.##",
+      "childid": 23
     },
     {
       "id": 23,
