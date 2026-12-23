@@ -142,7 +142,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsFalse(output.Contains("because refusing it is the last thing you have left to give him."), "Never Theo's other branch.");
         Assert.IsFalse(output.Contains("You let her go at her own pace"), "Never Corolla's other branch on this walk.");
         Assert.IsFalse(output.Contains("You say nothing, and she seems to prefer it"), "Never Efeliah's other branch on this walk.");
-        Assert.IsFalse(output.Contains("You let him step back and will not look at him"), "Never Smiurl's other branch on this walk.");
+        Assert.IsFalse(output.Contains("You let him step back on his own terms"), "Never Smiurl's other branch on this walk.");
         Assert.IsFalse(output.Contains("You leave her the one thing she has asked to keep,"), "Never node 7's other branch.");
         Assert.IsFalse(output.Contains("You ask nothing further."), "Never node 16's other branch.");
     }
@@ -194,7 +194,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("because refusing it is the last thing you have left to give him."), "Should take Theo's hold-it branch.");
         Assert.IsTrue(output.Contains("You let her go at her own pace"), "Should take Corolla's other branch.");
         Assert.IsTrue(output.Contains("You say nothing, and she seems to prefer it"), "Should take Efeliah's other branch.");
-        Assert.IsTrue(output.Contains("You let him step back and will not look at him"), "Should take Smiurl's other branch.");
+        Assert.IsTrue(output.Contains("You let him step back on his own terms"), "Should take Smiurl's other branch.");
         Assert.IsTrue(output.Contains("You leave her the one thing she has asked to keep,"), "Should take node 7's leave-it branch.");
         Assert.IsTrue(output.Contains("Neither will I."), "The farewells still converge on the same closing line.");
         Assert.IsTrue(output.Contains("It would keep what makes each of us who we are"), "Node 2 plays through with no reply to pick.");

@@ -152,7 +152,7 @@
       "dialogues": [
         {
           "actor": "Efeliah",
-          "precomment": "Efeliah looks at you for a long moment with that gaze\nthat has always seen more than it should\nand held it without judgment.# Then she says:",
+          "precomment": "Efeliah looks at you with infinite melancholy in her eyes.",
           "line": "Goodbye, Kriss.#\nI don't know why, but I feel that Theo is right...",
           "replies": [
             {
@@ -204,7 +204,7 @@
         },
         {
           "linename": "smiurlterms",
-          "comment": "You let him step back and will not look at him either,\nbecause he has decided this is not going to be harder than it must be,\nand you owe him that much.",
+          "comment": "You let him step back on his own terms,\nbecause he has decided this is not going to be harder than it must be.",
           "nextline": "farewellclose"
         },
         {
