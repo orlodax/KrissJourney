@@ -33,7 +33,7 @@
               "nextline": "krissgates1"
             },
             {
-              "line": "Tell her the gates will not be what stops you.",
+              "line": "Tell her there will be a way.",
               "nextline": "krissgates2"
             },
             {
@@ -88,7 +88,7 @@
         {
           "linename": "krissgates2",
           "actor": "Kriss",
-          "line": "The gates will not be what stops us.",
+          "line": "There will be a way...",
           "nextline": "cross"
         },
         {

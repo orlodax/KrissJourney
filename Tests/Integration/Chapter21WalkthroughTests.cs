@@ -123,7 +123,7 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
 
             idx = await ContinueAsync(idx);                                                   // node 1 -> node 4
 
-            idx = await ChooseAsync(idx, "Tell her the gates will not be what stops you.", ConsoleKey.DownArrow); // node 4: 1st block, index 1
+            idx = await ChooseAsync(idx, "Tell her there will be a way.", ConsoleKey.DownArrow); // node 4: 1st block, index 1
             idx = await ChooseAsync(idx, "Say nothing, and let it stand.");                    // node 4: 2nd block, index 1 (selectedRow carried over)
             idx = await ContinueAsync(idx);                                                   // node 4 -> node 5
 
@@ -148,7 +148,9 @@ public class Chapter21WalkthroughTests : ChapterWalkthroughTestBase
         RunWalkToChapterEnd(engine, script, startNodeId: 1, expectedNextChapterId: 22);
 
         string output = Terminal.GetOutput();
-        Assert.IsTrue(output.Contains("The gates will not be what stops us."), "Should speak the first block's second option.");
+        Assert.IsTrue(output.Contains("There will be a way..."), "Should speak the first block's second option.");
+        Assert.IsFalse(output.Contains("The gates will not be what stops us."),
+            "Kriss is absent all evening: none of his answers may be a ringing one.");
         Assert.IsTrue(output.Contains("You nod, once, and leave it there."), "Should take the second block's silent option.");
         Assert.IsTrue(output.Contains("The city is a pale shape in the dark"), "The unlocking spoke is not skippable.");
         Assert.IsTrue(output.Contains("You do not even notice that the others have begun to follow."), "Should play node 12, the half-conscious climb.");
