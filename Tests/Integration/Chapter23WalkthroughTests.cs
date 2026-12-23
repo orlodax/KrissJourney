@@ -64,15 +64,15 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await WaitForOutputIndexAsync(MergeSuccessMarker, idx, timeoutMs: 30000);
             idx = await ContinueAsync(idx);                                          // node 9: success message -> node 10
 
-            // The army sequence is two real decisions with Story nodes between them, not five
-            // hollow ones: 11, 12 and 14 stopped being Choice nodes when this batch collapsed them.
-            idx = await ChooseAsync(idx, "Keep hold of them singly, and know what each one feels."); // node 10 -> node 101
+            // The army sequence stops the player at the source's two moments of volition and nowhere
+            // else: the hesitation before the first act (node 10) and the troubled heart before the
+            // vortex (node 13). Each offers the one thing the novel has the entity do.
+            idx = await ChooseAsync(idx, "Act.");                                     // node 10 -> node 101
             idx = await ContinueAsync(idx);                                          // node 101 -> node 11
             idx = await ContinueAsync(idx);                                          // node 11 -> node 12
             idx = await ContinueAsync(idx);                                          // node 12 -> node 13
 
-            idx = await ChooseAsync(idx, "Hold your attention on them while it happens."); // node 13 -> node 131
-            idx = await ContinueAsync(idx);                                          // node 131 -> node 14
+            idx = await ChooseAsync(idx, "Sweep the ruin away.");                     // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
             idx = await ContinueAsync(idx);                                          // node 15 -> node 16
 
@@ -101,6 +101,19 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains(MergeSuccessMarker), "The duet Surge at node 9 should have been played out to its end.");
         Assert.IsTrue(output.Contains("[DarkCyan]ONE   [/DarkCyan]"), "The merge's bar carries its own label and colour.");
         Assert.IsFalse(output.Contains("RAGE") || output.Contains("Let it out!"), "The merge is not rage: none of the rage framing may show in c23.");
+        Assert.IsFalse(output.Contains("it hesitates.#\nThen") || output.Contains("it begins."),
+            "The hesitation is no longer spent inside the Surge's success message.");
+        int hesitates = output.IndexOf("For only a moment, the thing you have become hesitates.", StringComparison.Ordinal);
+        int panic = output.IndexOf("The deepest and most total panic floods the minds", StringComparison.Ordinal);
+        Assert.IsTrue(hesitates >= 0 && panic > hesitates,
+            "'Esito' solo un momento, poi ... agi'': the hesitation comes before the panic, not after it.");
+        Assert.IsTrue(output.Contains("Then, exercising nothing more than your will, you act."), "The first act follows the hesitation.");
+        Assert.IsTrue(output.Contains("but at their own allies, who now turn on them in fury."), "The archers' volley falls on their allies, as in the source.");
+        Assert.IsTrue(output.Contains("At that sight, your heart is troubled."), "'A quella vista il suo cuore si turbo'': the second moment of volition.");
+        Assert.IsTrue(output.Contains("With one last impulse, you will that ruin swept from before you."), "The last impulse is narrated, not left in the option's label.");
+        Assert.IsFalse(output.Contains("You know his name.") || output.Contains("how closely it intends")
+            || output.Contains("whether you mean to be present") || output.Contains("the comfort of not having seen"),
+            "The novel's entity carries no guilt for the rout: none of the invented interiority may show.");
         Assert.IsTrue(output.Contains("An enormous black vortex descends"), "Should reach the vortex, now Story node 14.");
         Assert.IsTrue(output.Contains("Elder Long perceives the pulse"), "The c8 callback at node 15 must survive.");
         Assert.IsTrue(output.Contains("The process is now irreversible."), "Should reach the separation at node 16.");
@@ -210,24 +223,22 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsFalse(merge.Challenge.BufferInput,
             "This instance has not opted into buffering: a press on one of her glyphs is still swallowed here.");
 
-        // The army sequence used to be five Choice nodes in a row, each offering two framings of a
-        // beat the player could not change. This batch kept the two that give the mind something to
-        // do - how the panic is held, and whether the vortex is watched - and made the rest Story.
-        foreach ((int step, int[] branches, int rejoin) in new[]
-        {
-            (10, new[] { 101, 102 }, 11),
-            (13, new[] { 131, 132 }, 14),
-        })
+        // The army sequence used to be five Choice nodes in a row, then two, each offering two
+        // framings of a beat the player could not change, told through a guilt the novel does not
+        // have. What is left is the source's two moments of volition (ch. XXIV: "Esito' solo un
+        // momento", "A quella vista il suo cuore si turbo'"), each a stop with the one act the entity
+        // takes: no second option that only rewords the first.
+        foreach ((int step, int next) in new[] { (10, 101), (13, 14) })
         {
             ChoiceNode node = (ChoiceNode)chapter.Nodes.Single(n => n.Id == step);
-            Assert.AreEqual(2, node.Choices.Count, $"Army step {step} offers two framings.");
-            CollectionAssert.AreEquivalent(branches, node.Choices.Select(c => c.ChildId).ToArray(),
-                $"Army step {step} should branch to {string.Join(" and ", branches)}.");
-
-            foreach (int branch in branches)
-                Assert.AreEqual(rejoin, chapter.Nodes.Single(n => n.Id == branch).ChildId,
-                    $"Branch {branch} must rejoin at {rejoin}: a framing changes the telling, never the outcome.");
+            Assert.AreEqual(1, node.Choices.Count, $"Army step {step} is one act of will, not a pair of framings.");
+            Assert.AreEqual(next, node.Choices[0].ChildId, $"Army step {step} should lead to {next}.");
         }
+
+        Assert.AreEqual(11, chapter.Nodes.Single(n => n.Id == 101).ChildId, "The panic leads on to the weapons.");
+        Assert.IsFalse(chapter.Nodes.Any(n => n.Id is 102 or 131 or 132), "The invented framings are gone.");
+        StringAssert.EndsWith(((SurgeNode)chapter.Nodes.Single(n => n.Id == 9)).Challenge.SuccessMessage, "could not begin to conceive.",
+            "The Surge's success message stops before the hesitation, which belongs to node 10.");
 
         // The announcement on the terrace alternates speakers as the source does: Saberinne, Kriss
         // ("Il nostro arrivo"), Saberinne (the siege), Kriss ("Come anch'io vi ho detto prima": the

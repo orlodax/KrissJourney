@@ -317,37 +317,26 @@
         "prompt": "Let go!",
         "barlabel": "ONE",
         "color": "DarkCyan",
-        "successmessage": "That enormous power lifts toward the sky,\nextending in every direction,\naware of every house, every person, every blade of grass,\nevery molecule of the valley.##\n\nBelow it the whole planet pulses like an enormous heart,\ntransmitting an unimaginable energy upward.##\n\nInvisible, it extends over the city, then reaches north,\nwhere so many small men are certain that this is the decisive assault,\nthe one that will deliver the city into their hands.#\nThey do not know they are transparent under the eye\nof something they could not begin to conceive.##\n\nFor only a moment it hesitates.#\nThen, exercising nothing more than its will, it begins."
+        "successmessage": "That enormous power lifts toward the sky,\nextending in every direction,\naware of every house, every person, every blade of grass,\nevery molecule of the valley.##\n\nBelow it the whole planet pulses like an enormous heart,\ntransmitting an unimaginable energy upward.##\n\nInvisible, it extends over the city, then reaches north,\nwhere so many small men are certain that this is the decisive assault,\nthe one that will deliver the city into their hands.#\nThey do not know they are transparent under the eye\nof something they could not begin to conceive."
       }
     },
     {
       "id": 10,
       "type": "Choice",
-      "recap": "army step 1 - the panic; DECISION: how closely the entity looks, which decides which rendering of the archers (101/102) plays",
-      "text": "The deepest and most total panic floods the minds\nof most of the attackers at once.# They run in every direction,\nsmashing into each other, trampling each other,\ntwo companions turning suddenly to fight each other\nwithout understanding why.##\n\nIt arrives in you as your own nerve endings firing,\nsmall terrors past counting lit in the same instant,\nand the thing you have become discovers that it must settle\none question before it acts again:# how closely it intends\nto look at what it is doing.",
+      "recap": "army step 1 - the source's first moment of volition: the hesitation before the first act; one option, the act itself",
+      "text": "For only a moment, the thing you have become hesitates.",
       "choices": [
         {
-          "desc": "Keep hold of them singly, and know what each one feels.",
+          "desc": "Act.",
           "childid": 101
-        },
-        {
-          "desc": "Take them in as one mass, and do not look closer.",
-          "childid": 102
         }
       ]
     },
     {
       "id": 101,
       "type": "Story",
-      "recap": "the archers, rendered close: one man, known individually",
-      "text": "You hold them one at a time, and so you are there for it\nwhen the arrows go up:# there inside the man who understands,\na half-second too late, that the shapes his volley is falling\namong are not the city's sparse defenders but his own allies,\nwho turn on him now, furious, and do not listen.##\n\nYou know his name.# You are going to go on knowing it.",
-      "childid": 11
-    },
-    {
-      "id": 102,
-      "type": "Story",
-      "recap": "the archers, rendered distant: a movement across a surface",
-      "text": "You take them as a single surface, and the archers are\nno more than a movement across it:# a volley loosed,\nfalling among their own allies, and the furious turning\nthat answers it, begun and finished before any one\nof those minds has the time to become a person to you.##\n\nThat, you understand, is the point of holding them this way.",
+      "recap": "army step 1 - the will acts: panic, comrades duelling, the arrows that fall on allies",
+      "text": "Then, exercising nothing more than your will, you act.##\n\nThe deepest and most total panic floods the minds\nof most of the attackers.# They run in every direction,\nsmashing into each other, trampling each other,\ncomrades turning to duel one another.##\n\nOthers loose their arrows, and realize too late, in dismay,\nthat they have aimed not at the sparse defenders of the walls\nbut at their own allies, who now turn on them in fury.",
       "childid": 11
     },
     {
@@ -367,38 +356,20 @@
     {
       "id": 13,
       "type": "Choice",
-      "recap": "army step 4 - the final impulse; DECISION: whether the entity watches its own act (131/132), which changes nothing it does",
-      "text": "At that sight, something in what is left of you stirs,\nand with one last impulse you gather yourself\nto sweep the ruin from in front of you.##\n\nIt takes a moment to arrive.# You have that moment,\nand nothing to spend it on but the question\nof whether you mean to be present for what comes next.",
+      "recap": "army step 4 - the source's second moment of volition: the heart troubled at the sight; one option, the last impulse",
+      "text": "At that sight, your heart is troubled.",
       "choices": [
         {
-          "desc": "Hold your attention on them while it happens.",
-          "childid": 131
-        },
-        {
-          "desc": "Turn your attention away and let it be done.",
-          "childid": 132
+          "desc": "Sweep the ruin away.",
+          "childid": 14
         }
       ]
     },
     {
-      "id": 131,
-      "type": "Story",
-      "recap": "the impulse, watched",
-      "text": "You stay, and you spare yourself none of it.#\nWhatever you carry out of that hall afterwards,\nit is not going to be the comfort of not having seen.",
-      "childid": 14
-    },
-    {
-      "id": 132,
-      "type": "Story",
-      "recap": "the impulse, unwatched - and the not-watching changes nothing",
-      "text": "You turn away inside yourself, the way you would close\na hand over an eye, and the act goes forward regardless,\nas exact and as complete as it would have been.##\n\nThe not-looking costs it nothing, and spares you nothing,\nand you know both of those things while you do it.",
-      "childid": 14
-    },
-    {
       "id": 14,
       "type": "Story",
-      "recap": "army step 5 - the black vortex sweeps the army away",
-      "text": "An enormous black vortex descends from the clouds,\nbending every remaining tree before it as it passes.#\nEverything in its path is dragged upward into its coils,\nimplacable, not distinguishing.# The greater part of that army\nis lifted from the ground like sand.##\n\nIt is a terrifying sight.# Almost no one on the city walls\nhas the courage to watch it.##\n\nThe vortex moves north and disappears over the horizon,\ncarrying an entire army with it, taking them,\nif any survive, to the most remote land on the planet.",
+      "recap": "army step 5 - the last impulse; the black vortex sweeps the army away",
+      "text": "With one last impulse, you will that ruin swept from before you.##\n\nAn enormous black vortex descends from the clouds,\nbending every remaining tree before it as it passes.#\nEverything in its path is dragged upward into its coils,\nimplacable, not distinguishing.# The greater part of that army\nis lifted from the ground like sand.##\n\nIt is a terrifying sight.# Almost no one on the city walls\nhas the courage to watch it.##\n\nThe vortex moves north and disappears over the horizon,\ncarrying an entire army with it, taking them,\nif any survive, to the most remote land on the planet.",
       "childid": 15
     },
     {
