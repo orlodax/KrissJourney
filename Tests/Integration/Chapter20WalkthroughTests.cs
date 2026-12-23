@@ -59,10 +59,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await DoActionAsync(idx, "drink");                                 // node 6 -> node 61
             idx = await ContinueAsync(idx);                                          // node 61: "even raw", the fire -> node 7
 
-            idx = await ContinueAsync(idx);                                          // node 7 -> node 8
-
-            idx = await ChooseAsync(idx, "Watch the flames and let your mind empty out."); // node 8 -> node 81
-            idx = await ContinueAsync(idx);                                          // node 81 -> node 9
+            idx = await ContinueAsync(idx);                                          // node 7 -> node 9 (the wait for dinner is not a menu)
 
             idx = await ContinueAsync(idx);                                          // node 9: Corolla's "By the way," break
             idx = await ChooseAsync(idx, "After everything I've been through, a few trees won't stop me."); // -> "confident"
@@ -104,7 +101,8 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             "Node 61: Corolla lights the fire with the rifle, the novel's proof that it is not just a decoration.");
         Assert.IsFalse(output.Contains("You drink long and hard"), "Kriss must not drink twice.");
         Assert.IsTrue(output.Contains("Fear."), "Node 3's reveal - the call is afraid - must survive.");
-        Assert.IsTrue(output.Contains("You watch the flames for a long time"), "Should take node 81, the first campfire branch.");
+        Assert.IsFalse(output.Contains("You watch the flames for a long time"),
+            "The flavour menu while waiting for dinner (old nodes 8, 81, 82) is gone: node 7 hands straight on to the campfire.");
         Assert.IsTrue(output.Contains("a few trees aren't"), "Should speak the novel's answer at node 9.");
         Assert.IsTrue(output.Contains("She is almost"), "Corolla is almost smiling, satisfied, as in the novel.");
         Assert.IsTrue(output.Contains("it's the right ground"),
@@ -167,10 +165,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await DoActionAsync(idx, "gulp water");                            // node 6 -> node 61 (another verb for the same action)
             idx = await ContinueAsync(idx);                                          // node 61 -> node 7
 
-            idx = await ContinueAsync(idx);                                          // node 7 -> node 8
-
-            idx = await ChooseAsync(idx, "Try to place the animal calls coming from the hills.", ConsoleKey.DownArrow); // node 8 -> node 82
-            idx = await ContinueAsync(idx);                                          // node 82 -> node 9
+            idx = await ContinueAsync(idx);                                          // node 7 -> node 9
 
             idx = await ContinueAsync(idx);                                          // node 9: "By the way," break
             idx = await ChooseAsync(idx, "After everything I've been through, a few trees won't stop me."); // the only reply: the novel gives Kriss one answer
@@ -204,7 +199,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("This laser rifle isn't just a"),
             "Without corollaArmed in the bag the rifle exchange plays all the same: nothing gates it now.");
         Assert.IsTrue(output.Contains("Give me that meat, even raw, or I'll die!"), "And so does Kriss's line at node 61.");
-        Assert.IsTrue(output.Contains("You spend a while trying to guess which of the sounds"), "Should take node 82 this time.");
+        Assert.IsFalse(output.Contains("You spend a while trying to guess which of the sounds"), "Old node 82 is gone with the flavour menu.");
         Assert.IsTrue(output.Contains("a few trees aren't"), "Node 9 has one answer, the novel's.");
         Assert.IsFalse(output.Contains("I'm not thrilled about it"),
             "The invented reluctant answer is gone: Corolla's satisfaction only fits the answer the novel gives.");
@@ -340,6 +335,11 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
         // The forest-eve scene (16-18) was invention laid over "he went to bed": it must stay cut.
         foreach (int cutId in new[] { 16, 17, 18 })
             Assert.IsFalse(chapter.Nodes.Any(n => n.Id == cutId), $"Node {cutId} was cut with the invented night scene.");
+
+        // So must the two-option flavour menu while waiting for dinner (8, 81, 82): not in the novel, not a decision.
+        foreach (int cutId in new[] { 8, 81, 82 })
+            Assert.IsFalse(chapter.Nodes.Any(n => n.Id == cutId), $"Node {cutId} was cut with the flavour menu.");
+        Assert.AreEqual(9, chapter.Nodes.Single(n => n.Id == 7).ChildId, "Node 7 hands straight on to the campfire.");
 
         // Three junction nodes, not two: 105 and 115 are the same decision reached from a clean
         // morning and from a lost one. All three must be real climb-or-guess forks, not corridors.

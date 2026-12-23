@@ -136,36 +136,6 @@
       "type": "Story",
       "recap": "daytime exploration of the tropical beach, hills behind, sunset",
       "text": "$CAfter you've eaten, you go exploring, and the place turns out to be\nsomewhere worth exploring.# Every angle of it looks like a postcard\nfrom a tropical beach back on Earth, the kind that used to make you\nroll your eyes in a travel agency window.# The air is warm and\ngentle, carried on a light sea breeze, and the water stretches blue\nto the horizon, arriving mild and unhurried at the sand, probably\nkept that way by a reef somewhere just offshore.##\n\nBehind you, low hills rise thick with vegetation, and every so\noften a call comes out of it that is unmistakably an animal and\nunmistakably not from anywhere you know, unsettling in a way you\ncan't quite name.##\n\nYou walk one direction and then the other until the sun starts to\nsink, setting the sea on fire with a thousand small orange\nreflections.# You lie down by the fire Efeliah has going, grateful,\nfor once, simply to be alive, and wait for Theo, Smiurl and Corolla\nto come back with dinner.",
-      "childid": 8
-    },
-    {
-      "id": 8,
-      "type": "Choice",
-      "recap": "flavor choice while waiting for dinner - both converge, at minimum different text",
-      "text": "There isn't much to do but wait, and watch the fire find its\nrhythm.",
-      "choices": [
-        {
-          "desc": "Watch the flames and let your mind empty out.",
-          "childid": 81
-        },
-        {
-          "desc": "Try to place the animal calls coming from the hills.",
-          "childid": 82
-        }
-      ]
-    },
-    {
-      "id": 81,
-      "type": "Story",
-      "recap": "flavor branch A",
-      "text": "You watch the flames for a long time, until your thoughts stop\nbeing about anything in particular.",
-      "childid": 9
-    },
-    {
-      "id": 82,
-      "type": "Story",
-      "recap": "flavor branch B",
-      "text": "You spend a while trying to guess which of the sounds from the\nhills belongs to which invisible animal, and get nowhere, which is\nsomehow satisfying anyway.",
       "childid": 9
     },
     {
