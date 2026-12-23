@@ -13,10 +13,10 @@
       "id": 2,
       "type": "Dialogue",
       "recap": "the armored warrior is already standing at the far focus, gives the name Saberinne, attacks; the name arrives as a telepathic Dialogue line, which prints no speaker name on screen, so sex is still not disclosed - the reveal is node 12",
-      "text": "$CA figure is standing at the hall's other focus, the far point\nof the ellipse, facing you through the slits of a great helm.#\nNot walking toward you, not arriving: already there, as though\nthe room had always held that shape and you had only now turned\naround to find it.##\n\nThe armor is old, older than anything you have seen on this planet,\nand that is not a small claim.# Full plate of a dark greenish metal,\ngreaves and gauntlets and breastplate and gorget, and that great\nhelm closing over everything above the shoulders, so that not one\ninch of what is underneath is left uncovered.##\n\n",
+      "text": "$CA figure is standing at the hall's other focus, the far point\nof the ellipse, facing you through the slits of a great helm.#\nNot walking toward you, not arriving: already there, as though\nthe room had always held that shape and you had only now turned\naround to find it.##\n\nThe armor is old, older than anything you have seen on this planet.#\nFull plate of a dark greenish metal, greaves and gauntlets and\nbreastplate and gorget, and that great helm closing over everything\nabove the shoulders, so that not one inch of what is underneath is\nleft uncovered.##\n\n",
       "dialogues": [
         {
-          "precomment": "Two swords hang from the gauntleted hands, points downward, inert\nat the hips: long, slightly curved sabers, gold handles, blades\nthe color of blue glass, an impossible material that is neither\nsteel nor crystal but something with the properties of both.#\nThey hang in a grip that is more frightening than any guard.",
+          "precomment": "Two swords hang from the gauntleted hands, points downward, inert\nat the hips: long, slightly curved sabers, gold handles, blades\nthe color of blue glass, an impossible material that is neither\nsteel nor crystal but something with the properties of both.",
           "break": true
         },
         {
@@ -24,7 +24,7 @@
           "istelepathy": true,
           "precomment": "And you feel the force that comes off that armored shape, the force\nof the mind inside it as much as of the body, pressing at you\nacross the marble.##\n\nA thousand voices ring in your head at once, and you almost believe\nyou see the air between you tremble with the flow of that energy:#",
           "line": "I am Saberinne.",
-          "comment": "##\n\nBefore you can register a single syllable of that, the figure comes\nat you, without a sound in all that enormous hall except the sound\nof armored feet on marble.",
+          "comment": "##\n\nAt once the figure comes at you, without a sound in all that\nenormous hall except the sound of armored feet on marble.",
           "childid": 3
         }
       ]
@@ -158,7 +158,7 @@
       "dialogues": [
         {
           "actor": "Saberinne",
-          "precomment": "Your companions, it turns out, had been standing behind you\nthe whole time, and had noticed nothing at all of the duel.#\nThey are only now recovering from the stupor of the arrival,\nlooking around the hall in various states of wonder.##\n\nEfeliah is the first to recover.# When she understands what kind\nof person stands before her, she drops to the floor, prostrating\nherself as though before a goddess.# Smiurl copies her at once,\nhis skin flooding a reverent blue-violet.# Theo and Corolla\nstay on their feet, staring.##\n\nSaberinne looks at Efeliah with a warmth that is also a correction.",
+          "precomment": "Your companions, it turns out, had been standing behind you\nthe whole time, and had noticed nothing at all of the duel.#\nThey are only now recovering from the stupor of the arrival,\nlooking around the hall in various states of wonder.##\n\nEfeliah is the first to recover.# When she understands what kind\nof person stands before her, she drops to the floor, prostrating\nherself as though before a goddess.# Smiurl copies her at once,\nhis skin flooding a reverent blue-violet.# Theo and Corolla\nstay on their feet, staring.",
           "line": "Rise.# I am not what you think.#\nI am a human being, the same as all of you."
         },
         {
@@ -196,7 +196,6 @@
         {
           "actor": "Saberinne",
           "line": "Kriss, I perceived your presence from the very day you arrived\non Noi-Hert, born from the deepest fiber of our own universe.#\nI knew of your coming.# It was prophesied.# And even if it hadn't\nbeen, all of this would have happened just the same.",
-          "comment": "She holds your eyes as she says it.",
           "childid": 16
         }
       ]
@@ -209,7 +208,7 @@
         {
           "actor": "Saberinne",
           "line": "You come from a universe parallel to this one.# You did not\ntravel through your own space, nor your own time.# Two things\nmade the crossing possible: the lightning that struck near you,\nin a storm of unusual proportions that altered the energy\naround your home and your own mind.# And, far more important,\nyour mind itself.# As I can see even now, it lies at least as far\noutside the ordinary as mine does.",
-          "comment": "She pauses, as if to let that settle."
+          "comment": "At that, she pauses."
         },
         {
           "actor": "Saberinne",
@@ -406,8 +405,8 @@
         },
         {
           "actor": "Efeliah",
-          "precomment": "An uncomfortable silence.# Then Efeliah steps closer, her face\ncarrying something between concern and wonder.",
-          "line": "Kriss... something has changed in you.# Profoundly.#\nI almost don't recognize you..."
+          "line": "Wait... What has happened, Kriss?# I sense a great change\nin you...# I almost don't recognize you...",
+          "comment": "Ef is anxious."
         },
         {
           "actor": "Smiurl",
