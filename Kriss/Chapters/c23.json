@@ -464,7 +464,8 @@
         {
           "actor": "Kriss",
           "istelepathy": true,
-          "line": "We cannot lose each other.# I won't survive you."
+          "line": "I will not survive you.",
+          "comment": "Your voice trembles."
         },
         {
           "actor": "Saberinne",
