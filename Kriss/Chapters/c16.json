@@ -60,7 +60,7 @@
         },
         {
           "actor": "Efeliah",
-          "line": "That doesn't mean there isn't more.# In the whole planet."
+          "line": "Well, that doesn't mean there aren't others.# On the whole planet."
         },
         {
           "actor": "Corolla",
@@ -218,7 +218,7 @@
         {
           "linename": "attack",
           "actor": "Theo",
-          "line": "None of that would come to pass.##\n\nØder had never known war.# High and alone, it was avoided by the Hordes\nthat had long since spread like a sickness through the colonies of Noi-Hert.\nSo when they came, we were taken by surprise.# The Horde attacked without warning.#\nIt was a massacre.# They were many, but by the end of the battle\nthey were reduced to a few dozen.##\n\nI was taken prisoner, for my usefulness.# I killed two dozen of them first.#\nThey wanted to persuade me to join them.# I would have died before accepting.#\nBut something changed my mind.",
+          "line": "None of that would come to pass.##\n\nØder had never known war.# High and alone, it was avoided by the Hordes\nthat had long since spread like a sickness through the colonies of Noi-Hert.\nSo when they came, we were taken by surprise.# The Horde attacked without warning.#\nIt was a massacre.# They were many, but by the end of the battle\nthey were reduced to a few dozen.##\n\nI was taken prisoner, for my strength.# I killed two dozen of them first.#\nThey wanted to persuade me to join them.# I would have died before accepting.#\nBut something changed my mind.",
           "comment": "He looks at the fire.# He does not say what that something was.",
           "replies": [
             {
