@@ -12,8 +12,8 @@
     {
       "id": 2,
       "type": "Story",
-      "recap": "days of travel south through the southern labyrinths",
-      "text": "The land south of Ayonn is cut through by long canyon passages,\nthe southern labyrinths: deep-walled gullies of pale rock\nthat channel the wind and swallow sound and make the days feel both faster\nand smaller than they are.##\n\nYou cover ground.# The party moves efficiently, automatically,\nthe rhythms of travel long since internalized.# Corolla reads the\ndistances with easy competence, Theo sets the pace,\nand Efeliah walks and listens, as she always does, to things\nyou cannot hear.",
+      "recap": "the march south through the southern labyrinths",
+      "text": "The land south of Ayonn is cut through by long canyon passages,\nthe southern labyrinths: deep-walled gullies of pale rock\nthat channel the wind and swallow sound and make the hours feel both faster\nand smaller than they are.##\n\nYou cover ground.# The party moves efficiently, automatically,\nthe rhythms of travel long since internalized.# Corolla reads the\ndistances with easy competence, Theo sets the pace,\nand Efeliah walks and listens, as she always does, to things\nyou cannot hear.",
       "childid": 3
     },
     {
@@ -184,11 +184,10 @@
           "actor": "Theo",
           "precomment": "He does not look up from the fire.# His voice is low, and even.",
           "line": "It's time we told you our story.",
-          "comment": "You look at him.#\nThen at the edge of the firelight."
+          "comment": "You look at him."
         },
         {
           "actor": "Theo",
-          "precomment": "He looks at the fire, not at you.#\nHe speaks steadily, without decoration.",
           "line": "I was born in the city of Øder.# Alone on the mountain range of the same name.#\nCorolla is from that city too.# But there is a great difference between us.#\nI am the son of laborers.# Mountain workers, for generations.\nMy people knew nothing but hard work.# They were born for it.#\nThey loved the mountains above all things.#\nWe led solitary lives, each tending the land assigned to us.",
           "comment": "He says it without sentiment.#\nBut you hear what is underneath it, as you hear most things underneath Theo's words:\nthe size of what he is describing by not describing it.",
           "break": true
