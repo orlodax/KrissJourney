@@ -69,10 +69,21 @@
     },
     {
       "id": 4,
-      "type": "Story",
-      "recap": "the Edzzen following on their own ships - then they fall behind",
-      "text": "The Edzzen have not given up.##\n\nLooking back through a glass of Theo's finding, you can see them:\ntwo or three old vessels, sails filled, making what speed they can\nin the direction the solar ship has taken.# They are not slow, exactly,\nbut they are no match for electric motors and a hull built\nfor open ocean, and Theo watches them for a while through the glass\nand then sets it down.##\n\n$B\"They won't catch us.# We're pulling away.\"$C##\n\nYou say nothing.# You watch the smudge of their sails on the horizon\nuntil they vanish, and feel a relief so specific that it almost has a name.##",
-      "childid": 2
+      "type": "Dialogue",
+      "recap": "one Edzzen ship still following - Kriss asks Theo whether it can catch them",
+      "dialogues": [
+        {
+          "actor": "Kriss",
+          "precomment": "The Edzzen have not given up.##\n\nTheir ship goes on following you, insistently: an old vessel, sails filled,\nmaking what speed it can.# It stays far behind all the same, no match for\nelectric motors fed by hundreds of square metres of solar sails.##\n\nTheo is studying the pursuers' vessel through a spyglass.",
+          "line": "Do you think they can catch us?"
+        },
+        {
+          "actor": "Theo",
+          "line": "No...# They'll never make it at this speed.#\nWe are slowly drawing away from them, and I don't think they can do anything to us...",
+          "comment": "You let out a sigh of relief.# You do not like at all the thought of finding yourself\nface to face with those horrid creatures again.",
+          "childid": 2
+        }
+      ]
     },
     {
       "id": 2,

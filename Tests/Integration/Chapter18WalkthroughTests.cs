@@ -190,6 +190,9 @@ public class Chapter18WalkthroughTests
         Assert.IsTrue(output.Contains("CHAPTER 18"), "Should have rendered c18's own header at node 1.");
         Assert.IsTrue(output.Contains("it was enough to enter the route in the on-board computer"),
             "Theo has set the course himself at node 1, as in the source: nobody has to work it out.");
+        Assert.IsTrue(output.Contains("Do you think they can catch us?"),
+            "It is Kriss who asks Theo about the one ship that follows them, as in the source (node 4).");
+        Assert.IsFalse(output.Contains("two or three old vessels"), "One vessel follows, not several.");
         Assert.IsTrue(output.Contains("an old-style helm"), "Looking at the stern cabin at node 2 should describe the helm.");
         Assert.IsTrue(output.Contains("something move"), "Looking at the portholes at node 2 should give the movement in the water.");
         Assert.IsTrue(output.Contains("Stay."), "Going through the door at node 2 should lead to Efeliah in the glass room (node 5).");
