@@ -413,8 +413,8 @@
     {
       "id": 12,
       "type": "Action",
-      "recap": "the monolith [DECISION: action] - the climb always advances; the optional stock-taking reads forestLost and gives the ragged variant, its refusal the sharp one",
-      "text": "$CThe trees thin out at last around a bare, rocky summit that must\nsit some two hundred meters above the sea you left behind.# A\nformation of grey rock juts up from the highest point of the hill,\nand there is nothing left between you and the top of it except\nwhatever the day has already taken out of the five of you.",
+      "recap": "the monolith [DECISION: action] - the arrival nodes 110/111/112 have already brought the party out of the trees, so this opens on the hilltop - the climb always advances; the optional stock-taking reads forestLost and gives the ragged variant, its refusal the sharp one",
+      "text": "$CBy the look of it you are some two hundred meters above the sea\nyou left behind.# The top of it is bare, and a\nformation of grey rock juts up from the highest point of the hill,\nand there is nothing left between you and the top of it except\nwhatever the day has already taken out of the five of you.",
       "actions": [
         {
           "verbs": [
