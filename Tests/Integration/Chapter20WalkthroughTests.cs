@@ -81,6 +81,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
 
+            idx = await ContinueAsync(idx);                                          // node 15: the break after "the whole reason we came this far."
             idx = await ContinueAsync(idx);                                          // node 15 (no reply: Kriss's offer is one speech): islast final line -> StartNextChapter(21)
         });
 
@@ -189,6 +190,7 @@ public class Chapter20WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
 
+            idx = await ContinueAsync(idx);                                          // node 15: the break after "the whole reason we came this far."
             idx = await ContinueAsync(idx);                                          // node 15: islast final line -> StartNextChapter(21)
         });
 

@@ -493,7 +493,8 @@
         },
         {
           "actor": "Kriss",
-          "line": "I know it doesn't make sense, and that you don't understand why.#\nBut I know I have to go into that city.# I know now that's the\nwhole reason we came this far."
+          "line": "I know it doesn't make sense, and that you don't understand why.#\nBut I know I have to go into that city.# I know now that's the\nwhole reason we came this far.",
+          "break": true
         },
         {
           "actor": "Smiurl",
