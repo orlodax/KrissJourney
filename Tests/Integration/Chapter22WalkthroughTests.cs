@@ -299,6 +299,10 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Encounter exchange = chapter.Nodes.OfType<FightNode>().Single().Encounter;
         Assert.AreEqual(string.Empty, exchange.FoeDefeatedMessage,
             "The engine's \"<foe> is defeated!\" line stays off: the warrior is not defeated in phase one.");
+        // The foe's name is printed every round ("You deal N damage to <name>."). The figure has
+        // given a name in a thousand voices, but who is under the helm is node 12's to show.
+        Assert.IsFalse(exchange.Foes.Any(f => f.Name.Contains("Saberinne")),
+            "The Fight must not label the armored figure 'Saberinne' before the unmasking.");
         // The loser has seen neither the kick nor the wait, and this opponent does not kill.
         Assert.IsFalse(exchange.DefeatMessage.Contains("scramble") || exchange.DefeatMessage.Contains("second chance"),
             "The defeat text must not refer to beats that exist only in the victory text.");

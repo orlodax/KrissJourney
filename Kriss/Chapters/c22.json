@@ -32,12 +32,12 @@
     {
       "id": 3,
       "type": "Fight",
-      "recap": "Phase 1 - the exchange, a winnable Fight. Victory = parry, kick, drop, the warrior waits rather than strike a downed man, his feint read and countered, transition into phase 2 (unwinnable retreat). Defeat = sarcastic roast, engine returns to node 1. foedefeatedmessage is empty: the engine must not print 'Saberinne is defeated!' before a victory text in which the warrior parries, kicks and waits.",
+      "recap": "Phase 1 - the exchange, a winnable Fight. Victory = parry, kick, drop, the warrior waits rather than strike a downed man, his feint read and countered, transition into phase 2 (unwinnable retreat). Defeat = sarcastic roast, engine returns to node 1. foedefeatedmessage is empty: the engine must not print 'Saberinne is defeated!' before a victory text in which the warrior parries, kicks and waits. The foe's name is a display string the engine prints every round ('You deal N damage to <name>.'): it stays 'Armored Warrior' so the Fight does not settle who is inside the armor before node 12.",
       "text": "$CBlind instinct draws your sword from its scabbard.##\n\nThere is no room in your mind, in this instant, for the fact\nthat you are a university student from Earth who has never\nproperly held a weapon in your life.# There is only your own\nmovement and the warrior's, the sabers cutting the air fast\nand silent, and the sword in your two hands that has been part\nof you for so many months now that it answers before you think.##\n\nYou feel every molecule of air you displace.# Instead of trying\nto flee, or simply parry, you hurl yourself at the warrior with\nthe same mad abandon that is coming at you.##\n\nWithout a sound you drive the blade forward at the moment\nof impact, a blow so committed it very nearly throws you off\nyour own feet.",
       "encounter": {
         "foes": [
           {
-            "name": "Saberinne",
+            "name": "Armored Warrior",
             "health": 100,
             "damage": 18,
             "attacksperround": 2
