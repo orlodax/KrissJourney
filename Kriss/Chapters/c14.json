@@ -185,7 +185,7 @@
     {
       "id": 8,
       "type": "Dialogue",
-      "recap": "Math/Efeliah say task is done; Efeliah says not done yet and defers to Kriss; Kriss's own decision to sit is a reply",
+      "recap": "Math/Efeliah say task is done; Efeliah says not done yet and defers to Kriss; Kriss says \"Well...\", falls silent and walks to seat one (no reply: the source offers no decision here)",
       "dialogues": [
         {
           "actor": "Theo",
@@ -205,27 +205,12 @@
         },
         {
           "actor": "Efeliah",
-          "line": "Right,# Kriss?#",
-          "replies": [
-            {
-              "line": "\"Well...\"",
-              "nextline": "krissRises"
-            },
-            {
-              "line": "\"I mean...\"",
-              "nextline": "krissRises"
-            },
-            {
-              "line": "\"Actually...\"",
-              "nextline": "krissRises"
-            }
-          ]
+          "line": "Right,# Kriss?#"
         },
         {
-          "linename": "krissRises",
           "actor": "Kriss",
-          "precomment": "The word dies before you finish it.",
-          "comment": "You are already crossing the platform,# toward seat number one.",
+          "line": "Well...",
+          "comment": "You fall silent.#\nYou are already crossing the platform,# toward seat number one.",
           "childid": 90
         }
       ]

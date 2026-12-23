@@ -94,17 +94,19 @@ public class Chapter14And15ContentDeserializationTests
     }
 
     [TestMethod]
-    public void Chapter14_Node8_KrissRisesReply_LeadsToNode90()
+    public void Chapter14_Node8_KrissSpeaksHisOwnLine_AndLeadsToNode90()
     {
         DialogueNode node8 = (DialogueNode)c14.Nodes.Single(n => n.Id == 8);
 
-        DialogueLine withReplies = node8.Dialogues.Single(d => d.Replies is { Count: > 0 });
-        Assert.AreEqual(3, withReplies.Replies.Count);
-        foreach (Reply reply in withReplies.Replies)
-            Assert.AreEqual("krissRises", reply.NextLine);
+        // The source has Kriss say "Beh..." and walk to seat one: nothing is decided here, so
+        // the node carries no reply block (three rewordings of one word used to stand in for it).
+        Assert.IsFalse(node8.Dialogues.Any(d => d.Replies is { Count: > 0 }),
+            "Node 8 must not offer replies: Kriss's \"Well...\" is a spoken line, not a choice.");
 
-        DialogueLine krissRises = node8.Dialogues.Single(d => d.LineName == "krissRises");
-        Assert.AreEqual(90, krissRises.ChildId, "krissRises should hand off to node 90 (Kriss takes the seat).");
+        DialogueLine krissLine = node8.Dialogues.Last();
+        Assert.AreEqual(EnCharacter.Kriss, krissLine.Actor);
+        Assert.AreEqual("Well...", krissLine.Line);
+        Assert.AreEqual(90, krissLine.ChildId, "Kriss's line should hand off to node 90 (Kriss takes the seat).");
     }
 
     [TestMethod]

@@ -80,8 +80,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 6 -> node 7
             idx = await ContinueAsync(idx);                                              // node 7 -> node 8
 
-            idx = await ChooseAsync(idx, "\"Well...\"");                                  // node 8: Efeliah's reply prompt
-            idx = await ContinueAsync(idx);                                              // node 8: krissRises childid -> node 90
+            idx = await ContinueAsync(idx);                                              // node 8: Kriss's "Well..." childid line -> node 90
 
             idx = await ContinueAsync(idx);                                              // node 90 -> node 900
 
@@ -230,8 +229,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 6 -> node 7
             idx = await ContinueAsync(idx);                                              // node 7 -> node 8
 
-            idx = await ChooseAsync(idx, "\"Well...\"");
-            idx = await ContinueAsync(idx);                                              // node 8: krissRises childid -> node 90
+            idx = await ContinueAsync(idx);                                              // node 8: Kriss's "Well..." childid line -> node 90
 
             idx = await ContinueAsync(idx);                                              // node 90 -> node 900
 
