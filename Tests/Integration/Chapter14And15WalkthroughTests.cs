@@ -85,9 +85,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 90 -> node 900
 
             idx = await ContinueAsync(idx);                                              // node 900 (Story since issue 24) -> node 901
-            idx = await ContinueAsync(idx);                                              // node 901 -> node 902
-            idx = await ChooseAsync(idx, "Look to the Rock.");                            // node 902 -> 9021
-            idx = await ContinueAsync(idx);                                              // node 9021 -> node 903
+            idx = await ContinueAsync(idx);                                              // node 901 -> node 903
             idx = await ContinueAsync(idx);                                              // node 903 -> node 904
             idx = await ChooseAsync(idx, "Try to reach toward Earth.");                   // node 904 -> 905
             idx = await ContinueAsync(idx);                                              // node 905 -> node 906
@@ -234,9 +232,7 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 90 -> node 900
 
             idx = await ContinueAsync(idx);                                              // node 900 (Story since issue 24) -> node 901
-            idx = await ContinueAsync(idx);                                              // node 901 -> node 902
-            idx = await ChooseAsync(idx, "Look to the Rock.");                            // node 902 -> 9021
-            idx = await ContinueAsync(idx);                                              // node 9021 -> node 903
+            idx = await ContinueAsync(idx);                                              // node 901 -> node 903
             idx = await ContinueAsync(idx);                                              // node 903 -> node 904
             idx = await ChooseAsync(idx, "Try to reach toward Earth.");                   // node 904 -> 905
             idx = await ContinueAsync(idx);                                              // node 905 -> node 906

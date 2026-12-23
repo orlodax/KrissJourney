@@ -222,38 +222,8 @@
     {
       "id": 901,
       "type": "Story",
-      "recap": "Municipal building and Ayonn fall away",
-      "text": "The Municipal building falls away beneath you.# Then all of Ayonn,\nits streets and rooftops and the faint threads of light where people\nare beginning to move again.",
-      "childid": 902
-    },
-    {
-      "id": 902,
-      "type": "Choice",
-      "recap": "flight stage 1 - the desert, Rock and sea, order chosen by the player",
-      "text": "Then the desert opens beneath you,# vast and red,#\nand for a moment you can choose where to look first.",
-      "choices": [
-        {
-          "desc": "Look to the Rock.",
-          "childid": 9021
-        },
-        {
-          "desc": "Look to the sea.",
-          "childid": 9022
-        }
-      ]
-    },
-    {
-      "id": 9021,
-      "type": "Story",
-      "recap": "Rock first, then sea",
-      "text": "The Seer's Rock stands somewhere off to your right,# a dark spire\nlost in red distance,# and only then do you notice the sea,\npale and glittering,# somewhere to your left.",
-      "childid": 903
-    },
-    {
-      "id": 9022,
-      "type": "Story",
-      "recap": "sea first, then Rock",
-      "text": "The sea catches your eye first,# pale and glittering,# somewhere to your left,#\nand only then do you notice the Seer's Rock,# a dark spire lost in red distance\nsomewhere to your right.",
+      "recap": "Municipal building and Ayonn fall away, then the desert with the Rock to the right and the sea to the left (one sweep, as in the source)",
+      "text": "The Municipal building falls away beneath you.# Then all of Ayonn,\nits streets and rooftops and the faint threads of light where people\nare beginning to move again.# Then the desert,# and the Seer's Rock somewhere\nto the right, and the sea somewhere to the left.",
       "childid": 903
     },
     {
