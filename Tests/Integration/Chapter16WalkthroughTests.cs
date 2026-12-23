@@ -21,7 +21,7 @@ namespace KrissJourney.Tests.Integration;
 /// Node 16 is islast with no childid, so <see cref="KrissJourney.Kriss.Nodes.NodeBase.AdvanceToNext"/>
 /// calls <see cref="GameEngine.StartNextChapter"/> unconditionally once its own "press a key" prompt is
 /// answered. Since this engine's chapter list has been reflectively narrowed to just chapter 16 (c17
-/// does not exist as adapted content yet), that surfaces as a clean, deterministic
+/// has its own walkthrough tests), that surfaces as a clean, deterministic
 /// ArgumentNullException from StartChapter ("Chapter with ID 17 not found.") - proof the walk reached
 /// node 16 and nothing past it.
 /// </summary>
