@@ -128,11 +128,12 @@ public class Chapter14And15ContentDeserializationTests
         // adding 41-44. Node 45 is the banquet's silent exchange between Efeliah and Kriss (novel
         // p. 60), which no earlier draft had, and node 27, a coda the novel does not
         // have, was cut so the chapter ends on node 26. The two "flavor" menus whose options were
-        // one act in two wordings (2 with 28/29, 4 with 30/31) were cut as well: ids 1-45 without
+        // one act in two wordings (2 with 28/29, 4 with 30/31) were cut as well. Node 46 is the
+        // long sleep that opens the novel's ch. XV, split off node 20: ids 1-46 without
         // 2, 4, 27, 28, 29, 30, 31.
         int[] cut = [2, 4, 27, 28, 29, 30, 31];
         List<int> ids = [.. c15.Nodes.Select(n => n.Id).OrderBy(i => i)];
-        CollectionAssert.AreEqual(Enumerable.Range(1, 45).Where(i => !cut.Contains(i)).ToList(), ids);
+        CollectionAssert.AreEqual(Enumerable.Range(1, 46).Where(i => !cut.Contains(i)).ToList(), ids);
     }
 
     [TestMethod]

@@ -367,12 +367,14 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 39: Math's childid line -> back to node 19
             idx = await ChooseAsync(idx, "Bow to the crowd, and let them lead you off the stage.", ConsoleKey.DownArrow);
 
-            idx = await ContinueAsync(idx);                                              // node 20 -> node 21
+            idx = await ContinueAsync(idx);                                              // node 20 -> node 46
+            idx = await ContinueAsync(idx);                                              // node 46 -> node 21
 
             // Node 21 carries no replies: "Sure. At dawn." is a line Kriss SPEAKS, not one the
-            // player picks, so all three of its breaks are plain "press a key" prompts. Waiting
+            // player picks, so all four of its breaks are plain "press a key" prompts. Waiting
             // on the text of a spoken line instead would deadlock - that line only renders once
             // the third break has been answered, and answering it is what this step is for.
+            idx = await ContinueAsync(idx);                                              // node 21: Efeliah's "more tiring than you had estimated" break
             idx = await ContinueAsync(idx);                                              // node 21: the councillor's break
             idx = await ContinueAsync(idx);                                              // node 21: Efeliah's "That's not everything, is it?" break
             idx = await ContinueAsync(idx);                                              // node 21: "You're right, as always!" break
@@ -421,6 +423,8 @@ public class Chapter14And15WalkthroughTests
             "Node 14: what Kriss overheard is the point of the scene, so he must say it on screen rather than in an unechoed reply.");
         Assert.IsTrue(output.Contains("Only you managed to cross it."),
             "Should have played node 45 (the silent exchange about the shield, on the way to the seats of honor).");
+        Assert.IsTrue(output.Contains("You've slept more than sixteen hours..."),
+            "Node 21 should open on the sunset waking, which node 46 (the long sleep) hands it.");
         Assert.IsTrue(output.Contains("Math and Riff are there too, waiting for you."), "Should have reached node 22 (the atrium gathering).");
         Assert.IsTrue(output.Contains("Something in the look he gives you"),
             "Node 41 should play the callback tied to node 9 (the branch this walk took at node 8).");

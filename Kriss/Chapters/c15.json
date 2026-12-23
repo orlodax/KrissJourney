@@ -703,15 +703,38 @@
     {
       "id": 20,
       "type": "Story",
-      "recap": "leaving the stage, then the long sleep - through the night and the following day; wake at sunset to Efeliah's tease and Theo's deadpan",
-      "text": "You turn to the applauding crowd and bow, then lift what you've been given\nso everyone can see it properly.# After being interviewed, photographed, and hugged\nnearly to death, you are finally allowed to retire to your rooms, where,\ndeep into the night, exhausted, you collapse.##\n\nYou sleep through the night.# You sleep through the whole next day, too.##\n\nWhen you finally stir, you stretch your limbs and make your way down\nto find something to eat.# You vaguely register that something is off\nwhen you notice the lights are lit in the corridor outside.##\n\nYou make your way downstairs, through the halls, to the banquet room,\nwhere you find Efeliah and Theo waiting for you.##\n\n$g\"Good morning, Kriss!\"$C# she says when she sees you, laughing.#\n$g\"Or rather, good evening!\"$C##\n\nYou stare at her, uncomprehending.# You look at Theo instead, impassive as ever.#\nAfter about ten seconds, while Efeliah is still laughing to herself, he says:##\n\n$B\"It's sunset.# You've slept more than sixteen hours.\"$C##\n\nYou stand there a moment, blinking at him.# Then you go to a window to check,\nand have to surrender to the plain fact of it.##\n\n$g\"Perhaps our efforts turned out to be a little more tiring than you'd estimated,\"$C#\nshe says.",
+      "recap": "leaving the stage: the bow, the interviews, the collapse (end of the novel's ch. XIV)",
+      "text": "You turn to the applauding crowd and bow, then lift what you've been given\nso everyone can see it properly.# After being interviewed, photographed, and hugged\nnearly to death, you are finally allowed to retire to your rooms, where,\ndeep into the night, exhausted, you collapse.",
+      "childid": 46
+    },
+    {
+      "id": 46,
+      "type": "Story",
+      "recap": "the long sleep (ch. XV opens) - through the night and the following day; Kriss goes down to breakfast and finds Efeliah and Theo",
+      "text": "You sleep through the night.# You sleep through the whole of the next day as well.##\n\nYou get up from your bed, stretching your limbs, and get ready to go down to breakfast.#\nYou vaguely realize that something is off when you see that the lights\nin the corridor are lit.##\n\nYou go down the stairs to the ground floor and through the corridors\nto the banquet hall, where you find Efeliah and Theo waiting for you.",
       "childid": 21
     },
     {
       "id": 21,
       "type": "Dialogue",
-      "recap": "councillor's provisions message; Corolla+Smiurl arrive, banter, Efeliah names his fear, Theo proposes dawn [DECISION: reply on Kriss's agreement]",
+      "recap": "'Good morning... or rather, good evening', sixteen hours of sleep; councillor's provisions message; Corolla+Smiurl arrive, banter, Efeliah names his fear, Theo proposes dawn [DECISION: reply on Kriss's agreement]",
       "dialogues": [
+        {
+          "actor": "Efeliah",
+          "line": "Good morning, Kriss!# Or rather, good evening!",
+          "comment": "\nShe laughs as she sees you."
+        },
+        {
+          "actor": "Theo",
+          "precomment": "You don't understand.# You frown at her, then look at Theo, impassive as ever.#\nAfter some ten seconds, while Efeliah goes on chuckling, he speaks.",
+          "line": "It's sunset.# You've slept more than sixteen hours..."
+        },
+        {
+          "actor": "Efeliah",
+          "precomment": "You stand there a moment, dazed, staring at him.# Then you go to a window to check,\nand have to surrender to the plain fact of it.",
+          "line": "Perhaps our efforts turned out to be a little more tiring\nthan you had estimated...",
+          "break": true
+        },
         {
           "actor": "Person",
           "precomment": "One of the councillors appears, drawing your attention.",
