@@ -118,7 +118,7 @@ public class Chapter14And15ContentDeserializationTests
     }
 
     [TestMethod]
-    public void Chapter15_HasFortyFourNodesInContiguousOrder()
+    public void Chapter15_HasFortyFiveNodesInContiguousOrder()
     {
         // Issue 8 replaced c15's 6-node stub (1, 10, 11, 110, 12, 13 moved from c14 under
         // issue 7) with 31 authored nodes; splitting the banquet setup (old node 16) into
@@ -127,9 +127,10 @@ public class Chapter14And15ContentDeserializationTests
         // departure (node 23) so the travel clothes and the councillors' send-off narrate as
         // one Story beat before Riff speaks added 40. Issue 23 then gave node 24's send-off
         // poll a spoken beat per answer instead of routing every branch straight at node 25,
-        // adding 41-44, so ids 1-44 are contiguous.
+        // adding 41-44. Node 45 is the banquet's silent exchange between Efeliah and Kriss (novel
+        // p. 60), which no earlier draft had, so ids 1-45 are contiguous.
         List<int> ids = [.. c15.Nodes.Select(n => n.Id).OrderBy(i => i)];
-        CollectionAssert.AreEqual(Enumerable.Range(1, 44).ToList(), ids);
+        CollectionAssert.AreEqual(Enumerable.Range(1, 45).ToList(), ids);
     }
 
     [TestMethod]

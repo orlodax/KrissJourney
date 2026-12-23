@@ -447,21 +447,84 @@
     {
       "id": 16,
       "type": "Story",
-      "recap": "banquet setup 1/3 - the hall itself, and the walk to the seats of honor",
-      "text": "Dinner comes.##\n\nYou change into the clothes provided by the household staff assigned to look after you,\nand go down to the ground floor, at the rear of the Municipal building.##\n\nThe largest hall in Ayonn has been dressed in record time, to hold as many\npeople as it can for an occasion this size, and perhaps this singular:\nthe day that will go down in Ayonn's history as $Wthe Liberation$C.##\n\nYou and the others walk in, and stop, looking around, plainly amazed.#\nImpossibly long tables fill nearly the whole floor of the hall, set with hundreds\nof dishes the city's cooks have spent the entire day preparing.# Enormous crystal\nchandeliers hang from above, throwing colored light across the room and carving\nstrange shadows into the farthest, highest reaches of the vaulted ceiling.#\nAlong the sides, two colonnades descend from the roof, and they remind you,\nmore than anything, of the naves of a church.# There is no altar, though.#\nOnly a great, beautifully lit fountain.##\n\nWhile you are still taking it in, a cluster of men in black, the most elegantly\ndressed in the whole hall, approach and lead you to the seats of honor kept for you.##",
-      "childid": 32
+      "recap": "banquet setup 1/4 - the hall itself, and the men in black approaching",
+      "text": "Dinner comes.##\n\nYou change into the clothes provided by the household staff assigned to look after you,\nand go down to the ground floor, at the rear of the Municipal building.##\n\nThe largest hall in Ayonn has been dressed in record time, to hold as many\npeople as it can for an occasion this size, and perhaps this singular:\nthe day that will go down in Ayonn's history as $Wthe Liberation$C.##\n\nYou and the others walk in, and stop, looking around, plainly amazed.#\nImpossibly long tables fill nearly the whole floor of the hall, set with hundreds\nof dishes the city's cooks have spent the entire day preparing.# Enormous crystal\nchandeliers hang from above, throwing colored light across the room and carving\nstrange shadows into the farthest, highest reaches of the vaulted ceiling.#\nAlong the sides, two colonnades descend from the roof, and they remind you,\nmore than anything, of the naves of a church.# There is no altar, though.#\nOnly a great, beautifully lit fountain.##\n\nWhile you are still taking it in, a cluster of men in black, the most elegantly\ndressed in the whole hall, approach you.##",
+      "childid": 45
+    },
+    {
+      "id": 45,
+      "type": "Dialogue",
+      "recap": "banquet setup 2/4 - the councillors' thanks; Efeliah's silent exchange with Kriss: the shield was impenetrable, only he crossed it, 'was it destiny?'; the invitation to the seats of honor",
+      "dialogues": [
+        {
+          "actor": "Person",
+          "line": "We will never find words enough to thank you.",
+          "comment": "\nThe eldest of them bows."
+        },
+        {
+          "actor": "Person",
+          "line": "Your names will remain immortal in the annals of Ayonn.#\nYou will be the city's 'liberating heroes'...",
+          "comment": "\nAnother of them goes on.##\n\nYou feel very uneasy before so many honors.#\nYou don't think you have done such great things, after all.",
+          "break": true
+        },
+        {
+          "actor": "Efeliah",
+          "precomment": "In an instant a thought of Efeliah's reaches you.",
+          "line": "Don't underestimate what we did.# The idea was yours: it is thanks to you\nthat all these people are finally their own masters again.#\nFreedom is a very precious thing, when all is said and done.# Or isn't it?",
+          "istelepathy": true
+        },
+        {
+          "actor": "Kriss",
+          "line": "Yes...# but anyone else could have done it, in my place...#\nHow many obstacles did we meet inside the Municipal building?#\nLet's be honest, it was almost a stroll.# Theo didn't even get out of breath...",
+          "istelepathy": true,
+          "comment": "\nYou answer back, without speaking the words."
+        },
+        {
+          "actor": "Efeliah",
+          "line": "You are leaving out one detail.# The emotional shield the Projector generates\nis impenetrable.# Only you managed to cross it.",
+          "istelepathy": true
+        },
+        {
+          "actor": "Kriss",
+          "line": "My peculiar mind again?",
+          "istelepathy": true
+        },
+        {
+          "actor": "Efeliah",
+          "line": "I do believe so.",
+          "istelepathy": true
+        },
+        {
+          "actor": "Kriss",
+          "line": "Then...# was it destiny?",
+          "istelepathy": true
+        },
+        {
+          "actor": "Efeliah",
+          "line": "Something like that...",
+          "istelepathy": true,
+          "comment": "\n\nThe exchange of thoughts has lasted only a few seconds, and nobody notices.",
+          "break": true
+        },
+        {
+          "actor": "Person",
+          "line": "In the name of the Municipal council of Ayonn, we invite you to sit\nin the seats of honor reserved for you...",
+          "comment": "\n\nStill uneasy at these formal manners, you set off with the others,\naccepting the invitation with a slight bow, following the example of the two telepaths.#\nThey always know how to behave, and they know all the customs of any people\nfrom the moment they meet them.",
+          "childid": 32
+        }
+      ]
     },
     {
       "id": 32,
       "type": "Story",
-      "recap": "banquet setup 2/3 - Corolla, Theo and Smiurl in formal clothes (best characterization in the novel, let it breathe)",
+      "recap": "banquet setup 3/4 - Corolla, Theo and Smiurl in formal clothes (best characterization in the novel, let it breathe)",
       "text": "Corolla lowers herself into her chair with care, favoring the burn.#\nEven with a bandage clashing violently against a gown of black silk,\nshe loses none of her presence.# Her eyes look ready to throw sparks, amused, as always.##\n\nTheo sits rigid and plainly uncomfortable without a weapon within reach,\nsqueezed into an enormous suit of dark gray.##\n\nSmiurl draws laughter from half the room.# The only clothes small enough for him\nwere a child's: gray jacket and trousers, a red waistcoat, a white shirt.#\nNobody has told him so, of course, but he seems to be working it out for himself,\none amused glance at a time.##",
       "childid": 33
     },
     {
       "id": 33,
       "type": "Story",
-      "recap": "banquet setup 3/3 - Math and Efeliah transformed, Kriss keeping the Oxengutter fangs, the waiters' dance",
+      "recap": "banquet setup 4/4 - Math and Efeliah transformed, Kriss keeping the Oxengutter fangs, the waiters' dance",
       "text": "Math and Efeliah look transformed.# Out of their tunics at last, he wears\nan elegant black suit, evidently the latest word in ayonnese fashion, and she wears\na beautiful dress, long behind and short in front, that finally does justice\nto her shape.# It is the same color as her eyes, which some expert makeup artist\nhas brought out, along with her mouth.##\n\nYou, for your part, wear black trousers and a white shirt open at the collar.#\nYou have not, even for this, taken off the Oxengutter fangs.# You would never\ndo Theo an insult like that.# Somewhere underneath it all, it feels like\nthe right thing to do.##\n\nThe waiters' dance begins soon after: there is no other way to describe it.#\nDozens of young men and women stream through the hall, delivering full plates\nand collecting empty ones, all in the same uniform, moving with a precision\nthat looks choreographed.##",
       "childid": 17
     },

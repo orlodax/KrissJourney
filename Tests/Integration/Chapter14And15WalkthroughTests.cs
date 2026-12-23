@@ -353,7 +353,10 @@ public class Chapter14And15WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 15: Efeliah's "back in shape now" break
             idx = await ContinueAsync(idx);                                              // node 15: Efeliah's childid line -> node 16
 
-            idx = await ContinueAsync(idx);                                              // node 16 -> node 32
+            idx = await ContinueAsync(idx);                                              // node 16 -> node 45
+            idx = await ContinueAsync(idx);                                              // node 45: the councillors' thanks break
+            idx = await ContinueAsync(idx);                                              // node 45: Efeliah's "Something like that..." break
+            idx = await ContinueAsync(idx);                                              // node 45: the invitation's childid line -> node 32
             idx = await ContinueAsync(idx);                                              // node 32 -> node 33
             idx = await ContinueAsync(idx);                                              // node 33 -> node 17 (Action)
 
@@ -433,6 +436,8 @@ public class Chapter14And15WalkthroughTests
         Assert.IsTrue(output.Contains("CHAPTER 15"), "Should have rendered c15's own header at node 1.");
         Assert.IsTrue(output.Contains("Hail to the saviors!"), "Should have reached node 3 (Riff's arrival).");
         Assert.IsTrue(output.Contains("So THIS is what you were hiding from me!"), "Should have reached node 7 (Math's announcement).");
+        Assert.IsTrue(output.Contains("Only you managed to cross it."),
+            "Should have played node 45 (the silent exchange about the shield, on the way to the seats of honor).");
         Assert.IsTrue(output.Contains("Ayonn is changed."), "Should have reached node 22 (the atrium gathering).");
         Assert.IsTrue(output.Contains("Something in the look he gives you"),
             "Node 41 should play the callback tied to node 9 (the branch this walk took at node 8).");
