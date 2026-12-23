@@ -19,7 +19,7 @@ namespace KrissJourney.Tests.Integration;
 ///
 /// 1. The tribunal at node 5 carries two reply prompts, each offering the player a chance to keep
 ///    heckling or to cut straight to the fight - exercised here by picking the heckle once (index 0,
-///    default selection) and then drawing steel on the second prompt (index 1, via DownArrow).
+///    default selection) and then saying nothing at the second prompt (index 1, via DownArrow).
 ///
 /// 2. Two real <see cref="KrissJourney.Kriss.Nodes.FightNode"/> encounters (the bar brawl at node 6,
 ///    shared by both paths, and the roof fight at node 140, slow-path only) have to be won through the
@@ -30,7 +30,7 @@ namespace KrissJourney.Tests.Integration;
 ///    first frame, then polls each subsequent frame as it is actually drawn and presses the moment any
 ///    frame's cursor lands within the game's own +/-2 success window - reacting to what is on screen
 ///    rather than pre-computing a single sleep from QteSpeedFactor, which turned out to drift too far
-///    off on long waits (node 6's QteLength of 36) to be reliable and once even ran the fight long
+///    off on long waits (node 6's QteLength, then 36, now 28) to be reliable and once even ran the fight long
 ///    enough to blow the stack through FightNode's recursive round-by-round self-calls.
 ///
 /// Node 15 is islast with no childid, so <see cref="KrissJourney.Kriss.Nodes.NodeBase.AdvanceToNext"/>
@@ -81,7 +81,7 @@ public class Chapter17WalkthroughTests
 
             idx = await ChooseAsync(idx, "condemned to die.");                            // node 5: 1st reply prompt, index 0 (heckle) -> "theobit"
             idx = await ContinueAsync(idx);                                              // Theo's break line -> 2nd Efeliah translation
-            idx = await ChooseAsync(idx, "putrid remains.", ConsoleKey.DownArrow);        // node 5: 2nd reply prompt, index 1 (draw sword) -> childid 6
+            idx = await ChooseAsync(idx, "putrid remains.", ConsoleKey.DownArrow);        // node 5: 2nd reply prompt, index 1 (say nothing) -> childid 6
 
             idx = await ContinueAsync(idx);                                              // Fight: "Prepare to fight!" -> rounds begin
             idx = await DriveFightAsync(idx, "You push through.", qteLength: 28);
@@ -165,7 +165,7 @@ public class Chapter17WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 4 -> 41
             idx = await ContinueAsync(idx);                                              // node 41 -> 5
 
-            idx = await ChooseAsync(idx, "condemned to die.", ConsoleKey.DownArrow);       // node 5: 1st reply prompt, index 1 (draw sword now) -> childid 6
+            idx = await ChooseAsync(idx, "condemned to die.", ConsoleKey.DownArrow);       // node 5: 1st reply prompt, index 1 (say nothing now) -> childid 6
 
             idx = await ContinueAsync(idx);                                              // Fight: "Prepare to fight!" -> rounds begin
             idx = await DriveFightAsync(idx, "You push through.", qteLength: 28);
@@ -377,7 +377,7 @@ public class Chapter17WalkthroughTests
     /// will be, avoids compounding scheduler jitter over a multi-second wait - an earlier version of
     /// this helper pre-computed a delay from the node's QteSpeedFactor and slept for it, which worked
     /// for small targets but landed outside the window often enough on far targets (large QteLength,
-    /// e.g. node 6's 36) to cost real health, and once even ran the fight long enough to blow the
+    /// e.g. node 6's, then 36, now 28) to cost real health, and once even ran the fight long enough to blow the
     /// stack through FightNode's recursive round-by-round self-calls.
     /// </summary>
     async Task<int> ResolveQteAsync(int suffixIdx, bool isDodge, int qteLength)
