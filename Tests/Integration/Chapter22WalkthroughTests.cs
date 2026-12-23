@@ -114,7 +114,7 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
             "Node 17: Ef shields her aside and Saberinne answers it aloud, which is what node 22's shield line pays off.");
         Assert.IsTrue(output.Contains("or when you hung between sleep and waking"),
             "Node 17: why the call only ever reached Kriss half-asleep (pays off c20).");
-        Assert.IsTrue(output.Contains("possible for you all to arrive here, this night"),
+        Assert.IsTrue(output.Contains("all here last night, helped by the nearness of our two minds"),
             "Node 17: the story's only explanation of how the party entered the besieged city (pays off c21).");
         Assert.IsTrue(output.Contains("is what keeps you from actually managing it"), "Node 17's \"stops\" line closes the mountain beat.");
         Assert.IsTrue(output.Contains("Wait a moment, do you remember the legend?") && output.Contains("\"Which legend?\" the others ask."),
