@@ -162,6 +162,10 @@ public class Chapter16WalkthroughTests
         Assert.IsTrue(output.Contains("We helped you because it was right."), "Should have reached Theo's line in node 10's Øder exchange.");
         Assert.IsFalse(output.Contains("You eat."),
             "The meal is over before Theo speaks (node 8, as in the source); nobody eats a second supper after the story.");
+        Assert.IsTrue(output.Contains("That same morning the canyon walls fall back"),
+            "The plain is reached the morning after the fire (source ch. XVI), which is the morning node 13 is already set in.");
+        Assert.IsFalse(output.Contains("the next morning"),
+            "Node 14 must not add a second morning after node 13's.");
         Assert.IsTrue(output.Contains("part of the planet"), "Should have reached node 14's hilltop beat.");
         Assert.IsTrue(output.Contains("There must be."), "Should have reached node 15's closing line.");
         Assert.IsTrue(output.Contains("Then, at last, dawn comes."), "Should have flowed all the way to node 16's closing beat.");
