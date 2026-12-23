@@ -142,7 +142,7 @@
       "id": 8,
       "type": "Action",
       "recap": "lighthouse turn 1 (shared) - bar the ground floor door",
-      "text": "$CThe three of you spill into the base of the lighthouse and Smiurl slams the door\nshut behind you with both hands, and for a moment you just stand there, breathing heavy.##\n\nThe room is bare stone and old salt air, empty except for what the keepers left behind:\na coil of heavy rope, an iron mooring ring bolted into the wall beside the frame,\nand a length of ship's timber leaning where someone propped it and forgot it.\nA narrow slit window, barred with iron, looks out onto a wall of small, furious faces.##\n\nSomething hits the door hard enough to shudder the whole frame.##\n\nAbove you, past the door and the failing light, a spiral stair climbs into the dark.",
+      "text": "$CThe three of you spill into the base of the lighthouse and Smiurl slams the door\nshut behind you with both hands, and for a moment you just stand there, breathing heavy.##\n\nThe room is bare stone and old salt air, empty except for what the keepers left behind:\na coil of heavy rope, an iron mooring ring bolted into the wall beside the frame,\nand a length of ship's timber leaning where someone propped it and forgot it.\nA narrow slit window, barred with iron, looks out onto a wall of small, furious faces.##\n\nSomething hits the door hard enough to shudder the whole frame.##\n\nAbove you, past the door and what little light the slit lets in,\na spiral stair climbs into the dark.",
       "actions": [
         {
           "verbs": [
