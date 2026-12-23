@@ -239,14 +239,28 @@
       "id": 13,
       "type": "Story",
       "recap": "transition - later, gathered in Corolla's quarters before going down for dinner",
-      "text": "Later, you all gather in Corolla's quarters, before going down for dinner.##\n\n$c\"Oh, that reminds me,\"$C# you say to Efeliah,# $c\"we were talking about leaving.#\nWe think tomorrow at dawn is the best time.\"$C##\n\nEfeliah sighs.##\n\n$g\"All right,\"$C# she says.# $g\"But now listen.# This is about your mind.\"$C",
+      "text": "Later, you all gather in Corolla's quarters, before going down for dinner.",
       "childid": 14
     },
     {
       "id": 14,
       "type": "Dialogue",
-      "recap": "Efeliah's revelation part 1 - expanded functions during the Projector link; Kriss says he overheard the private conversation",
+      "recap": "Efeliah asks for a word, Kriss mentions the dawn departure; revelation part 1 - expanded functions during the Projector link; Kriss says he overheard the private conversation",
       "dialogues": [
+        {
+          "actor": "Efeliah",
+          "line": "I'd like to speak with you a moment.",
+          "comment": "\nShe has turned to you."
+        },
+        {
+          "actor": "Kriss",
+          "line": "Oh, by the way: we were arranging the departure...#\nWe think dawn tomorrow is the best time."
+        },
+        {
+          "actor": "Efeliah",
+          "precomment": "Efeliah sighs.",
+          "line": "All right.# But now listen.# This is about your mind."
+        },
         {
           "actor": "Kriss",
           "line": "What's wrong?"
