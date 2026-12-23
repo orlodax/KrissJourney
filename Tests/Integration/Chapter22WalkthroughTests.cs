@@ -23,7 +23,7 @@ namespace KrissJourney.Tests.Integration;
 [TestClass]
 public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
 {
-    const string SurgeSuccessMarker = "The sword loses its weight in your hand";
+    const string SurgeSuccessMarker = "The sword loses its weight, and vanishes from the wall";
     const string FightVictoryMarker = "the warrior meets your lunge with lightning speed";
 
     [TestMethod]

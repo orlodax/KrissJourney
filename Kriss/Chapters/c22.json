@@ -132,7 +132,7 @@
         "penalty": 4,
         "startingrage": 100,
         "maxrage": 100,
-        "successmessage": "$CThe sword loses its weight in your hand, and then it is not\nin your hand at all: it tears free and flashes upward, faster\nthan sight, and strikes the helm with a force so tremendous\nthat for one instant the glare of wounded metal blinds the two\nof you alike.##\n\nThe helm spins away, ringing, down the staircase you climbed\nto get here.##\n\nThe light returns.",
+        "successmessage": "$CThe sword loses its weight, and vanishes from the wall, faster\nthan sight, to reappear under the warrior's helm, striking it\nwith a force so tremendous that for one instant the glare of\nwounded metal blinds the two of you alike.##\n\nThe helm spins away, ringing, down the staircase you climbed\nto get here.##\n\nThe light returns.",
         "failuremessage": "$CThe scream catches in your throat and the fury slips through\nyour fingers.# But the wall is still at your back, and there is\nnowhere left to fall to.##\n\nYou grit your teeth, and gather it again."
       },
       "childid": 12
@@ -141,7 +141,7 @@
       "id": 12,
       "type": "Dialogue",
       "recap": "the unmasking - Saberinne revealed; her name is now a spoken Dialogue line, and the recognition stays at the source's compass (she recognised the voice, she had found her)",
-      "text": "$CTime resumes.##\n\nThe armor seems to breathe, then to recede, drawing back into\nitself until it is gone, and what stands under it is superb beyond\nanything you have seen before or will ever see again.##\n\nIt is a woman.##\n\nShe is looking at you, now, and smiling.# Her deep eyes, the color of\nthe sea and of emeralds, are laughing as they look at you: there is\ngreat wisdom in them, and strength, and at the same time sweetness.##\n\nAround her face, which has the features of a goddess, and down her\nback fall curls of blonde gold, spilling over a white dress that\nreveals a perfect figure.##\n\n",
+      "text": "$CTime begins to flow again, without effort.# But yours stops.##\n\nThe armor seems to breathe, then to recede, drawing back into\nitself until it is gone, and what stands under it is superb beyond\nanything you have seen before or will ever see again.##\n\nIt is a woman.##\n\nShe is looking at you, now, and smiling.# Her deep eyes, the color of\nthe sea and of emeralds, are laughing as they look at you: there is\ngreat wisdom in them, and strength, and at the same time sweetness.##\n\nAround her face, which has the features of a goddess, and down her\nback fall curls of blonde gold, spilling over a white dress that\nreveals a perfect figure.##\n\n",
       "dialogues": [
         {
           "actor": "Saberinne",
