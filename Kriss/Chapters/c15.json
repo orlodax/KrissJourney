@@ -1007,15 +1007,8 @@
     {
       "id": 26,
       "type": "Story",
-      "recap": "departure through the south gate - the shield seen from outside, 'the hemispheric glory of Ayonn'",
-      "text": "You set off along the main street just before dawn,\nleaving the Municipal building behind, and Ayonn with it.#\nYou pass through the south gate while a gap is opened in the holographic shield,\nand the guard on duty raises a hand as you step out,\nand the moment your feet leave the city perimeter the shield closes\nand takes its shape again behind you.##\n\nYou walk a few hundred meters and turn to look at it.#\nFrom out here, without the dread the machine once projected, it is simply beautiful,\na hemisphere of shifting light sitting over the city like a second dawn.##\n\n$c<<The hemispheric glory of Ayonn.>>$C#\n$C$c<<I could not forget a place like this, even if I tried.>>$C##\n\n$C\"$cAnd come to think of it,\"$C# you say aloud,\nsurprising yourself, $c\"I could not forget any of the rest, either.\"$C##\n\n$CThey look at you.# Then they turn back to the road.",
-      "childid": 27
-    },
-    {
-      "id": 27,
-      "type": "Story",
-      "recap": "chapter end - party of five departs south",
-      "text": "Smiurl walks between Corolla and Theo, his skin cycling\nthrough slow, warm colors: amber, rose, a satisfied cream.#\nCorolla walks steadily, a little stiffly, the burn on her back a reminder\nshe is not going to dwell on.# Efeliah walks in silence,\nher eyes already moving south.##\n\nYou walk.##\n\n$c<<South.>>#$C\n\nThat is what you know.# That is what the machine told you,\nor what something through the... machine? told you, and you are\nnot going to examine it too closely right now.##\n\nAhead: the road, and whatever comes next.##",
+      "recap": "chapter end - departure through the south gate, the shield seen from outside, 'the hemispheric glory of Ayonn'",
+      "text": "You set off along the main street just before dawn,\nleaving the Municipal building behind, and Ayonn with it.#\nYou pass through the south gate while a gap is opened in the holographic shield,\nand the guard on duty raises a hand as you step out,\nand the moment your feet leave the city perimeter the shield closes\nand takes its shape again behind you.##\n\nYou walk a few hundred meters and turn to look at it.#\nFrom out here, without the dread the machine once projected, it is simply beautiful,\na hemisphere of shifting light sitting over the city like a second dawn.##\n\n$c<<The hemispheric glory of Ayonn.>>$C#\n$C$c<<I could not forget a place like this, even if I tried.>>$C##\n\n$C\"$cAnd come to think of it,\"$C# you say aloud,\nsurprising yourself, $c\"I could not forget any of the rest, either.\"$C##\n\n$CThey look at you.# Then you all set off again.",
       "islast": true
     }
   ]

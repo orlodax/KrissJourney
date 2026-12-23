@@ -300,10 +300,10 @@ public class Chapter14And15WalkthroughTests
     /// then leave), the dawn-departure reply (node 21), and node 24's isNodeVisited-gated
     /// farewell choice - which, since this walk took node 8's "Math should stay" branch (-> node
     /// 9), lists that choice plus the ungated fallback, and nothing else. Its answer narrates at
-    /// node 41 before rejoining node 25. Ends at node 27 (islast).
+    /// node 41 before rejoining node 25. Ends at node 26 (islast).
     /// </summary>
     [TestMethod]
-    public void Chapter15Standalone_WalksFromNode1ThroughNode27_CollectsAllFourAwardItems()
+    public void Chapter15Standalone_WalksFromNode1ThroughNode26_CollectsAllFourAwardItems()
     {
         GameEngine engine = BuildScopedEngine(15);
         SetCurrentChapter(engine, 15);
@@ -411,9 +411,7 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 25: Math's childid line -> node 26
 
-            idx = await ContinueAsync(idx);                                              // node 26 -> node 27
-
-            idx = await ContinueAsync(idx);                                              // node 27 -> StartNextChapter(16), out of scope
+            idx = await ContinueAsync(idx);                                              // node 26 -> StartNextChapter(16), out of scope
         });
 
         try
@@ -445,7 +443,7 @@ public class Chapter14And15WalkthroughTests
             "Node 24's node-10 choice should not be listed: this walk never visited node 10.");
         Assert.IsFalse(output.Contains("Give him a small nod, and nothing more."),
             "Node 24's node-11 choice should not be listed: this walk never visited node 11.");
-        Assert.IsTrue(output.Contains("Ahead: the road, and whatever comes next."), "Should have flowed all the way to node 27's closing beat.");
+        Assert.IsTrue(output.Contains("Then you all set off again."), "Should have flowed all the way to node 26's closing line, the novel's last.");
 
         Assert.IsTrue(statusManager.IsItemInInventory("heardMathMotive"), "Node 17's 'ask math' should have granted heardMathMotive.");
         Assert.IsTrue(statusManager.IsItemInInventory("lightSphere"), "Node 19's first prize should have granted lightSphere.");
@@ -484,9 +482,7 @@ public class Chapter14And15WalkthroughTests
 
             idx = await ContinueAsync(idx);                                              // node 25: Math's childid line -> node 26
 
-            idx = await ContinueAsync(idx);                                              // node 26 -> node 27
-
-            idx = await ContinueAsync(idx);                                              // node 27 -> StartNextChapter(16), out of scope
+            idx = await ContinueAsync(idx);                                              // node 26 -> StartNextChapter(16), out of scope
         });
 
         try

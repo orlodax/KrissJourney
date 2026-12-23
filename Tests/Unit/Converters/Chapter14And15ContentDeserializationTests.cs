@@ -118,7 +118,7 @@ public class Chapter14And15ContentDeserializationTests
     }
 
     [TestMethod]
-    public void Chapter15_HasFortyFiveNodesInContiguousOrder()
+    public void Chapter15_HasItsFortyFourNodeIds()
     {
         // Issue 8 replaced c15's 6-node stub (1, 10, 11, 110, 12, 13 moved from c14 under
         // issue 7) with 31 authored nodes; splitting the banquet setup (old node 16) into
@@ -128,17 +128,18 @@ public class Chapter14And15ContentDeserializationTests
         // one Story beat before Riff speaks added 40. Issue 23 then gave node 24's send-off
         // poll a spoken beat per answer instead of routing every branch straight at node 25,
         // adding 41-44. Node 45 is the banquet's silent exchange between Efeliah and Kriss (novel
-        // p. 60), which no earlier draft had, so ids 1-45 are contiguous.
+        // p. 60), which no earlier draft had, and node 27, a coda the novel does not
+        // have, was cut so the chapter ends on node 26: ids 1-45 without 27.
         List<int> ids = [.. c15.Nodes.Select(n => n.Id).OrderBy(i => i)];
-        CollectionAssert.AreEqual(Enumerable.Range(1, 45).ToList(), ids);
+        CollectionAssert.AreEqual(Enumerable.Range(1, 45).Where(i => i != 27).ToList(), ids);
     }
 
     [TestMethod]
-    public void Chapter15_Node27_IsTheOnlyIsLastNode()
+    public void Chapter15_Node26_IsTheOnlyIsLastNode()
     {
         List<NodeBase> lastNodes = [.. c15.Nodes.Where(n => n.IsLast)];
         Assert.AreEqual(1, lastNodes.Count);
-        Assert.AreEqual(27, lastNodes[0].Id);
+        Assert.AreEqual(26, lastNodes[0].Id);
     }
 
     /// <summary>
