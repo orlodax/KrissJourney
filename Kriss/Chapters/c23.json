@@ -321,15 +321,10 @@
     },
     {
       "id": 10,
-      "type": "Choice",
-      "recap": "army step 1 - the source's first moment of volition: the hesitation before the first act; one option, the act itself",
+      "type": "Story",
+      "recap": "army step 1 - the source's first moment of volition: the hesitation before the first act, on a screen of its own",
       "text": "For only a moment, the thing you have become hesitates.",
-      "choices": [
-        {
-          "desc": "Act.",
-          "childid": 101
-        }
-      ]
+      "childid": 101
     },
     {
       "id": 101,
@@ -354,15 +349,10 @@
     },
     {
       "id": 13,
-      "type": "Choice",
-      "recap": "army step 4 - the source's second moment of volition: the heart troubled at the sight; one option, the last impulse",
+      "type": "Story",
+      "recap": "army step 4 - the source's second moment of volition: the heart troubled at the sight, on a screen of its own",
       "text": "At that sight, your heart is troubled.",
-      "choices": [
-        {
-          "desc": "Sweep the ruin away.",
-          "childid": 14
-        }
-      ]
+      "childid": 14
     },
     {
       "id": 14,

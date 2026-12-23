@@ -64,15 +64,15 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
             idx = await WaitForOutputIndexAsync(MergeSuccessMarker, idx, timeoutMs: 30000);
             idx = await ContinueAsync(idx);                                          // node 9: success message -> node 10
 
-            // The army sequence stops the player at the source's two moments of volition and nowhere
-            // else: the hesitation before the first act (node 10) and the troubled heart before the
-            // vortex (node 13). Each offers the one thing the novel has the entity do.
-            idx = await ChooseAsync(idx, "Act.");                                     // node 10 -> node 101
+            // The army sequence is narration throughout. The source's two moments of volition, the
+            // hesitation before the first act (node 10) and the troubled heart before the vortex
+            // (node 13), each get a screen of their own and a key press, not a one-option menu.
+            idx = await ContinueAsync(idx);                                          // node 10 -> node 101
             idx = await ContinueAsync(idx);                                          // node 101 -> node 11
             idx = await ContinueAsync(idx);                                          // node 11 -> node 12
             idx = await ContinueAsync(idx);                                          // node 12 -> node 13
 
-            idx = await ChooseAsync(idx, "Sweep the ruin away.");                     // node 13 -> node 14
+            idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
             idx = await ContinueAsync(idx);                                          // node 15 -> node 16
 
@@ -114,7 +114,7 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("Then, exercising nothing more than your will, you act."), "The first act follows the hesitation.");
         Assert.IsTrue(output.Contains("but at their own allies, who now turn on them in fury."), "The archers' volley falls on their allies, as in the source.");
         Assert.IsTrue(output.Contains("At that sight, your heart is troubled."), "'A quella vista il suo cuore si turbo'': the second moment of volition.");
-        Assert.IsTrue(output.Contains("With one last impulse, you will that ruin swept from before you."), "The last impulse is narrated, not left in the option's label.");
+        Assert.IsTrue(output.Contains("With one last impulse, you will that ruin swept from before you."), "The last impulse is narrated.");
         Assert.IsFalse(output.Contains("You know his name.") || output.Contains("how closely it intends")
             || output.Contains("whether you mean to be present") || output.Contains("the comfort of not having seen"),
             "The novel's entity carries no guilt for the rout: none of the invented interiority may show.");
@@ -230,14 +230,16 @@ public class Chapter23WalkthroughTests : ChapterWalkthroughTestBase
         // The army sequence used to be five Choice nodes in a row, then two, each offering two
         // framings of a beat the player could not change, told through a guilt the novel does not
         // have. What is left is the source's two moments of volition (ch. XXIV: "Esito' solo un
-        // momento", "A quella vista il suo cuore si turbo'"), each a stop with the one act the entity
-        // takes: no second option that only rewords the first.
+        // momento", "A quella vista il suo cuore si turbo'"), each a Story beat on its own screen:
+        // neither a pair of framings nor a one-option menu (D10; 9a06051 removed one from c15).
         foreach ((int step, int next) in new[] { (10, 101), (13, 14) })
         {
-            ChoiceNode node = (ChoiceNode)chapter.Nodes.Single(n => n.Id == step);
-            Assert.AreEqual(1, node.Choices.Count, $"Army step {step} is one act of will, not a pair of framings.");
-            Assert.AreEqual(next, node.Choices[0].ChildId, $"Army step {step} should lead to {next}.");
+            NodeBase node = chapter.Nodes.Single(n => n.Id == step);
+            Assert.IsInstanceOfType<StoryNode>(node, $"Army step {step} is narration, not a menu.");
+            Assert.AreEqual(next, node.ChildId, $"Army step {step} should lead to {next}.");
         }
+
+        Assert.IsFalse(chapter.Nodes.OfType<ChoiceNode>().Any(), "c23 has no Choice node left: nothing in it is a menu.");
 
         Assert.AreEqual(11, chapter.Nodes.Single(n => n.Id == 101).ChildId, "The panic leads on to the weapons.");
         Assert.IsFalse(chapter.Nodes.Any(n => n.Id is 102 or 131 or 132), "The invented framings are gone.");
