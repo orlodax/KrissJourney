@@ -60,6 +60,12 @@ public class Chapter14And15ContentDeserializationTests
         Assert.AreEqual(3, node22.ChildId, "Node 22's success must converge on node 3, same as node 20's.");
         Assert.IsNotNull(node22.Challenge);
         Assert.AreEqual("DRULDRUL", node22.Challenge.Sequence);
+        // The telepaths call the key aloud and Kriss traces it: the order they call must be
+        // the row on screen (Down, Right, Up, Left), not the first attempt's (Left, Up, Right, Down).
+        string[] called = { "\"Down,\"", "\"Right.\"", "\"Up.\"", "\"Left.\"" };
+        int[] positions = called.Select(word => node22.Text.IndexOf(word, System.StringComparison.Ordinal)).ToArray();
+        Assert.IsTrue(positions.All(p => p >= 0) && positions.SequenceEqual(positions.OrderBy(p => p)),
+            "Node 22's text must call the glyphs in the order of its own sequence, DRUL.");
         Assert.AreEqual(25f, node22.Challenge.DrainRate);
         Assert.AreEqual(6f, node22.Challenge.Restore);
         Assert.AreEqual(8f, node22.Challenge.Penalty);

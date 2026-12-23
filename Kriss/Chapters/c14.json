@@ -84,8 +84,8 @@
     {
       "id": 22,
       "type": "Surge",
-      "recap": "door Surge attempt 2 - escalated, no failurechildid, retries in place; success converges with attempt 1 on node 3",
-      "text": "The boots are closer now.# You can hear voices,# short and clipped,#\nthe particular cadence of people who are about to be very unhappy to find you.##\n\n$m\"Left,\"$C# Math says again,# quicker this time.# $g\"Up.\"$C $m\"Right.\"$C $g\"Down.\"$C##\n\nYou shut everything else out,# the boots,# the voices,# the ache building behind your own eyes,#\nand reach for the shape again.",
+      "recap": "door Surge attempt 2 - escalated, no failurechildid, retries in place; success converges with attempt 1 on node 3; the called glyphs are the node's own sequence (DRUL), not attempt 1's",
+      "text": "The boots are closer now.# You can hear voices,# short and clipped,#\nthe particular cadence of people who are about to be very unhappy to find you.##\n\n$m\"Down,\"$C# Math says,# quicker this time.# $g\"Right.\"$C $m\"Up.\"$C $g\"Left.\"$C##\n\nYou shut everything else out,# the boots,# the voices,# the ache building behind your own eyes,#\nand reach for the shape again.",
       "childid": 3,
       "challenge": {
         "sequencelength": 8,
