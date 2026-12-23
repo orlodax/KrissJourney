@@ -18,6 +18,54 @@ play, and every seam between chapters holds on every branch. 21 visible defects 
 | [c20-c22.md](c20-c22.md) | c20, c21, c22 | 0 | 4 | 14 |
 | [c23-c24.md](c23-c24.md) | c23, c24 | 0 | 3 | 7 |
 
+## Built afterwards
+
+The author answered the three questions (below) and the visible defects were then built: 19 commits, one per
+finding. Full suite on the combined tip: **216 passed, 0 failed**. Each was tested alone in its own worktree; nothing was
+played on a real terminal. The five reader files above still describe `ce6867a`.
+
+**The author's answers**
+1. On Earth he is "Chris": built (`c24: on Earth he is Chris; only Sabrina says Kriss`). Only two lines used the name.
+2. Restarting a chapter does not clear its visited nodes: no engine change.
+3. Smiurl going from excitement (c12) to "I hate this plan" (c13) is in character: not a defect, not touched.
+
+**Calls the author may want to reverse**
+- Math's "she is out of danger" is reported in c15's infirmary opening ("Math has told you"), not spoken in c14 where the
+  novel has it, because that place is in the author's own part of c14.
+- c13 node 14 adds a bridge the novel does not have (the defenders will have to run and Joe will send troops after
+  them), so that the siege and the later pursuit both stand.
+- c14's door Surges: "Hold the shape." / "HOLD" / DarkCyan are one-line JSON edits.
+- c17 node 8: `up` and `stairs` are no longer verbs of abandoning the door; `go`, `run`, `climb`, `flee` still are, so
+  "bar the door and go up" still takes the slow track (the engine keeps the last matching word).
+- c20 node 2: Kriss holds "the two joysticks", following c19; `wheel` is still accepted as a typed word.
+- c16 node 9: the second look ("Then at the edge of the firelight.") is cut rather than reworded.
+
+**Left for the author:** c13 node 11's "but only just" (wording he kept through his own revision) against c15 node 45's
+"almost a stroll" (the novel's); c12 node 12, the shield's collapse and the carrying remembered in the wrong order
+(his text). The 54 R3 polish items are not built.
+
+| Commit | Change |
+|---|---|
+| `6188a15` | c13: Efeliah's parting line sets up the pursuit again (second read R2-1) |
+| `c7c6ac5` | c12: Riff's lost hope is told in the past, after node 10's "Hope." (second read R2-4) |
+| `b7005fa` | c14: the door Surges say "Hold the shape." over a HOLD bar (second read R2-5) |
+| `39ca93c` | c15: the Rock is the two telepaths' community, not Kriss's (second read R2-2) |
+| `198cca8` | c15: Math's word that Corolla is out of danger, at the infirmary opening (second read R2-3) |
+| `b02c95d` | c16: residue of the trims around the fire, and the "days" of a one-day march (second read R3-1, R3-2, R3-8) |
+| `d3da254` | c19: the cell scene pauses at three beats instead of running as one screen (second read R2-1) |
+| `e1f2180` | c19: the storm revelation and the hostage scene pause, and the laughter stops on its own screen (second read R2-2) |
+| `df827a7` | c17: at the lighthouse door, "look up" is a look again (second read R2-3) |
+| `8f459b7` | c17: waiting in the lamp room no longer puts Kriss on the roof without a climb (second read R2-4) |
+| `ed89b88` | c20: the closing scene clears the screen once, after Kriss's "whole reason we came this far" (second read R2-1) |
+| `019274b` | c20: the party comes out of the trees once, not twice (second read R2-2) |
+| `aed3214` | c20: Kriss answers Corolla about the forest once, without a one-line menu first (second read R2-3) |
+| `447ae2e` | c22: Saberinne says the party arrived "last night", not "this night" (second read R2-4) |
+| `34948f0` | c20: Kriss holds the minisub's joysticks, not a wheel (second read of c19, R2-5) |
+| `5d94c5d` | c23: the mind Saberinne plants the thought in is named as Efeliah's (second read R2-1) |
+| `204e94c` | c23: Smiurl's hug reply no longer happens before he lets go (second read R2-2) |
+| `bed5854` | c23: Saberinne says she is crossing too (second read R2-3) |
+| `24c2689` | c24: on Earth he is Chris; only Sabrina says Kriss |
+
 ## What the rebuild broke (regressions, R2)
 
 - **Long screens where a removed reply used to clear the screen.** c19 node 4 (about 65 rows; the longest in c1-c11 is
