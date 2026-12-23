@@ -145,6 +145,8 @@ public class Chapter16WalkthroughTests
         Assert.IsFalse(output.Contains("And he won't."),
             "Taking node 10's \"why did you accept\" arm must skip the \"theoSilent\" line entirely, "
             + "including across the arrow-key redraw, which the break on that line is what prevents.");
+        Assert.IsFalse(output.Contains("A hundred and forty people"),
+            "The source gives no head-count for the palace survivors; Corolla herself calls them a handful.");
         Assert.IsTrue(output.Contains("Only after losing ten more men, though."),
             "The Horde accepted the exchange only after Corolla cost them ten more men (source ch. XVI).");
         Assert.IsTrue(output.Contains("to crush more defenceless men and women."),
