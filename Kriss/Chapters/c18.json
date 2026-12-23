@@ -374,7 +374,7 @@
     {
       "id": 9,
       "type": "Dialogue",
-      "recap": "the next dawn - woken by the swell, the sky closed over, Theo's order to secure the ship",
+      "recap": "the next dawn - woken by the swell, the sky closed over, at the mercy of the waves",
       "dialogues": [
         {
           "actor": "Theo",
@@ -396,52 +396,10 @@
         {
           "actor": "Smiurl",
           "line": "So...# we are at the mercy of the waves!",
-          "comment": "He shrieks, hopping from one side to the other, more and more agitated."
-        },
-        {
-          "actor": "Theo",
-          "precomment": "Theo is already moving, hauling the rope locker shut, checking the deck for\nanything that isn't fixed down.",
-          "line": "Get below.# Bring anything loose that could be lost, and bring it now.#\nWe won't have time later.",
-          "comment": "You have maybe a few minutes before the weather takes the choice away from you.",
-          "childid": 10
+          "comment": "He shrieks, hopping from one side to the other, more and more agitated.",
+          "childid": 13
         }
       ]
-    },
-    {
-      "id": 10,
-      "type": "Choice",
-      "recap": "storm prep A - medbay vs galley, real cost, gates c19 supplies",
-      "text": "There isn't time for everything.# You have to choose.",
-      "choices": [
-        {
-          "desc": "Get to the medical bay, and lash down the medicines before they shatter.",
-          "childid": 11,
-          "effect": {
-            "gainitem": "securedMedbay"
-          }
-        },
-        {
-          "desc": "Get to the galley, and save what food and water you can reach.",
-          "childid": 12,
-          "effect": {
-            "gainitem": "securedGalley"
-          }
-        }
-      ]
-    },
-    {
-      "id": 11,
-      "type": "Story",
-      "recap": "medbay secured - galley lost",
-      "text": "You throw yourself down the ladder into the medical bay and start\nstrapping down cabinets, jars, the sealed cases of instruments,\nworking fast while the deck tilts under you more with every passing minute.##\n\nYou hear, from further down the hull, the unmistakable sound of things\nbreaking loose in the galley: glass, tins, whatever Efeliah didn't\nhave time to reach.# There is nothing to be done about it now.##\n\nYou finish, breathless, everything in the medical bay lashed as tight\nas you can manage, and haul yourself back toward the ladder.##",
-      "childid": 13
-    },
-    {
-      "id": 12,
-      "type": "Story",
-      "recap": "galley secured - medbay lost",
-      "text": "You throw yourself down the ladder toward the galley and grab\nwhat you can reach: the water canisters, sealed tins, a net bag\nof something dense and durable-looking, jamming it all into a locker\nand wedging the locker shut with your own boots.##\n\nSomewhere behind you, in the medical bay, you hear the specific,\nunmistakable sound of glass breaking against a wall, more than once.#\nEfeliah's medicines, unattended.# There is nothing to be done about it now.##\n\nYou finish, breathless, and haul yourself back toward the ladder.##",
-      "childid": 13
     },
     {
       "id": 13,
@@ -497,8 +455,8 @@
     {
       "id": 16,
       "type": "Story",
-      "recap": "everyone below, in their cabins - the ship abandoned to the elements",
-      "text": "A few minutes later there is nothing left to do on deck.##\n\nTheo goes to the cabin at the stern, and the computer folds the solar sails away\ninside the masts.# Then he comes below too, and you all withdraw to your cabins.##\n\nThe ship is abandoned to the elements.##",
+      "recap": "Theo's order to clear the deck - the sails stowed - everyone below, in their cabins - the ship abandoned to the elements",
+      "text": "$B\"Bring below everything that could fly away in the storm,\"$C# Theo says,\nand he makes for the cabin at the stern.##\n\nThere is very little on deck that is not firmly fixed.# A few minutes later\nthere is nothing left to do up here.##\n\nFrom the stern cabin Theo has the computer fold the solar sails away\ninside the masts.# Then he comes below too, and you all withdraw to your cabins.##\n\nThe ship is abandoned to the elements.##",
       "childid": 17
     },
     {

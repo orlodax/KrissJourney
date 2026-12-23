@@ -112,8 +112,8 @@ public class Chapter18WalkthroughTests
     /// entered the route in the on-board computer), the open sea and the pursuers (nodes 3-4),
     /// Kriss's look around the ship (node 2, left through the gilded door), the ocean-meditation and
     /// homesickness dialogues in the glass room (nodes 5-6, taking the "share"/"voice" reply branch), the evening
-    /// cabin scene's own reply (node 7, the one night aboard), the dawn of the storm (node 9), the storm preparation choices (nodes 10 and 13, taking the
-    /// medbay and rigging branches), and the sinking, below deck (nodes 16, 17 and 19).
+    /// cabin scene's own reply (node 7, the one night aboard), the dawn of the storm (node 9), Corolla at the hatch (node 13, taking the
+    /// reply that leaves her to Efeliah), Theo's order to clear the deck and the sinking, below deck (nodes 16, 17 and 19).
     /// </summary>
     [TestMethod]
     public void Chapter18_WalksFromNode1ThroughNode19_ExploresTheShipAndMeetsTheStorm()
@@ -155,11 +155,7 @@ public class Chapter18WalkthroughTests
             idx = await ContinueAsync(idx);                                              // node 7: Corolla's childid line -> node 9 (the next dawn; there is no node 8)
 
             idx = await ContinueAsync(idx);                                              // node 9: Theo's cut-off line and the sky, break
-            idx = await ContinueAsync(idx);                                              // node 9: Theo's order, childid line -> node 10 (Choice)
-
-            idx = await ChooseAsync(idx, "Get to the medical bay, and lash down the medicines before they shatter.");
-                                                                                           // node 10 -> node 11, grants securedMedbay
-            idx = await ContinueAsync(idx);                                              // node 11 -> node 13 (Dialogue: Corolla at the hatch)
+            idx = await ContinueAsync(idx);                                              // node 9: Smiurl's childid line -> node 13 (Dialogue: Corolla at the hatch)
 
             idx = await ChooseAsync(idx, "Leave her to Efeliah, and help Theo with the rigging.", ConsoleKey.DownArrow);
                                                                                            // node 13: reply -> node 15; neither reply grants a flag
@@ -214,8 +210,12 @@ public class Chapter18WalkthroughTests
         Assert.IsTrue(output.Contains("And then darkness."), "Should have flowed all the way to node 19's closing beat.");
         Assert.IsFalse(output.Contains("You are underwater"), "Nobody is washed overboard: the swim is gone.");
 
-        Assert.IsTrue(statusManager.IsItemInInventory("securedMedbay"), "Node 10's medbay branch should have granted securedMedbay.");
-        Assert.IsFalse(statusManager.IsItemInInventory("securedGalley"), "The galley branch was not taken, so securedGalley should not be granted.");
+        Assert.IsTrue(output.Contains("Bring below everything that could fly away in the storm"),
+            "Theo's order comes after Corolla has gone below, as in the source (node 16).");
+        Assert.IsFalse(output.Contains("medical bay"), "The source's ship has no medical bay: the medbay-or-galley choice is gone.");
+
+        Assert.IsFalse(statusManager.IsItemInInventory("securedMedbay") || statusManager.IsItemInInventory("securedGalley"),
+            "The storm-prep flags went with the choice that awarded them: nothing read them.");
     }
 
     /// <summary>
@@ -286,6 +286,8 @@ public class Chapter18WalkthroughTests
 
         Assert.IsFalse(chapter.Nodes.Any(n => n.Id is 18 or 181), "Nodes 18 and 181 (the invented swim) are deleted.");
         Assert.IsFalse(chapter.Nodes.Any(n => n.Id == 14), "Node 14 (the invented exchange at Corolla's bunk) is deleted.");
+        Assert.IsFalse(chapter.Nodes.Any(n => n.Id is 10 or 11 or 12), "Nodes 10-12 (the invented medbay-or-galley choice) are deleted.");
+        Assert.IsFalse(chapter.Nodes.OfType<KrissJourney.Kriss.Nodes.ChoiceNode>().Any(), "c18 has no Choice node left, and awards no flag.");
 
         foreach (int id in new[] { 15, 16, 17, 19 })
             Assert.IsInstanceOfType<KrissJourney.Kriss.Nodes.StoryNode>(chapter.Nodes.Single(n => n.Id == id),
