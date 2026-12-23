@@ -51,7 +51,9 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 25
 
-            idx = await ChooseAsync(idx, "Ask Math and Efeliah to bring the guard back here.", ConsoleKey.DownArrow); // node 25 -> "lure"
+            // Node 25: asking for the guard is Theo's line (as in the novel), so it plays on every
+            // path; the replies are only what Kriss does about it.
+            idx = await ChooseAsync(idx, "Ask Corolla what Theo is planning.");      // node 25 -> "corolla"
             idx = await ContinueAsync(idx);                                          // node 25: "watch" childid line -> node 4
 
             idx = await ContinueAsync(idx);                                          // node 4 -> node 6
@@ -123,7 +125,9 @@ public class Chapter12WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("CHAPTER 12"), "Should have rendered c12's own header at node 1.");
         Assert.IsTrue(output.Contains("You went through it."), "Node 2's 'shield' reply branch should have played.");
         Assert.IsTrue(output.Contains("I would want a longer look at that thing"), "Node 32's 'band' reply branch should have played.");
-        Assert.IsTrue(output.Contains("a hypnotized mind is not easy to speak to"), "Node 25's 'lure' reply branch should have played.");
+        Assert.IsTrue(output.Contains("Can you bring one of them here?"), "Node 25: Theo, not Kriss, asks for the guard to be brought.");
+        Assert.IsTrue(output.Contains("it is not easy to speak to one of them"), "Node 25: Math's answer to Theo should have played.");
+        Assert.IsTrue(output.Contains("I have no idea what he intends to do."), "Node 25's 'corolla' reply branch should have played.");
         Assert.IsTrue(output.Contains("a control panel mounted beside the sealed door"), "'search corridor' should have found the panel.");
         Assert.IsTrue(output.Contains("The effect is immediate."), "'use panel' should have dropped every barrier.");
         Assert.IsTrue(output.Contains("You missed a spot."), "'treat theo' should have paid off the medkit found in the alcove.");

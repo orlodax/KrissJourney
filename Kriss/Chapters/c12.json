@@ -185,21 +185,28 @@
     {
       "id": 25,
       "type": "Dialogue",
-      "recap": "the cells: what Kriss does while Theo prepares [DECISION: replies]",
+      "recap": "the cells: Theo asks for a guard to be brought; what Kriss does while Theo prepares [DECISION: replies]",
       "text": "Nobody says anything for a while.##\n\nTheo has not moved from the front of his cell.# The expression is still there,\nthe hard one, and his eyes are still travelling the corridor, slowly,\nmeasuring something none of the rest of you can see.##\n\nMath and Efeliah look at each other across the width of the passage, and say\nnothing at all.# You find yourself straining to hear it, the thing that must be\npassing between them,# and for half a second you would swear that you almost do.##",
       "dialogues": [
         {
           "actor": "Smiurl",
           "precomment": "Smiurl's light has gone a thin, unhappy blue.",
-          "line": "Why is he doing that?# Why is nobody saying anything about it?",
+          "line": "Why is he doing that?# Why is nobody saying anything about it?"
+        },
+        {
+          "actor": "Theo",
+          "precomment": "Nobody answers him.# Then, after a moment of silence, Theo speaks,#\nfor the first time since you woke.",
+          "line": "Can you bring one of them here?"
+        },
+        {
+          "actor": "Math",
+          "precomment": "The two telepaths confer, briefly, without a sound.",
+          "line": "Perhaps we can.# Their minds are as if hypnotized,\nand it is not easy to speak to one of them.",
+          "comment": "\nEfeliah closes her eyes. A moment later, so does Math.",
           "replies": [
             {
               "line": "Ask Corolla what Theo is planning.",
               "nextline": "corolla"
-            },
-            {
-              "line": "Ask Math and Efeliah to bring the guard back here.",
-              "nextline": "lure"
             },
             {
               "line": "Say nothing, and watch him.",
@@ -212,15 +219,7 @@
           "linename": "corolla",
           "precomment": "You catch Corolla's eye across the corridor\nand tip your head toward Theo's cell.",
           "line": "Don't look at me.# I have no idea what he intends to do.",
-          "comment": "\nShe does not look worried, though, and somehow that is worse.#\nWhatever it is, she has already decided to let him do it.",
-          "nextline": "watch"
-        },
-        {
-          "actor": "Math",
-          "linename": "lure",
-          "precomment": "The two telepaths confer, briefly, without a sound.",
-          "line": "Perhaps.# His mind is hypnotized, and a hypnotized mind is not easy to speak to.##\nBut we can try.",
-          "comment": "\nEfeliah closes her eyes. A moment later, so does Math."
+          "comment": "\nShe does not look worried, though, and somehow that is worse.#\nWhatever it is, she has already decided to let him do it."
         },
         {
           "actor": "Narrator",
