@@ -194,11 +194,7 @@
           "comment": "She holds your eyes as she says it.",
           "replies": [
             {
-              "line": "How could you possibly know that?",
-              "childid": 16
-            },
-            {
-              "line": "Prophesied by whom?",
+              "line": "Hold her gaze, and listen.",
               "childid": 16
             }
           ]
@@ -225,11 +221,7 @@
           "line": "Yours is one of those minds.",
           "replies": [
             {
-              "line": "What does that even mean, bend matter?",
-              "childid": 17
-            },
-            {
-              "line": "That's not possible.",
+              "line": "Wait for her to explain.",
               "childid": 17
             }
           ]
@@ -262,14 +254,10 @@
         {
           "actor": "Saberinne",
           "line": "Since then, hour by hour, day by day, your potential has grown\nenormously.# Would you believe me if I told you that you could\nmove a mountain now, if you only wanted to?",
-          "comment": "She watches your face, and answers her own question\nbefore you fully can.",
+          "comment": "She watches your face.",
           "replies": [
             {
               "line": "No. I don't believe that.",
-              "nextline": "stops"
-            },
-            {
-              "line": "Try me.",
               "nextline": "stops"
             }
           ]
@@ -328,10 +316,6 @@
           "line": "Does it seem strange to you, that I have kept my life and my\nbeauty after all this time?# The body is only the product\nof the mind.# A perfect knowledge and use of it spares the body\nfrom carrying the marks of decay.# And my soul draws its energy\nfrom every one of Saberinne's people, and, in small part,\nfrom the forces buried in the heart of this planet.",
           "replies": [
             {
-              "line": "How is that possible?",
-              "childid": 20
-            },
-            {
               "line": "Say nothing, and let her go on.",
               "childid": 20
             }
@@ -355,11 +339,7 @@
           "comment": "A pause, for all of you to absorb it.",
           "replies": [
             {
-              "line": "Wait. The legend Elder Long told us.",
-              "nextline": "legend"
-            },
-            {
-              "line": "Ask her about Long's dream of the goddess.",
+              "line": "\"Wait. Do you remember the legend?\"",
               "nextline": "legend"
             }
           ]
@@ -464,20 +444,14 @@
           "actor": "Efeliah",
           "istelepathy": true,
           "line": "He's lying.",
-          "comment": "She thinks it at Corolla, shielding it out of habit, then looks\nup and finds you already watching her.",
-          "replies": [
-            {
-              "line": "\"I heard you.\"",
-              "nextline": "howdid"
-            },
-            {
-              "line": "Hold her gaze, and let her work it out.",
-              "nextline": "howdid"
-            }
-          ]
+          "comment": "She thinks it at Corolla, shielding it out of habit, then looks\nup and finds you already watching her."
         },
         {
-          "linename": "howdid",
+          "actor": "Kriss",
+          "line": "I heard you!",
+          "break": true
+        },
+        {
           "actor": "Efeliah",
           "line": "How is that even possible?# So far, only Saberinne has ever\nbeen able to see through my shields!",
           "comment": "She stares at you, stunned.",
@@ -501,11 +475,7 @@
           "comment": "She murmurs it, half to herself, staring into empty space.",
           "replies": [
             {
-              "line": "\"Nothing bad. I promise you that.\"",
-              "nextline": "bound"
-            },
-            {
-              "line": "Put a hand on her shoulder, and say nothing.",
+              "line": "Put a hand on her shoulder.",
               "nextline": "bound"
             }
           ]
@@ -514,7 +484,7 @@
           "linename": "bound",
           "actor": "Kriss",
           "precomment": "You put a hand on her shoulder.",
-          "line": "You are still my best friends.# The finest companions anyone\nhas ever had.# But my life, from now on, is bound to Saberinne's.#\nIn every place.# In every time.",
+          "line": "Nothing bad has happened to me, Corolla, I promise you.#\nYou are still my best friends.# The finest companions anyone\nhas ever had.# But my life, from now on, is bound to Saberinne's.#\nIn every place.# In every time.",
           "childid": 24
         }
       ]

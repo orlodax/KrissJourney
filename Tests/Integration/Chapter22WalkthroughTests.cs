@@ -15,9 +15,10 @@ namespace KrissJourney.Tests.Integration;
 ///
 /// The duel is deliberately three-phased and only the first phase is winnable: node 3 is a real
 /// Fight, nodes 4-9 are two forks whose branches all converge because losing ground is the point,
-/// and node 11 is the Surge that ends it. Everything after node 12 is the long revelation, whose
-/// decisions are all reply prompts. The full walk plays the whole chapter with the first option
-/// at every prompt; two shorter walks start mid-chapter and take the other option of every one.
+/// and node 11 is the Surge that ends it. Everything after node 12 is the long revelation, which
+/// holds no decision at all: its reply blocks are single prompts (the player pulls the next line),
+/// because in the source Saberinne's exposition is uninterrupted. The full walk plays the whole
+/// chapter; a shorter walk takes the other tactic at both of phase two's forks.
 /// </summary>
 [TestClass]
 public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
@@ -58,21 +59,22 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
             idx = await ContinueAsync(idx);                                          // node 13 -> node 14
             idx = await ContinueAsync(idx);                                          // node 14 -> node 15
 
-            idx = await ChooseAsync(idx, "How could you possibly know that?");        // node 15 -> node 16 (reply carries a childid)
-            idx = await ChooseAsync(idx, "What does that even mean, bend matter?");   // node 16 -> node 17
+            idx = await ChooseAsync(idx, "Hold her gaze, and listen.");               // node 15 -> node 16 (reply carries a childid)
+            idx = await ChooseAsync(idx, "Wait for her to explain.");                 // node 16 -> node 17
             idx = await ChooseAsync(idx, "No. I don't believe that.");                // node 17 -> "stops"
             idx = await ContinueAsync(idx);                                          // node 17: childid line -> node 18
 
             idx = await ContinueAsync(idx);                                          // node 18 -> node 19
-            idx = await ChooseAsync(idx, "How is that possible?");                    // node 19 -> node 20
-            idx = await ChooseAsync(idx, "Wait. The legend Elder Long told us.");     // node 20 -> "legend"
+            idx = await ChooseAsync(idx, "Say nothing, and let her go on.");          // node 19 -> node 20
+            idx = await ChooseAsync(idx, "\"Wait. Do you remember the legend?\"");    // node 20 -> "legend"
             idx = await ContinueAsync(idx);                                          // node 20: childid line -> node 21
 
             idx = await ContinueAsync(idx);                                          // node 21: the hedge maze -> node 22
-            idx = await ChooseAsync(idx, "\"I heard you.\"");                         // node 22 -> "howdid"
-            idx = await ContinueAsync(idx);                                          // node 22: childid line -> node 23
+            idx = await WaitForOutputIndexAsync("I heard you!", idx);                // node 22: Kriss says it aloud, on screen
+            idx = await ContinueAsync(idx);                                          // node 22: break after his line
+            idx = await ContinueAsync(idx);                                          // node 22: Efeliah's childid line -> node 23
 
-            idx = await ChooseAsync(idx, "\"Nothing bad. I promise you that.\"");     // node 23 -> "bound"
+            idx = await ChooseAsync(idx, "Put a hand on her shoulder.");              // node 23 -> "bound"
             idx = await ContinueAsync(idx);                                          // node 23: childid line -> node 24
 
             idx = await ContinueAsync(idx);                                          // node 24 (islast) -> StartNextChapter(23)
@@ -91,7 +93,12 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("It is a woman."), "Node 12 is the unmasking.");
         Assert.IsTrue(output.Contains("You would call it, a little imprecisely, telekinesis"),
             "c22 is where the word telekinesis is finally allowed to be said.");
+        Assert.IsTrue(output.Contains("is what keeps you from actually managing it"), "Node 17's \"stops\" line closes the mountain beat.");
+        Assert.IsTrue(output.Contains("I heard you!"),
+            "Kriss's answer to the shielded thought is a spoken line the engine prints, not a reply it swallows.");
         Assert.IsTrue(output.Contains("So far, only Saberinne has ever"), "Should reach Efeliah's shielded-thought payoff at node 22.");
+        Assert.IsTrue(output.Contains("Nothing bad has happened to me, Corolla, I promise you."),
+            "Kriss's reassurance at node 23 is part of his spoken line, not a reply the engine never echoes.");
         Assert.IsTrue(output.Contains("is bound to Saberinne's"), "Should reach the binding at node 23.");
         Assert.IsTrue(output.Contains("Sleep takes you before you finish the thought."), "Should reach the chapter's last line at node 24.");
 
@@ -134,51 +141,27 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
     }
 
     /// <summary>
-    /// The revelation's other reply at every prompt. Starts at node 12 - the unmasking, straight
-    /// after the Surge - so the whole conversation can be walked a second time cheaply.
+    /// Replaces the walk that took "the other reply" at every prompt of the revelation: there is
+    /// no other reply any more. Every pair was two wordings pointing at the same target, and
+    /// DialogueNode never echoes the chosen reply, so both rows printed the same thing. Each block
+    /// is now one prompt. This pins that shape: a reply block in c22 that offers more than one row
+    /// must lead to more than one place.
     /// </summary>
     [TestMethod]
-    [Timeout(120000)]
-    public void RevelationAlternateReplies_ReachTheSameEndingByTheOtherRoute()
+    public void Chapter22Structure_NoReplyBlockOffersRewordingsOfOneAnswer()
     {
-        GameEngine engine = BuildScopedEngine(22);
-        SetCurrentChapter(engine, 22);
+        Chapter chapter = GetScopedChapters(BuildScopedEngine(22)).Single();
 
-        Task script = Task.Run(async () =>
-        {
-            int idx = 0;
+        foreach (DialogueNode node in chapter.Nodes.OfType<DialogueNode>())
+            foreach (DialogueLine line in node.Dialogues.Where(l => l.Replies is { Count: > 1 }))
+                Assert.IsTrue(
+                    line.Replies.Select(r => (r.ChildId, r.NextLine)).Distinct().Count() > 1,
+                    $"Node {node.Id}: a reply block whose rows all lead to the same place is a reworded press-a-key, not a choice.");
 
-            idx = await ContinueAsync(idx);                                          // node 12 -> node 13
-            idx = await ContinueAsync(idx);                                          // node 13 -> node 14
-            idx = await ContinueAsync(idx);                                          // node 14 -> node 15
-
-            idx = await ChooseAsync(idx, "Prophesied by whom?", ConsoleKey.DownArrow);            // node 15 -> node 16
-            idx = await ChooseAsync(idx, "That's not possible.", ConsoleKey.DownArrow);           // node 16 -> node 17
-            idx = await ChooseAsync(idx, "Try me.", ConsoleKey.DownArrow);                        // node 17 -> "stops"
-            idx = await ContinueAsync(idx);                                          // node 17 -> node 18
-
-            idx = await ContinueAsync(idx);                                          // node 18 -> node 19
-            idx = await ChooseAsync(idx, "Say nothing, and let her go on.", ConsoleKey.DownArrow); // node 19 -> node 20
-            idx = await ChooseAsync(idx, "Ask her about Long's dream of the goddess.", ConsoleKey.DownArrow); // node 20 -> "legend"
-            idx = await ContinueAsync(idx);                                          // node 20 -> node 21
-
-            idx = await ContinueAsync(idx);                                          // node 21 -> node 22
-            idx = await ChooseAsync(idx, "Hold her gaze, and let her work it out.", ConsoleKey.DownArrow); // node 22 -> "howdid"
-            idx = await ContinueAsync(idx);                                          // node 22 -> node 23
-
-            idx = await ChooseAsync(idx, "Put a hand on her shoulder, and say nothing.", ConsoleKey.DownArrow); // node 23 -> "bound"
-            idx = await ContinueAsync(idx);                                          // node 23 -> node 24
-
-            idx = await ContinueAsync(idx);                                          // node 24 (islast) -> StartNextChapter(23)
-        });
-
-        RunWalkToChapterEnd(engine, script, startNodeId: 12, expectedNextChapterId: 23);
-
-        string output = Terminal.GetOutput();
-        Assert.IsTrue(output.Contains("You would call it, a little imprecisely, telekinesis"),
-            "The lore is carried by the lines, not the replies, so it must land either way.");
-        Assert.IsTrue(output.Contains("is what keeps you from actually managing it"), "Node 17's \"stops\" line closes the beat either way.");
-        Assert.IsTrue(output.Contains("Sleep takes you before you finish the thought."), "This route must reach the same ending.");
+        // The two source lines that used to ride on replies are spoken lines now.
+        DialogueNode back = (DialogueNode)chapter.Nodes.Single(n => n.Id == 22);
+        Assert.IsTrue(back.Dialogues.Any(l => l.Actor == EnCharacter.Kriss && l.Line == "I heard you!"),
+            "\"Ti ho sentito!\" must be a Kriss line in node 22.");
     }
 
     /// <summary>
