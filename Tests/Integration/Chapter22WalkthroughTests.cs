@@ -94,6 +94,8 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         Assert.IsTrue(output.Contains("You would call it, a little imprecisely, telekinesis"),
             "c22 is where the word telekinesis is finally allowed to be said.");
         Assert.IsTrue(output.Contains("is what keeps you from actually managing it"), "Node 17's \"stops\" line closes the mountain beat.");
+        Assert.IsTrue(output.Contains("In the garden we did nothing but exchange our thoughts"),
+            "Node 22: Kriss volunteers the garden line himself.");
         Assert.IsTrue(output.Contains("I heard you!"),
             "Kriss's answer to the shielded thought is a spoken line the engine prints, not a reply it swallows.");
         Assert.IsTrue(output.Contains("So far, only Saberinne has ever"), "Should reach Efeliah's shielded-thought payoff at node 22.");
@@ -162,6 +164,17 @@ public class Chapter22WalkthroughTests : ChapterWalkthroughTestBase
         DialogueNode back = (DialogueNode)chapter.Nodes.Single(n => n.Id == 22);
         Assert.IsTrue(back.Dialogues.Any(l => l.Actor == EnCharacter.Kriss && l.Line == "I heard you!"),
             "\"Ti ho sentito!\" must be a Kriss line in node 22.");
+
+        // "Nel giardino non abbiamo fatto altro che scambiarci i nostri pensieri" is Kriss's claim,
+        // and "Mente" is Efeliah's verdict on it. Given to Efeliah, she would be calling her own
+        // sentence a lie.
+        DialogueLine alibi = back.Dialogues.Single(l => l.Line.StartsWith("In the garden we did nothing but"));
+        Assert.AreEqual(EnCharacter.Kriss, alibi.Actor, "The garden claim is Kriss's, per source ch. XXIII.");
+        DialogueLine verdict = back.Dialogues.Single(l => l.Line == "He's lying.");
+        Assert.AreEqual(EnCharacter.Efeliah, verdict.Actor);
+        Assert.IsTrue(verdict.IsTelepathy, "Efeliah thinks it at Corolla; it is not said aloud.");
+        Assert.IsTrue(back.Dialogues.IndexOf(alibi) < back.Dialogues.IndexOf(verdict),
+            "The claim must come before the thought that calls it a lie.");
     }
 
     /// <summary>

@@ -388,7 +388,7 @@
     {
       "id": 22,
       "type": "Dialogue",
-      "recap": "return to the others - Corolla's explosion, Ef's anxiety, kindred souls explained, Ef's shielded thought overheard",
+      "recap": "return to the others - Corolla's explosion, Ef's anxiety, kindred souls explained; Kriss (not Ef) claims they only exchanged thoughts, Corolla doubts, Ef's shielded 'He's lying' to Corolla is overheard",
       "dialogues": [
         {
           "actor": "Corolla",
@@ -425,26 +425,26 @@
         },
         {
           "actor": "Efeliah",
-          "line": "In the garden, you were exchanging thoughts.# Looking into\neach other's minds."
+          "line": "In fact, it could be possible..."
         },
         {
           "actor": "Kriss",
-          "line": "Yes."
+          "line": "In the garden we did nothing but exchange our thoughts,\nlooking into each other's minds."
         },
         {
           "actor": "Corolla",
-          "line": "Are you certain of that?",
-          "comment": "Sharp."
+          "line": "Are you sure of that?",
+          "comment": "Suspicious."
         },
         {
           "actor": "Kriss",
-          "line": "Yes."
+          "line": "Yes..."
         },
         {
           "actor": "Efeliah",
           "istelepathy": true,
           "line": "He's lying.",
-          "comment": "She thinks it at Corolla, shielding it out of habit, then looks\nup and finds you already watching her."
+          "comment": "She says it in Corolla's mind, shielding it by instinct."
         },
         {
           "actor": "Kriss",
@@ -454,7 +454,7 @@
         {
           "actor": "Efeliah",
           "line": "How is that even possible?# So far, only Saberinne has ever\nbeen able to see through my shields!",
-          "comment": "She stares at you, stunned.",
+          "precomment": "Ef turns sharply, wide-eyed.",
           "childid": 23
         }
       ]
