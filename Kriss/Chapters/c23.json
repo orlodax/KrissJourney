@@ -114,9 +114,14 @@
       "dialogues": [
         {
           "actor": "Corolla",
-          "precomment": "Corolla does not wait.# With her voice slightly uneven,\nwhich is a thing she will never acknowledge,\nshe throws her arms around your neck.",
-          "line": "We don't care!",
-          "comment": "She holds you for a moment, then draws back slowly,\nher hands lingering in yours.##\n\n$R\"Don't get hurt.# Understood?\"$C she whispers against your ear.",
+          "precomment": "Corolla does not wait.# Her voice cracking,\nshe throws her arms around your neck.",
+          "line": "We don't care in the least!"
+        },
+        {
+          "actor": "Corolla",
+          "precomment": "Against your ear, in a whisper:",
+          "line": "Don't get hurt.# Understood?",
+          "comment": "Then she draws back slowly, her hands lingering in yours.",
           "replies": [
             {
               "line": "Hold her gaze and say nothing.",
